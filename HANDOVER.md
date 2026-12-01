@@ -48,7 +48,8 @@ dotnet build Echoes.Android/Echoes.Android.csproj -c Release -f net10.0-android 
 - 平台静态：229 项 PASS；原 34 个测试源文件、网络/shared helper（品牌 AppInfo 除外）及 MIT 与基线一致；权限与 SDK 级别保持。
 - 本地化静态：29 个 XAML、2410 处引用、1707 键；2254 处引用有独立中文值，156 处保留技术名/单位/示例或符号。二轮补译 646 条不是全部中文总数，不能据此认定其他键缺失。
 - 补充只读复核已完成；采纳 API23 签名兼容和设备/字体验收边界。复核未读取源码，其风险提示不等同于发现实际缺陷。
-- APK Release 构建成功（exit 0），生成并检查通用 ARM64 + ARMv7 包；发行签名验证通过，包含 v1/v2/v3，ZIP 全条目 CRC 校验通过。产物 `IT-1.0.0.apk` 为 67,097,877 bytes，SHA-256 `0383985a12151530fdf49778a6f0dc59820ded56bee7c7be3139b91d77e70aa3`。远端 CI 在源码推送后单独验收，不能以本地结果代替。
+- 云端实跑已完成：源码 `737850b4d4e55c5044dd0ccfa843ceb8faebc3d6` 的 [GitHub Actions 46668123176](https://github.com/cjl88615/Echoes/actions/runs/46668123176) 中 regression/tests 和 Android 两个 job 均 SUCCESS；已下载真实签名产物，独立校验包名、IT 名称、API23/36、ARM64+ARMv7、v1/v2/v3 和与本机相同的发行证书。云端 APK SHA-256 为 `b8fd7ce4a0809418cdd705e2346b0ba649dffe4f2e386366edffdf60ebedec6a`。不同构建环境的 APK 字节不要求相同；本地与云端产品代码一致，发行身份一致。
+- APK Release 本机构建成功（exit 0），生成并检查通用 ARM64 + ARMv7 包；发行签名验证通过，包含 v1/v2/v3，ZIP 全条目 CRC 校验通过。交付产物 `IT-1.0.0.apk` 为 67,097,877 bytes，SHA-256 `0383985a12151530fdf49778a6f0dc59820ded56bee7c7be3139b91d77e70aa3`；另已读回 GitHub 的完整 737 文件 tree 及九项关键文件。
 - **没有 Android 真机或模拟器运行记录**：本机无已连接 adb 设备，亦无 KVM。共享控件检查不代表安卓字体、窄屏触摸、IME、后台保活与每个联网工具已实机通过。原 Android 平台 API 分析警告继续保留，不能据此承诺所有高级功能可用。
 
 复验入口：
@@ -65,10 +66,11 @@ python3 tools/IT.UiChecks/run.py
 
 - 改动前准确基线：`df067c488bf7e329bf1381ceef1b4d1ab6dba2c7`；原 LICENSE SHA-256：`b831c393162245ddff41c2ccd389a6a47cf60cdcaf40600a7ba2a1d9124d2bf4`。
 - 基线源码已单独归档并核验，备份回执登记号 `BKP-IT-20261201-220831`。完整恢复位置由维护端的 `IT-Android/evidence/backup-receipt.json` 提供，不含在公开源码中。
+- 发行签名身份另已做认证加密恢复包并登记 `BKP-IT-SIGN-20261201-223115`，回执为维护端 `IT-Android/evidence/signing-backup-receipt.json`。明文密钥未落 NAS；解密钥仍仅在维护机受保护目录，不宣称已完成独立离线托管。
 - 回退用 `git revert <IT 定制提交>`，再跑上述检查；不 reset/rebase 公开历史。新包不会覆盖旧包；卸载/清除数据会删除本应用配置，源码回退不恢复手机私有数据。
 - 本次没有部署服务器、数据库迁移或生产服务重启。后续优先在真实 Android 上检查启动、两种语言、字体、Ping/TCP Ping、后台与重启恢复，再扩大高级功能验收。
 - 每次改动须同步更新本文件、README、版本与实际测试结果；产品品牌清理不得越过开源许可边界。
 
 ## 变更记录
 
-- 2026-12-01：Android-only / IT / 中英选择集成，修复首次 Ping 页头，补充法律声明、验证工具及受保护发行签名配置。编译/签名/远端读回以实际后续验收记录为准。
+- 2026-12-01：Android-only / IT / 中英选择集成，修复首次 Ping 页头，补充法律声明、验证工具及受保护发行签名配置；本地与云端构建、签名、远端源码读回已完成。最终补记只更新本交接书，不改产品源码，沿用以上已通过的源码版本与实际 APK 证据。真机运行仍未验，不等同于所有手机已验收。
