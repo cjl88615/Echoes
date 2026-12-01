@@ -116,7 +116,7 @@
     <TabControl Padding="0,12,0,0" SelectedIndex="{Binding TabIndex}">
 
         <!-- ============================ LOOKUP ============================ -->
-        <TabItem Header="Lookup">
+        <TabItem Header="{DynamicResource Loc.b9beafcaf6c1db4a}">
             <Grid RowDefinitions="Auto, *" RowSpacing="12">
 
                 <!-- address + source, proxy toggle + actions, optional proxy settings. Rows are spaced with
@@ -127,10 +127,10 @@
                         <Grid x:Name="IpForm" Grid.Row="0" Grid.ColumnSpan="2" helpers:Responsive.BreakWidth="560"
                               ColumnDefinitions="*, 220" RowDefinitions="Auto, Auto" ColumnSpacing="12">
                             <StackPanel x:Name="IpTarget">
-                                <TextBlock Classes="fieldLabel" Text="IP or host"/>
+                                <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.e2d3003df7ed3ffd}"/>
                                 <AutoCompleteBox x:Name="IpBox" Classes="field" helpers:InputAssist.SelectAllOnFocus="True" helpers:InputAssist.PasteMode="Ip" helpers:InputAssist.PasteButton="True" Text="{Binding TargetIp}" PlaceholderText="Empty for your own public IP"
-                                                 ToolTip.Tip="An IP address or host name. Leave it empty to look up your own public IP."
-                                                 AutomationProperties.Name="IP address or host"
+                                                 ToolTip.Tip="{DynamicResource Loc.ff01aee1c3bd4fec}"
+                                                 AutomationProperties.Name="{DynamicResource Loc.98bc49bcac2f527c}"
                                                  FontFamily="{StaticResource MonoFont}"
                                                  ItemsSource="{Binding TargetHistory}" FilterMode="ContainsOrdinal" MinimumPrefixLength="0">
                                     <AutoCompleteBox.KeyBindings>
@@ -141,21 +141,21 @@
 
                             <!-- provider selector (Auto = query & cross-check all sources) -->
                             <StackPanel x:Name="IpSource">
-                                <TextBlock Classes="fieldLabel" Text="Source"/>
+                                <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.0e570ca6fabe24f9}"/>
                                 <ComboBox Classes="field" ItemsSource="{Binding Providers}" SelectedIndex="{Binding SelectedProviderIndex}"
-                                          ToolTip.Tip="Auto queries several providers at once and merges the result; or pin a single provider."/>
+                                          ToolTip.Tip="{DynamicResource Loc.0d3767071a155dbc}"/>
                             </StackPanel>
                         </Grid>
 
                         <CheckBox Grid.Row="1" Grid.Column="0" IsChecked="{Binding UseProxy}" Name="ProxyToggle"
-                                  Content="Use a proxy" VerticalAlignment="Center" Margin="0,12,0,0"
-                                  ToolTip.Tip="Send the lookups through a proxy (useful if the providers are filtered on your network)"/>
+                                  Content="{DynamicResource Loc.712f2dd05d9747e0}" VerticalAlignment="Center" Margin="0,12,0,0"
+                                  ToolTip.Tip="{DynamicResource Loc.050f1d5d834e0cfd}"/>
 
                         <Grid x:Name="IpButtons" ColumnDefinitions="*, *" ColumnSpacing="8">
-                            <Button Grid.Column="0" Classes="secondary" Command="{Binding GetMyIpCommand}" Content="My IP"
+                            <Button Grid.Column="0" Classes="secondary" Command="{Binding GetMyIpCommand}" Content="{DynamicResource Loc.239f55de00cc32c1}"
                                     MinWidth="96" HorizontalAlignment="Stretch" IsEnabled="{Binding !IsWorking}"
-                                    ToolTip.Tip="Look up your own public IP"/>
-                            <Button Grid.Column="1" Classes="primary" Command="{Binding LookupIpCommand}" Content="Look up"
+                                    ToolTip.Tip="{DynamicResource Loc.d62c2833daaf8770}"/>
+                            <Button Grid.Column="1" Classes="primary" Command="{Binding LookupIpCommand}" Content="{DynamicResource Loc.504101bcda9ef600}"
                                     MinWidth="96" HorizontalAlignment="Stretch" IsEnabled="{Binding !IsWorking}"/>
                         </Grid>
 
@@ -164,18 +164,18 @@
                               helpers:Responsive.BreakWidth="520" IsVisible="{Binding UseProxy}"
                               ColumnDefinitions="2*, *, *" RowDefinitions="Auto, Auto" ColumnSpacing="8">
                             <StackPanel x:Name="IpProxyAddr" Grid.Column="0">
-                                <TextBlock Classes="fieldLabel" Text="Address"/>
+                                <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.56ef8f20955f2564}"/>
                                 <AutoCompleteBox Classes="field" helpers:InputAssist.SelectAllOnFocus="True" Text="{Binding ProxyAddress}" TextInputOptions.ContentType="Url" PlaceholderText="host:port"
-                                                 ToolTip.Tip="The proxy as host:port, e.g. 127.0.0.1:8080" AutomationProperties.Name="Proxy address"
+                                                 ToolTip.Tip="{DynamicResource Loc.ee6907cafb9af9e9}" AutomationProperties.Name="{DynamicResource Loc.dba97df7f8090783}"
                                                  FontFamily="{StaticResource MonoFont}"
                                                  ItemsSource="{Binding ProxyHistory}" FilterMode="ContainsOrdinal" MinimumPrefixLength="0"/>
                             </StackPanel>
                             <StackPanel x:Name="IpProxyUser">
-                                <TextBlock Classes="fieldLabel" Text="User"/>
+                                <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.b512d97e7cbf97c2}"/>
                                 <TextBox Classes="field" Text="{Binding ProxyUser}" PlaceholderText="Optional"/>
                             </StackPanel>
                             <StackPanel x:Name="IpProxyPass">
-                                <TextBlock Classes="fieldLabel" Text="Password"/>
+                                <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.e7cf3ef4f17c3999}"/>
                                 <TextBox Classes="field" Text="{Binding ProxyPass}" PlaceholderText="Optional" IsUndoEnabled="False" PasswordChar="*"/>
                             </StackPanel>
                         </Grid>
@@ -220,17 +220,17 @@
                                                    Foreground="{DynamicResource Text.Secondary}" TextWrapping="Wrap"/>
                                     </StackPanel>
                                     <StackPanel x:Name="IpHeroActions" Orientation="Horizontal" Spacing="8" VerticalAlignment="Center">
-                                        <Button Classes="ghost" Command="{Binding OpenMapCommand}" Content="Open map"
+                                        <Button Classes="ghost" Command="{Binding OpenMapCommand}" Content="{DynamicResource Loc.ea488d2693df2fa0}"
                                                 IsVisible="{Binding Result.HasCoordinates}"
-                                                ToolTip.Tip="Show the location on OpenStreetMap"/>
-                                        <Button Classes="ghost" Command="{Binding CopyResultCommand}" Content="Copy IP"
-                                                ToolTip.Tip="Copy the IP address"/>
+                                                ToolTip.Tip="{DynamicResource Loc.e07add16788fcd10}"/>
+                                        <Button Classes="ghost" Command="{Binding CopyResultCommand}" Content="{DynamicResource Loc.1c3c312da8841437}"
+                                                ToolTip.Tip="{DynamicResource Loc.01cc006f7086f572}"/>
                                     </StackPanel>
                                 </Grid>
                             </Border>
 
                             <!-- per-provider breakdown: exactly what each source returned -->
-                            <TextBlock Classes="fieldLabel" Text="By provider" Margin="2,4,0,0"/>
+                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.6cb61807cb8de372}" Margin="2,4,0,0"/>
                             <ItemsControl x:Name="ProviderList" helpers:Responsive.BreakWidth="900"
                                           ItemsSource="{Binding ProviderResults}">
                                 <ItemsControl.ItemTemplate>
@@ -240,35 +240,35 @@
                                                 <TextBlock Classes="cardHeader" Margin="0,0,0,4" Text="{Binding Name}"
                                                            TextTrimming="CharacterEllipsis"/>
                                                 <Grid ColumnDefinitions="76,*" IsVisible="{Binding Data.HeroLocation, Converter={x:Static StringConverters.IsNotNullOrEmpty}}">
-                                                    <TextBlock Grid.Column="0" Classes="k" Text="Location"/>
+                                                    <TextBlock Grid.Column="0" Classes="k" Text="{DynamicResource Loc.15b61974b2707a7b}"/>
                                                     <SelectableTextBlock Grid.Column="1" Classes="v" Text="{Binding Data.HeroLocation}"/>
                                                 </Grid>
                                                 <Grid ColumnDefinitions="76,*" IsVisible="{Binding Data.Isp, Converter={x:Static StringConverters.IsNotNullOrEmpty}}">
-                                                    <TextBlock Grid.Column="0" Classes="k" Text="ISP"/>
+                                                    <TextBlock Grid.Column="0" Classes="k" Text="{DynamicResource Loc.7b3bcef71f396e4d}"/>
                                                     <SelectableTextBlock Grid.Column="1" Classes="v" Text="{Binding Data.Isp}"/>
                                                 </Grid>
                                                 <Grid ColumnDefinitions="76,*" IsVisible="{Binding Data.Org, Converter={x:Static StringConverters.IsNotNullOrEmpty}}">
-                                                    <TextBlock Grid.Column="0" Classes="k" Text="Org"/>
+                                                    <TextBlock Grid.Column="0" Classes="k" Text="{DynamicResource Loc.b1ee7e9705a211e0}"/>
                                                     <SelectableTextBlock Grid.Column="1" Classes="v" Text="{Binding Data.Org}"/>
                                                 </Grid>
                                                 <Grid ColumnDefinitions="76,*" IsVisible="{Binding Data.Asn, Converter={x:Static StringConverters.IsNotNullOrEmpty}}">
-                                                    <TextBlock Grid.Column="0" Classes="k" Text="ASN"/>
+                                                    <TextBlock Grid.Column="0" Classes="k" Text="{DynamicResource Loc.23b08ce69b568d23}"/>
                                                     <SelectableTextBlock Grid.Column="1" Classes="v" Text="{Binding Data.Asn}"/>
                                                 </Grid>
                                                 <Grid ColumnDefinitions="76,*" IsVisible="{Binding Data.Hostname, Converter={x:Static StringConverters.IsNotNullOrEmpty}}">
-                                                    <TextBlock Grid.Column="0" Classes="k" Text="Host"/>
+                                                    <TextBlock Grid.Column="0" Classes="k" Text="{DynamicResource Loc.4a823118b9ba8baa}"/>
                                                     <SelectableTextBlock Grid.Column="1" Classes="v" Text="{Binding Data.Hostname}"/>
                                                 </Grid>
                                                 <Grid ColumnDefinitions="76,*" IsVisible="{Binding Data.HasCoordinates}">
-                                                    <TextBlock Grid.Column="0" Classes="k" Text="Coordinates"/>
+                                                    <TextBlock Grid.Column="0" Classes="k" Text="{DynamicResource Loc.117c132e939b9f65}"/>
                                                     <SelectableTextBlock Grid.Column="1" Classes="v" Text="{Binding Data.Coordinates}"/>
                                                 </Grid>
                                                 <Grid ColumnDefinitions="76,*" IsVisible="{Binding Data.Timezone, Converter={x:Static StringConverters.IsNotNullOrEmpty}}">
-                                                    <TextBlock Grid.Column="0" Classes="k" Text="Time zone"/>
+                                                    <TextBlock Grid.Column="0" Classes="k" Text="{DynamicResource Loc.b9fe1464783e1c0d}"/>
                                                     <SelectableTextBlock Grid.Column="1" Classes="v" Text="{Binding Data.Timezone}"/>
                                                 </Grid>
                                                 <Grid ColumnDefinitions="76,*" IsVisible="{Binding Data.Postal, Converter={x:Static StringConverters.IsNotNullOrEmpty}}">
-                                                    <TextBlock Grid.Column="0" Classes="k" Text="Postal"/>
+                                                    <TextBlock Grid.Column="0" Classes="k" Text="{DynamicResource Loc.ac889d8eadff664a}"/>
                                                     <SelectableTextBlock Grid.Column="1" Classes="v" Text="{Binding Data.Postal}"/>
                                                 </Grid>
                                                 <!-- proxy / hosting / mobile flags -->
@@ -297,7 +297,7 @@
                                        FontFamily="{StaticResource MonoFont}" TextWrapping="Wrap"
                                        HorizontalAlignment="Center" VerticalAlignment="Center" TextAlignment="Center"/>
                             <TextBlock Classes="muted" IsVisible="{Binding RawResult, Converter={x:Static StringConverters.IsNullOrEmpty}}"
-                                       Text="Enter an IP or host, or press My&#160;IP."
+                                       Text="{DynamicResource Loc.2f11977b09099c42}"
                                        HorizontalAlignment="Center" VerticalAlignment="Center" TextAlignment="Center"
                                        TextWrapping="Wrap" MaxWidth="340"/>
                         </Panel>
@@ -307,22 +307,22 @@
         </TabItem>
 
         <!-- ============================ SUBNET / CIDR ============================ -->
-        <TabItem Header="Subnet / CIDR">
+        <TabItem Header="{DynamicResource Loc.04ae3356da87c6c8}">
             <ctl:Deferred><DataTemplate x:DataType="vm:IpInfoViewModel">
             <Grid RowDefinitions="Auto, *" RowSpacing="12">
                 <Border Grid.Row="0" Classes="card" Padding="12">
                     <StackPanel>
-                        <TextBlock Classes="fieldLabel" Text="CIDR or IP"/>
+                        <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.b84364651ab4f422}"/>
                         <Grid ColumnDefinitions="*, Auto" ColumnSpacing="8">
                             <TextBox Grid.Column="0" Classes="field" helpers:InputAssist.SelectAllOnFocus="True" Text="{Binding SubnetInput}" AcceptsReturn="False"
-                                     ToolTip.Tip="A network in CIDR form (10.0.0.0/8) or a single IP address" AutomationProperties.Name="Network (CIDR) or IP address"
+                                     ToolTip.Tip="{DynamicResource Loc.f4adfae464db43fb}" AutomationProperties.Name="{DynamicResource Loc.3deffd2eff8f4e58}"
                                      PlaceholderText="192.168.1.0/24"
                                      FontFamily="{StaticResource MonoFont}">
                                 <TextBox.KeyBindings>
                                     <KeyBinding Gesture="Enter" Command="{Binding RunSubnetCommand}"/>
                                 </TextBox.KeyBindings>
                             </TextBox>
-                            <Button Grid.Column="1" Classes="primary" Command="{Binding RunSubnetCommand}" Content="Calculate"
+                            <Button Grid.Column="1" Classes="primary" Command="{Binding RunSubnetCommand}" Content="{DynamicResource Loc.2121cc15afb6ba53}"
                                     MinWidth="96"/>
                         </Grid>
                     </StackPanel>
@@ -331,8 +331,8 @@
                 <Border Grid.Row="1" Classes="card output">
                     <Grid RowDefinitions="Auto, Auto, *">
                         <Grid Grid.Row="0" ColumnDefinitions="*, Auto" Margin="16,8,8,8" MinHeight="{DynamicResource Control.Height}">
-                            <TextBlock Classes="cardHeader" Margin="0" Text="Subnet" VerticalAlignment="Center"/>
-                            <Button Grid.Column="1" Classes="ghost" Command="{Binding CopySubnetCommand}" Content="Copy"
+                            <TextBlock Classes="cardHeader" Margin="0" Text="{DynamicResource Loc.bfea90e5ae1816a3}" VerticalAlignment="Center"/>
+                            <Button Grid.Column="1" Classes="ghost" Command="{Binding CopySubnetCommand}" Content="{DynamicResource Loc.e21f935f11d7e966}"
                                     IsVisible="{Binding SubnetOutput, Converter={x:Static StringConverters.IsNotNullOrEmpty}}"/>
                         </Grid>
                         <Border Grid.Row="1" Classes="divider"/>
@@ -345,7 +345,7 @@
                             </ScrollViewer>
                             <TextBlock Classes="muted" IsHitTestVisible="False"
                                        IsVisible="{Binding SubnetOutput, Converter={x:Static StringConverters.IsNullOrEmpty}}"
-                                       Text="Enter a network, e.g. 10.0.0.0/8."
+                                       Text="{DynamicResource Loc.ae5bca9a00ffcb39}"
                                        HorizontalAlignment="Center" VerticalAlignment="Center" TextAlignment="Center"
                                        TextWrapping="Wrap" MaxWidth="320" Margin="24"/>
                         </Panel>

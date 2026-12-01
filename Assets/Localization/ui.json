@@ -1,0 +1,6830 @@
+{
+  "Loc.f415bf7b07a9b2c0": {
+    "en": "IT",
+    "zh-CN": "IT"
+  },
+  "Loc.961b2a04403ed07f": {
+    "en": "Close (Esc)",
+    "zh-CN": "关闭 (Esc)"
+  },
+  "Loc.7d9eb7acb13e2462": {
+    "en": "Close",
+    "zh-CN": "关闭"
+  },
+  "Loc.22e2bada8f1c65cd": {
+    "en": "Updates",
+    "zh-CN": "更新"
+  },
+  "Loc.2937cffb37abce97": {
+    "en": "Check now",
+    "zh-CN": "立即检查"
+  },
+  "Loc.8fed3bf6542d3b90": {
+    "en": "Ask GitHub for the latest release",
+    "zh-CN": "从 GitHub 检查最新版本"
+  },
+  "Loc.8a02c42a233e6596": {
+    "en": "Opens the release page on GitHub",
+    "zh-CN": "打开 GitHub 上的版本发布页面"
+  },
+  "Loc.c78ffe19571018fb": {
+    "en": "Platform",
+    "zh-CN": "平台"
+  },
+  "Loc.1093115897879aa3": {
+    "en": "Runtime",
+    "zh-CN": "运行时"
+  },
+  "Loc.7c32699ff595e13b": {
+    "en": "UI",
+    "zh-CN": "UI"
+  },
+  "Loc.cec3a9b89b2e3913": {
+    "en": "Data",
+    "zh-CN": "数据"
+  },
+  "Loc.ed077f3d8125d60d": {
+    "en": "Open",
+    "zh-CN": "打开"
+  },
+  "Loc.da0ae81d3ca5c20b": {
+    "en": "Show the settings and history folder",
+    "zh-CN": "打开设置与历史记录所在的文件夹"
+  },
+  "Loc.f911e414cf6bdfc5": {
+    "en": "GitHub",
+    "zh-CN": "GitHub"
+  },
+  "Loc.6c07c056b032ef04": {
+    "en": "Source code and README",
+    "zh-CN": "源代码与 README"
+  },
+  "Loc.1a6f7cae06cc1fc9": {
+    "en": "Releases",
+    "zh-CN": "发布版本"
+  },
+  "Loc.5526742e86baaf74": {
+    "en": "Downloads and changelog",
+    "zh-CN": "下载与更新日志"
+  },
+  "Loc.f75e0bd8ff236925": {
+    "en": "Report a bug",
+    "zh-CN": "报告问题"
+  },
+  "Loc.584c8a31669efaf9": {
+    "en": "Open a GitHub issue (Copy info first)",
+    "zh-CN": "在 GitHub 提交问题（请先复制信息）"
+  },
+  "Loc.5ddc8d16b0cc88f2": {
+    "en": "Version, platform and runtime, for a bug report",
+    "zh-CN": "用于问题报告的版本、平台和运行时信息"
+  },
+  "Loc.671a68ba15a5934c": {
+    "en": "The errors IT recorded, for a bug report",
+    "zh-CN": "IT 记录的错误，用于问题报告"
+  },
+  "Loc.2085e13643b89fba": {
+    "en": "Free and open source (opens the license)",
+    "zh-CN": "免费且开源（打开许可证）"
+  },
+  "Loc.3fd14b76c7727000": {
+    "en": "No account, no telemetry: what IT does with your data",
+    "zh-CN": "无需账户，不收集遥测数据：了解 IT 如何处理您的数据"
+  },
+  "Loc.ba445cff3898a3f2": {
+    "en": "Privacy policy",
+    "zh-CN": "隐私政策"
+  },
+  "Loc.d6dfd0f0828004b8": {
+    "en": "Export backup",
+    "zh-CN": "导出备份"
+  },
+  "Loc.c9f27f3fb0aa06ce": {
+    "en": "Settings, history, vaults and notes in one encrypted file. Offline, no account.",
+    "zh-CN": "将设置、历史记录、保险库和笔记保存到一个加密文件中。完全离线，无需账户。"
+  },
+  "Loc.1d49fbfde245685d": {
+    "en": "Settings, input history, DNS servers, SSH host pins, the Cloudflare vault and your notes, in one AES-256-GCM encrypted file. Fully offline, no account needed.",
+    "zh-CN": "将设置、输入历史、DNS 服务器、SSH 主机固定指纹、Cloudflare 保险库和笔记保存到一个 AES-256-GCM 加密文件中。完全离线，无需账户。"
+  },
+  "Loc.3e39703b6e87031e": {
+    "en": "Backup password",
+    "zh-CN": "备份密码"
+  },
+  "Loc.ff7f65ac07c08cde": {
+    "en": "Needed to restore. It can't be recovered.",
+    "zh-CN": "恢复时需要此密码，遗失后无法找回。"
+  },
+  "Loc.6da1c554212cfc98": {
+    "en": "Restore backup",
+    "zh-CN": "恢复备份"
+  },
+  "Loc.1c32f09cd8f5b661": {
+    "en": "Pick an .echoesbak file and enter its password.",
+    "zh-CN": "选择 .echoesbak 文件并输入其密码。"
+  },
+  "Loc.428a35fd9a5faf37": {
+    "en": "Existing SSH host pins are kept. Proxy, TLS-skip and Telegram alert switches come back turned off.",
+    "zh-CN": "保留现有 SSH 主机固定指纹。恢复后，代理、跳过 TLS 验证和 Telegram 提醒开关均为关闭状态。"
+  },
+  "Loc.8af52949cbdf8d82": {
+    "en": "Replaces this device's data. Restart IT afterwards.",
+    "zh-CN": "将替换此设备的数据，完成后请重启 IT。"
+  },
+  "Loc.a76e13b9839270eb": {
+    "en": "Restore",
+    "zh-CN": "恢复"
+  },
+  "Loc.5474eef8d0f179c7": {
+    "en": "Working…",
+    "zh-CN": "处理中…"
+  },
+  "Loc.09af1002abafb2da": {
+    "en": "Restart now",
+    "zh-CN": "立即重启"
+  },
+  "Loc.c26b3ed4ce70e202": {
+    "en": "Interface",
+    "zh-CN": "网络接口"
+  },
+  "Loc.638e249f4a15ebb8": {
+    "en": "Filter",
+    "zh-CN": "筛选"
+  },
+  "Loc.8eeb1084f44d8fbd": {
+    "en": "The network interface to capture on. Stop to change",
+    "zh-CN": "用于抓包的网络接口。更改前请先停止抓包"
+  },
+  "Loc.e251987596587d66": {
+    "en": "Which packets to show. A protocol (tcp, udp, dns, tls, arp …), host / net / port as in tcpdump (host 1.1.1.1, net 10.0.0.0/8, port 443), fields as in Wireshark (ip.addr == 1.1.1.1, tcp.port == 443, frame.len > 1000, tcp.flags.syn), or any text; joined with and, or, not and brackets. Enter keeps it in the list",
+    "zh-CN": "选择要显示的数据包。支持协议（tcp、udp、dns、tls、arp …）、tcpdump 风格的 host / net / port（host 1.1.1.1、net 10.0.0.0/8、port 443）、Wireshark 风格的字段（ip.addr == 1.1.1.1、tcp.port == 443、frame.len > 1000、tcp.flags.syn），或任意文本；可用 and、or、not 和括号组合。按 Enter 将其保留在列表中"
+  },
+  "Loc.b091537069187397": {
+    "en": "Promiscuous",
+    "zh-CN": "混杂模式"
+  },
+  "Loc.0c2eaaa74d0a74ca": {
+    "en": "Also capture frames addressed to other devices, where the network card and the network let them through (on a switch or Wi-Fi that is little more than broadcasts). Off: this device's own traffic",
+    "zh-CN": "同时捕获发往其他设备的帧，前提是网卡和网络允许这些帧通过（在交换式网络或 Wi-Fi 中通常只能额外捕获广播）。关闭时仅捕获此设备的流量"
+  },
+  "Loc.e4bb9f1ece9af926": {
+    "en": "Start",
+    "zh-CN": "开始"
+  },
+  "Loc.cae7d57bc067a514": {
+    "en": "Stop",
+    "zh-CN": "停止"
+  },
+  "Loc.0d34e73475ec93f7": {
+    "en": "Packets",
+    "zh-CN": "数据包"
+  },
+  "Loc.6fbb6418ac9a074e": {
+    "en": "Open a capture file (pcap or pcapng, from Wireshark, tcpdump or IT)",
+    "zh-CN": "打开抓包文件（来自 Wireshark、tcpdump 或 IT 的 pcap 或 pcapng 文件）"
+  },
+  "Loc.d98ab2cc76f4cd71": {
+    "en": "Save the packets shown (with a filter: the ones it shows)",
+    "zh-CN": "保存当前显示的数据包（有过滤器时仅保存过滤结果）"
+  },
+  "Loc.1509f561f2416598": {
+    "en": "Save",
+    "zh-CN": "保存"
+  },
+  "Loc.4112c308146ea4b1": {
+    "en": "Capture file (pcap, opens in Wireshark)…",
+    "zh-CN": "抓包文件（pcap，可用 Wireshark 打开）…"
+  },
+  "Loc.0f5bcda73ab8e5b6": {
+    "en": "CSV (one line per packet)…",
+    "zh-CN": "CSV（每个数据包一行）…"
+  },
+  "Loc.6550a21847e8d7a0": {
+    "en": "Text (the table)…",
+    "zh-CN": "文本（表格内容）…"
+  },
+  "Loc.83b12c2216efb4fd": {
+    "en": "Clear",
+    "zh-CN": "清空"
+  },
+  "Loc.9697133c7682f706": {
+    "en": "Empty the table (a running capture goes on)",
+    "zh-CN": "清空表格（不停止正在进行的抓包）"
+  },
+  "Loc.38178a20b470cfd1": {
+    "en": "No.",
+    "zh-CN": "序号"
+  },
+  "Loc.33b93476cf597a33": {
+    "en": "Time",
+    "zh-CN": "时间"
+  },
+  "Loc.6bb17c70b9f400cd": {
+    "en": "Seconds since the first packet",
+    "zh-CN": "距首个数据包的秒数"
+  },
+  "Loc.0e570ca6fabe24f9": {
+    "en": "Source",
+    "zh-CN": "来源"
+  },
+  "Loc.293d404a500f5f9a": {
+    "en": "Destination",
+    "zh-CN": "目标"
+  },
+  "Loc.cf0883343f4abef7": {
+    "en": "Protocol",
+    "zh-CN": "协议"
+  },
+  "Loc.adc95605a1b30c73": {
+    "en": "Length",
+    "zh-CN": "长度"
+  },
+  "Loc.b53568a39a410eaf": {
+    "en": "Bytes on the wire",
+    "zh-CN": "在线路上传输的字节数"
+  },
+  "Loc.170322a32f3c35b2": {
+    "en": "Info",
+    "zh-CN": "信息"
+  },
+  "Loc.e21f935f11d7e966": {
+    "en": "Copy",
+    "zh-CN": "复制"
+  },
+  "Loc.46b3aa712fca11db": {
+    "en": "Copy this packet: its line, its layers and a hex dump",
+    "zh-CN": "复制此数据包：表格行、各协议层和十六进制转储"
+  },
+  "Loc.eb17685f36c2daa3": {
+    "en": "Close the details",
+    "zh-CN": "关闭详情"
+  },
+  "Loc.0c29e83625624056": {
+    "en": "Show the response",
+    "zh-CN": "显示响应"
+  },
+  "Loc.b9aba1f7de772fe1": {
+    "en": "What this node got back: the status, the headers and the first 10 KB of the body",
+    "zh-CN": "此节点收到的响应：状态、响应头和响应体的前 10 KB"
+  },
+  "Loc.978354db0c00fc78": {
+    "en": "Target",
+    "zh-CN": "目标"
+  },
+  "Loc.9d60841e0a7891df": {
+    "en": "Check",
+    "zh-CN": "检查"
+  },
+  "Loc.78d55c78f09fe323": {
+    "en": "What each node tests: ping, an HTTP request, a TCP connect, a UDP probe or a DNS lookup",
+    "zh-CN": "各节点执行的检查：ping、HTTP 请求、TCP 连接、UDP 探测或 DNS 查询"
+  },
+  "Loc.40f3f85baee12fc7": {
+    "en": "Max nodes",
+    "zh-CN": "最多节点数"
+  },
+  "Loc.2ae8770366b5764a": {
+    "en": "How many nodes run the check",
+    "zh-CN": "执行检查的节点数"
+  },
+  "Loc.39e198f917c84143": {
+    "en": "How many nodes run the check (1 – 100)",
+    "zh-CN": "执行检查的节点数（1 – 100）"
+  },
+  "Loc.00d60e31a4e6b834": {
+    "en": "Run",
+    "zh-CN": "运行"
+  },
+  "Loc.77286387f6e1cf43": {
+    "en": "Which check-host.net nodes run the check: picked automatically, by region, or one by one (Globalping probes in the same places when check-host.net can't be reached)",
+    "zh-CN": "选择执行检查的 check-host.net 节点：自动选择、按区域选择或逐个选择（无法访问 check-host.net 时，由相同地区的 Globalping 探针替代）"
+  },
+  "Loc.7ac362063b9f2046": {
+    "en": "Nodes",
+    "zh-CN": "节点"
+  },
+  "Loc.34be0bb2a73a199a": {
+    "en": "Run the check from",
+    "zh-CN": "选择检测节点"
+  },
+  "Loc.d461a493a3753877": {
+    "en": "Automatic",
+    "zh-CN": "自动"
+  },
+  "Loc.a2050590789e8891": {
+    "en": "check-host.net picks the nodes (up to Max nodes)",
+    "zh-CN": "由 check-host.net 选择节点（不超过最大节点数）"
+  },
+  "Loc.7265807de109a0fb": {
+    "en": "Tick shown",
+    "zh-CN": "勾选显示项"
+  },
+  "Loc.5c49b3addc757fc1": {
+    "en": "Tick every node the search shows",
+    "zh-CN": "勾选搜索结果中的所有节点"
+  },
+  "Loc.7c1dfdb910e1f13c": {
+    "en": "Loading check-host.net's node list…",
+    "zh-CN": "正在加载 check-host.net 节点列表…"
+  },
+  "Loc.712f2dd05d9747e0": {
+    "en": "Use a proxy",
+    "zh-CN": "使用代理"
+  },
+  "Loc.16e5eaa9c659a0ed": {
+    "en": "Tunnel the API calls (check-host.net, and Globalping when it stands in) through a proxy, useful where they're filtered",
+    "zh-CN": "通过代理发送 API 请求（check-host.net 及替代它的 Globalping），适用于这些服务被过滤的网络"
+  },
+  "Loc.b6ce788d9786917c": {
+    "en": "Report",
+    "zh-CN": "报告"
+  },
+  "Loc.a68ee4167406a050": {
+    "en": "Proxy",
+    "zh-CN": "代理"
+  },
+  "Loc.ccdc299726745235": {
+    "en": "The proxy's host:port, e.g. 127.0.0.1:8080",
+    "zh-CN": "代理地址，格式为 host:port，例如 127.0.0.1:8080"
+  },
+  "Loc.dba97df7f8090783": {
+    "en": "Proxy address",
+    "zh-CN": "代理地址"
+  },
+  "Loc.b512d97e7cbf97c2": {
+    "en": "User",
+    "zh-CN": "用户"
+  },
+  "Loc.2c9a85981c4575fb": {
+    "en": "Proxy user",
+    "zh-CN": "代理用户"
+  },
+  "Loc.e7cf3ef4f17c3999": {
+    "en": "Password",
+    "zh-CN": "密码"
+  },
+  "Loc.8faf7ec7ab20ca1c": {
+    "en": "Countries",
+    "zh-CN": "国家/地区"
+  },
+  "Loc.398128fa7a5fc138": {
+    "en": "Clear the filter",
+    "zh-CN": "清除筛选"
+  },
+  "Loc.6b2fd69ca13afe82": {
+    "en": "All ",
+    "zh-CN": "全部 "
+  },
+  "Loc.359fdc744d5976d7": {
+    "en": "OK ",
+    "zh-CN": "正常 "
+  },
+  "Loc.4cb164fcc881a922": {
+    "en": "Warning ",
+    "zh-CN": "警告 "
+  },
+  "Loc.355d09929cc6866f": {
+    "en": "Failed ",
+    "zh-CN": "失败 "
+  },
+  "Loc.5ec94f4b73a74fa0": {
+    "en": "Order of the nodes (Region groups them under their region)",
+    "zh-CN": "节点排序方式（按区域排序时会按所属区域分组）"
+  },
+  "Loc.40bfd806658ebf7a": {
+    "en": "Sort the nodes",
+    "zh-CN": "节点排序"
+  },
+  "Loc.a94ac2e86b2914f5": {
+    "en": "Group by region",
+    "zh-CN": "按地区分组"
+  },
+  "Loc.3e382cdab6559b8f": {
+    "en": "Sort by country",
+    "zh-CN": "按国家排序"
+  },
+  "Loc.8a2b58ab3907230a": {
+    "en": "Fastest first",
+    "zh-CN": "最快优先"
+  },
+  "Loc.4d2196b8e4810b6e": {
+    "en": "Slowest first",
+    "zh-CN": "最慢优先"
+  },
+  "Loc.8749dd2265186df6": {
+    "en": "Failures first",
+    "zh-CN": "失败优先"
+  },
+  "Loc.6fbaf1d26539f303": {
+    "en": "Sort by node",
+    "zh-CN": "按节点排序"
+  },
+  "Loc.df14bfcccb46eb2d": {
+    "en": "Copy or save the result",
+    "zh-CN": "复制或保存结果"
+  },
+  "Loc.32a0c3ca8f3f00d4": {
+    "en": "Copy report — aligned text",
+    "zh-CN": "复制报告（对齐文本）"
+  },
+  "Loc.ac030299960c4d5c": {
+    "en": "Copy as CSV",
+    "zh-CN": "复制为 CSV"
+  },
+  "Loc.fd4aee4cb3fa5d59": {
+    "en": "Copy as JSON",
+    "zh-CN": "复制为 JSON"
+  },
+  "Loc.013a130627d5b339": {
+    "en": "Save report…",
+    "zh-CN": "保存报告…"
+  },
+  "Loc.0120088ef392e1e7": {
+    "en": "Save CSV…",
+    "zh-CN": "保存 CSV…"
+  },
+  "Loc.1dcae14dd381125b": {
+    "en": "Save JSON…",
+    "zh-CN": "保存 JSON…"
+  },
+  "Loc.bc8b54de94fe9e60": {
+    "en": "Group by region, or sort by country",
+    "zh-CN": "按区域分组，或按国家排序"
+  },
+  "Loc.5930d68c80bbd633": {
+    "en": "Sort by node name",
+    "zh-CN": "按节点名称排序"
+  },
+  "Loc.16efc78717add8ab": {
+    "en": "Fastest first, or slowest first",
+    "zh-CN": "速度最快优先，或最慢优先"
+  },
+  "Loc.45989de49fb7f66d": {
+    "en": "Details",
+    "zh-CN": "详情"
+  },
+  "Loc.23e39291d6135814": {
+    "en": "Saving…",
+    "zh-CN": "保存中…"
+  },
+  "Loc.67a926f7008e2b0e": {
+    "en": "Not available",
+    "zh-CN": "不可用"
+  },
+  "Loc.19766ed6ccb2f4a3": {
+    "en": "Cancel",
+    "zh-CN": "取消"
+  },
+  "Loc.06f0e210b27d4d62": {
+    "en": "Turn off",
+    "zh-CN": "关闭"
+  },
+  "Loc.e71a13459ccdcc88": {
+    "en": "Loading settings…",
+    "zh-CN": "正在加载设置…"
+  },
+  "Loc.3d77f068e2db973c": {
+    "en": "I'm under attack mode",
+    "zh-CN": "遭受攻击模式"
+  },
+  "Loc.df12acfa51b8c953": {
+    "en": "Challenges every visitor first. Use it during a DDoS.",
+    "zh-CN": "先验证所有访客。遭受 DDoS 攻击时可启用。"
+  },
+  "Loc.1df22b279004b9d3": {
+    "en": "Shows every visitor a short challenge first. Use it during a DDoS attack.",
+    "zh-CN": "先向所有访客显示简短的验证。遭受 DDoS 攻击时可启用。"
+  },
+  "Loc.73eb90305adeab81": {
+    "en": "HSTS",
+    "zh-CN": "HSTS"
+  },
+  "Loc.c622aa59de5e0898": {
+    "en": "HTTP Strict Transport Security",
+    "zh-CN": "HTTP 严格传输安全"
+  },
+  "Loc.e0c18e2b4e823c4c": {
+    "en": "Browsers use HTTPS only, even for http:// links.",
+    "zh-CN": "浏览器仅使用 HTTPS，即使链接以 http:// 开头。"
+  },
+  "Loc.7518ebbf107138b8": {
+    "en": "Tells browsers to reach this site over HTTPS only, even when someone types http://.",
+    "zh-CN": "要求浏览器仅通过 HTTPS 访问此站点，即使用户输入 http://。"
+  },
+  "Loc.c0bf75bd78bf9572": {
+    "en": "Change",
+    "zh-CN": "更改"
+  },
+  "Loc.33f9201c673ba91e": {
+    "en": "Send HSTS header",
+    "zh-CN": "发送 HSTS 标头"
+  },
+  "Loc.6baeaaa099688a61": {
+    "en": "Send the HSTS header",
+    "zh-CN": "发送 HSTS 标头"
+  },
+  "Loc.6ea87b42228d4256": {
+    "en": "Max age",
+    "zh-CN": "最长有效期"
+  },
+  "Loc.01db7d9d5c96cd9e": {
+    "en": "How long browsers keep insisting on HTTPS",
+    "zh-CN": "浏览器强制使用 HTTPS 的时长"
+  },
+  "Loc.504d83dc47e57aca": {
+    "en": "Include subdomains",
+    "zh-CN": "包含子域名"
+  },
+  "Loc.28a0ff04ca430c50": {
+    "en": "Apply to subdomains too (includeSubDomains)",
+    "zh-CN": "同时应用于子域名（includeSubDomains）"
+  },
+  "Loc.b39edfe3bc54b745": {
+    "en": "Preload",
+    "zh-CN": "预加载"
+  },
+  "Loc.3bdd5b9417ffa7b7": {
+    "en": "Preload: browsers can ship the policy built in",
+    "zh-CN": "预加载：允许浏览器内置此策略"
+  },
+  "Loc.f2d9776648a2e919": {
+    "en": "No-sniff header",
+    "zh-CN": "禁止类型嗅探标头"
+  },
+  "Loc.f875f07217598b9b": {
+    "en": "Also send X-Content-Type-Options: nosniff",
+    "zh-CN": "同时发送 X-Content-Type-Options: nosniff"
+  },
+  "Loc.8b5d945ad09592de": {
+    "en": "Browsers will refuse plain HTTP for the whole max age, even if you turn HTTPS or Cloudflare off later. Every covered hostname must keep working over HTTPS.",
+    "zh-CN": "在整个有效期内，浏览器都会拒绝明文 HTTP，即使之后关闭 HTTPS 或 Cloudflare。所有受此策略约束的主机名都必须持续支持 HTTPS。"
+  },
+  "Loc.860296446ec43c52": {
+    "en": "I understand",
+    "zh-CN": "我已了解"
+  },
+  "Loc.a27cff51a2e03e61": {
+    "en": "Add rule",
+    "zh-CN": "添加规则"
+  },
+  "Loc.45172b7880d14635": {
+    "en": "Turn the rule on or off",
+    "zh-CN": "启用或停用此规则"
+  },
+  "Loc.ab4bf54533bc63e2": {
+    "en": "Rule on",
+    "zh-CN": "启用规则"
+  },
+  "Loc.464c4ffd019e1e96": {
+    "en": "Edit",
+    "zh-CN": "编辑"
+  },
+  "Loc.29d23cbfd9429815": {
+    "en": "Edit rule",
+    "zh-CN": "编辑规则"
+  },
+  "Loc.e2d0a54968ead24e": {
+    "en": "Delete",
+    "zh-CN": "删除"
+  },
+  "Loc.075d11395e22e588": {
+    "en": "Delete rule",
+    "zh-CN": "删除规则"
+  },
+  "Loc.354167fd0e2d5aec": {
+    "en": "Loading rules…",
+    "zh-CN": "正在加载规则…"
+  },
+  "Loc.31939e0615d2f632": {
+    "en": "Encrypted vault",
+    "zh-CN": "加密保险库"
+  },
+  "Loc.2b57cb25d9efe33b": {
+    "en": "Enter your master password to unlock.",
+    "zh-CN": "输入主密码以解锁。"
+  },
+  "Loc.09b7194f1b467333": {
+    "en": "Set a master password to encrypt your tokens. It can't be recovered.",
+    "zh-CN": "设置主密码以加密令牌。遗失后无法找回。"
+  },
+  "Loc.f4c2ee7d031e215c": {
+    "en": "Master password",
+    "zh-CN": "主密码"
+  },
+  "Loc.fedce010cffcb86e": {
+    "en": "Switch account",
+    "zh-CN": "切换账户"
+  },
+  "Loc.7e1b0d5641f2640c": {
+    "en": "Account",
+    "zh-CN": "账户"
+  },
+  "Loc.ac706ae7d7a8aae3": {
+    "en": "No account yet",
+    "zh-CN": "尚无账户"
+  },
+  "Loc.16d1abc503d3f5b7": {
+    "en": "Add another Cloudflare account",
+    "zh-CN": "添加另一个 Cloudflare 账户"
+  },
+  "Loc.ee7ee5830f091690": {
+    "en": "Add account",
+    "zh-CN": "添加账户"
+  },
+  "Loc.a4dfae90eaa1350f": {
+    "en": "Edit or remove this account: name, API token, proxy",
+    "zh-CN": "编辑或移除此账户：名称、API 令牌、代理"
+  },
+  "Loc.ab6a164be0c31afa": {
+    "en": "Edit account",
+    "zh-CN": "编辑账户"
+  },
+  "Loc.cc85ea40f3c4cbb4": {
+    "en": "Lock the vault (Notes lock too)",
+    "zh-CN": "锁定保险库（同时锁定笔记）"
+  },
+  "Loc.db44b8db4f05d720": {
+    "en": "Lock",
+    "zh-CN": "锁定"
+  },
+  "Loc.dcd1d5223f73b3a9": {
+    "en": "Name",
+    "zh-CN": "名称"
+  },
+  "Loc.11aaa14268df51b7": {
+    "en": "Sign in with",
+    "zh-CN": "登录方式"
+  },
+  "Loc.b913a814f305ba6a": {
+    "en": "Sign in with an API token or the Global API key",
+    "zh-CN": "使用 API 令牌或全局 API 密钥登录"
+  },
+  "Loc.63a6d0f611449678": {
+    "en": "API token",
+    "zh-CN": "API 令牌"
+  },
+  "Loc.e9d461b227b3e09c": {
+    "en": "Global API key",
+    "zh-CN": "全局 API 密钥"
+  },
+  "Loc.c9af5012c52e793c": {
+    "en": "Which API token do I need?",
+    "zh-CN": "需要哪种 API 令牌？"
+  },
+  "Loc.7828717476dc1c47": {
+    "en": "Which API token?",
+    "zh-CN": "使用哪种 API 令牌？"
+  },
+  "Loc.0ca701aa6875d89d": {
+    "en": "Cloudflare dashboard → My Profile → API Tokens → Create Token. Start from the \"Edit zone DNS\" template and give it the permissions for what you use here:",
+    "zh-CN": "Cloudflare 控制台 → My Profile → API Tokens → Create Token。从“Edit zone DNS”模板开始，按要使用的功能授予权限："
+  },
+  "Loc.ec569bab39c8c691": {
+    "en": "Zone → Zone : Read\n  list your zones (always needed)\nZone → DNS : Edit\n  records, backup, import, DNSSEC\nZone → Zone Settings : Edit\n  SSL/TLS, HSTS, security, speed, cache\nZone → Cache Purge : Purge\n  purge the cache\nZone → Analytics : Read\n  the traffic overview\nZone → Zone WAF : Edit\n  WAF custom rules\nZone → Firewall Services : Edit\n  IP access rules\nZone → Bot Management : Edit\n  Bot Fight Mode, AI crawlers\nZone → Single Redirect : Edit\n  redirect rules\nZone → SSL and Certificates : Edit\n  edge certificates, Universal SSL\nZone → Zone : Edit\n  pause Cloudflare, add a site",
+    "zh-CN": "Zone → Zone : Read\n  列出您的区域（始终需要）\nZone → DNS : Edit\n  记录、备份、导入、DNSSEC\nZone → Zone Settings : Edit\n  SSL/TLS、HSTS、安全、速度、缓存\nZone → Cache Purge : Purge\n  清除缓存\nZone → Analytics : Read\n  流量概览\nZone → Zone WAF : Edit\n  WAF 自定义规则\nZone → Firewall Services : Edit\n  IP 访问规则\nZone → Bot Management : Edit\n  Bot Fight Mode、AI 爬虫\nZone → Single Redirect : Edit\n  重定向规则\nZone → SSL and Certificates : Edit\n  边缘证书、Universal SSL\nZone → Zone : Edit\n  暂停 Cloudflare、添加站点"
+  },
+  "Loc.c8bb24fb89758985": {
+    "en": "Zone Resources: Include → All zones (or pick yours). A missing permission shows up as an error (code 10000 / 9109) that names the one to add.",
+    "zh-CN": "Zone Resources：选择 Include → All zones（或指定区域）。缺少权限时会显示错误（代码 10000 / 9109），并提示需要添加的权限。"
+  },
+  "Loc.f4569b1d6c41fb02": {
+    "en": "The Global API key (with your account email) has full access to your account. A scoped token is safer.",
+    "zh-CN": "全局 API 密钥配合账户邮箱可完全访问您的账户。使用限制权限范围的令牌更安全。"
+  },
+  "Loc.1ff4df4db34717d8": {
+    "en": "Create it in the Cloudflare dashboard: My Profile → API Tokens (the ? shows which permissions)",
+    "zh-CN": "在 Cloudflare 控制台的 My Profile → API Tokens 中创建（点击 ? 查看所需权限）"
+  },
+  "Loc.316ef5f98986d29b": {
+    "en": "Account email",
+    "zh-CN": "账户邮箱"
+  },
+  "Loc.2818944377586211": {
+    "en": "Cloudflare dashboard → My Profile → API Tokens → Global API Key",
+    "zh-CN": "Cloudflare 控制台 → My Profile → API Tokens → Global API Key"
+  },
+  "Loc.b1013d13a299bc30": {
+    "en": "Send this account's API calls through an HTTP or SOCKS5 proxy",
+    "zh-CN": "通过 HTTP 或 SOCKS5 代理发送此账户的 API 请求"
+  },
+  "Loc.38406a02b350b572": {
+    "en": "HTTP or SOCKS5 proxy, e.g. 127.0.0.1:1080",
+    "zh-CN": "HTTP 或 SOCKS5 代理，例如 127.0.0.1:1080"
+  },
+  "Loc.c3812fc4acb861d5": {
+    "en": "Remove",
+    "zh-CN": "移除"
+  },
+  "Loc.ef4c87b5083fbe48": {
+    "en": "Save anyway",
+    "zh-CN": "仍然保存"
+  },
+  "Loc.803d5a2fdf488871": {
+    "en": "Save it without the check; it connects once Cloudflare can be reached",
+    "zh-CN": "不检查直接保存；能够访问 Cloudflare 后会连接"
+  },
+  "Loc.7e01190d19a95671": {
+    "en": "Remove this account from IT",
+    "zh-CN": "从 IT 移除此账户"
+  },
+  "Loc.fd35618c19209f10": {
+    "en": "Remove account",
+    "zh-CN": "移除账户"
+  },
+  "Loc.a8a06e4a5695553c": {
+    "en": "Zone",
+    "zh-CN": "区域"
+  },
+  "Loc.6bf7047f0f5e2697": {
+    "en": "Add a site to Cloudflare",
+    "zh-CN": "向 Cloudflare 添加站点"
+  },
+  "Loc.337ddce00eec0bf7": {
+    "en": "Add a site",
+    "zh-CN": "添加站点"
+  },
+  "Loc.8afeaeac2e15dbbf": {
+    "en": "Reload this zone: records, settings, rules",
+    "zh-CN": "重新加载此区域：记录、设置和规则"
+  },
+  "Loc.acda5aa7e47f515e": {
+    "en": "Reload the zone",
+    "zh-CN": "重新加载区域"
+  },
+  "Loc.d49e002b93de1790": {
+    "en": "I'm under attack mode is on: every visitor gets a challenge first",
+    "zh-CN": "已启用“正在遭受攻击”模式：所有访客都需先通过验证"
+  },
+  "Loc.88b0ce3f195a5892": {
+    "en": "Under attack",
+    "zh-CN": "遭受攻击"
+  },
+  "Loc.de0fedabaf65b6a7": {
+    "en": "·  Name servers",
+    "zh-CN": "·  域名服务器"
+  },
+  "Loc.ae6b0c3fcf8a05b7": {
+    "en": "Copy the name servers",
+    "zh-CN": "复制域名服务器"
+  },
+  "Loc.ea7866f923f396d7": {
+    "en": "DNSSEC: its status, and the DS record for your registrar",
+    "zh-CN": "DNSSEC：状态及需要在注册商处配置的 DS 记录"
+  },
+  "Loc.d11376d950ba5917": {
+    "en": "Set these name servers at your registrar to activate.",
+    "zh-CN": "请在注册商处设置这些域名服务器以激活。"
+  },
+  "Loc.8bbd1495e182bbfa": {
+    "en": "This zone isn't active yet. Cloudflare activates it once your domain registrar points to these name servers.",
+    "zh-CN": "此区域尚未激活。域名注册商指向这些域名服务器后，Cloudflare 会将其激活。"
+  },
+  "Loc.d4b1ea5708dd5329": {
+    "en": "Overview",
+    "zh-CN": "概览"
+  },
+  "Loc.4876efb7ff7cfbd7": {
+    "en": "Traffic",
+    "zh-CN": "流量"
+  },
+  "Loc.e581375d2c0db608": {
+    "en": "Loading traffic…",
+    "zh-CN": "正在加载流量…"
+  },
+  "Loc.ada27592c9578e90": {
+    "en": "Requests",
+    "zh-CN": "请求"
+  },
+  "Loc.6d4e859611ee59e6": {
+    "en": "From cache",
+    "zh-CN": "来自缓存"
+  },
+  "Loc.e939c5b77b834dfe": {
+    "en": "Data served",
+    "zh-CN": "已传输数据"
+  },
+  "Loc.a8edb2959cd65e37": {
+    "en": "Unique visitors",
+    "zh-CN": "独立访客"
+  },
+  "Loc.fbd70afd774a1ec7": {
+    "en": "Page views",
+    "zh-CN": "页面浏览量"
+  },
+  "Loc.c48ec3f72869b33c": {
+    "en": "Threats stopped",
+    "zh-CN": "已阻止威胁"
+  },
+  "Loc.6a4cb0dbf7ea0076": {
+    "en": "Top countries",
+    "zh-CN": "热门国家/地区"
+  },
+  "Loc.00ce58132c4b5752": {
+    "en": "DNS records",
+    "zh-CN": "DNS 记录"
+  },
+  "Loc.020965a2f08f4028": {
+    "en": "DNS",
+    "zh-CN": "DNS"
+  },
+  "Loc.b0db912a3bc74b04": {
+    "en": " records",
+    "zh-CN": " 条记录"
+  },
+  "Loc.26da5e8a3fc54ce0": {
+    "en": "Show one record type",
+    "zh-CN": "仅显示一种记录类型"
+  },
+  "Loc.950eea0391ccfaa2": {
+    "en": "Add record",
+    "zh-CN": "添加记录"
+  },
+  "Loc.a18997fa255ce234": {
+    "en": "Save this zone's records to a JSON file",
+    "zh-CN": "将此区域的记录保存为 JSON 文件"
+  },
+  "Loc.838557924a5cdfb2": {
+    "en": "Backup",
+    "zh-CN": "备份"
+  },
+  "Loc.b9d8a573667dbef6": {
+    "en": "Restore records from a backup file (shows a preview first)",
+    "zh-CN": "从备份文件恢复记录（先显示预览）"
+  },
+  "Loc.d47d7cb0e4f8fd2b": {
+    "en": "More",
+    "zh-CN": "更多"
+  },
+  "Loc.bfe19e9370e3c5cd": {
+    "en": "More record actions",
+    "zh-CN": "更多记录操作"
+  },
+  "Loc.6b31564c94b17b86": {
+    "en": "Import a BIND zone file…",
+    "zh-CN": "导入 BIND 区域文件…"
+  },
+  "Loc.13db22348252af64": {
+    "en": "Export as BIND zone file",
+    "zh-CN": "导出为 BIND 区域文件"
+  },
+  "Loc.b7694afffa009718": {
+    "en": "DNSSEC…",
+    "zh-CN": "DNSSEC…"
+  },
+  "Loc.74d87716170d2ad8": {
+    "en": "Dynamic DNS…",
+    "zh-CN": "动态 DNS…"
+  },
+  "Loc.df4744b575dc05be": {
+    "en": "Reload records",
+    "zh-CN": "重新加载记录"
+  },
+  "Loc.5c535def549afc9e": {
+    "en": "Dynamic DNS: the records kept on this device's public IP",
+    "zh-CN": "动态 DNS：使记录持续指向此设备的公网 IP"
+  },
+  "Loc.504a67a03dfdb9b0": {
+    "en": "Dynamic DNS",
+    "zh-CN": "动态 DNS"
+  },
+  "Loc.baaddf70fb5d432b": {
+    "en": "Type",
+    "zh-CN": "类型"
+  },
+  "Loc.47bd29075f8b8019": {
+    "en": "Content",
+    "zh-CN": "内容"
+  },
+  "Loc.76f6014fb662c0ae": {
+    "en": "TTL",
+    "zh-CN": "TTL"
+  },
+  "Loc.03b21cc1d3d33b9d": {
+    "en": "Proxied (orange cloud) hides your origin's IP. Click to switch.",
+    "zh-CN": "代理状态（橙色云朵）会隐藏源站 IP。点击切换。"
+  },
+  "Loc.9f7f82a4887e3ef7": {
+    "en": "DNS only",
+    "zh-CN": "仅 DNS"
+  },
+  "Loc.97a57c7e878dcc4c": {
+    "en": "Keep updated with my IP",
+    "zh-CN": "随本机 IP 更新"
+  },
+  "Loc.20d0af43d405945d": {
+    "en": "Edit record",
+    "zh-CN": "编辑记录"
+  },
+  "Loc.ca3ee22df45a3dbc": {
+    "en": "Delete record",
+    "zh-CN": "删除记录"
+  },
+  "Loc.0fb512e0efc5f0b1": {
+    "en": "SSL/TLS",
+    "zh-CN": "SSL/TLS"
+  },
+  "Loc.82f4e719a19ce7e5": {
+    "en": "Encryption",
+    "zh-CN": "加密"
+  },
+  "Loc.f905b4b6bf8fda85": {
+    "en": "Edge certificates",
+    "zh-CN": "边缘证书"
+  },
+  "Loc.e0db70d975eb6366": {
+    "en": "Loading certificates…",
+    "zh-CN": "正在加载证书…"
+  },
+  "Loc.8f6fb4eb7f42c0e2": {
+    "en": "Security",
+    "zh-CN": "安全"
+  },
+  "Loc.74a883a037bc227f": {
+    "en": "Settings",
+    "zh-CN": "设置"
+  },
+  "Loc.373bca8da5bd23b8": {
+    "en": "Loading bot settings…",
+    "zh-CN": "正在加载机器人设置…"
+  },
+  "Loc.0f0cc3dbc1708584": {
+    "en": "WAF rules",
+    "zh-CN": "WAF 规则"
+  },
+  "Loc.c0499c678e583dda": {
+    "en": "IP access",
+    "zh-CN": "IP 访问"
+  },
+  "Loc.91762923f8109f9b": {
+    "en": "An IP (192.0.2.7), a range (198.51.100.0/24), an AS number (AS13335) or a country (US)",
+    "zh-CN": "IP（192.0.2.7）、网段（198.51.100.0/24）、AS 编号（AS13335）或国家代码（US）"
+  },
+  "Loc.0175db5c0a25b992": {
+    "en": "IP, range, AS number or country",
+    "zh-CN": "IP、网段、AS 编号或国家代码"
+  },
+  "Loc.58e92bf1848929af": {
+    "en": "What happens to matching visitors",
+    "zh-CN": "对匹配的访客执行的操作"
+  },
+  "Loc.9fd728c66c9a256b": {
+    "en": "Add",
+    "zh-CN": "添加"
+  },
+  "Loc.3b0ead9601136b1e": {
+    "en": "Loading IP access rules…",
+    "zh-CN": "正在加载 IP 访问规则…"
+  },
+  "Loc.53f9af041b660a5b": {
+    "en": "No IP access rules yet. Add an IP, a range, an AS number or a country above.",
+    "zh-CN": "尚无 IP 访问规则。请在上方添加 IP、网段、AS 编号或国家代码。"
+  },
+  "Loc.73509cd3abe2b157": {
+    "en": "Speed and cache",
+    "zh-CN": "速度与缓存"
+  },
+  "Loc.c372fee9b4566b85": {
+    "en": "Speed",
+    "zh-CN": "速度"
+  },
+  "Loc.1c0306f778641f9b": {
+    "en": " & cache",
+    "zh-CN": " 与缓存"
+  },
+  "Loc.72244ea575fa305d": {
+    "en": "Optimization",
+    "zh-CN": "优化"
+  },
+  "Loc.a76ce82a974999d8": {
+    "en": "Cache",
+    "zh-CN": "缓存"
+  },
+  "Loc.0d121cd66da05403": {
+    "en": "Purge everything",
+    "zh-CN": "清除所有缓存"
+  },
+  "Loc.6e3fd9fe0358179b": {
+    "en": "Drops all cached files; expect more origin load for a while.",
+    "zh-CN": "清除所有缓存文件；短时间内源站负载可能增加。"
+  },
+  "Loc.4189e6a7cf5b61ef": {
+    "en": "Drops every cached file of this site. Your origin serves the next requests, so expect more load for a while.",
+    "zh-CN": "清除此站点的所有缓存文件。之后的请求将由源站处理，短时间内负载可能增加。"
+  },
+  "Loc.17c60a21a9c25fc4": {
+    "en": "Purge",
+    "zh-CN": "清除缓存"
+  },
+  "Loc.dc7e44cb08bf0d18": {
+    "en": "Purge by URL",
+    "zh-CN": "按 URL 清除"
+  },
+  "Loc.64f2d4f4a7208cc0": {
+    "en": "One full URL per line.",
+    "zh-CN": "每行一个完整 URL。"
+  },
+  "Loc.9d3d7ab12e227e8c": {
+    "en": "One full URL per line (http:// or https://) on this site. They're sent 30 at a time.",
+    "zh-CN": "每行填写一个此站点的完整 URL（http:// 或 https://）。每批发送 30 个。"
+  },
+  "Loc.9d3feefe2df0592f": {
+    "en": "Purge URLs",
+    "zh-CN": "清除 URL 缓存"
+  },
+  "Loc.1744b96470b51bf3": {
+    "en": "Network",
+    "zh-CN": "网络"
+  },
+  "Loc.35a8f6b910c8c677": {
+    "en": "Pause Cloudflare",
+    "zh-CN": "暂停 Cloudflare"
+  },
+  "Loc.a9dc4e9d33195583": {
+    "en": "Traffic skips Cloudflare: your origin IP is public; SSL, cache and security stop.",
+    "zh-CN": "流量绕过 Cloudflare：源站 IP 将公开，SSL、缓存和安全防护停止生效。"
+  },
+  "Loc.206f45155d67c4aa": {
+    "en": "While paused, visitors connect straight to your origin: its IP is public, and SSL, caching and security settings stop applying. DNS stays on Cloudflare.",
+    "zh-CN": "暂停期间，访客直接连接源站：源站 IP 公开，SSL、缓存和安全设置不再生效。DNS 仍由 Cloudflare 提供。"
+  },
+  "Loc.29ac7b3c9530b1c6": {
+    "en": "Paused: traffic goes straight to your origin.",
+    "zh-CN": "已暂停：流量直接连接源站。"
+  },
+  "Loc.858e4ba7a29fd38b": {
+    "en": "Pause",
+    "zh-CN": "暂停"
+  },
+  "Loc.d640c7421da06661": {
+    "en": "Resume",
+    "zh-CN": "继续"
+  },
+  "Loc.4228aeb07c410ffc": {
+    "en": "Rules",
+    "zh-CN": "规则"
+  },
+  "Loc.b9a2c797382ad7a9": {
+    "en": "A record's type can't change: add a new record instead",
+    "zh-CN": "无法更改记录类型，请改为添加新记录"
+  },
+  "Loc.a7afd77f350a951b": {
+    "en": "Not editable here; name, TTL and comment changes keep it as is.",
+    "zh-CN": "此处不可编辑；修改名称、TTL 和备注不会改变它。"
+  },
+  "Loc.f38d9950af4f9fa9": {
+    "en": "Flags",
+    "zh-CN": "标志"
+  },
+  "Loc.58815ff30d406b3c": {
+    "en": "0, or 128 for issuer critical",
+    "zh-CN": "0，或用 128 表示颁发者关键标志"
+  },
+  "Loc.1503916a2ab2b0fd": {
+    "en": "Tag",
+    "zh-CN": "标签"
+  },
+  "Loc.935afe79d0d05cf0": {
+    "en": "issue: who may issue certificates · issuewild: wildcard certificates · iodef: where to report",
+    "zh-CN": "issue：允许颁发证书的机构 · issuewild：通配符证书 · iodef：报告发送地址"
+  },
+  "Loc.8e37953d23daca5f": {
+    "en": "Value",
+    "zh-CN": "值"
+  },
+  "Loc.d60dbba079223254": {
+    "en": "Priority",
+    "zh-CN": "优先级"
+  },
+  "Loc.81d27ef6d5033c3e": {
+    "en": "Weight",
+    "zh-CN": "权重"
+  },
+  "Loc.72e9a59f5a1d6289": {
+    "en": "Port",
+    "zh-CN": "端口"
+  },
+  "Loc.7df2ab617415c59e": {
+    "en": "How long resolvers may cache the answer. Proxied records are always Auto.",
+    "zh-CN": "解析器可缓存此应答的时长。已代理的记录始终使用自动值。"
+  },
+  "Loc.8e74b55b3072936a": {
+    "en": "Lower is preferred (0–65535)",
+    "zh-CN": "数值越小优先级越高（0–65535）"
+  },
+  "Loc.1e5e35d7da5fcbc2": {
+    "en": "Proxied",
+    "zh-CN": "已代理"
+  },
+  "Loc.eba60b316013d31d": {
+    "en": "Proxied through Cloudflare",
+    "zh-CN": "通过 Cloudflare 代理"
+  },
+  "Loc.1da2f661aa26c4b8": {
+    "en": "Proxied through Cloudflare (orange cloud): visitors reach Cloudflare instead of your origin, whose IP stays hidden. The TTL is then automatic.",
+    "zh-CN": "通过 Cloudflare 代理（橙色云朵）：访客连接 Cloudflare 而非源站，以隐藏源站 IP。此时 TTL 自动设置。"
+  },
+  "Loc.07d2ab4b07c14582": {
+    "en": "Dynamic DNS: IT points this record at this device's public IP and keeps it there",
+    "zh-CN": "动态 DNS：IT 使此记录持续指向此设备的公网 IP"
+  },
+  "Loc.4828ce1864ce7b1c": {
+    "en": "Checked every 5 min, using a device-encrypted token copy.",
+    "zh-CN": "每 5 分钟检查一次，使用经设备加密的令牌副本。"
+  },
+  "Loc.b2856ec7ddcd4101": {
+    "en": "Checked every 5 minutes while IT runs (also in the tray). IT keeps a device-encrypted copy of this account's token for it.",
+    "zh-CN": "IT 运行时（包括在托盘中）每 5 分钟检查一次。IT 会为此保存一份经设备加密的账户令牌副本。"
+  },
+  "Loc.44f5e3fbec57be75": {
+    "en": "Comment",
+    "zh-CN": "备注"
+  },
+  "Loc.c20520ccea963974": {
+    "en": "Delete this record",
+    "zh-CN": "删除此记录"
+  },
+  "Loc.5d50c9ac1f053be5": {
+    "en": "Delete this record? This can't be undone.",
+    "zh-CN": "删除此记录？此操作无法撤销。"
+  },
+  "Loc.fbd9a9e66f43ec2c": {
+    "en": "Restore DNS records",
+    "zh-CN": "恢复 DNS 记录"
+  },
+  "Loc.e6e0380eb53c2dee": {
+    "en": "This backup is from another zone.",
+    "zh-CN": "此备份来自其他区域。"
+  },
+  "Loc.72e8da5c86a31183": {
+    "en": "to add",
+    "zh-CN": "待添加"
+  },
+  "Loc.bc24f747995f0941": {
+    "en": "to update",
+    "zh-CN": "待更新"
+  },
+  "Loc.aaa8d3c8d74ad3e8": {
+    "en": "unchanged",
+    "zh-CN": "未变更"
+  },
+  "Loc.031e32f717513e76": {
+    "en": "Already in the zone as in the backup",
+    "zh-CN": "区域中已有与备份一致的记录"
+  },
+  "Loc.5f51b711a738f15f": {
+    "en": "A restore only adds and updates; it never deletes.",
+    "zh-CN": "恢复仅添加和更新记录，绝不删除。"
+  },
+  "Loc.8127f811eb4ac19e": {
+    "en": "Records in the zone that aren't in the backup are left untouched. A restore never deletes anything.",
+    "zh-CN": "区域中未包含在备份内的记录保持不变。恢复操作不会删除任何内容。"
+  },
+  "Loc.62892559bfa78e7a": {
+    "en": "Stop after the current record",
+    "zh-CN": "完成当前记录后停止"
+  },
+  "Loc.11a6767d5674c7e4": {
+    "en": "Done",
+    "zh-CN": "完成"
+  },
+  "Loc.9804b62eca56cdde": {
+    "en": "Changes and skipped entries",
+    "zh-CN": "变更与跳过项"
+  },
+  "Loc.3de0546b8c295653": {
+    "en": "Not applied",
+    "zh-CN": "未应用"
+  },
+  "Loc.df84c85054ca3491": {
+    "en": "The rule is on",
+    "zh-CN": "规则已启用"
+  },
+  "Loc.5c16cceb4e716094": {
+    "en": "Fills in the fields; change what you need",
+    "zh-CN": "填入各字段，您可按需修改"
+  },
+  "Loc.cf9c7aa24a26aac4": {
+    "en": "When",
+    "zh-CN": "条件"
+  },
+  "Loc.cc7481a6b8b13b3e": {
+    "en": "When the request matches",
+    "zh-CN": "当请求匹配"
+  },
+  "Loc.1f91bd9d74b9ccac": {
+    "en": "Cloudflare's rule language: fields like ip.src, ip.src.country, http.host and http.request.uri.path; eq, ne, contains, in {…}; and, or, not.",
+    "zh-CN": "Cloudflare 规则语言：支持 ip.src、ip.src.country、http.host 和 http.request.uri.path 等字段；eq、ne、contains、in {…}；以及 and、or、not。"
+  },
+  "Loc.d4e43d693b153bb4": {
+    "en": "Fields like ip.src, http.host, http.request.uri.path; eq, contains, in {…}; and, or.",
+    "zh-CN": "支持 ip.src、http.host、http.request.uri.path 等字段；eq、contains、in {…}；以及 and、or。"
+  },
+  "Loc.0597f441dcca7c9b": {
+    "en": "Then",
+    "zh-CN": "操作"
+  },
+  "Loc.b23c26714c7b39d4": {
+    "en": "Redirect to",
+    "zh-CN": "重定向到"
+  },
+  "Loc.dfed0d2824a2c841": {
+    "en": "Status code",
+    "zh-CN": "状态码"
+  },
+  "Loc.630be1e707390499": {
+    "en": "Keep query string",
+    "zh-CN": "保留查询字符串"
+  },
+  "Loc.d3e9b33e5d0bf074": {
+    "en": "Keep the query string (?a=b) on the new URL",
+    "zh-CN": "在新 URL 中保留查询字符串（?a=b）"
+  },
+  "Loc.095ce144b5c7dc7a": {
+    "en": "Delete this rule",
+    "zh-CN": "删除此规则"
+  },
+  "Loc.a3454462f466b189": {
+    "en": "Delete this rule? This can't be undone.",
+    "zh-CN": "删除此规则？此操作不可撤销。"
+  },
+  "Loc.37eafaf79eac3e5c": {
+    "en": "DNSSEC",
+    "zh-CN": "DNSSEC"
+  },
+  "Loc.6677e86c391c6e2f": {
+    "en": "Reading the DNSSEC status…",
+    "zh-CN": "正在读取 DNSSEC 状态…"
+  },
+  "Loc.9087120e33d9f4f0": {
+    "en": "For your registrar",
+    "zh-CN": "域名注册商所需信息"
+  },
+  "Loc.71f0ba8fa222852f": {
+    "en": "Turn on DNSSEC",
+    "zh-CN": "启用 DNSSEC"
+  },
+  "Loc.e57e3801c6ea26a0": {
+    "en": "Turn off DNSSEC",
+    "zh-CN": "关闭 DNSSEC"
+  },
+  "Loc.8fa8af5f11632710": {
+    "en": "Remove the DS record at your registrar first, or the domain stops resolving. Turn DNSSEC off now?",
+    "zh-CN": "请先在注册商处移除 DS 记录，否则域名将无法解析。现在关闭 DNSSEC？"
+  },
+  "Loc.7e002091a5a89fdf": {
+    "en": "These A / AAAA records follow this device's public IP (checked every 5 min).",
+    "zh-CN": "这些 A / AAAA 记录会跟随此设备的公网 IP（每 5 分钟检查一次）。"
+  },
+  "Loc.f86ec5472d9dbb34": {
+    "en": "IT checks the IP every 5 minutes while it runs (in the tray too) and changes a record only when two IP services agree.",
+    "zh-CN": "IT 运行时（包括在托盘中）每 5 分钟检查一次 IP，仅在两个 IP 服务结果一致时才修改记录。"
+  },
+  "Loc.b1e3122ff7cba3aa": {
+    "en": "Look up the public IP and check every record now",
+    "zh-CN": "立即查询公网 IP 并检查所有记录"
+  },
+  "Loc.8ad7171880a9c817": {
+    "en": "Saved dynamic DNS records can't be read now (device key unavailable). They're kept; restart IT.",
+    "zh-CN": "暂时无法读取已保存的动态 DNS 记录（设备密钥不可用）。记录仍会保留，请重启 IT。"
+  },
+  "Loc.1fa2f6ca878dfe05": {
+    "en": "Stop updating this record",
+    "zh-CN": "停止更新此记录"
+  },
+  "Loc.2bcdfdc6de59a2cd": {
+    "en": "Stop updating this record (the record itself stays). Deletes its saved token copy.",
+    "zh-CN": "停止更新此记录（DNS 记录本身保留），并删除保存的令牌副本。"
+  },
+  "Loc.025f540221ddba0a": {
+    "en": "No record follows your IP yet. Use ↻ on an A or AAAA record, or tick \"Keep updated with my IP\" in its editor.",
+    "zh-CN": "尚无记录跟随您的 IP。请点击 A 或 AAAA 记录上的 ↻，或在编辑器中勾选“随我的 IP 更新”。"
+  },
+  "Loc.9c1159231eb8dbbd": {
+    "en": "A device-encrypted token copy keeps updates running while IT is locked; removing the record or account deletes it. Needs Zone → DNS : Edit.",
+    "zh-CN": "经设备加密的令牌副本可在 IT 锁定时维持更新；移除记录或账户会删除该副本。需要 Zone → DNS : Edit 权限。"
+  },
+  "Loc.770dbb52b86f502b": {
+    "en": "Import a BIND zone file",
+    "zh-CN": "导入 BIND 区域文件"
+  },
+  "Loc.83d9648747650cc3": {
+    "en": "in the zone",
+    "zh-CN": "在区域中"
+  },
+  "Loc.389595a44dc9dce7": {
+    "en": "skipped",
+    "zh-CN": "已跳过"
+  },
+  "Loc.69fb62f463b4ae98": {
+    "en": "Proxy new records (orange cloud)",
+    "zh-CN": "为新记录启用代理（橙色云朵）"
+  },
+  "Loc.e89b1b640b9b862b": {
+    "en": "Proxy the new A, AAAA and CNAME records. Off: they're added as DNS only, as at your old DNS host. Lines with cf_tags=cf-proxied keep their own setting.",
+    "zh-CN": "代理新建的 A、AAAA 和 CNAME 记录。关闭时按原 DNS 服务商的方式添加为仅 DNS。含 cf_tags=cf-proxied 的行保留自身设置。"
+  },
+  "Loc.9be5bd76d08ccd21": {
+    "en": "Only new records are sent; nothing in the zone is changed or deleted.",
+    "zh-CN": "仅发送新记录，不修改或删除区域中的任何内容。"
+  },
+  "Loc.c01c4324f1fa14fc": {
+    "en": "Importing…",
+    "zh-CN": "导入中…"
+  },
+  "Loc.00d28b76b03f485a": {
+    "en": "Records in the file",
+    "zh-CN": "文件中的记录"
+  },
+  "Loc.7fbb104127ef298b": {
+    "en": "It stays pending until its name servers point to Cloudflare.",
+    "zh-CN": "域名服务器指向 Cloudflare 前，状态将保持待处理。"
+  },
+  "Loc.79fa33618d8eaa1f": {
+    "en": "Domain",
+    "zh-CN": "域名"
+  },
+  "Loc.ae2ed25f5f7ebdd2": {
+    "en": "Looking up your account…",
+    "zh-CN": "正在查询账户…"
+  },
+  "Loc.13e7b4cd94c8f9df": {
+    "en": "Needs Zone → Zone : Edit on all zones of an account.",
+    "zh-CN": "需要账户所有区域的 Zone → Zone : Edit 权限。"
+  },
+  "Loc.ec0d055578a1ab36": {
+    "en": "The token needs Zone → Zone : Edit with Zone Resources set to All zones from an account.",
+    "zh-CN": "令牌需要 Zone → Zone : Edit 权限，且 Zone Resources 应设为账户的 All zones。"
+  },
+  "Loc.7187353ffba7aa8f": {
+    "en": "Add site",
+    "zh-CN": "添加站点"
+  },
+  "Loc.c6de6f45c827f464": {
+    "en": "Adding…",
+    "zh-CN": "添加中…"
+  },
+  "Loc.1f38f54e31028775": {
+    "en": "Set these name servers at your registrar. The site turns active once Cloudflare sees them (minutes to a day).",
+    "zh-CN": "请在注册商处设置这些域名服务器。Cloudflare 检测到后站点将激活（可能需要几分钟到一天）。"
+  },
+  "Loc.7360476c5147ca9c": {
+    "en": "Next: add DNS records, or import a zone file (DNS → ⋯ → Import).",
+    "zh-CN": "下一步：添加 DNS 记录，或导入区域文件（DNS → ⋯ → 导入）。"
+  },
+  "Loc.69ad873caed22d8c": {
+    "en": "Open the site",
+    "zh-CN": "打开站点"
+  },
+  "Loc.0df6f1cad36c49da": {
+    "en": "Show",
+    "zh-CN": "显示"
+  },
+  "Loc.316caba3c4e0f873": {
+    "en": "What came back after the headers",
+    "zh-CN": "响应头之后收到的内容"
+  },
+  "Loc.4017a39354c4ff61": {
+    "en": "The status line and every header, as they came",
+    "zh-CN": "原始状态行及全部响应头"
+  },
+  "Loc.d897c3d01b309990": {
+    "en": "Body view",
+    "zh-CN": "正文视图"
+  },
+  "Loc.16131ca290dde0c0": {
+    "en": "Formatted (JSON / XML)",
+    "zh-CN": "格式化 (JSON / XML)"
+  },
+  "Loc.8c211e734cf0f401": {
+    "en": "As it came",
+    "zh-CN": "原始内容"
+  },
+  "Loc.59f3fdfea75e1912": {
+    "en": "Wrap long lines",
+    "zh-CN": "长行换行"
+  },
+  "Loc.6727132ac799a256": {
+    "en": "Wrap lines",
+    "zh-CN": "自动换行"
+  },
+  "Loc.c962ef21fb076562": {
+    "en": "Copy what is shown (the body, or the headers)",
+    "zh-CN": "复制当前显示的内容（响应体或响应头）"
+  },
+  "Loc.322a5ee46cc7126f": {
+    "en": "Save the body to a file",
+    "zh-CN": "将正文保存到文件"
+  },
+  "Loc.fde2200667b6c5f9": {
+    "en": "Save the body",
+    "zh-CN": "保存正文"
+  },
+  "Loc.f52736f60af8e8c8": {
+    "en": "The response has no body: see its headers.",
+    "zh-CN": "此响应没有响应体，请查看响应头。"
+  },
+  "Loc.91e7f8b967320246": {
+    "en": "Reading the body…",
+    "zh-CN": "正在读取正文…"
+  },
+  "Loc.52a0f9b65b278850": {
+    "en": "Method",
+    "zh-CN": "方法"
+  },
+  "Loc.01515cc1223f5c20": {
+    "en": "Enter a URL, or paste a curl command (bash, cmd or PowerShell) to import it whole",
+    "zh-CN": "输入 URL，或粘贴 curl 命令（bash、cmd 或 PowerShell）以完整导入"
+  },
+  "Loc.e7a241debad56609": {
+    "en": "URL",
+    "zh-CN": "URL"
+  },
+  "Loc.517a078437e2f0ae": {
+    "en": "Paste a URL — or a curl command, imported whole",
+    "zh-CN": "粘贴 URL，或完整导入一条 curl 命令"
+  },
+  "Loc.f3380f7b44bd70af": {
+    "en": "Paste",
+    "zh-CN": "粘贴"
+  },
+  "Loc.d4b5455db3fe388d": {
+    "en": "Send (Enter, Ctrl+Enter)",
+    "zh-CN": "发送 (Enter, Ctrl+Enter)"
+  },
+  "Loc.f6f4688ff23d50c6": {
+    "en": "Send",
+    "zh-CN": "发送"
+  },
+  "Loc.72c1a3d540972151": {
+    "en": "Import, save, copy as curl",
+    "zh-CN": "导入、保存、复制为 curl"
+  },
+  "Loc.f8d46c2570e70736": {
+    "en": "More actions",
+    "zh-CN": "更多操作"
+  },
+  "Loc.f2a36b9013e5cfa2": {
+    "en": "Import curl command…",
+    "zh-CN": "导入 curl 命令…"
+  },
+  "Loc.966759cd69cea693": {
+    "en": "Copy as curl",
+    "zh-CN": "复制为 curl"
+  },
+  "Loc.8aeaee33f0cfa0c1": {
+    "en": "Save as new…",
+    "zh-CN": "另存为…"
+  },
+  "Loc.5977ded363b21808": {
+    "en": "New request",
+    "zh-CN": "新建请求"
+  },
+  "Loc.5a6230c0c1a3813c": {
+    "en": "Opened from Saved — Ctrl+S saves the changes to it",
+    "zh-CN": "从已保存请求打开 — Ctrl+S 保存对此请求的更改"
+  },
+  "Loc.79333f60bab2c818": {
+    "en": "Change in Request › Options",
+    "zh-CN": "在“请求 › 选项”中更改"
+  },
+  "Loc.48845bff334a50a5": {
+    "en": "Dismiss",
+    "zh-CN": "忽略"
+  },
+  "Loc.efc5d0f7343b0bd6": {
+    "en": "A curl command in bash, cmd or PowerShell form, e.g. from a browser's Copy as cURL, Postman or the docs",
+    "zh-CN": "bash、cmd 或 PowerShell 格式的 curl 命令，例如来自浏览器的“复制为 cURL”、Postman 或文档"
+  },
+  "Loc.d62da4e205c6ab80": {
+    "en": "curl command to import",
+    "zh-CN": "要导入的 curl 命令"
+  },
+  "Loc.4a5b634db3d728f0": {
+    "en": "Fills in the whole request.",
+    "zh-CN": "填入完整请求。"
+  },
+  "Loc.6398e0a3bebfc913": {
+    "en": "Method, URL, headers, cookies, body, auth and options are filled in",
+    "zh-CN": "填入方法、URL、请求头、Cookie、请求体、身份验证和选项"
+  },
+  "Loc.2cff9baabf56ca00": {
+    "en": "Import",
+    "zh-CN": "导入"
+  },
+  "Loc.270df548b67988ac": {
+    "en": "Name for the saved request",
+    "zh-CN": "已保存请求的名称"
+  },
+  "Loc.59f03d642b41e22f": {
+    "en": "Request",
+    "zh-CN": "请求"
+  },
+  "Loc.7ffdd4b4c44c366a": {
+    "en": "Params",
+    "zh-CN": "参数"
+  },
+  "Loc.99a52df3ff3d4994": {
+    "en": "Key",
+    "zh-CN": "键"
+  },
+  "Loc.3e6ddb6193bae15c": {
+    "en": "Include this parameter",
+    "zh-CN": "包含此参数"
+  },
+  "Loc.674964c2c65eda36": {
+    "en": "Remove parameter",
+    "zh-CN": "移除参数"
+  },
+  "Loc.a13e9fc1fa3c84b9": {
+    "en": "Kept in sync with the URL.",
+    "zh-CN": "与 URL 保持同步。"
+  },
+  "Loc.194e9fe656a1bcab": {
+    "en": "Headers",
+    "zh-CN": "标头"
+  },
+  "Loc.5bd8eff258524c6f": {
+    "en": "Name: value per line · # turns it off",
+    "zh-CN": "每行 Name: value · 以 # 开头可禁用该行"
+  },
+  "Loc.4a526c2df6a8b649": {
+    "en": "Edit all headers as text (paste many at once)",
+    "zh-CN": "以文本编辑所有请求头（可一次粘贴多个）"
+  },
+  "Loc.abdecf7fce8d5b8e": {
+    "en": "Bulk edit",
+    "zh-CN": "批量编辑"
+  },
+  "Loc.a34fa651069bed06": {
+    "en": "Send this header",
+    "zh-CN": "发送此标头"
+  },
+  "Loc.e42db5eb1789af39": {
+    "en": "Remove header",
+    "zh-CN": "移除标头"
+  },
+  "Loc.408c97858015a494": {
+    "en": "One header per line as Name: value. Start a line with # to switch it off.",
+    "zh-CN": "每行一个请求头，格式为 Name: value。以 # 开头可禁用该行。"
+  },
+  "Loc.6ccaa6415b5ee449": {
+    "en": "Body",
+    "zh-CN": "正文"
+  },
+  "Loc.4cf56472aa1cd813": {
+    "en": "Body type",
+    "zh-CN": "正文类型"
+  },
+  "Loc.dc937b59892604f5": {
+    "en": "None",
+    "zh-CN": "无"
+  },
+  "Loc.848123d14f84faa2": {
+    "en": "Raw",
+    "zh-CN": "原始"
+  },
+  "Loc.96171357781d48f4": {
+    "en": "JSON, XML, text …",
+    "zh-CN": "JSON、XML、文本 …"
+  },
+  "Loc.2e0e960ab3204127": {
+    "en": "Form",
+    "zh-CN": "表单"
+  },
+  "Loc.70f1a50a42c5c345": {
+    "en": "application/x-www-form-urlencoded",
+    "zh-CN": "application/x-www-form-urlencoded"
+  },
+  "Loc.31d45ab3fe83017d": {
+    "en": "Multipart",
+    "zh-CN": "多部分表单"
+  },
+  "Loc.e1acd921d494450f": {
+    "en": "multipart/form-data — fields and files",
+    "zh-CN": "multipart/form-data — 字段和文件"
+  },
+  "Loc.50009ce1da4d15e1": {
+    "en": "File",
+    "zh-CN": "文件"
+  },
+  "Loc.0b7849609769e543": {
+    "en": "A file sent as the whole body",
+    "zh-CN": "将一个文件作为整个请求体发送"
+  },
+  "Loc.9067bae5690179ec": {
+    "en": "Sets Content-Type (unless a header does)",
+    "zh-CN": "设置 Content-Type（除非已在请求头中指定）"
+  },
+  "Loc.2f343666aaa88c44": {
+    "en": "Format",
+    "zh-CN": "格式化"
+  },
+  "Loc.1d2dfbda64b67e19": {
+    "en": "Pretty-print the JSON / XML",
+    "zh-CN": "格式化 JSON / XML"
+  },
+  "Loc.8d5e44470e474a03": {
+    "en": "No body. Pick a type above to send one.",
+    "zh-CN": "无请求体。请在上方选择类型以发送请求体。"
+  },
+  "Loc.a9b31e3716c01a6b": {
+    "en": "Request body",
+    "zh-CN": "请求正文"
+  },
+  "Loc.f45fc1dfdc96db27": {
+    "en": "Field",
+    "zh-CN": "字段"
+  },
+  "Loc.7afbf56864f2313d": {
+    "en": "Remove field",
+    "zh-CN": "移除字段"
+  },
+  "Loc.3168254d14025d79": {
+    "en": "Text or file",
+    "zh-CN": "文本或文件"
+  },
+  "Loc.26d14bacf3d1db4c": {
+    "en": "Remove the file",
+    "zh-CN": "移除文件"
+  },
+  "Loc.5c6623857cc7b764": {
+    "en": "Choose file…",
+    "zh-CN": "选择文件…"
+  },
+  "Loc.d794ad63e2c1fd5c": {
+    "en": "Send a file in this field instead",
+    "zh-CN": "改为在此字段中发送文件"
+  },
+  "Loc.de57623619130980": {
+    "en": "Use a file",
+    "zh-CN": "使用文件"
+  },
+  "Loc.7d088d474bb0dda3": {
+    "en": "Send text in this field instead",
+    "zh-CN": "改为在此字段中发送文本"
+  },
+  "Loc.dc5ab70797e4698d": {
+    "en": "Use text",
+    "zh-CN": "使用文本"
+  },
+  "Loc.81acaafba961bb83": {
+    "en": "Aa",
+    "zh-CN": "Aa"
+  },
+  "Loc.51d36a3243a76993": {
+    "en": "No file chosen",
+    "zh-CN": "未选择文件"
+  },
+  "Loc.2161ae5bb9dbefe7": {
+    "en": "Its bytes are sent as the whole body. Content-Type follows the file's extension unless a header sets it.",
+    "zh-CN": "文件字节将作为整个请求体发送。Content-Type 根据扩展名确定，除非已在请求头中指定。"
+  },
+  "Loc.75bb895861b84806": {
+    "en": "Content-Type follows the extension.",
+    "zh-CN": "Content-Type 根据扩展名确定。"
+  },
+  "Loc.8eb3ea9bbde63159": {
+    "en": "Auth",
+    "zh-CN": "身份验证"
+  },
+  "Loc.8ff1f9a47f14327a": {
+    "en": "Auth type",
+    "zh-CN": "验证类型"
+  },
+  "Loc.0e35f6e9742e074d": {
+    "en": "Basic",
+    "zh-CN": "Basic"
+  },
+  "Loc.710e0dbdd4229985": {
+    "en": "Bearer",
+    "zh-CN": "Bearer"
+  },
+  "Loc.b22ac30e61f624d5": {
+    "en": "Bearer token",
+    "zh-CN": "Bearer 令牌"
+  },
+  "Loc.e3b89e9d33f88e52": {
+    "en": "Username",
+    "zh-CN": "用户名"
+  },
+  "Loc.d2089be672953d11": {
+    "en": "Token",
+    "zh-CN": "令牌"
+  },
+  "Loc.c5e8883db50366a3": {
+    "en": "Not stored unless you save the request.",
+    "zh-CN": "除非保存请求，否则不会存储。"
+  },
+  "Loc.9d0e46147e0a48a5": {
+    "en": "Credentials stay in memory: they are kept only in requests you save.",
+    "zh-CN": "凭据仅保留在内存中，只有保存请求时才会存储。"
+  },
+  "Loc.141395eb35564fe5": {
+    "en": "Cookies",
+    "zh-CN": "Cookies"
+  },
+  "Loc.a74b570f0e5755df": {
+    "en": "Remove cookie",
+    "zh-CN": "移除 Cookie"
+  },
+  "Loc.1dd1e25c7f8dad62": {
+    "en": "Sent as one Cookie header.",
+    "zh-CN": "以单个 Cookie 请求头发送。"
+  },
+  "Loc.a612e0c7c5692eaa": {
+    "en": "Cookies a server sets are under Response › Headers › Cookies.",
+    "zh-CN": "服务器设置的 Cookie 位于“响应 › 响应头 › Cookie”中。"
+  },
+  "Loc.d0db8b5e364b6989": {
+    "en": "Options",
+    "zh-CN": "选项"
+  },
+  "Loc.8e75ebbdb21505d2": {
+    "en": "Engine",
+    "zh-CN": "引擎"
+  },
+  "Loc.b427c69514fb68b4": {
+    "en": "The system curl binary, or .NET's HttpClient. A feature this curl lacks (HTTP/2, HTTP/3) is sent with .NET automatically.",
+    "zh-CN": "使用系统 curl 程序或 .NET HttpClient。此 curl 不支持的功能（HTTP/2、HTTP/3）会自动由 .NET 发送。"
+  },
+  "Loc.427e4b79b1f0fc90": {
+    "en": "curl",
+    "zh-CN": "curl"
+  },
+  "Loc.357e7188a643a3f1": {
+    "en": ".NET",
+    "zh-CN": ".NET"
+  },
+  "Loc.56d6f32151ad8474": {
+    "en": "HTTP",
+    "zh-CN": "HTTP"
+  },
+  "Loc.a9f5017885ddc754": {
+    "en": "Auto = HTTP/2 over TLS where the engine can, else HTTP/1.1. HTTP/3 falls back when the server or system can't.",
+    "zh-CN": "自动 = 引擎支持时通过 TLS 使用 HTTP/2，否则使用 HTTP/1.1。服务器或系统不支持 HTTP/3 时会回退。"
+  },
+  "Loc.70594d932950a164": {
+    "en": "Timeout",
+    "zh-CN": "超时"
+  },
+  "Loc.41b4c8ffac7215c0": {
+    "en": "Whole request, in seconds (0 = no limit)",
+    "zh-CN": "整个请求的时限，单位秒（0 = 不限）"
+  },
+  "Loc.043a718774c572bd": {
+    "en": "s",
+    "zh-CN": "s"
+  },
+  "Loc.2c54f49163681ee8": {
+    "en": "Follow redirects",
+    "zh-CN": "跟随重定向"
+  },
+  "Loc.9243e4687005fd39": {
+    "en": "curl -L — follow 3xx responses",
+    "zh-CN": "curl -L — 跟随 3xx 重定向响应"
+  },
+  "Loc.e2d1ca133e0396e4": {
+    "en": "Compressed",
+    "zh-CN": "压缩"
+  },
+  "Loc.6e6805009f6c7ebc": {
+    "en": "curl --compressed — ask for gzip / deflate / br and decode it",
+    "zh-CN": "curl --compressed — 请求 gzip / deflate / br 压缩并解压"
+  },
+  "Loc.5863964b46c0520a": {
+    "en": "Insecure",
+    "zh-CN": "不验证证书"
+  },
+  "Loc.9320b3efc063d03c": {
+    "en": "curl -k — don't verify the server's TLS certificate",
+    "zh-CN": "curl -k — 不验证服务器的 TLS 证书"
+  },
+  "Loc.bad23cb74a9c56db": {
+    "en": "Send through an HTTP or SOCKS proxy",
+    "zh-CN": "通过 HTTP 或 SOCKS 代理发送"
+  },
+  "Loc.56ef8f20955f2564": {
+    "en": "Address",
+    "zh-CN": "地址"
+  },
+  "Loc.521bd87c3adca638": {
+    "en": "host:port or socks5://host:port. Ports 1080 / 1081 / 9050 mean SOCKS5, others HTTP — or write the scheme.",
+    "zh-CN": "host:port 或 socks5://host:port。端口 1080 / 1081 / 9050 默认视为 SOCKS5，其他端口视为 HTTP；也可明确填写协议。"
+  },
+  "Loc.ff7ca6a9f6f9d0a8": {
+    "en": "Outgoing network interface (binds the source IP). Auto = let the OS route.",
+    "zh-CN": "出站网络接口（绑定源 IP）。自动 = 由操作系统选择路由。"
+  },
+  "Loc.fcfe1163a557d4b4": {
+    "en": "Override IP",
+    "zh-CN": "指定 IP"
+  },
+  "Loc.35a74abfdd23ec00": {
+    "en": "Optional. Connect to this address instead of resolving the host (curl --resolve / --connect-to)",
+    "zh-CN": "可选。连接此地址而不解析主机名（curl --resolve / --connect-to）"
+  },
+  "Loc.9061383b8e228ef3": {
+    "en": "Response",
+    "zh-CN": "响应"
+  },
+  "Loc.cf87a8289eeb0944": {
+    "en": "Pretty",
+    "zh-CN": "格式化"
+  },
+  "Loc.8572f961bac9dcc9": {
+    "en": "Search the body",
+    "zh-CN": "搜索正文"
+  },
+  "Loc.8ebef4493a98e4ae": {
+    "en": "Previous (Shift+Enter)",
+    "zh-CN": "上一个 (Shift+Enter)"
+  },
+  "Loc.daa2f8c3fc897cc7": {
+    "en": "Previous match",
+    "zh-CN": "上一个匹配"
+  },
+  "Loc.bd373864ee6b565a": {
+    "en": "Next (Enter)",
+    "zh-CN": "下一个 (Enter)"
+  },
+  "Loc.825e5abd0762be6e": {
+    "en": "Next match",
+    "zh-CN": "下一个匹配"
+  },
+  "Loc.7f69f7cd5731173f": {
+    "en": "Copy the body",
+    "zh-CN": "复制正文"
+  },
+  "Loc.c818615ca518879b": {
+    "en": "No response yet",
+    "zh-CN": "暂无响应"
+  },
+  "Loc.e9d8e2f96d03fd21": {
+    "en": "Send a request, or paste a curl command into the URL box.",
+    "zh-CN": "发送请求，或将 curl 命令粘贴到 URL 输入框。"
+  },
+  "Loc.f9629301921ad427": {
+    "en": "Waiting for the response…",
+    "zh-CN": "正在等待响应…"
+  },
+  "Loc.c16bc82bf1f04ede": {
+    "en": "Sent",
+    "zh-CN": "已发送"
+  },
+  "Loc.a1e9fce48e5974a1": {
+    "en": "Copy as text",
+    "zh-CN": "复制为文本"
+  },
+  "Loc.b1a8c651ce38cf93": {
+    "en": "Copy the headers",
+    "zh-CN": "复制标头"
+  },
+  "Loc.70cd5ac8237e19de": {
+    "en": "The response set no cookies.",
+    "zh-CN": "响应未设置 Cookie。"
+  },
+  "Loc.fc4e84255a41a3a2": {
+    "en": "Timing",
+    "zh-CN": "耗时"
+  },
+  "Loc.18d33604beddbb73": {
+    "en": "Send a request to see where the time went.",
+    "zh-CN": "发送请求以查看各阶段耗时。"
+  },
+  "Loc.4340f2850559b250": {
+    "en": "Redirects",
+    "zh-CN": "重定向"
+  },
+  "Loc.ea2100dc89ae9fe2": {
+    "en": "Logs",
+    "zh-CN": "日志"
+  },
+  "Loc.d1c18ec0b1092683": {
+    "en": "TLS",
+    "zh-CN": "TLS"
+  },
+  "Loc.324b134f57c70c72": {
+    "en": "Preview",
+    "zh-CN": "预览"
+  },
+  "Loc.340f463033e0fd5d": {
+    "en": "Code",
+    "zh-CN": "代码"
+  },
+  "Loc.5807d27ef03b6cf2": {
+    "en": "Paste curl into the URL box to import it.",
+    "zh-CN": "将 curl 命令粘贴到 URL 输入框即可导入。"
+  },
+  "Loc.66426fdfded07318": {
+    "en": "The request as it would be sent. Paste a curl one back into the URL box to import it.",
+    "zh-CN": "请求的预发送形式。可将 curl 命令粘贴回 URL 输入框以导入。"
+  },
+  "Loc.b5c120b316c237a0": {
+    "en": "Saved",
+    "zh-CN": "已保存"
+  },
+  "Loc.4df61f98df897be8": {
+    "en": "Save current…",
+    "zh-CN": "保存当前项…"
+  },
+  "Loc.04eea2a4ae80ebbe": {
+    "en": "New name",
+    "zh-CN": "新名称"
+  },
+  "Loc.c8d0bb76d35b7e7e": {
+    "en": "Keep the name",
+    "zh-CN": "保留名称"
+  },
+  "Loc.3064d79a295cefe4": {
+    "en": "Rename",
+    "zh-CN": "重命名"
+  },
+  "Loc.5b83fe8e0eb23247": {
+    "en": "No saved requests",
+    "zh-CN": "暂无已保存请求"
+  },
+  "Loc.feead925e2600648": {
+    "en": "Send again",
+    "zh-CN": "再次发送"
+  },
+  "Loc.be2706000569954f": {
+    "en": "Nothing sent yet",
+    "zh-CN": "尚未发送"
+  },
+  "Loc.32d6b217851728b1": {
+    "en": "Your last 50 requests show up here.",
+    "zh-CN": "此处显示最近 50 次请求。"
+  },
+  "Loc.1aa8e163d9920932": {
+    "en": "Saved: full request, auth too · History: method, URL, status.",
+    "zh-CN": "已保存：完整请求，含身份验证 · 历史记录：方法、URL、状态。"
+  },
+  "Loc.c63a5548faa9fed9": {
+    "en": "Saved requests are stored in your IT profile — headers, body and auth included. History keeps only method, URL and status between sessions.",
+    "zh-CN": "已保存请求存储在 IT 配置中，包含请求头、请求体及身份验证。跨会话的历史记录仅保留方法、URL 和状态。"
+  },
+  "Loc.96e3f09a5f167628": {
+    "en": "Copy all",
+    "zh-CN": "全部复制"
+  },
+  "Loc.d55239d4e1f65f6b": {
+    "en": "Every card as text, for a report or a support request",
+    "zh-CN": "将所有卡片复制为文本，用于报告或支持请求"
+  },
+  "Loc.0e91610117029a62": {
+    "en": "Refresh",
+    "zh-CN": "刷新"
+  },
+  "Loc.ae8386f0d316004a": {
+    "en": "Reading this device…",
+    "zh-CN": "正在读取设备信息…"
+  },
+  "Loc.78354e659dc82485": {
+    "en": "Copy this card",
+    "zh-CN": "复制此卡片"
+  },
+  "Loc.5e23ec6a300dc60a": {
+    "en": "Mode",
+    "zh-CN": "模式"
+  },
+  "Loc.ab37114c0db06bd0": {
+    "en": "Any record types through your resolvers (plain, DoH or DoT), plus WHOIS",
+    "zh-CN": "通过您的解析器（明文、DoH 或 DoT）查询任意记录类型，并支持 WHOIS"
+  },
+  "Loc.9551002064758715": {
+    "en": "One name against many resolvers: speed, reliability, and tampering / filtering",
+    "zh-CN": "用多个解析器查询同一域名：比较速度、可靠性及篡改 / 过滤情况"
+  },
+  "Loc.b6c4f9c63da28324": {
+    "en": "A domain's mail setup: MX, SPF, DMARC, DKIM, MTA-STS, TLS-RPT, blocklists",
+    "zh-CN": "域名邮件配置：MX、SPF、DMARC、DKIM、MTA-STS、TLS-RPT、黑名单"
+  },
+  "Loc.b76ea4849f565378": {
+    "en": "The network interface the queries leave from (Wi-Fi, Ethernet, a VPN). With one chosen, \"system\" in the resolver list means the DNS servers of that interface (on Linux and macOS: the system's servers), asked through it. Default route: the system chooses. WHOIS isn't affected",
+    "zh-CN": "查询使用的网络接口（Wi-Fi、以太网、VPN）。指定后，解析器列表中的“系统”表示此接口的 DNS 服务器（Linux 和 macOS 上为系统服务器），并通过该接口查询。默认路由：由系统选择。不影响 WHOIS"
+  },
+  "Loc.2e5209ea69c23358": {
+    "en": "Record types",
+    "zh-CN": "记录类型"
+  },
+  "Loc.5e1f912a925b7184": {
+    "en": "Record types to query",
+    "zh-CN": "要查询的记录类型"
+  },
+  "Loc.559aead08264d579": {
+    "en": "A",
+    "zh-CN": "A"
+  },
+  "Loc.63c1dd951ffedf6f": {
+    "en": "AAAA",
+    "zh-CN": "AAAA"
+  },
+  "Loc.76b26edb75578663": {
+    "en": "CNAME",
+    "zh-CN": "CNAME"
+  },
+  "Loc.910e94a9ef93f719": {
+    "en": "MX",
+    "zh-CN": "MX"
+  },
+  "Loc.d3dc6ac9490999b5": {
+    "en": "TXT",
+    "zh-CN": "TXT"
+  },
+  "Loc.4b8f6e7e7d992196": {
+    "en": "NS",
+    "zh-CN": "NS"
+  },
+  "Loc.4f38d81e4ecf174b": {
+    "en": "SOA",
+    "zh-CN": "SOA"
+  },
+  "Loc.9375a1ca0e98ad71": {
+    "en": "SRV",
+    "zh-CN": "SRV"
+  },
+  "Loc.084696b5b2f035fe": {
+    "en": "CAA",
+    "zh-CN": "CAA"
+  },
+  "Loc.5bec9f52928af0c6": {
+    "en": "PTR",
+    "zh-CN": "PTR"
+  },
+  "Loc.6bf38fe3e0cd168c": {
+    "en": "Record type to compare",
+    "zh-CN": "要比较的记录类型"
+  },
+  "Loc.39ac5cbdf46e474a": {
+    "en": "Resolvers",
+    "zh-CN": "解析器"
+  },
+  "Loc.954f93fe1c66ae44": {
+    "en": "Presets",
+    "zh-CN": "预设"
+  },
+  "Loc.2a8344d3af380928": {
+    "en": "Add or remove common resolvers (plain, DoH, DoT)",
+    "zh-CN": "添加或移除常用解析器（明文、DoH、DoT）"
+  },
+  "Loc.732e4274a3fa1eca": {
+    "en": "Add or remove",
+    "zh-CN": "添加或移除"
+  },
+  "Loc.c6e87c3e20edfd11": {
+    "en": "A preset adds its line to the list; pick it again to take it out",
+    "zh-CN": "选择预设会将其添加到列表，再次选择则移除"
+  },
+  "Loc.20ffdf7361c0cca4": {
+    "en": "Empty the list",
+    "zh-CN": "清空列表"
+  },
+  "Loc.7d26981654b7266d": {
+    "en": "All presets",
+    "zh-CN": "全部预设"
+  },
+  "Loc.c682c5874a5a25e4": {
+    "en": "Replace the list with every preset in every form",
+    "zh-CN": "用全部预设的所有形式替换列表"
+  },
+  "Loc.03891446d5f3b455": {
+    "en": "Ask it earlier (the email check uses the first that answers)",
+    "zh-CN": "优先查询此解析器（邮件检查采用最先应答者）"
+  },
+  "Loc.c66feb5eb8f217c7": {
+    "en": "Move up",
+    "zh-CN": "上移"
+  },
+  "Loc.8c189c994bf844ae": {
+    "en": "Remove it",
+    "zh-CN": "移除"
+  },
+  "Loc.16f8069f79bb2c82": {
+    "en": "None: add one, or pick Presets",
+    "zh-CN": "无解析器：请添加一个，或选择预设"
+  },
+  "Loc.2346f9c02bb6113e": {
+    "en": "An IP or IP:port (plain DNS), https://host/dns-query (DoH), tls://host or host:853 (DoT), or system",
+    "zh-CN": "IP 或 IP:port（明文 DNS）、https://host/dns-query（DoH）、tls://host 或 host:853（DoT），或 system"
+  },
+  "Loc.03486cba9892c7ff": {
+    "en": "Add a resolver",
+    "zh-CN": "添加解析器"
+  },
+  "Loc.50b83361df9df3e2": {
+    "en": "Add it to the list",
+    "zh-CN": "添加到列表"
+  },
+  "Loc.bf07dc677f0d75ae": {
+    "en": "Add resolver",
+    "zh-CN": "添加解析器"
+  },
+  "Loc.ceff4c73b708ba64": {
+    "en": "WHOIS",
+    "zh-CN": "WHOIS"
+  },
+  "Loc.10a5ebd02458dcb3": {
+    "en": "Registration data (RDAP) for a domain, IP or AS number",
+    "zh-CN": "查询域名、IP 或 AS 编号的注册数据（RDAP）"
+  },
+  "Loc.47a84e92d5b225ee": {
+    "en": "Records",
+    "zh-CN": "记录"
+  },
+  "Loc.88f5e787280820e8": {
+    "en": "WHOIS / RDAP",
+    "zh-CN": "WHOIS / RDAP"
+  },
+  "Loc.219c4a6c86a716e9": {
+    "en": "Results",
+    "zh-CN": "结果"
+  },
+  "Loc.da564ad9ed71d933": {
+    "en": "Copy all results",
+    "zh-CN": "复制全部结果"
+  },
+  "Loc.a2a0e5ccab695f8a": {
+    "en": "Who holds this address (WHOIS), with WHOIS in full and IP Info for it",
+    "zh-CN": "查询此地址的归属（WHOIS），并显示完整 WHOIS 和 IP 信息"
+  },
+  "Loc.74d6af338bf13b08": {
+    "en": "Address details",
+    "zh-CN": "地址详情"
+  },
+  "Loc.8bc2ab5343ac7cd1": {
+    "en": "Copy this record",
+    "zh-CN": "复制此记录"
+  },
+  "Loc.8d7427dbe337efd0": {
+    "en": "Look up a domain's records through your resolvers, or run WHOIS for its registration.",
+    "zh-CN": "通过您的解析器查询域名记录，或使用 WHOIS 查询注册信息。"
+  },
+  "Loc.dd3bd84d23663193": {
+    "en": "Copy the comparison as text",
+    "zh-CN": "复制比较结果为文本"
+  },
+  "Loc.2b98c9aad271376f": {
+    "en": "Resolver",
+    "zh-CN": "解析器"
+  },
+  "Loc.2ed8b8066255f7d2": {
+    "en": "Via",
+    "zh-CN": "经过"
+  },
+  "Loc.daab7c435134742a": {
+    "en": "Median",
+    "zh-CN": "中位数"
+  },
+  "Loc.98b2c959216a210a": {
+    "en": "Median round trip of the rounds that answered (the first also connects)",
+    "zh-CN": "有效应答轮次的往返时间中位数（首轮还包括建立连接）"
+  },
+  "Loc.565339bc4d33d728": {
+    "en": "OK",
+    "zh-CN": "正常"
+  },
+  "Loc.dc124ed0e08e4594": {
+    "en": "Rounds that got a usable answer",
+    "zh-CN": "获得可用应答的轮数"
+  },
+  "Loc.4ad0a0a6ae56d6bc": {
+    "en": "Answers",
+    "zh-CN": "应答"
+  },
+  "Loc.6e7d50e84f4731ef": {
+    "en": "Result",
+    "zh-CN": "结果"
+  },
+  "Loc.279ad3c4b59eefdd": {
+    "en": "Who holds the addresses it answered (WHOIS), with WHOIS in full and IP Info",
+    "zh-CN": "查询返回地址的归属（WHOIS），并显示完整 WHOIS 和 IP 信息"
+  },
+  "Loc.78d78df2d235d597": {
+    "en": "Ranks the resolvers in the list by speed and flags plain ones whose answers differ from the encrypted ones.",
+    "zh-CN": "按速度对列表中的解析器排序，并标出应答与加密解析器不同的明文解析器。"
+  },
+  "Loc.f7340813b6d8edff": {
+    "en": "Email check",
+    "zh-CN": "邮件检查"
+  },
+  "Loc.90424fc5e4bab697": {
+    "en": "Checks that passed",
+    "zh-CN": "已通过检查"
+  },
+  "Loc.0e04cd10f9afd7e5": {
+    "en": "Warnings",
+    "zh-CN": "警告"
+  },
+  "Loc.a7b182f8c24ea564": {
+    "en": "Problems",
+    "zh-CN": "问题"
+  },
+  "Loc.42818c8b9f2e596c": {
+    "en": "Copy every finding and fix as text",
+    "zh-CN": "将所有发现和修复建议复制为文本"
+  },
+  "Loc.ffedb1c8424a6b44": {
+    "en": "Copy report",
+    "zh-CN": "复制报告"
+  },
+  "Loc.943df968a5021d33": {
+    "en": "Fix:",
+    "zh-CN": "修复："
+  },
+  "Loc.fd2944f1c20c413b": {
+    "en": "Who holds the addresses it names (WHOIS), with WHOIS in full and IP Info",
+    "zh-CN": "查询其中地址的归属（WHOIS），并显示完整 WHOIS 和 IP 信息"
+  },
+  "Loc.2fbe339ea84da17f": {
+    "en": "Checks a domain's MX, SPF, DMARC, DKIM, MTA-STS, TLS-RPT and blocklists, with fixes.",
+    "zh-CN": "检查域名的 MX、SPF、DMARC、DKIM、MTA-STS、TLS-RPT 和黑名单，并提供修复建议。"
+  },
+  "Loc.f4a4c2af15d4a10d": {
+    "en": "Site or server",
+    "zh-CN": "站点或服务器"
+  },
+  "Loc.6f6a30675dd577f7": {
+    "en": "Site or server to diagnose",
+    "zh-CN": "待诊断站点或服务器"
+  },
+  "Loc.72eea33313a92a12": {
+    "en": "Run every check and say what's wrong",
+    "zh-CN": "运行全部检查并诊断问题"
+  },
+  "Loc.64dd65edfeaabd10": {
+    "en": "Diagnose",
+    "zh-CN": "诊断"
+  },
+  "Loc.22b95aa0e00c538d": {
+    "en": "Also run the checks through a proxy: http://, https://, socks4:// or socks5://",
+    "zh-CN": "同时通过代理运行检查：http://、https://、socks4:// 或 socks5://"
+  },
+  "Loc.057d7da54211b68b": {
+    "en": "The network interface every check leaves from (Wi-Fi, Ethernet, a VPN). With one chosen, the lookups the system's resolver would make go to that interface's DNS servers, through it. Default route: the system chooses",
+    "zh-CN": "各项检查使用的网络接口（Wi-Fi、以太网、VPN）。指定后，原本由系统解析器执行的查询会通过此接口发送至其 DNS 服务器。默认路由：由系统选择"
+  },
+  "Loc.9df1d553a9fb84a2": {
+    "en": "Connect to this IP instead of the DNS answer (like curl --resolve); TLS and HTTP still use the site's name",
+    "zh-CN": "连接此 IP 而不使用 DNS 应答（类似 curl --resolve）；TLS 和 HTTP 仍使用站点名称"
+  },
+  "Loc.100adede8359fae4": {
+    "en": "IP to connect to",
+    "zh-CN": "连接目标 IP"
+  },
+  "Loc.bf5505174a73b283": {
+    "en": "IP",
+    "zh-CN": "IP"
+  },
+  "Loc.bc4dbe03f237e44a": {
+    "en": "Send a request copied from the browser (developer tools › Network › Copy as cURL, fetch, PowerShell or HAR) with all its headers",
+    "zh-CN": "发送从浏览器复制的请求（开发者工具 › 网络 › 复制为 cURL、fetch、PowerShell 或 HAR），包含全部请求头"
+  },
+  "Loc.0182c5d82124d640": {
+    "en": "Import a request",
+    "zh-CN": "导入请求"
+  },
+  "Loc.bfa047d3ecb967ac": {
+    "en": "http://, https://, socks4:// or socks5:// — host:port alone is detected",
+    "zh-CN": "http://、https://、socks4:// 或 socks5:// — 仅填写 host:port 时自动识别"
+  },
+  "Loc.44bed6fad00262dc": {
+    "en": "Only if the proxy wants a login",
+    "zh-CN": "仅在代理要求登录时填写"
+  },
+  "Loc.ee7c438f8a2073e1": {
+    "en": "Stored encrypted on this device",
+    "zh-CN": "在此设备上加密保存"
+  },
+  "Loc.3978a115c6584496": {
+    "en": "Proxy password",
+    "zh-CN": "代理密码"
+  },
+  "Loc.e83ee2a39391b959": {
+    "en": "In the browser: developer tools (F12) › Network › right-click the request › Copy. Its cookies stay on this device, sealed",
+    "zh-CN": "在浏览器中：开发者工具（F12）› 网络 › 右键点击请求 › 复制。Cookie 仅加密保存在此设备上"
+  },
+  "Loc.480a8456d155bab1": {
+    "en": "Request to import",
+    "zh-CN": "待导入请求"
+  },
+  "Loc.7cce60704fa992e5": {
+    "en": "HTTPS / HTTP sends it as it is.",
+    "zh-CN": "HTTPS / HTTP 会原样发送。"
+  },
+  "Loc.bff375da0ea6a3a0": {
+    "en": "Its method, path and query, every header (cookies too) and its body, to the site's address (or the IP above)",
+    "zh-CN": "将方法、路径和查询、全部请求头（含 Cookie）以及请求体发送至站点地址（或上方指定的 IP）"
+  },
+  "Loc.737acc2de7bfab72": {
+    "en": "Drop the imported request",
+    "zh-CN": "丢弃导入的请求"
+  },
+  "Loc.9c703428da4db2b1": {
+    "en": "What to do: ",
+    "zh-CN": "操作建议： "
+  },
+  "Loc.1944b8f350e14640": {
+    "en": "Every check, its finding and its steps",
+    "zh-CN": "每项检查、发现及执行步骤"
+  },
+  "Loc.f4fb6668bed6cdfb": {
+    "en": "Every step of the last run with its time, as text you can select and copy",
+    "zh-CN": "以可选择和复制的文本显示上次运行的每个步骤及时间"
+  },
+  "Loc.a4c6da061f2b2a75": {
+    "en": "What the site sent back to the HTTP and HTTPS checks: the page, a block page, an error, as it came",
+    "zh-CN": "站点对 HTTP 和 HTTPS 检查返回的原始内容：页面、拦截页或错误"
+  },
+  "Loc.e11106d864299453": {
+    "en": "Show every step of every check (a problem check opens on its own)",
+    "zh-CN": "显示所有检查的全部步骤（发现问题的检查会自动展开）"
+  },
+  "Loc.cd6ad744d6bc7421": {
+    "en": "Run a diagnosis: every step is logged here with its time.",
+    "zh-CN": "运行诊断：此处记录每个步骤及时间。"
+  },
+  "Loc.ca60bfd46639c058": {
+    "en": "Which answer",
+    "zh-CN": "选择应答"
+  },
+  "Loc.edf51bf518fe815e": {
+    "en": "Run a diagnosis: what the site sends back to the HTTP and HTTPS checks shows here (its body and its headers).",
+    "zh-CN": "运行诊断：此处显示站点对 HTTP 和 HTTPS 检查返回的内容（响应体及响应头）。"
+  },
+  "Loc.47da83441d20f6ed": {
+    "en": "Switch project",
+    "zh-CN": "切换项目"
+  },
+  "Loc.9859597853197476": {
+    "en": "Project",
+    "zh-CN": "项目"
+  },
+  "Loc.5b84d424e1af7d96": {
+    "en": "No project yet",
+    "zh-CN": "尚无项目"
+  },
+  "Loc.06afc2fa31762cb1": {
+    "en": "Add another Hetzner Cloud project",
+    "zh-CN": "添加另一个 Hetzner Cloud 项目"
+  },
+  "Loc.5ebd1527b617f393": {
+    "en": "Add project",
+    "zh-CN": "添加项目"
+  },
+  "Loc.933a854caa6fb60a": {
+    "en": "Edit this project: name, API token, proxy",
+    "zh-CN": "编辑此项目：名称、API 令牌、代理"
+  },
+  "Loc.a4dc383357146dc7": {
+    "en": "Edit project",
+    "zh-CN": "编辑项目"
+  },
+  "Loc.b7c1f4e2095df7b2": {
+    "en": "Remove this project from IT (asks first)",
+    "zh-CN": "从 IT 移除此项目（先询问确认）"
+  },
+  "Loc.704e738861ba6e0b": {
+    "en": "Remove project",
+    "zh-CN": "移除项目"
+  },
+  "Loc.6b17f73199cc5630": {
+    "en": "Reload this tab",
+    "zh-CN": "重新加载此页"
+  },
+  "Loc.bdc090ec61e3fcfc": {
+    "en": "Reload",
+    "zh-CN": "重新加载"
+  },
+  "Loc.4dd079bb14cb494a": {
+    "en": "How do I get an API token?",
+    "zh-CN": "如何获取 API 令牌？"
+  },
+  "Loc.42d9e6aaf0652977": {
+    "en": "How to get an API token",
+    "zh-CN": "如何获取 API 令牌"
+  },
+  "Loc.c3a008dec63347b0": {
+    "en": "In the Hetzner Console open the project, then Security → API tokens → Generate API token. A token belongs to one project: add one per project.",
+    "zh-CN": "在 Hetzner 控制台中打开项目，然后选择 Security → API tokens → Generate API token。每个令牌只属于一个项目，请为每个项目分别添加令牌。"
+  },
+  "Loc.7c911267edf75f07": {
+    "en": "Read & Write: power actions, firewall rules and DNS changes work. Read: you can look, and IT says so when Hetzner refuses a change.",
+    "zh-CN": "Read & Write：可执行电源操作、修改防火墙规则和 DNS。Read：仅可查看，Hetzner 拒绝修改时 IT 会提示。"
+  },
+  "Loc.1af8a41522beb846": {
+    "en": "Hetzner shows a token only once. IT keeps it encrypted on this device and never shows it again.",
+    "zh-CN": "Hetzner 仅显示一次令牌。IT 将其加密保存在此设备上，之后不再显示。"
+  },
+  "Loc.d6206bf413ded2b8": {
+    "en": "Hetzner Console → your project → Security → API tokens",
+    "zh-CN": "Hetzner 控制台 → 您的项目 → Security → API tokens"
+  },
+  "Loc.d421ff028f905a55": {
+    "en": "Send this project's API calls through an HTTP or SOCKS5 proxy",
+    "zh-CN": "通过 HTTP 或 SOCKS5 代理发送此项目的 API 请求"
+  },
+  "Loc.847f054057ef175b": {
+    "en": "Save it without the check; it connects once Hetzner can be reached",
+    "zh-CN": "不检查直接保存；能够访问 Hetzner 后会连接"
+  },
+  "Loc.69bd0f3b79c72658": {
+    "en": "This project came from a backup. Its dynamic DNS stays paused until you confirm it is yours.",
+    "zh-CN": "此项目来自备份。确认项目属于您之前，其动态 DNS 将保持暂停。"
+  },
+  "Loc.5c9798e0156c0fa4": {
+    "en": "It's mine",
+    "zh-CN": "是我的项目"
+  },
+  "Loc.5c9c5ab74ec83006": {
+    "en": "Let dynamic DNS use this project's token",
+    "zh-CN": "允许动态 DNS 使用此项目的令牌"
+  },
+  "Loc.4f820139c734c425": {
+    "en": "This token can only read. To make changes, open the project in the Hetzner Console, go to Security → API tokens, generate a Read & Write token, and paste it here with Edit.",
+    "zh-CN": "此令牌仅有读取权限。如需修改，请在 Hetzner 控制台打开项目，前往 Security → API tokens，生成 Read & Write 令牌，然后点击编辑并粘贴到此处。"
+  },
+  "Loc.68d7beb6df59ee85": {
+    "en": "Servers",
+    "zh-CN": "服务器"
+  },
+  "Loc.d6034a7692b591cc": {
+    "en": "Loading servers…",
+    "zh-CN": "正在加载服务器…"
+  },
+  "Loc.3205261a65371c8a": {
+    "en": "All servers",
+    "zh-CN": "全部服务器"
+  },
+  "Loc.f333f2f313887271": {
+    "en": "Back to all servers",
+    "zh-CN": "返回全部服务器"
+  },
+  "Loc.c3014a7663c1b240": {
+    "en": "Start the server",
+    "zh-CN": "启动服务器"
+  },
+  "Loc.95dec187d950a703": {
+    "en": "Power on",
+    "zh-CN": "开机"
+  },
+  "Loc.a4193461e8ac7221": {
+    "en": "Shut down",
+    "zh-CN": "关机"
+  },
+  "Loc.9bf79079581489bc": {
+    "en": "Ask the operating system to shut down (ACPI)",
+    "zh-CN": "请求操作系统关机（ACPI）"
+  },
+  "Loc.fba023ca78ebb022": {
+    "en": "Reboot",
+    "zh-CN": "重启"
+  },
+  "Loc.4eb2ff18a54f9d65": {
+    "en": "Ask the operating system to restart (ACPI)",
+    "zh-CN": "请求操作系统重启（ACPI）"
+  },
+  "Loc.438be23430882676": {
+    "en": "Hard power actions",
+    "zh-CN": "强制电源操作"
+  },
+  "Loc.7c26713577d8528d": {
+    "en": "More power actions",
+    "zh-CN": "更多电源操作"
+  },
+  "Loc.850698b5d23888db": {
+    "en": "Power off (cut the power)…",
+    "zh-CN": "强制断电…"
+  },
+  "Loc.f531851dfc31e959": {
+    "en": "Reset (hard restart)…",
+    "zh-CN": "强制重启…"
+  },
+  "Loc.6a4c3a4483b04488": {
+    "en": "Ping",
+    "zh-CN": "Ping"
+  },
+  "Loc.d079e7c3e25f595d": {
+    "en": "Ping this server in the Ping tool",
+    "zh-CN": "在 Ping 工具中探测此服务器"
+  },
+  "Loc.01c4d3c21642b217": {
+    "en": "SSH",
+    "zh-CN": "SSH"
+  },
+  "Loc.76ffd4081b9ef04a": {
+    "en": "Open the SSH tool with this server's address",
+    "zh-CN": "使用此服务器地址打开 SSH 工具"
+  },
+  "Loc.e281aa3dd7103c1a": {
+    "en": "Who runs this address (WHOIS)",
+    "zh-CN": "查询此地址的运营方（WHOIS）"
+  },
+  "Loc.5e70278b556911cc": {
+    "en": "Firewalls",
+    "zh-CN": "防火墙"
+  },
+  "Loc.f12efc4df249bedf": {
+    "en": "Firewall",
+    "zh-CN": "防火墙"
+  },
+  "Loc.b2f369102a977695": {
+    "en": "Save or discard the changes before choosing another firewall",
+    "zh-CN": "选择另一个防火墙前，请先保存或放弃更改"
+  },
+  "Loc.c9bf475772f28c2a": {
+    "en": "This firewall has a rule this version of IT can't show, and a save here would drop it. Edit its rules in the Hetzner Console.",
+    "zh-CN": "此防火墙包含当前 IT 版本无法显示的规则，在此保存会丢失该规则。请在 Hetzner 控制台编辑规则。"
+  },
+  "Loc.612e61bbe1db465a": {
+    "en": "Remove (asked again before saving)",
+    "zh-CN": "移除（保存前会再次确认）"
+  },
+  "Loc.3fab7379af907d88": {
+    "en": "Remove rule",
+    "zh-CN": "移除规则"
+  },
+  "Loc.08d819ba57829061": {
+    "en": "This project has no firewalls. Create one in the Hetzner Console; its rules can then be edited here.",
+    "zh-CN": "此项目没有防火墙。请先在 Hetzner 控制台创建，然后即可在此编辑规则。"
+  },
+  "Loc.e6f1c9f8627318c6": {
+    "en": "Loading firewalls…",
+    "zh-CN": "正在加载防火墙…"
+  },
+  "Loc.d21a595def5736ab": {
+    "en": "No rules: with the firewall applied, nothing gets in. Add a rule.",
+    "zh-CN": "没有规则：应用此防火墙后，所有入站流量均被阻止。请添加规则。"
+  },
+  "Loc.eb1a70e39274bb76": {
+    "en": "Discard",
+    "zh-CN": "放弃"
+  },
+  "Loc.eef50cc19541db5d": {
+    "en": "Review and save",
+    "zh-CN": "检查并保存"
+  },
+  "Loc.d449a4b87bd4324b": {
+    "en": "No DNS zones in this project yet.",
+    "zh-CN": "此项目尚无 DNS 区域。"
+  },
+  "Loc.0b8a3fbf4f76e0b2": {
+    "en": "Add a DNS zone to this project",
+    "zh-CN": "向此项目添加 DNS 区域"
+  },
+  "Loc.c2195ee99be72123": {
+    "en": "Add zone",
+    "zh-CN": "添加区域"
+  },
+  "Loc.ce2dafcc8a584147": {
+    "en": "Whether Hetzner's name servers have the zone's current records",
+    "zh-CN": "Hetzner 域名服务器是否已包含此区域的最新记录"
+  },
+  "Loc.04c79ef7f028729a": {
+    "en": "Whether the domain's registrar points to Hetzner's name servers",
+    "zh-CN": "域名注册商是否已指向 Hetzner 域名服务器"
+  },
+  "Loc.024028e3fd940377": {
+    "en": "Set these name servers at your domain's registrar:",
+    "zh-CN": "请在域名注册商处设置以下域名服务器："
+  },
+  "Loc.2f826c1bffd4d718": {
+    "en": "Search record sets",
+    "zh-CN": "搜索记录集"
+  },
+  "Loc.91cf117b1d709a49": {
+    "en": "Record type",
+    "zh-CN": "记录类型"
+  },
+  "Loc.7827518dd3121f58": {
+    "en": "Add record set",
+    "zh-CN": "添加记录集"
+  },
+  "Loc.fe11ed5fe8feb202": {
+    "en": "More DNS actions",
+    "zh-CN": "更多 DNS 操作"
+  },
+  "Loc.4477276371893345": {
+    "en": "Export the zone file…",
+    "zh-CN": "导出区域文件…"
+  },
+  "Loc.f71bfe047e7a1ee8": {
+    "en": "Import a zone file…",
+    "zh-CN": "导入区域文件…"
+  },
+  "Loc.8f097c3da1cfd515": {
+    "en": "Reload record sets",
+    "zh-CN": "重新加载记录集"
+  },
+  "Loc.43b71cd180d269fc": {
+    "en": "Dynamic DNS: the record sets kept on this device's public IP",
+    "zh-CN": "动态 DNS：使记录集持续指向此设备的公网 IP"
+  },
+  "Loc.53b09e104f608daa": {
+    "en": "Values",
+    "zh-CN": "值"
+  },
+  "Loc.4430e81d60b67d0b": {
+    "en": "Protected: change it in the Hetzner Console",
+    "zh-CN": "受保护：请在 Hetzner 控制台更改"
+  },
+  "Loc.582817792e91378d": {
+    "en": "Edit record set",
+    "zh-CN": "编辑记录集"
+  },
+  "Loc.13851632163246d4": {
+    "en": "Delete record set",
+    "zh-CN": "删除记录集"
+  },
+  "Loc.08a570a0b4b26914": {
+    "en": "Loading record sets…",
+    "zh-CN": "正在加载记录集…"
+  },
+  "Loc.d8b8392e2c542950": {
+    "en": "Try again",
+    "zh-CN": "重试"
+  },
+  "Loc.9c8a9579abe55bdc": {
+    "en": "Direction",
+    "zh-CN": "方向"
+  },
+  "Loc.8bc1d53cc57c24b7": {
+    "en": "In",
+    "zh-CN": "入站"
+  },
+  "Loc.9a3c5460432ba66a": {
+    "en": "Out",
+    "zh-CN": "出站"
+  },
+  "Loc.28707218a217d6d7": {
+    "en": "Add my IPv4",
+    "zh-CN": "添加本机 IPv4"
+  },
+  "Loc.89271284609885d7": {
+    "en": "This device's public IPv4, as a single host (/32)",
+    "zh-CN": "此设备的公网 IPv4，作为单个主机（/32）"
+  },
+  "Loc.1684dedc13f2e583": {
+    "en": "Add my IPv6",
+    "zh-CN": "添加本机 IPv6"
+  },
+  "Loc.e721c990d4c87dbc": {
+    "en": "This device's public IPv6, as a single host (/128)",
+    "zh-CN": "此设备的公网 IPv6，作为单个主机（/128）"
+  },
+  "Loc.51291816708b70fd": {
+    "en": "Looking up your IP…",
+    "zh-CN": "正在查询本机 IP…"
+  },
+  "Loc.526e0087cc3f254d": {
+    "en": "Description",
+    "zh-CN": "描述"
+  },
+  "Loc.183f00f483d3844e": {
+    "en": "Keep",
+    "zh-CN": "保留"
+  },
+  "Loc.03cf1964b2fc0f10": {
+    "en": "Keep it in the changes; nothing is sent until you review and save",
+    "zh-CN": "加入待保存更改；审核并保存之前不会发送任何内容"
+  },
+  "Loc.797fac9015629bc2": {
+    "en": "Review the changes",
+    "zh-CN": "检查变更"
+  },
+  "Loc.76900f1bfd16c8d4": {
+    "en": "Back",
+    "zh-CN": "返回"
+  },
+  "Loc.03639cc67e0c0577": {
+    "en": "Save the rules",
+    "zh-CN": "保存规则"
+  },
+  "Loc.19649d60fb11a6b1": {
+    "en": "TTL (seconds)",
+    "zh-CN": "TTL（秒）"
+  },
+  "Loc.e668fb44827b69d7": {
+    "en": "Keep updated with my IP (dynamic DNS)",
+    "zh-CN": "随我的 IP 更新（动态 DNS）"
+  },
+  "Loc.55fbab82d9a26463": {
+    "en": "IT keeps this record set's one value on this device's public IP, checked every 5 minutes",
+    "zh-CN": "IT 使此记录集中的唯一值持续指向此设备的公网 IP，每 5 分钟检查一次"
+  },
+  "Loc.d01f46f41e50ec05": {
+    "en": "Add a DNS zone",
+    "zh-CN": "添加 DNS 区域"
+  },
+  "Loc.3a049e87eae086cf": {
+    "en": "A domain you own, like example.com (not a subdomain). Hetzner then gives it name servers to set at your registrar.",
+    "zh-CN": "您拥有的域名，例如 example.com（不是子域名）。Hetzner 随后会提供域名服务器，供您在注册商处设置。"
+  },
+  "Loc.a9eee9ef9745371f": {
+    "en": "Default TTL (seconds)",
+    "zh-CN": "默认 TTL（秒）"
+  },
+  "Loc.b21c8150f0a50050": {
+    "en": "Import a zone file",
+    "zh-CN": "导入区域文件"
+  },
+  "Loc.1190b8f8c4c8aee4": {
+    "en": "These A / AAAA record sets follow this device's public IP (checked every 5 min).",
+    "zh-CN": "这些 A / AAAA 记录集会跟随此设备的公网 IP（每 5 分钟检查一次）。"
+  },
+  "Loc.0a8421088a9f5452": {
+    "en": "IT checks the IP every 5 minutes while it runs (in the tray too) and changes a record set only when two IP services agree.",
+    "zh-CN": "IT 运行时（包括在托盘中）每 5 分钟检查一次 IP，仅在两个 IP 服务结果一致时才修改记录集。"
+  },
+  "Loc.faddc723a1160f61": {
+    "en": "Look up the public IP and check every record set now",
+    "zh-CN": "立即查询公网 IP 并检查所有记录集"
+  },
+  "Loc.02ed55a0821380d0": {
+    "en": "Stop updating this record set",
+    "zh-CN": "停止更新此记录集"
+  },
+  "Loc.84bdc26d038ea5ef": {
+    "en": "Stop updating this record set (it stays in DNS). Deletes its saved token copy.",
+    "zh-CN": "停止更新此记录集（DNS 记录集保留），并删除保存的令牌副本。"
+  },
+  "Loc.57ba20601f9a19c9": {
+    "en": "No record set follows your IP yet. Use ↻ on an A or AAAA record set, or tick \"Keep updated with my IP\" in its editor.",
+    "zh-CN": "尚无记录集跟随您的 IP。请点击 A 或 AAAA 记录集上的 ↻，或在编辑器中勾选“随我的 IP 更新”。"
+  },
+  "Loc.89344b39396f63d7": {
+    "en": "A device-encrypted copy of the project's token keeps updates running; removing the record set or the project deletes it. Needs a Read & Write token.",
+    "zh-CN": "经设备加密的项目令牌副本用于维持更新；移除记录集或项目会删除该副本。需要 Read & Write 令牌。"
+  },
+  "Loc.1892e9075fa7345d": {
+    "en": "Recent inputs",
+    "zh-CN": "最近输入"
+  },
+  "Loc.7cc4e0c8912023bd": {
+    "en": "Grouped by tool · ",
+    "zh-CN": "按工具分组 · "
+  },
+  "Loc.88c4fa9611792c99": {
+    "en": " total",
+    "zh-CN": " 总计"
+  },
+  "Loc.29a390f9237e3c84": {
+    "en": "Clear all",
+    "zh-CN": "全部清空"
+  },
+  "Loc.94fe92a1ed510a17": {
+    "en": "No history yet",
+    "zh-CN": "暂无历史记录"
+  },
+  "Loc.656b2add92192a1b": {
+    "en": "Hosts and URLs you use in the tools show up here.",
+    "zh-CN": "您在工具中使用过的主机和 URL 会显示在此处。"
+  },
+  "Loc.b9beafcaf6c1db4a": {
+    "en": "Lookup",
+    "zh-CN": "查询"
+  },
+  "Loc.e2d3003df7ed3ffd": {
+    "en": "IP or host",
+    "zh-CN": "IP 或主机"
+  },
+  "Loc.ff01aee1c3bd4fec": {
+    "en": "An IP address or host name. Leave it empty to look up your own public IP.",
+    "zh-CN": "IP 地址或主机名。留空可查询您自己的公网 IP。"
+  },
+  "Loc.98bc49bcac2f527c": {
+    "en": "IP address or host",
+    "zh-CN": "IP 地址或主机"
+  },
+  "Loc.0d3767071a155dbc": {
+    "en": "Auto queries several providers at once and merges the result; or pin a single provider.",
+    "zh-CN": "自动模式同时查询多个服务商并合并结果；也可固定使用单个服务商。"
+  },
+  "Loc.050f1d5d834e0cfd": {
+    "en": "Send the lookups through a proxy (useful if the providers are filtered on your network)",
+    "zh-CN": "通过代理查询（适用于服务商被网络过滤的情况）"
+  },
+  "Loc.239f55de00cc32c1": {
+    "en": "My IP",
+    "zh-CN": "本机 IP"
+  },
+  "Loc.d62c2833daaf8770": {
+    "en": "Look up your own public IP",
+    "zh-CN": "查询本机公网 IP"
+  },
+  "Loc.504101bcda9ef600": {
+    "en": "Look up",
+    "zh-CN": "查询"
+  },
+  "Loc.ee6907cafb9af9e9": {
+    "en": "The proxy as host:port, e.g. 127.0.0.1:8080",
+    "zh-CN": "代理地址，格式为 host:port，例如 127.0.0.1:8080"
+  },
+  "Loc.ea488d2693df2fa0": {
+    "en": "Open map",
+    "zh-CN": "打开地图"
+  },
+  "Loc.e07add16788fcd10": {
+    "en": "Show the location on OpenStreetMap",
+    "zh-CN": "在 OpenStreetMap 上显示位置"
+  },
+  "Loc.1c3c312da8841437": {
+    "en": "Copy IP",
+    "zh-CN": "复制 IP"
+  },
+  "Loc.01cc006f7086f572": {
+    "en": "Copy the IP address",
+    "zh-CN": "复制 IP 地址"
+  },
+  "Loc.6cb61807cb8de372": {
+    "en": "By provider",
+    "zh-CN": "按提供商"
+  },
+  "Loc.15b61974b2707a7b": {
+    "en": "Location",
+    "zh-CN": "位置"
+  },
+  "Loc.7b3bcef71f396e4d": {
+    "en": "ISP",
+    "zh-CN": "网络运营商"
+  },
+  "Loc.b1ee7e9705a211e0": {
+    "en": "Org",
+    "zh-CN": "组织"
+  },
+  "Loc.23b08ce69b568d23": {
+    "en": "ASN",
+    "zh-CN": "ASN"
+  },
+  "Loc.4a823118b9ba8baa": {
+    "en": "Host",
+    "zh-CN": "主机"
+  },
+  "Loc.117c132e939b9f65": {
+    "en": "Coordinates",
+    "zh-CN": "坐标"
+  },
+  "Loc.b9fe1464783e1c0d": {
+    "en": "Time zone",
+    "zh-CN": "时区"
+  },
+  "Loc.ac889d8eadff664a": {
+    "en": "Postal",
+    "zh-CN": "邮编"
+  },
+  "Loc.2f11977b09099c42": {
+    "en": "Enter an IP or host, or press My IP.",
+    "zh-CN": "输入 IP 或主机名，或点击“我的 IP”。"
+  },
+  "Loc.04ae3356da87c6c8": {
+    "en": "Subnet / CIDR",
+    "zh-CN": "子网 / CIDR"
+  },
+  "Loc.b84364651ab4f422": {
+    "en": "CIDR or IP",
+    "zh-CN": "CIDR 或 IP"
+  },
+  "Loc.f4adfae464db43fb": {
+    "en": "A network in CIDR form (10.0.0.0/8) or a single IP address",
+    "zh-CN": "CIDR 格式的网络（10.0.0.0/8）或单个 IP 地址"
+  },
+  "Loc.3deffd2eff8f4e58": {
+    "en": "Network (CIDR) or IP address",
+    "zh-CN": "网络 (CIDR) 或 IP 地址"
+  },
+  "Loc.2121cc15afb6ba53": {
+    "en": "Calculate",
+    "zh-CN": "计算"
+  },
+  "Loc.bfea90e5ae1816a3": {
+    "en": "Subnet",
+    "zh-CN": "子网"
+  },
+  "Loc.ae5bca9a00ffcb39": {
+    "en": "Enter a network, e.g. 10.0.0.0/8.",
+    "zh-CN": "输入网络，例如 10.0.0.0/8。"
+  },
+  "Loc.b276bdf027e24af4": {
+    "en": "Show the tabs to the left",
+    "zh-CN": "显示左侧的标签页"
+  },
+  "Loc.44e9b99ef9cfe68d": {
+    "en": "Scroll the tabs left",
+    "zh-CN": "向左滚动标签页"
+  },
+  "Loc.24a828f08761eb58": {
+    "en": "Show the tabs to the right",
+    "zh-CN": "显示右侧的标签页"
+  },
+  "Loc.31d571c303e10416": {
+    "en": "Scroll the tabs right",
+    "zh-CN": "向右滚动标签页"
+  },
+  "Loc.1e08fda9c966d3ba": {
+    "en": "New tab",
+    "zh-CN": "新标签页"
+  },
+  "Loc.5334575f6b26bcb4": {
+    "en": "All tabs",
+    "zh-CN": "全部标签页"
+  },
+  "Loc.b7c28b836e4f26ee": {
+    "en": "About IT",
+    "zh-CN": "关于 IT"
+  },
+  "Loc.b926520809e76dc2": {
+    "en": "Switch between the light and dark theme",
+    "zh-CN": "切换浅色和深色主题"
+  },
+  "Loc.50a3f9523122bd07": {
+    "en": "Close tab",
+    "zh-CN": "关闭标签页"
+  },
+  "Loc.fbd165231fa1ce0d": {
+    "en": "Search tools",
+    "zh-CN": "搜索工具"
+  },
+  "Loc.57e8d3249512e5f0": {
+    "en": "network toolkit",
+    "zh-CN": "网络工具箱"
+  },
+  "Loc.4efca0d10c5feb8e": {
+    "en": "About",
+    "zh-CN": "关于"
+  },
+  "Loc.4c94485e0c21ae6c": {
+    "en": "v",
+    "zh-CN": "v"
+  },
+  "Loc.25714fdf22b43be1": {
+    "en": "Live stats, TCP ping, traceroute and MTR",
+    "zh-CN": "实时统计、TCP ping、路由跟踪和 MTR"
+  },
+  "Loc.24669ff48290c187": {
+    "en": "Doctor",
+    "zh-CN": "网络诊断"
+  },
+  "Loc.c8ccbb2f3029ab02": {
+    "en": "Why a site won't open for you",
+    "zh-CN": "诊断站点无法访问的原因"
+  },
+  "Loc.f8f347aae291eeb5": {
+    "en": "DNS & WHOIS",
+    "zh-CN": "DNS 与 WHOIS"
+  },
+  "Loc.6c7a0fb84f8eb840": {
+    "en": "DoH / DoT lookups, mail check, WHOIS",
+    "zh-CN": "DoH / DoT 查询、邮件检查、WHOIS"
+  },
+  "Loc.046140f783b3aca9": {
+    "en": "Port Scanner",
+    "zh-CN": "端口扫描"
+  },
+  "Loc.f4810d9364c59ca1": {
+    "en": "TCP / UDP scan, service detection",
+    "zh-CN": "TCP / UDP 扫描与服务识别"
+  },
+  "Loc.71d4cf953e59506f": {
+    "en": "Scanner",
+    "zh-CN": "扫描器"
+  },
+  "Loc.c3a98ad45cdaec28": {
+    "en": "Check Host",
+    "zh-CN": "全球节点检测"
+  },
+  "Loc.7c894a839da32a11": {
+    "en": "Checks from nodes around the world",
+    "zh-CN": "从世界各地节点检测"
+  },
+  "Loc.4c2e1df4570bebd6": {
+    "en": "Monitor",
+    "zh-CN": "监控"
+  },
+  "Loc.254c9c4fe9d8072c": {
+    "en": "Uptime, expiry checks, Telegram alerts",
+    "zh-CN": "在线率、到期检查与 Telegram 告警"
+  },
+  "Loc.e2b34334088f8dab": {
+    "en": "Interfaces, Wi-Fi, ports and routes",
+    "zh-CN": "接口、Wi-Fi、端口与路由"
+  },
+  "Loc.6ba0bdeccb426d7b": {
+    "en": "Device",
+    "zh-CN": "设备"
+  },
+  "Loc.ca869f18f63a7420": {
+    "en": "Hardware, system, battery and sensors",
+    "zh-CN": "硬件、系统、电池与传感器"
+  },
+  "Loc.d23ced7772a783f3": {
+    "en": "Speed Test",
+    "zh-CN": "网络测速"
+  },
+  "Loc.82249b6da71ee77f": {
+    "en": "Internet speed and latency",
+    "zh-CN": "互联网速度与延迟"
+  },
+  "Loc.fd61f125a39cd49b": {
+    "en": "Web & API",
+    "zh-CN": "网页与 API"
+  },
+  "Loc.addc90cfd45b0f45": {
+    "en": "cURL",
+    "zh-CN": "cURL"
+  },
+  "Loc.42537e0be8c771d9": {
+    "en": "HTTP requests, responses and TLS",
+    "zh-CN": "HTTP 请求、响应与 TLS"
+  },
+  "Loc.37f0e15cefffd1b6": {
+    "en": "TLS Inspector",
+    "zh-CN": "TLS 检查"
+  },
+  "Loc.941dcc10adb5be5d": {
+    "en": "Certificates, expiry, versions, ciphers",
+    "zh-CN": "证书、到期、版本与密码套件"
+  },
+  "Loc.0cbae9f9387c359f": {
+    "en": "IP Info",
+    "zh-CN": "IP 信息"
+  },
+  "Loc.9f4bd2fdbf9ffbf5": {
+    "en": "Public IP and GeoIP lookups",
+    "zh-CN": "公网 IP 与地理位置查询"
+  },
+  "Loc.f9191531404c4016": {
+    "en": "Cloudflare",
+    "zh-CN": "Cloudflare"
+  },
+  "Loc.8d7dd36a7cf994bf": {
+    "en": "DNS, DDNS, SSL/TLS, security, rules",
+    "zh-CN": "DNS、DDNS、SSL/TLS、安全与规则"
+  },
+  "Loc.f4b707e6d01f7b42": {
+    "en": "Hetzner Cloud",
+    "zh-CN": "Hetzner Cloud"
+  },
+  "Loc.744e5f12fb83d2c2": {
+    "en": "Servers, firewalls, DNS, DDNS",
+    "zh-CN": "服务器、防火墙、DNS 与 DDNS"
+  },
+  "Loc.cec2be6f871d276b": {
+    "en": "Telegram Bot",
+    "zh-CN": "Telegram 机器人"
+  },
+  "Loc.27e08e313f4c5fed": {
+    "en": "Bot API calls, uploads, updates",
+    "zh-CN": "机器人 API、上传与更新"
+  },
+  "Loc.65faf22f46eb4f40": {
+    "en": "Serve & Connect",
+    "zh-CN": "服务与连接"
+  },
+  "Loc.b59bdffdea20daf7": {
+    "en": "Terminal, files, forwards, health",
+    "zh-CN": "终端、文件、转发与状态"
+  },
+  "Loc.a06def07d5dd1dd0": {
+    "en": "Socket",
+    "zh-CN": "套接字"
+  },
+  "Loc.174ddb27ac2e1ed8": {
+    "en": "TCP / UDP client and server, WebSocket",
+    "zh-CN": "TCP / UDP 客户端与服务端、WebSocket"
+  },
+  "Loc.fc0480b126ed3b2f": {
+    "en": "Web Server",
+    "zh-CN": "网页服务器"
+  },
+  "Loc.5cbea9659c5315d1": {
+    "en": "Share files and chat, or catch webhooks",
+    "zh-CN": "文件共享、聊天与 Webhook 接收"
+  },
+  "Loc.4da304f5b3110b05": {
+    "en": "SOCKS5 / HTTP server and checker",
+    "zh-CN": "SOCKS5 / HTTP 服务与检测"
+  },
+  "Loc.87bb59ba2f92f2a5": {
+    "en": "Workspace",
+    "zh-CN": "工作区"
+  },
+  "Loc.1584f6e389c422c2": {
+    "en": "String Lab",
+    "zh-CN": "字符串实验室"
+  },
+  "Loc.b043ad49db0918f2": {
+    "en": "Encode, hash, convert, diff, generate",
+    "zh-CN": "编码、哈希、转换、差异与生成"
+  },
+  "Loc.8a7525b1492fb848": {
+    "en": "Notes",
+    "zh-CN": "笔记"
+  },
+  "Loc.f0fbf68bf7af6e1a": {
+    "en": "Encrypted notes",
+    "zh-CN": "加密笔记"
+  },
+  "Loc.d497398fc0470f38": {
+    "en": "History & Backup",
+    "zh-CN": "历史与备份"
+  },
+  "Loc.df0a14beca574497": {
+    "en": "Recent inputs and encrypted backups",
+    "zh-CN": "最近输入与加密备份"
+  },
+  "Loc.bad997e8ed8b01ad": {
+    "en": "History and Backup",
+    "zh-CN": "历史与备份"
+  },
+  "Loc.0ed77fd2619ba8ab": {
+    "en": "Open navigation",
+    "zh-CN": "打开导航"
+  },
+  "Loc.0e76960093379060": {
+    "en": "History",
+    "zh-CN": "历史"
+  },
+  "Loc.3838aba10ba20244": {
+    "en": "Monitors in the list",
+    "zh-CN": "列表中的监控项"
+  },
+  "Loc.d2ea1516fbd01374": {
+    "en": "Monitors",
+    "zh-CN": "监控项"
+  },
+  "Loc.5da2b62a3b39d33b": {
+    "en": "Answering every enabled check",
+    "zh-CN": "所有已启用的检查均有应答"
+  },
+  "Loc.55490a4bf3a8e8cb": {
+    "en": "Up",
+    "zh-CN": "在线"
+  },
+  "Loc.e4f33cc9850afe1a": {
+    "en": "Failed the \"down after\" number of checks in a row",
+    "zh-CN": "连续失败次数达到“判定离线”阈值"
+  },
+  "Loc.b86d11af79188e58": {
+    "en": "Down",
+    "zh-CN": "离线"
+  },
+  "Loc.5d720920ef0d7c3f": {
+    "en": "Up, with a warning: a certificate or domain expiring soon, or changed DNS answers (not downtime)",
+    "zh-CN": "在线但有警告：证书或域名即将到期，或 DNS 应答发生变化（非宕机）"
+  },
+  "Loc.e981ddae45d8f4ca": {
+    "en": "Warning",
+    "zh-CN": "警告"
+  },
+  "Loc.b18474368cf6be52": {
+    "en": "Not checked yet, or failing but not yet marked down",
+    "zh-CN": "尚未检查，或检查失败但尚未判定为离线"
+  },
+  "Loc.331551b0de4157c9": {
+    "en": "Pending",
+    "zh-CN": "等待中"
+  },
+  "Loc.3328f39459e918f2": {
+    "en": "Paused monitors are not checked",
+    "zh-CN": "暂停的监控项不会执行检查"
+  },
+  "Loc.e159b06187d369a0": {
+    "en": "Paused",
+    "zh-CN": "已暂停"
+  },
+  "Loc.ff2282b0f83a728a": {
+    "en": "Share of successful checks across all monitors this session",
+    "zh-CN": "本次会话所有监控项的检查成功率"
+  },
+  "Loc.d63ab4711473b039": {
+    "en": "Uptime",
+    "zh-CN": "在线率"
+  },
+  "Loc.4fc78f34d11457ae": {
+    "en": "Average response time of the successful checks this session",
+    "zh-CN": "本次会话成功检查的平均响应时间"
+  },
+  "Loc.0449c134c422b058": {
+    "en": "Avg response",
+    "zh-CN": "平均响应"
+  },
+  "Loc.3b6b7d1856861c17": {
+    "en": "Starting by itself, checks, thresholds, sounds and volume, Telegram alerts",
+    "zh-CN": "自动启动、检查、阈值、提示音及音量、Telegram 提醒"
+  },
+  "Loc.dc704bfb044018ad": {
+    "en": "Start monitoring as soon as IT opens, without visiting this tab",
+    "zh-CN": "IT 打开后立即开始监控，无需进入此标签页"
+  },
+  "Loc.f31e79db6f5821b2": {
+    "en": "Start with IT",
+    "zh-CN": "随 IT 启动"
+  },
+  "Loc.200a8d9b6ee3884c": {
+    "en": "Open IT in the tray when you sign in to this computer, with monitoring running",
+    "zh-CN": "登录此电脑后在托盘中启动 IT 并运行监控"
+  },
+  "Loc.9697d1b4bd0fc24e": {
+    "en": "Start at sign-in",
+    "zh-CN": "登录时启动"
+  },
+  "Loc.ba258842ba70f0c5": {
+    "en": "After the phone restarts, and after IT is updated, monitoring starts in the background without opening IT",
+    "zh-CN": "手机重启或 IT 更新后，无需打开 IT 即可在后台开始监控"
+  },
+  "Loc.27969926d679a79b": {
+    "en": "Start at boot",
+    "zh-CN": "开机启动"
+  },
+  "Loc.fcfad4342c5469f2": {
+    "en": "Use this copy",
+    "zh-CN": "使用此副本"
+  },
+  "Loc.261e7f8e4d14035d": {
+    "en": "Open this copy of IT at sign-in instead",
+    "zh-CN": "改为在登录时启动此 IT 副本"
+  },
+  "Loc.d43fb8a961ff2d1f": {
+    "en": "App settings",
+    "zh-CN": "应用设置"
+  },
+  "Loc.b1fed5e2cedcc4b9": {
+    "en": "Open IT' page in the phone's settings",
+    "zh-CN": "在手机设置中打开 IT 的应用页面"
+  },
+  "Loc.63cdbbab2c40289f": {
+    "en": "A monitor is up when every enabled check that applies to it passes",
+    "zh-CN": "所有已启用且适用的检查均通过时，监控项才被判定为在线"
+  },
+  "Loc.de07d07209556c79": {
+    "en": "Checks",
+    "zh-CN": "检查"
+  },
+  "Loc.287e2a48209ebb63": {
+    "en": "ICMP echo round-trip",
+    "zh-CN": "ICMP 回显往返时间"
+  },
+  "Loc.2e9430507b92dee1": {
+    "en": "TCP",
+    "zh-CN": "TCP"
+  },
+  "Loc.2f835f7e0ad66d68": {
+    "en": "TCP connect to the port — 80 unless host:port or the URL says otherwise",
+    "zh-CN": "连接 TCP 端口 — 默认为 80，除非 host:port 或 URL 指定了其他端口"
+  },
+  "Loc.a0a273f9201d4b4e": {
+    "en": "HTTP GET for URLs and web ports (80, 443, 8000, 8080, 8443); 2xx and 3xx count as up",
+    "zh-CN": "对 URL 和 Web 端口（80、443、8000、8080、8443）执行 HTTP GET；2xx 和 3xx 视为在线"
+  },
+  "Loc.6f45b0005e3b7c18": {
+    "en": "Interval",
+    "zh-CN": "间隔"
+  },
+  "Loc.d6f835e4bdd76e3c": {
+    "en": "Seconds between check rounds (1 s to 24 h)",
+    "zh-CN": "检查轮次间隔秒数（1 秒至 24 小时）"
+  },
+  "Loc.5366bcb797c007fe": {
+    "en": "Interval (seconds)",
+    "zh-CN": "间隔（秒）"
+  },
+  "Loc.7a5bbc7951f4a448": {
+    "en": "How long each check may take (ping, TCP connect, HTTP)",
+    "zh-CN": "每项检查的时限（ping、TCP 连接、HTTP）"
+  },
+  "Loc.1562537bc26466f6": {
+    "en": "Timeout (milliseconds)",
+    "zh-CN": "超时（毫秒）"
+  },
+  "Loc.f785c3ce1d580c8f": {
+    "en": "ms",
+    "zh-CN": "ms"
+  },
+  "Loc.3bc040f29bdc1fba": {
+    "en": "A failing monitor shows as pending until this many checks in a row have failed, so one dropped packet doesn't alert you",
+    "zh-CN": "连续失败达到此次数前，监控项显示为待定，避免单次丢包触发提醒"
+  },
+  "Loc.096ea377c0c3a036": {
+    "en": "Down after",
+    "zh-CN": "离线判定次数"
+  },
+  "Loc.d73401de31d22a1a": {
+    "en": "Mark down after this many failed checks in a row",
+    "zh-CN": "连续失败达到此次数后判定为离线"
+  },
+  "Loc.07bc64a1ad472abc": {
+    "en": "failed checks in a row",
+    "zh-CN": " 次连续检查失败"
+  },
+  "Loc.8ed62844ca0baa0c": {
+    "en": "A monitor that answers again stays down until this many checks in a row have passed, so a flapping one doesn't alert on every check",
+    "zh-CN": "恢复应答后，需连续成功达到此次数才重新判定为在线，避免状态反复波动时每次检查都触发提醒"
+  },
+  "Loc.c670326d53af3a16": {
+    "en": "Up after",
+    "zh-CN": "恢复判定次数"
+  },
+  "Loc.9cd011dff6504a50": {
+    "en": "Mark up again after this many successful checks in a row",
+    "zh-CN": "连续成功达到此次数后重新判定为在线"
+  },
+  "Loc.7a5f8fa86e1b9861": {
+    "en": "passed checks in a row",
+    "zh-CN": " 次连续检查成功"
+  },
+  "Loc.6f305c4b18748376": {
+    "en": "Sounds",
+    "zh-CN": "声音"
+  },
+  "Loc.56ace77ab64745a3": {
+    "en": "A clear, falling two-tone when a monitor is marked down",
+    "zh-CN": "判定为离线时播放清晰、音调下降的双音提示"
+  },
+  "Loc.361ab0825b62316f": {
+    "en": "Sound when a monitor goes down",
+    "zh-CN": "监控项离线时播放声音"
+  },
+  "Loc.303b22265d5a411e": {
+    "en": "Play the down sound",
+    "zh-CN": "试听离线提示音"
+  },
+  "Loc.fe6352e8ff0fdcba": {
+    "en": "A bright, rising chime when a monitor is marked up again",
+    "zh-CN": "重新判定为在线时播放明亮、音调上升的铃声"
+  },
+  "Loc.bfc6ed002d23ebdc": {
+    "en": "Sound when a monitor comes back up",
+    "zh-CN": "监控项恢复在线时播放声音"
+  },
+  "Loc.e842e9d4e37e90f3": {
+    "en": "Play the up sound",
+    "zh-CN": "试听恢复提示音"
+  },
+  "Loc.8a0d74e5b79c6d9d": {
+    "en": "A soft double tap for a new warning: a certificate or domain expiring soon, or changed DNS answers",
+    "zh-CN": "出现新警告时播放轻柔的双击声：证书或域名即将到期，或 DNS 应答发生变化"
+  },
+  "Loc.22a18e65c3a1b4c7": {
+    "en": "Sound for a new warning",
+    "zh-CN": "出现新警告时播放声音"
+  },
+  "Loc.eb1d43fd6b8e7129": {
+    "en": "Play the warning sound",
+    "zh-CN": "试听警告提示音"
+  },
+  "Loc.930dcf1ac99603e9": {
+    "en": "How loud the alert sounds are, on top of the system volume. At 0 there is no sound.",
+    "zh-CN": "提示音的音量，在系统音量基础上调节。设为 0 时静音。"
+  },
+  "Loc.b10fb966d72063f5": {
+    "en": "Volume",
+    "zh-CN": "音量"
+  },
+  "Loc.1525c9b4ecfb8c7f": {
+    "en": "Alert volume",
+    "zh-CN": "告警音量"
+  },
+  "Loc.532eaabd9574880d": {
+    "en": "Test",
+    "zh-CN": "测试"
+  },
+  "Loc.c7050d6ba5de35f7": {
+    "en": "Play the down sound, then the up sound, at this volume",
+    "zh-CN": "以此音量依次播放离线和恢复提示音"
+  },
+  "Loc.ac04a453b78dadf2": {
+    "en": "TLS and domain expiry are checked automatically.",
+    "zh-CN": "自动检查 TLS 证书和域名到期时间。"
+  },
+  "Loc.db1d64f363be1640": {
+    "en": "Telegram alerts",
+    "zh-CN": "Telegram 告警"
+  },
+  "Loc.0c0b95c5b35b1413": {
+    "en": "Send a Telegram message when a monitor goes down, comes back up (with how long it was down) or gets a warning. Events a few seconds apart arrive as one message.",
+    "zh-CN": "监控项离线、恢复在线（含离线时长）或出现警告时发送 Telegram 消息。间隔数秒内的事件会合并为一条消息。"
+  },
+  "Loc.6cc17d2942165bf0": {
+    "en": "Send alerts",
+    "zh-CN": "发送告警"
+  },
+  "Loc.6ec2d4a2079ee4e7": {
+    "en": "Reach Telegram through an HTTP or SOCKS5 proxy (for where api.telegram.org is blocked), used only for these alerts",
+    "zh-CN": "通过 HTTP 或 SOCKS5 代理访问 Telegram（适用于 api.telegram.org 被封锁的网络），仅用于这些提醒"
+  },
+  "Loc.5bb9aecca02143b5": {
+    "en": "Bot token",
+    "zh-CN": "机器人令牌"
+  },
+  "Loc.d9fbc962a1ceba20": {
+    "en": "Saved encrypted on this device; only its last characters are shown",
+    "zh-CN": "加密保存在此设备上，仅显示末尾字符"
+  },
+  "Loc.8a54fd67f5197e51": {
+    "en": "Remove the saved token",
+    "zh-CN": "移除已保存令牌"
+  },
+  "Loc.0299e62cdaaa3486": {
+    "en": "Remove the bot token",
+    "zh-CN": "移除机器人令牌"
+  },
+  "Loc.c221c00f5d734497": {
+    "en": "The token @BotFather gave your bot",
+    "zh-CN": "@BotFather 提供给您的机器人令牌"
+  },
+  "Loc.460b3a7da007b7af": {
+    "en": "Chat",
+    "zh-CN": "聊天"
+  },
+  "Loc.8fd1a38b785b17c9": {
+    "en": "Chat ID",
+    "zh-CN": "聊天 ID"
+  },
+  "Loc.145ed29c01cd8177": {
+    "en": "Find my chat",
+    "zh-CN": "查找我的聊天"
+  },
+  "Loc.e39a983254dd7c58": {
+    "en": "Send your bot any message in Telegram first; this picks up the chat it came from",
+    "zh-CN": "请先在 Telegram 中向机器人发送任意消息；此操作会获取该消息所在的聊天"
+  },
+  "Loc.22d7b11d40c98b51": {
+    "en": "Send test",
+    "zh-CN": "发送测试"
+  },
+  "Loc.f85ab35e469d8468": {
+    "en": "Send a test message to the chat",
+    "zh-CN": "向此聊天发送测试消息"
+  },
+  "Loc.76c999c146c4f730": {
+    "en": "Send a test message",
+    "zh-CN": "发送测试消息"
+  },
+  "Loc.a9720664db1ef84e": {
+    "en": "Add a host, host:port or URL, or paste a whole list. Enter adds and starts monitoring.",
+    "zh-CN": "添加主机、host:port 或 URL，也可粘贴整个列表。按 Enter 添加并开始监控。"
+  },
+  "Loc.10a5a035149fffab": {
+    "en": "Add the monitors typed or pasted on the left",
+    "zh-CN": "添加左侧输入或粘贴的监控项"
+  },
+  "Loc.c9b9fcf1b0562989": {
+    "en": "Edit the whole list as text, one monitor per line",
+    "zh-CN": "以文本编辑整个列表，每行一个监控项"
+  },
+  "Loc.4ea320ac703da634": {
+    "en": "Edit list",
+    "zh-CN": "编辑列表"
+  },
+  "Loc.a8283ade31856f71": {
+    "en": "Undo",
+    "zh-CN": "撤销"
+  },
+  "Loc.920e413c7d411b61": {
+    "en": "Status",
+    "zh-CN": "状态"
+  },
+  "Loc.c982b23dfadd0a00": {
+    "en": "Last check",
+    "zh-CN": "上次检查"
+  },
+  "Loc.0efd92a335901ac9": {
+    "en": "Checked",
+    "zh-CN": "已检查"
+  },
+  "Loc.0d8a3ae5363024e4": {
+    "en": "DNS changed",
+    "zh-CN": "DNS 已变更"
+  },
+  "Loc.31c25617d0d3ea26": {
+    "en": "Domain registration expiring (RDAP)",
+    "zh-CN": "域名注册即将到期（RDAP）"
+  },
+  "Loc.ea85f0be8144a8fc": {
+    "en": "Response time, last 30 checks",
+    "zh-CN": "最近 30 次检查响应时间"
+  },
+  "Loc.b1694e597e1b094f": {
+    "en": "Recent checks, newest on the right: green up, red down, amber not settled yet (failing, or answering again)",
+    "zh-CN": "最近的检查，最新结果在右侧：绿色在线、红色离线、琥珀色待定（检查失败或刚恢复应答）"
+  },
+  "Loc.e96a298807750190": {
+    "en": "Remove monitor",
+    "zh-CN": "移除监控项"
+  },
+  "Loc.b8d5a705ba8a03c7": {
+    "en": "No monitors yet",
+    "zh-CN": "暂无监控项"
+  },
+  "Loc.b7e8077aa5778cdd": {
+    "en": "Add a host, host:port or URL above (or paste a list), then press Start.",
+    "zh-CN": "在上方添加主机、host:port 或 URL（也可粘贴列表），然后点击开始。"
+  },
+  "Loc.a6d718a3066b128b": {
+    "en": "Add examples",
+    "zh-CN": "添加示例"
+  },
+  "Loc.0c5b28e19af7efa2": {
+    "en": "google.com, 1.1.1.1:53 and https://api.ipify.org",
+    "zh-CN": "google.com、1.1.1.1:53 和 https://api.ipify.org"
+  },
+  "Loc.acce28652ad6c397": {
+    "en": "Edit monitor list",
+    "zh-CN": "编辑监控列表"
+  },
+  "Loc.3a5ee7dd4b699f9d": {
+    "en": "One per line; kept monitors keep their history.",
+    "zh-CN": "每行一个；保留的监控项会保留其历史记录。"
+  },
+  "Loc.d74240bb5ecae9ba": {
+    "en": "Enter saves · Shift+Enter adds a line",
+    "zh-CN": "Enter 保存 · Shift+Enter 换行"
+  },
+  "Loc.8ab844328d3bce60": {
+    "en": "Enter saves the list and starts monitoring; Shift+Enter adds a line",
+    "zh-CN": "Enter 保存列表并开始监控；Shift+Enter 换行"
+  },
+  "Loc.1274784d4092c0ed": {
+    "en": "Save the list and start monitoring",
+    "zh-CN": "保存列表并开始监控"
+  },
+  "Loc.6dfcb92faa7c26dd": {
+    "en": "Save list",
+    "zh-CN": "保存列表"
+  },
+  "Loc.796417fb2a742df3": {
+    "en": "All monitors",
+    "zh-CN": "全部监控项"
+  },
+  "Loc.edc82d69e76d6286": {
+    "en": "Close details",
+    "zh-CN": "关闭详情"
+  },
+  "Loc.8ab950d2be179eb5": {
+    "en": "Accept new answers",
+    "zh-CN": "接受新应答"
+  },
+  "Loc.c629844e8dc1d7fb": {
+    "en": "The current DNS answers become the accepted ones; the warning clears",
+    "zh-CN": "将当前 DNS 应答设为已接受结果，并清除警告"
+  },
+  "Loc.f421d3e493836bc9": {
+    "en": "A keyword the page must (not) contain, and watching the DNS answers",
+    "zh-CN": "页面必须包含或不得包含的关键字，以及 DNS 应答变化监测"
+  },
+  "Loc.a668022aed26067d": {
+    "en": "Keyword",
+    "zh-CN": "关键词"
+  },
+  "Loc.8d36e050a6ba9f9d": {
+    "en": "Text the page must (not) contain; not case-sensitive",
+    "zh-CN": "页面必须包含或不得包含的文本；不区分大小写"
+  },
+  "Loc.68942288ec5d6328": {
+    "en": "Keyword rule",
+    "zh-CN": "关键词规则"
+  },
+  "Loc.9a6bbda8577bf0ff": {
+    "en": "Must contain",
+    "zh-CN": "必须包含"
+  },
+  "Loc.6d200fc56c691a9d": {
+    "en": "Must not contain",
+    "zh-CN": "不得包含"
+  },
+  "Loc.cf8f0129dc73740c": {
+    "en": "Searched in the first 512 KB; a miss fails the check.",
+    "zh-CN": "在前 512 KB 中搜索；不符合条件则检查失败。"
+  },
+  "Loc.5bfb0b2bebe92f28": {
+    "en": "Only for URLs and web ports (80, 443, 8000, 8080, 8443).",
+    "zh-CN": "仅适用于 URL 和 Web 端口（80、443、8000、8080、8443）。"
+  },
+  "Loc.224469fb18425eda": {
+    "en": "Watch DNS",
+    "zh-CN": "监控 DNS"
+  },
+  "Loc.8c21b345c1d6bfa5": {
+    "en": "Watch DNS answers",
+    "zh-CN": "监控 DNS 应答"
+  },
+  "Loc.dcb2a0fe9a3da243": {
+    "en": "The first answers are accepted; a warning shows when they change, until you accept the new ones",
+    "zh-CN": "接受首次应答；应答变化时显示警告，直到您接受新结果"
+  },
+  "Loc.ca7981b46ecf2c17": {
+    "en": "Off",
+    "zh-CN": "关闭"
+  },
+  "Loc.db0bb1143492a002": {
+    "en": "A / AAAA (addresses)",
+    "zh-CN": "A / AAAA（地址）"
+  },
+  "Loc.dfb23a881f711d0a": {
+    "en": "NS (name servers)",
+    "zh-CN": "NS（名称服务器）"
+  },
+  "Loc.30b5b93b80565835": {
+    "en": "Warns when the answers change from the accepted ones.",
+    "zh-CN": "应答与已接受结果不同时发出警告。"
+  },
+  "Loc.21fd6be29195540b": {
+    "en": "Not for an IP address.",
+    "zh-CN": "不适用于 IP 地址。"
+  },
+  "Loc.b8e3c6d2e8a44efc": {
+    "en": "Response time",
+    "zh-CN": "响应时间"
+  },
+  "Loc.38e93093385de359": {
+    "en": "Share of successful checks this session",
+    "zh-CN": "本次会话的检查成功率"
+  },
+  "Loc.031a8f0f659df890": {
+    "en": "Failed",
+    "zh-CN": "失败"
+  },
+  "Loc.dea79332147ffe1f": {
+    "en": "Min",
+    "zh-CN": "最小"
+  },
+  "Loc.41835ff14ac6b8c7": {
+    "en": "Avg",
+    "zh-CN": "平均"
+  },
+  "Loc.a1a5936d3b0f8a69": {
+    "en": "Max",
+    "zh-CN": "最大"
+  },
+  "Loc.b881ccc401ab79fb": {
+    "en": "95 % of the recent checks answered at least this fast",
+    "zh-CN": "最近 95 % 的检查响应时间不超过此值"
+  },
+  "Loc.f771f4d32eee4ed2": {
+    "en": "p95",
+    "zh-CN": "p95"
+  },
+  "Loc.ab9c681a6929b3c5": {
+    "en": "Last result",
+    "zh-CN": "最近结果"
+  },
+  "Loc.fa25bbbd13a0f211": {
+    "en": "Show the page it got",
+    "zh-CN": "显示收到的页面"
+  },
+  "Loc.f0a0f4fd02987ac8": {
+    "en": "What the failing HTTP check got back: its status, headers and the first 64 KB of the page",
+    "zh-CN": "失败的 HTTP 检查收到的内容：状态、响应头和页面的前 64 KB"
+  },
+  "Loc.8ecce94dc301d033": {
+    "en": "Recent events",
+    "zh-CN": "最近事件"
+  },
+  "Loc.b67339ed373d3ab4": {
+    "en": "No state changes yet.",
+    "zh-CN": "暂无状态变化。"
+  },
+  "Loc.8d14f6e72de8f18a": {
+    "en": "Events",
+    "zh-CN": "事件"
+  },
+  "Loc.9bf65a866aa5dd77": {
+    "en": "Newest first · the last 500 this session",
+    "zh-CN": "最新在前 · 本次会话最近 500 条"
+  },
+  "Loc.c14baa1657f8c816": {
+    "en": "Monitors going down, coming back up and warnings, kept for this session (the last 500)",
+    "zh-CN": "记录本次会话的监控离线、恢复和警告事件（最近 500 条）"
+  },
+  "Loc.de54ef8dc9c24dcf": {
+    "en": "No events yet",
+    "zh-CN": "暂无事件"
+  },
+  "Loc.c8d15d74d3cded0d": {
+    "en": "Outages, recoveries and warnings are logged here.",
+    "zh-CN": "此处记录离线、恢复和警告事件。"
+  },
+  "Loc.e5ac2c2b24825157": {
+    "en": "Interfaces",
+    "zh-CN": "接口"
+  },
+  "Loc.1b9ea934551911b4": {
+    "en": "Select any value to copy it, or copy a whole adapter with its copy button",
+    "zh-CN": "选择任意值即可复制，也可点击复制按钮复制整个适配器的信息"
+  },
+  "Loc.d20547a8145f719f": {
+    "en": "Adapters",
+    "zh-CN": "适配器"
+  },
+  "Loc.94969510e0501e5d": {
+    "en": "Copy all fields",
+    "zh-CN": "复制全部字段"
+  },
+  "Loc.b12b510bd0933587": {
+    "en": "IPv4",
+    "zh-CN": "IPv4"
+  },
+  "Loc.41ed52921661c7f0": {
+    "en": "Gateway",
+    "zh-CN": "网关"
+  },
+  "Loc.1f6368e6ecc0aa62": {
+    "en": "MAC",
+    "zh-CN": "MAC"
+  },
+  "Loc.a384b75cca9848e2": {
+    "en": "DNS servers",
+    "zh-CN": "DNS 服务器"
+  },
+  "Loc.0b0f0a267e77991b": {
+    "en": "IPv6",
+    "zh-CN": "IPv6"
+  },
+  "Loc.337253f2e8d4d14a": {
+    "en": "Wi-Fi",
+    "zh-CN": "Wi-Fi"
+  },
+  "Loc.f4cfeb8a08e4b2d1": {
+    "en": "Your connection, the networks nearby and how busy each channel is",
+    "zh-CN": "当前连接、附近网络及各信道的繁忙程度"
+  },
+  "Loc.f27daab36b7bc6c4": {
+    "en": "Access points seen by the last scan",
+    "zh-CN": "上次扫描发现的接入点"
+  },
+  "Loc.8da24a225c1bdb2a": {
+    "en": "Scan again (it also refreshes by itself every 10 seconds)",
+    "zh-CN": "重新扫描（也会每 10 秒自动刷新）"
+  },
+  "Loc.9f861195e5ead9cc": {
+    "en": "Copy the connection details",
+    "zh-CN": "复制连接详情"
+  },
+  "Loc.1e9806e4227ba3b9": {
+    "en": "Signal",
+    "zh-CN": "信号"
+  },
+  "Loc.8fce5888c4dfafb6": {
+    "en": "The rate the adapter negotiated with the access point (receive / send)",
+    "zh-CN": "适配器与接入点协商的速率（接收 / 发送）"
+  },
+  "Loc.993c05de12755288": {
+    "en": "Link rate",
+    "zh-CN": "连接速率"
+  },
+  "Loc.61e55a43ed27f5e4": {
+    "en": "BSSID",
+    "zh-CN": "BSSID"
+  },
+  "Loc.0252b84901033771": {
+    "en": "Adapter",
+    "zh-CN": "适配器"
+  },
+  "Loc.7486f505996937a1": {
+    "en": "Open location settings",
+    "zh-CN": "打开位置设置"
+  },
+  "Loc.0bd9cec57e506e1c": {
+    "en": "Band",
+    "zh-CN": "频段"
+  },
+  "Loc.ab1d5b94a04129d5": {
+    "en": "Networks per channel, weighted by signal: a strong neighbor counts more than a faint one",
+    "zh-CN": "按信号强度加权的各信道网络数量：强信号邻居的权重高于弱信号邻居"
+  },
+  "Loc.70288da3088e716c": {
+    "en": "Primary channel · width in MHz",
+    "zh-CN": "主信道 · 频宽（MHz）"
+  },
+  "Loc.4ba5121d4d1be174": {
+    "en": "Devices",
+    "zh-CN": "设备"
+  },
+  "Loc.bcb305f6303bd52f": {
+    "en": "The devices on your network: the ones this computer has talked to (its ARP cache, IP ↔ MAC), and the ones a search finds",
+    "zh-CN": "网络中的设备：此电脑通信过的设备（ARP 缓存，IP ↔ MAC），以及搜索发现的设备"
+  },
+  "Loc.bf645a1d04364a4e": {
+    "en": "The interface whose devices are listed and whose network Find devices searches",
+    "zh-CN": "设备列表对应的网络接口，也是“查找设备”搜索的网络"
+  },
+  "Loc.857cb81ed3b201fe": {
+    "en": "Search the interface's network for devices: every address is asked by ARP (which a firewall doesn't stop), and mDNS, SSDP, NetBIOS and the router's DNS give their names. A few seconds",
+    "zh-CN": "搜索此接口网络中的设备：向每个地址发送 ARP 查询（防火墙无法阻止），并通过 mDNS、SSDP、NetBIOS 和路由器 DNS 获取名称。需数秒"
+  },
+  "Loc.a5ec4592b40fb127": {
+    "en": "Show the ARP cache again (what this computer knows without searching)",
+    "zh-CN": "重新显示 ARP 缓存（此电脑无需搜索即可获知的信息）"
+  },
+  "Loc.fe38fdd9d48dc28b": {
+    "en": "Copy the table",
+    "zh-CN": "复制表格"
+  },
+  "Loc.0302a467885abfdd": {
+    "en": "IP address",
+    "zh-CN": "IP 地址"
+  },
+  "Loc.287f49559f868ebc": {
+    "en": "Maker",
+    "zh-CN": "制造商"
+  },
+  "Loc.8eedd4e0df7e3e38": {
+    "en": "Who made its network adapter, from the MAC address",
+    "zh-CN": "根据 MAC 地址识别网卡制造商"
+  },
+  "Loc.40332d5f49cec29b": {
+    "en": "Its name by the router's DNS, mDNS, NetBIOS, LLMNR or UPnP; with none, what it says about itself",
+    "zh-CN": "通过路由器 DNS、mDNS、NetBIOS、LLMNR 或 UPnP 获取的名称；均无结果时显示设备自报信息"
+  },
+  "Loc.945bbc9260dcf2fa": {
+    "en": "Found by",
+    "zh-CN": "发现方式"
+  },
+  "Loc.de5648dd8c8ea01b": {
+    "en": "Ports",
+    "zh-CN": "端口"
+  },
+  "Loc.664a87f6a5488c1a": {
+    "en": "TCP and UDP endpoints open on this machine: listening and active",
+    "zh-CN": "此设备上开放的 TCP 和 UDP 端点：监听中及活动连接"
+  },
+  "Loc.84acfa71a09bf435": {
+    "en": "Local ports",
+    "zh-CN": "本地端口"
+  },
+  "Loc.4096274c5918aad2": {
+    "en": "Proto",
+    "zh-CN": "协议"
+  },
+  "Loc.8c31e6e7223097e2": {
+    "en": "Local",
+    "zh-CN": "本地"
+  },
+  "Loc.ffa98e02f7ce33fc": {
+    "en": "Remote",
+    "zh-CN": "远端"
+  },
+  "Loc.a3b50c476732c740": {
+    "en": "State",
+    "zh-CN": "状态"
+  },
+  "Loc.e083bd83e9d3e97e": {
+    "en": "Process",
+    "zh-CN": "进程"
+  },
+  "Loc.bcba696f3eb10053": {
+    "en": "Routing",
+    "zh-CN": "路由"
+  },
+  "Loc.fedf794ac79a469d": {
+    "en": "This machine's IPv4 routing table (read-only)",
+    "zh-CN": "此设备的 IPv4 路由表（只读）"
+  },
+  "Loc.f5432e22cf9105af": {
+    "en": "IPv4 routes",
+    "zh-CN": "IPv4 路由"
+  },
+  "Loc.2d275a74912cca2e": {
+    "en": "Metric",
+    "zh-CN": "跃点数"
+  },
+  "Loc.df0058f5a2adbef0": {
+    "en": "Your notes are locked",
+    "zh-CN": "笔记已锁定"
+  },
+  "Loc.47bc5441af3fce30": {
+    "en": "Enter your master key to open them.",
+    "zh-CN": "输入主密钥以打开笔记。"
+  },
+  "Loc.5a42a98288604412": {
+    "en": "Master key",
+    "zh-CN": "主密钥"
+  },
+  "Loc.4d09fb359c1a67c2": {
+    "en": "Encrypted on this device (AES-256-GCM). First time? The key you enter becomes your master key and can't be recovered.",
+    "zh-CN": "在此设备上加密（AES-256-GCM）。首次使用？您输入的密钥将成为主密钥，遗失后无法找回。"
+  },
+  "Loc.bc9b9eab6cb2ca2b": {
+    "en": "Notes shown",
+    "zh-CN": "显示笔记数"
+  },
+  "Loc.fdb4d3857e938dd6": {
+    "en": "Lock notes (also locks the Cloudflare vault)",
+    "zh-CN": "锁定笔记（同时锁定 Cloudflare 保险库）"
+  },
+  "Loc.76ea482f843e76e4": {
+    "en": "New note",
+    "zh-CN": "新建笔记"
+  },
+  "Loc.9cd41f71ef9bbb82": {
+    "en": "Empty note",
+    "zh-CN": "空笔记"
+  },
+  "Loc.b80e4f44233ee2d0": {
+    "en": "Delete note",
+    "zh-CN": "删除笔记"
+  },
+  "Loc.f8069d7e032f9f29": {
+    "en": "Delete this note?",
+    "zh-CN": "删除此笔记？"
+  },
+  "Loc.a092ad6b8be0202c": {
+    "en": "No notes yet",
+    "zh-CN": "暂无笔记"
+  },
+  "Loc.09051a9765dd3f45": {
+    "en": "Press New note to write one.",
+    "zh-CN": "点击“新建笔记”开始书写。"
+  },
+  "Loc.5a859d101f66c227": {
+    "en": "No matching notes",
+    "zh-CN": "没有匹配的笔记"
+  },
+  "Loc.2e6d79de50dc4cdb": {
+    "en": "Try a different search.",
+    "zh-CN": "请尝试其他搜索词。"
+  },
+  "Loc.a44a5f94e388a967": {
+    "en": "Save and close this note",
+    "zh-CN": "保存并关闭笔记"
+  },
+  "Loc.0c674a9ec73f497e": {
+    "en": "Saved and encrypted automatically.",
+    "zh-CN": "自动保存并加密。"
+  },
+  "Loc.39f64f2a9cc76e40": {
+    "en": "No note open",
+    "zh-CN": "未打开笔记"
+  },
+  "Loc.76d8a2e3a813a704": {
+    "en": "Pick a note or create a new one.",
+    "zh-CN": "选择或新建笔记。"
+  },
+  "Loc.afa00ee1356d5d79": {
+    "en": "Host name or IP",
+    "zh-CN": "主机名或 IP"
+  },
+  "Loc.0a96ae706180b095": {
+    "en": "TCP port to connect to (1-65535): 443 HTTPS, 80 HTTP, 22 SSH, 53 DNS",
+    "zh-CN": "要连接的 TCP 端口（1-65535）：443 HTTPS、80 HTTP、22 SSH、53 DNS"
+  },
+  "Loc.8dd04fd815ad26e6": {
+    "en": "ICMP ping every interval, with live statistics",
+    "zh-CN": "按指定间隔执行 ICMP ping，并显示实时统计"
+  },
+  "Loc.de41545900a7449f": {
+    "en": "Trace the route hop by hop, once",
+    "zh-CN": "逐跳跟踪路由，执行一次"
+  },
+  "Loc.620b25260837c270": {
+    "en": "Trace the route and keep probing every hop once a second: loss and latency per hop",
+    "zh-CN": "跟踪路由并每秒持续探测各跳，显示每跳丢包率和延迟"
+  },
+  "Loc.82288201f5bfa13f": {
+    "en": "TCP ping: connect to a port every interval and time it (SYN to SYN/ACK). Works where ICMP is blocked",
+    "zh-CN": "TCP ping：按指定间隔连接端口并计时（SYN 到 SYN/ACK）。适用于 ICMP 被阻止的网络"
+  },
+  "Loc.2d0ad6262a41baf8": {
+    "en": "Alert when up",
+    "zh-CN": "上线时告警"
+  },
+  "Loc.e8b226b07faec341": {
+    "en": "Play a sound when the host (TCP: the port) starts answering again",
+    "zh-CN": "主机（TCP 模式下为端口）恢复应答时播放声音"
+  },
+  "Loc.fe8594fe1661ab8f": {
+    "en": "Alert when down",
+    "zh-CN": "离线时告警"
+  },
+  "Loc.3ba4686b05b258f5": {
+    "en": "Play a sound when the host (TCP: the port) stops answering",
+    "zh-CN": "主机（TCP 模式下为端口）停止应答时播放声音"
+  },
+  "Loc.88899bb72042e623": {
+    "en": "Interface the probes leave from",
+    "zh-CN": "探测使用的网络接口"
+  },
+  "Loc.6525557cba0a0546": {
+    "en": "The network interface the probes leave from, like ping -I (Wi-Fi, Ethernet, a VPN). Default route: the system chooses. Stop to change",
+    "zh-CN": "探测使用的网络接口，类似 ping -I（Wi-Fi、以太网、VPN）。默认路由：由系统选择。更改前请先停止"
+  },
+  "Loc.b2439bcb8dee14b6": {
+    "en": "Output",
+    "zh-CN": "输出"
+  },
+  "Loc.1af851907331c0ed": {
+    "en": "Size",
+    "zh-CN": "大小"
+  },
+  "Loc.f2b75ac5cd1be82e": {
+    "en": "Payload size (bytes)",
+    "zh-CN": "负载大小（字节）"
+  },
+  "Loc.df7e70e5021544f4": {
+    "en": "B",
+    "zh-CN": "B"
+  },
+  "Loc.9bacdce054a487af": {
+    "en": "Time to live: routers the packet may cross (1-255). Empty = the system's default",
+    "zh-CN": "生存时间：数据包可经过的路由器数（1-255）。留空 = 系统默认值"
+  },
+  "Loc.243f4a4d2af2e59f": {
+    "en": "Don't fragment",
+    "zh-CN": "禁止分片"
+  },
+  "Loc.5a0c8f05dc58a48e": {
+    "en": "A packet bigger than the path MTU fails with \"Packet too big\" instead of being split (for finding the MTU). IPv4 flag",
+    "zh-CN": "当数据包大于路径 MTU 时返回“Packet too big”而不分片（用于查找 MTU）。IPv4 标志"
+  },
+  "Loc.0b1252edec7c2a76": {
+    "en": "Seconds from one probe to the next (0.2 or more)",
+    "zh-CN": "两次探测之间的秒数（至少 0.2）"
+  },
+  "Loc.37bac4952becf21a": {
+    "en": "Count",
+    "zh-CN": "次数"
+  },
+  "Loc.cdd24faa000c9280": {
+    "en": "Probes to send, then stop. Empty or 0 = until stopped",
+    "zh-CN": "发送指定次数后停止。留空或 0 = 持续发送，直到手动停止"
+  },
+  "Loc.79b14c3708f173e2": {
+    "en": "Seconds to wait for each reply (TCP: for the SYN/ACK)",
+    "zh-CN": "等待每次应答的秒数（TCP 模式下等待 SYN/ACK）"
+  },
+  "Loc.1f966032d11151c8": {
+    "en": "Timeout (seconds)",
+    "zh-CN": "超时（秒）"
+  },
+  "Loc.0f9c33e753e506e5": {
+    "en": "IP version",
+    "zh-CN": "IP 版本"
+  },
+  "Loc.9e3467da29c9b3eb": {
+    "en": "Which address to use when the name has both (Auto: IPv4 first). Stop to change",
+    "zh-CN": "主机名同时具有两种地址时使用哪一种（自动：优先 IPv4）。更改前请先停止"
+  },
+  "Loc.e698c7918c234fbe": {
+    "en": "Applies from the next probe",
+    "zh-CN": "从下一次探测起生效"
+  },
+  "Loc.610b7468ce69872f": {
+    "en": "Defaults",
+    "zh-CN": "恢复默认"
+  },
+  "Loc.5197e0c0a2b51a67": {
+    "en": "Every option back to its default",
+    "zh-CN": "全部选项恢复默认值"
+  },
+  "Loc.1a3c85c13a3b03fe": {
+    "en": "Copy the whole log",
+    "zh-CN": "复制完整日志"
+  },
+  "Loc.49f19beeecf442ef": {
+    "en": "Received",
+    "zh-CN": "已接收"
+  },
+  "Loc.df292782b26eef5b": {
+    "en": "Loss",
+    "zh-CN": "丢包率"
+  },
+  "Loc.3ca1b82de03dfbce": {
+    "en": "Fastest reply",
+    "zh-CN": "最快响应"
+  },
+  "Loc.44f791a82afa6a5e": {
+    "en": "Average round trip",
+    "zh-CN": "平均往返时间"
+  },
+  "Loc.c8e8e0c529bb5de5": {
+    "en": "Slowest reply",
+    "zh-CN": "最慢响应"
+  },
+  "Loc.950797ce4aa08c61": {
+    "en": "Mean deviation (jitter): how much the round trips vary",
+    "zh-CN": "平均偏差（抖动）：往返时间的波动程度"
+  },
+  "Loc.59de4c2d798dc151": {
+    "en": "Mdev",
+    "zh-CN": "Mdev"
+  },
+  "Loc.26e30433e20f40b8": {
+    "en": "Round trips of the last 60 probes; red marks one that got no reply",
+    "zh-CN": "最近 60 次探测的往返时间；红色表示未收到应答"
+  },
+  "Loc.ee332425df0b0069": {
+    "en": "Hops",
+    "zh-CN": "跃点"
+  },
+  "Loc.72844262840f7aa8": {
+    "en": "Copy the table as an mtr-style report",
+    "zh-CN": "将表格复制为 mtr 风格的报告"
+  },
+  "Loc.eb970eb0951c6cde": {
+    "en": "Last",
+    "zh-CN": "最近"
+  },
+  "Loc.c47d21c643c02c57": {
+    "en": "Best",
+    "zh-CN": "最佳"
+  },
+  "Loc.0d7bf19de5645a72": {
+    "en": "Worst",
+    "zh-CN": "最差"
+  },
+  "Loc.fcbedc0c2dca5ca7": {
+    "en": "StDev",
+    "zh-CN": "标准差"
+  },
+  "Loc.4ca728f0b1f2658c": {
+    "en": "Standard deviation of the round trips (ms)",
+    "zh-CN": "往返时间的标准差（ms）"
+  },
+  "Loc.690dbe9dc0993c42": {
+    "en": "Recent",
+    "zh-CN": "最近"
+  },
+  "Loc.74535c40d693d824": {
+    "en": "Who runs this address",
+    "zh-CN": "查询地址所属方"
+  },
+  "Loc.e643784b272282f9": {
+    "en": "Enter a host and press Start: loss and latency per hop show up here.",
+    "zh-CN": "输入主机并点击开始，此处将显示每跳丢包率和延迟。"
+  },
+  "Loc.dd167905de0defca": {
+    "en": "Version",
+    "zh-CN": "版本"
+  },
+  "Loc.3bd40df389a32f04": {
+    "en": "Reason  ",
+    "zh-CN": "原因  "
+  },
+  "Loc.3e1fa14a02a0f4f8": {
+    "en": "Latency  ",
+    "zh-CN": "延迟  "
+  },
+  "Loc.bbcbffff7dc55a5c": {
+    "en": "Endpoint  ",
+    "zh-CN": "端点  "
+  },
+  "Loc.250b7898c8b2bd82": {
+    "en": "Copy address:port",
+    "zh-CN": "复制 address:port"
+  },
+  "Loc.62a2dc1bd5977c03": {
+    "en": "Open in browser",
+    "zh-CN": "在浏览器中打开"
+  },
+  "Loc.7013af4c42fe4380": {
+    "en": "Setup",
+    "zh-CN": "配置"
+  },
+  "Loc.27445f6ab61d9a5c": {
+    "en": "Targets",
+    "zh-CN": "目标"
+  },
+  "Loc.7fa5d5f4d5796915": {
+    "en": "One target per line: an IP, a host name, a range (10.0.0.1-50) or a CIDR block (10.0.0.0/24). Enter starts the scan; Shift+Enter adds a line.",
+    "zh-CN": "每行一个目标：IP、主机名、范围（10.0.0.1-50）或 CIDR 网段（10.0.0.0/24）。Enter 开始扫描；Shift+Enter 换行。"
+  },
+  "Loc.8e00a810cdf2f0d4": {
+    "en": "e.g. 10.0.0.1-50 · 10.0.0.0/24 · scanme.nmap.org",
+    "zh-CN": "例如 10.0.0.1-50 · 10.0.0.0/24 · scanme.nmap.org"
+  },
+  "Loc.d3c8a4fc163b4990": {
+    "en": "Type ports or pick a preset. top-100 = the most common ports · 1-1024 = a range · U:53 = UDP only · T:80 = TCP only",
+    "zh-CN": "输入端口或选择预设。top-100 = 最常用端口 · 1-1024 = 范围 · U:53 = 仅 UDP · T:80 = 仅 TCP"
+  },
+  "Loc.a115b40695766be9": {
+    "en": "TCP connect scan (-sT): open, closed or filtered",
+    "zh-CN": "TCP 连接扫描（-sT）：开放、关闭或被过滤"
+  },
+  "Loc.dc4030f9688d6e67": {
+    "en": "UDP",
+    "zh-CN": "UDP"
+  },
+  "Loc.205281d7a2a7d5e8": {
+    "en": "UDP scan (-sU): protocol probes for common services; closed ports answer with ICMP port unreachable",
+    "zh-CN": "UDP 扫描（-sU）：对常见服务发送协议探测；关闭的端口会回复 ICMP 端口不可达"
+  },
+  "Loc.f89ea27036ac1d31": {
+    "en": "Versions",
+    "zh-CN": "版本"
+  },
+  "Loc.efebae15640e0b6e": {
+    "en": "Version detection (-sV): identify the service and version on open ports (banners, HTTP server and page title, TLS certificate)",
+    "zh-CN": "版本检测（-sV）：识别开放端口的服务和版本（标识信息、HTTP 服务器和页面标题、TLS 证书）"
+  },
+  "Loc.d29a31ee77d6a4d7": {
+    "en": "Ping only",
+    "zh-CN": "仅 Ping"
+  },
+  "Loc.36dcdd2a27831646": {
+    "en": "Ping scan (-sn): host discovery only — which hosts are up, no port scan",
+    "zh-CN": "Ping 扫描（-sn）：仅发现主机，确定哪些主机在线，不扫描端口"
+  },
+  "Loc.a934602539d59fe2": {
+    "en": "Skip ping",
+    "zh-CN": "跳过 Ping"
+  },
+  "Loc.1cd2424aa226f561": {
+    "en": "Skip host discovery (-Pn): treat every target as up and port-scan it, even if it doesn't answer discovery",
+    "zh-CN": "跳过主机发现（-Pn）：将所有目标视为在线并扫描端口，即使其不回应发现探测"
+  },
+  "Loc.b6b7a0065808a62e": {
+    "en": "Repeat",
+    "zh-CN": "重复"
+  },
+  "Loc.3a9cf5e8642dd958": {
+    "en": "Scan again after each pass and highlight what changed",
+    "zh-CN": "每轮结束后重新扫描并突出显示变化"
+  },
+  "Loc.9894183c62e63ab4": {
+    "en": "The network interface every probe leaves from (-e): scan the network behind Wi-Fi, Ethernet or a VPN adapter. Default route: the system chooses",
+    "zh-CN": "所有探测使用的网络接口（-e）：扫描 Wi-Fi、以太网或 VPN 适配器背后的网络。默认路由：由系统选择"
+  },
+  "Loc.adf0455682eb11fc": {
+    "en": "T0 Paranoid → T5 Insane: parallelism, timeout and retries",
+    "zh-CN": "T0 Paranoid → T5 Insane：控制并行度、超时和重试次数"
+  },
+  "Loc.7a52d31e8aed9427": {
+    "en": "Interval (s)",
+    "zh-CN": "间隔（秒）"
+  },
+  "Loc.3a6c1c90d5c222e0": {
+    "en": "Seconds between passes when Repeat is on",
+    "zh-CN": "启用重复扫描时，各轮之间的秒数"
+  },
+  "Loc.3b453bc8bd286be4": {
+    "en": "Timeout (ms)",
+    "zh-CN": "超时（毫秒）"
+  },
+  "Loc.87e01fdad518f595": {
+    "en": "Longest wait per probe; it adapts down to each host's round trip",
+    "zh-CN": "每次探测的最长等待时间；会根据各主机的往返时间向下调整"
+  },
+  "Loc.271045495dc835fb": {
+    "en": "Start scan",
+    "zh-CN": "开始扫描"
+  },
+  "Loc.d80e170d502aa75e": {
+    "en": "Hosts that answered (of all targets)",
+    "zh-CN": "有应答的主机数（相对于全部目标）"
+  },
+  "Loc.e1912f6b585dab3c": {
+    "en": " up",
+    "zh-CN": " 在线"
+  },
+  "Loc.ea2d982b199777cf": {
+    "en": "Open ports",
+    "zh-CN": "开放端口"
+  },
+  "Loc.dee82cf50f327f84": {
+    "en": " open",
+    "zh-CN": " 开放"
+  },
+  "Loc.89240c8a43d88ce4": {
+    "en": "open|filtered: UDP ports that sent no reply and no ICMP error — open, or silently dropped by a filter",
+    "zh-CN": "open|filtered：UDP 端口既未回复，也未返回 ICMP 错误 — 可能开放，也可能被过滤器静默丢弃"
+  },
+  "Loc.1f70e02f561084a4": {
+    "en": " open|filtered",
+    "zh-CN": " 开放或被过滤"
+  },
+  "Loc.5db9fab8775518b8": {
+    "en": "Filtered: no answer, or a firewall's ICMP error",
+    "zh-CN": "被过滤：未收到应答，或收到防火墙的 ICMP 错误"
+  },
+  "Loc.e31c9575db79ac9f": {
+    "en": " filtered",
+    "zh-CN": " 被过滤"
+  },
+  "Loc.c020b3bd7e104b60": {
+    "en": "Closed: the host answered that nothing listens there",
+    "zh-CN": "关闭：主机明确回复该端口没有服务监听"
+  },
+  "Loc.fff2b1bb58f08c1a": {
+    "en": " closed",
+    "zh-CN": " 关闭"
+  },
+  "Loc.fb0379bc20a67ee1": {
+    "en": "Save the last finished scan",
+    "zh-CN": "保存上次完成的扫描"
+  },
+  "Loc.3664895579f0a7e6": {
+    "en": "Export",
+    "zh-CN": "导出"
+  },
+  "Loc.1c128ccdb7804283": {
+    "en": "JSON (hosts, ports, changes)…",
+    "zh-CN": "JSON（主机、端口、变化）…"
+  },
+  "Loc.49a883d49ccc5017": {
+    "en": "CSV (every probe)…",
+    "zh-CN": "CSV（每次探测）…"
+  },
+  "Loc.53bd3fc8342dd100": {
+    "en": "Text report (nmap style)…",
+    "zh-CN": "文本报告（nmap 风格）…"
+  },
+  "Loc.7fed8a7280529245": {
+    "en": "Stop the scan (what's found so far stays)",
+    "zh-CN": "停止扫描（保留已发现的结果）"
+  },
+  "Loc.655ecb05cfa74b9a": {
+    "en": "Filter by address, name, port, service or version",
+    "zh-CN": "按地址、名称、端口、服务或版本过滤"
+  },
+  "Loc.a52ace420f2175d0": {
+    "en": "All",
+    "zh-CN": "全部"
+  },
+  "Loc.e261581b4ca91d68": {
+    "en": "Changes  ",
+    "zh-CN": "变化  "
+  },
+  "Loc.c88045a08439ef82": {
+    "en": "Sort each host's ports by number",
+    "zh-CN": "按端口号排序各主机的端口"
+  },
+  "Loc.0a6905084c5db77b": {
+    "en": "Sort by state",
+    "zh-CN": "按状态排序"
+  },
+  "Loc.f5a00fbef1beb00a": {
+    "en": "Sort by service",
+    "zh-CN": "按服务排序"
+  },
+  "Loc.e0e7d293043c8cf6": {
+    "en": "Latency",
+    "zh-CN": "延迟"
+  },
+  "Loc.fb4f71c222445bf8": {
+    "en": "Last finished pass, nmap style",
+    "zh-CN": "最近完成的一轮扫描，nmap 风格"
+  },
+  "Loc.aef7de28d52977f1": {
+    "en": "Server",
+    "zh-CN": "服务器"
+  },
+  "Loc.f4ccae29e1bb0c20": {
+    "en": "Running",
+    "zh-CN": "运行中"
+  },
+  "Loc.1a4f630ac1b69fd0": {
+    "en": "Stopped",
+    "zh-CN": "已停止"
+  },
+  "Loc.456c76e629ec5369": {
+    "en": "Listen on",
+    "zh-CN": "监听地址"
+  },
+  "Loc.64a12a4a966b63bd": {
+    "en": "Which address the proxy binds to. 0.0.0.0 = reachable from other devices on your LAN; 127.0.0.1 = this device only.",
+    "zh-CN": "代理绑定的地址。0.0.0.0 = 局域网其他设备可访问；127.0.0.1 = 仅此设备可访问。"
+  },
+  "Loc.604fe5e2118accaa": {
+    "en": "Max connections",
+    "zh-CN": "最大连接数"
+  },
+  "Loc.617e98b98c2f85f1": {
+    "en": "Maximum simultaneous connections",
+    "zh-CN": "最大并发连接数"
+  },
+  "Loc.074ca4ee74fed8ca": {
+    "en": "Outgoing interface",
+    "zh-CN": "出站接口"
+  },
+  "Loc.fb908f89ab1345bd": {
+    "en": "The network interface the proxy's connections to sites leave from (Wi-Fi, Ethernet, a VPN): clients can come in on one network and go out through another. Default route: the system chooses. While the chosen interface is down nothing is connected",
+    "zh-CN": "代理访问站点时使用的网络接口（Wi-Fi、以太网、VPN）：客户端可从一个网络接入，再从另一个网络出站。默认路由：由系统选择。选定接口断开时不会建立任何连接"
+  },
+  "Loc.c977159f5d689a0b": {
+    "en": "Which kind of address the proxy connects to. Auto: whatever a site has, in the system's order",
+    "zh-CN": "代理连接的地址类型。自动：按系统顺序使用站点提供的地址"
+  },
+  "Loc.369c1dc28b894a09": {
+    "en": "Require password",
+    "zh-CN": "要求密码"
+  },
+  "Loc.cf3de80b0efdc7c9": {
+    "en": "Require a username and password (SOCKS5 user/pass + HTTP Basic)",
+    "zh-CN": "要求用户名和密码（SOCKS5 用户名/密码 + HTTP Basic）"
+  },
+  "Loc.d3a182d7c4d2bcad": {
+    "en": "Start proxy",
+    "zh-CN": "启动代理"
+  },
+  "Loc.9443ff69463ef46b": {
+    "en": "Advanced options",
+    "zh-CN": "高级选项"
+  },
+  "Loc.9f088dbebd6c3c70": {
+    "en": "Advanced",
+    "zh-CN": "高级"
+  },
+  "Loc.1019490835bd3d49": {
+    "en": "Protocols",
+    "zh-CN": "协议"
+  },
+  "Loc.a71f282f6e571c08": {
+    "en": "SOCKS5",
+    "zh-CN": "SOCKS5"
+  },
+  "Loc.c2d8a24d4cab7a4b": {
+    "en": "SOCKS4 / 4a",
+    "zh-CN": "SOCKS4 / 4a"
+  },
+  "Loc.af715ff3616ba8d0": {
+    "en": "For older programs. SOCKS4 has no password login: it is refused while a password is required",
+    "zh-CN": "供旧程序使用。SOCKS4 不支持密码登录，要求密码时会拒绝 SOCKS4"
+  },
+  "Loc.e2a41d2d39614a38": {
+    "en": "HTTP proxying: CONNECT tunnels for https:// and forwarding for http://",
+    "zh-CN": "HTTP 代理：为 https:// 建立 CONNECT 隧道，为 http:// 转发请求"
+  },
+  "Loc.223fa52fd5895d6b": {
+    "en": "UDP (SOCKS5)",
+    "zh-CN": "UDP (SOCKS5)"
+  },
+  "Loc.9c646bc1aa3282d9": {
+    "en": "Relay UDP for SOCKS5 clients (UDP ASSOCIATE): DNS, QUIC, games and calls. Only the client's own address may use its relay port, and only hosts it has sent to may answer. Through an upstream proxy only if it is SOCKS5",
+    "zh-CN": "为 SOCKS5 客户端中继 UDP（UDP ASSOCIATE）：DNS、QUIC、游戏和通话。仅客户端自身地址可使用其中继端口，且只有客户端发送过数据的主机可应答。经上游代理时，仅支持 SOCKS5"
+  },
+  "Loc.2950ac5e962268a8": {
+    "en": "Connect timeout (s)",
+    "zh-CN": "连接超时（秒）"
+  },
+  "Loc.f4b6dbf63ebe8f01": {
+    "en": "How long the proxy waits for a site to take the connection, in seconds",
+    "zh-CN": "等待站点接受连接的秒数"
+  },
+  "Loc.283e5ef21f073a0c": {
+    "en": "Idle timeout (s)",
+    "zh-CN": "空闲超时（秒）"
+  },
+  "Loc.5dcf96a25cbc7787": {
+    "en": "A connection with no traffic for this many seconds is closed",
+    "zh-CN": "连接连续无流量达到此秒数后关闭"
+  },
+  "Loc.391351c8ad3abf5b": {
+    "en": "Per client",
+    "zh-CN": "每客户端"
+  },
+  "Loc.90967a0721baaa24": {
+    "en": "The most connections one other device may hold at once. Empty: half of Max connections, at least 8. This device's own programs aren't counted",
+    "zh-CN": "单个其他设备可同时占用的最大连接数。留空：最大连接数的一半，至少 8 个。不计入此设备自身程序的连接"
+  },
+  "Loc.aff80a0472967b51": {
+    "en": "Speed limit (KB/s)",
+    "zh-CN": "限速 (KB/s)"
+  },
+  "Loc.698771ab10b8c27b": {
+    "en": "A limit for all connections together, in KB/s, for download and for upload. Empty: no limit",
+    "zh-CN": "所有连接合计的下载和上传速率限制，单位 KB/s。留空：不限速"
+  },
+  "Loc.a911a9b9c42b2f1d": {
+    "en": "Allowed clients",
+    "zh-CN": "允许的客户端"
+  },
+  "Loc.dbb4d61907e01b9c": {
+    "en": "Only these devices may use the proxy: addresses, subnets (192.168.1.0/24), ranges (192.168.1.20-40) or 192.168.1.*, separated by commas or spaces. Empty: everyone who can reach the port. This device itself always may",
+    "zh-CN": "仅允许这些设备使用代理：IP 地址、子网（192.168.1.0/24）、范围（192.168.1.20-40）或 192.168.1.*，以逗号或空格分隔。留空：任何能访问该端口的设备。此设备自身始终允许访问"
+  },
+  "Loc.bff59b8278111d84": {
+    "en": "Allowed ports",
+    "zh-CN": "允许的端口"
+  },
+  "Loc.58b2ccace9e6a795": {
+    "en": "Only these ports of a site may be reached, by TCP and by UDP: 80, 443, 8000-8100. Empty: every port",
+    "zh-CN": "仅允许通过 TCP 和 UDP 访问站点的这些端口：80、443、8000-8100。留空：所有端口"
+  },
+  "Loc.cb0e523b738674cc": {
+    "en": "Blocked hosts",
+    "zh-CN": "屏蔽的主机"
+  },
+  "Loc.d4eac12b4d698e38": {
+    "en": "Sites the proxy refuses: example.com (and everything under it), *.example.com (only what is under it), wildcards such as ads*.example.net, and addresses or subnets. Separated by commas, spaces or new lines",
+    "zh-CN": "代理拒绝访问的站点：example.com（含全部子域名）、*.example.com（仅子域名）、ads*.example.net 等通配符，以及 IP 地址或子网。以逗号、空格或换行分隔"
+  },
+  "Loc.bdd2f84589c32d94": {
+    "en": "Send through an upstream proxy",
+    "zh-CN": "通过上游代理发送"
+  },
+  "Loc.c5075aa4ec226bcf": {
+    "en": "Every connection goes on through another proxy (SOCKS5, SOCKS4a, HTTP or HTTPS) instead of straight to the site: a proxy program on this device (v2rayN, Clash, Tor), a company proxy, a server elsewhere. While it is on, nothing goes to a site directly. UDP goes through it too if it is a SOCKS5 proxy; SOCKS4a and HTTP carry none",
+    "zh-CN": "所有连接均通过另一个代理（SOCKS5、SOCKS4a、HTTP 或 HTTPS）转发，而非直连站点：例如此设备上的代理程序（v2rayN、Clash、Tor）、公司代理或远程服务器。启用后不会直连任何站点。若上游为 SOCKS5，UDP 也通过上游；SOCKS4a 和 HTTP 不承载 UDP"
+  },
+  "Loc.91782efa1552d71f": {
+    "en": "Upstream address",
+    "zh-CN": "上游地址"
+  },
+  "Loc.7d80fb029aedce4a": {
+    "en": "Upstream proxy address",
+    "zh-CN": "上游代理地址"
+  },
+  "Loc.587675d0fb5e559d": {
+    "en": "host:port (SOCKS5 on ports 1080, 1081 and 9050, HTTP on the others), or with its kind: socks5://, socks4a://, http://, or https:// for an HTTP proxy reached over TLS (its certificate must be valid, or trusted here by its fingerprint). A login typed as user:pass@host:port moves to the two fields",
+    "zh-CN": "host:port（1080、1081 和 9050 端口视为 SOCKS5，其他端口视为 HTTP），或指定类型：socks5://、socks4a://、http://，也可用 https:// 通过 TLS 连接 HTTP 代理（证书必须有效，或在此通过指纹信任）。以 user:pass@host:port 输入的登录信息会移入两个独立字段"
+  },
+  "Loc.9363429e9632e2e7": {
+    "en": "Upstream proxy user",
+    "zh-CN": "上游代理用户"
+  },
+  "Loc.aec6994f7d59a54a": {
+    "en": "Upstream proxy password",
+    "zh-CN": "上游代理密码"
+  },
+  "Loc.71ffee7f7a6b7170": {
+    "en": "Let the upstream look up site names",
+    "zh-CN": "让上游代理解析站点名称"
+  },
+  "Loc.91a3162c00e00c18": {
+    "en": "Site names go to the upstream proxy as names, so they don't show in this device's DNS lookups. They are still looked up here where the proxy must know where they lead: with an IP version or blocked addresses set, and for clients on other devices while the upstream is on this device or your own network",
+    "zh-CN": "站点名以名称形式发送给上游代理，不出现在此设备的 DNS 查询中。但代理必须获知目标地址时仍会在本地解析：指定 IP 版本或屏蔽地址时，以及其他设备接入且上游位于此设备或您的局域网内时"
+  },
+  "Loc.a5e0d1d3e15ae103": {
+    "en": "Certificate fingerprint",
+    "zh-CN": "证书指纹"
+  },
+  "Loc.3cfce48f60f99243": {
+    "en": "Trust this certificate",
+    "zh-CN": "信任此证书"
+  },
+  "Loc.40b18cd33556f0f4": {
+    "en": "Take this exact certificate for this upstream proxy from now on, though no authority vouches for it. A different one is still refused",
+    "zh-CN": "今后仅接受此上游代理的这一张证书，即使没有受信任机构担保。不同的证书仍会被拒绝"
+  },
+  "Loc.a6bd489d95504499": {
+    "en": "Forget",
+    "zh-CN": "忘记"
+  },
+  "Loc.43c5f7c5947de722": {
+    "en": "Stop trusting this certificate: the upstream proxy's certificate must then be valid as a site's is",
+    "zh-CN": "停止信任此证书：之后上游代理证书必须像普通站点证书一样有效"
+  },
+  "Loc.92340695899bd2d8": {
+    "en": "Active",
+    "zh-CN": "活跃"
+  },
+  "Loc.b919c74701182075": {
+    "en": "Total connections",
+    "zh-CN": "总连接数"
+  },
+  "Loc.558e58942ca4372c": {
+    "en": "Sent on for the clients since Start, and the rate right now",
+    "zh-CN": "自启动以来为客户端转发的数据量，以及当前速率"
+  },
+  "Loc.865e89de78d94c74": {
+    "en": "Upload",
+    "zh-CN": "上传"
+  },
+  "Loc.2cb65c7ed12fdb6d": {
+    "en": "Brought back to the clients since Start, and the rate right now",
+    "zh-CN": "自启动以来返回给客户端的数据量，以及当前速率"
+  },
+  "Loc.d6eafe8235910042": {
+    "en": "Download",
+    "zh-CN": "下载"
+  },
+  "Loc.32822d6e657830da": {
+    "en": "Use as a SOCKS or HTTP proxy.",
+    "zh-CN": "用作 SOCKS 或 HTTP 代理。"
+  },
+  "Loc.829af1335010c381": {
+    "en": "SOCKS5, SOCKS4 and HTTP share the same host:port (whichever are switched on). In a browser or curl, set the proxy to this address (plus the username and password if a password is required).",
+    "zh-CN": "SOCKS5、SOCKS4 和 HTTP 共用同一 host:port（仅限已启用的协议）。在浏览器或 curl 中将代理设置为此地址（若要求密码，还需填写用户名和密码）。"
+  },
+  "Loc.7c4e5224f9d457fe": {
+    "en": "Copy address",
+    "zh-CN": "复制地址"
+  },
+  "Loc.dc273117482b4429": {
+    "en": "Connections",
+    "zh-CN": "连接"
+  },
+  "Loc.8697571e96e71c3b": {
+    "en": "No connections yet",
+    "zh-CN": "暂无连接"
+  },
+  "Loc.d9842f024a2c4b04": {
+    "en": "Clients using the proxy show up here.",
+    "zh-CN": "使用代理的客户端会显示在此处。"
+  },
+  "Loc.6b59ef23099a83ea": {
+    "en": "Check proxies",
+    "zh-CN": "检测代理"
+  },
+  "Loc.ebb2e0e7f1113d6b": {
+    "en": "Proxies to check",
+    "zh-CN": "待检测代理"
+  },
+  "Loc.bd5b1f508a4e4841": {
+    "en": "Add the clipboard's text to the list",
+    "zh-CN": "将剪贴板文本添加到列表"
+  },
+  "Loc.2e121f1a05be3216": {
+    "en": "Clear the list and the results",
+    "zh-CN": "清空列表和结果"
+  },
+  "Loc.f27077c671e522dd": {
+    "en": "host:port · scheme://user:pass@host:port · host:port:user:pass — one per line or mixed in any text",
+    "zh-CN": "host:port · scheme://user:pass@host:port · host:port:user:pass — 每行一个，也可混在任意文本中"
+  },
+  "Loc.8eb7ad1f242c8c49": {
+    "en": "Timeout (s)",
+    "zh-CN": "超时（秒）"
+  },
+  "Loc.2b96edb38c47a2e7": {
+    "en": "Timeout in seconds",
+    "zh-CN": "超时秒数"
+  },
+  "Loc.3e70eaa834f2d9b6": {
+    "en": "How long a proxy gets to take the connection, in seconds (a request through it gets twice as long)",
+    "zh-CN": "等待代理接受连接的秒数（通过代理的请求使用两倍时限）"
+  },
+  "Loc.07fc7ecb8ab39406": {
+    "en": "At once",
+    "zh-CN": "并发数"
+  },
+  "Loc.b6f12ffeef5518c7": {
+    "en": "Proxies checked at once",
+    "zh-CN": "同时检测的代理数"
+  },
+  "Loc.0bfd1f37d580ae06": {
+    "en": "How many proxies are checked at the same time",
+    "zh-CN": "同时检查的代理数量"
+  },
+  "Loc.345b68e4bcc13dad": {
+    "en": "Sort the results",
+    "zh-CN": "结果排序"
+  },
+  "Loc.c9129025bd3ff652": {
+    "en": "Sort by",
+    "zh-CN": "排序方式"
+  },
+  "Loc.3c9719cf869239fc": {
+    "en": "Copy working",
+    "zh-CN": "复制可用项"
+  },
+  "Loc.bbe7e070efc8d988": {
+    "en": "Copy the working proxies as they were written, one per line",
+    "zh-CN": "按原始输入形式复制可用代理，每行一个"
+  },
+  "Loc.09ffe9b4e38beb58": {
+    "en": "Save the results to a file",
+    "zh-CN": "保存结果到文件"
+  },
+  "Loc.f892cb84ef5e677b": {
+    "en": "Working proxies (.txt)",
+    "zh-CN": "可用代理 (.txt)"
+  },
+  "Loc.0883808588476d05": {
+    "en": "All results (.csv)",
+    "zh-CN": "全部结果 (.csv)"
+  },
+  "Loc.1a2303ede07493ac": {
+    "en": "Connect",
+    "zh-CN": "连接"
+  },
+  "Loc.7fb6b63ff386440c": {
+    "en": "1st byte",
+    "zh-CN": "首字节"
+  },
+  "Loc.8623a765530821aa": {
+    "en": "Time to the first byte of a request through the proxy",
+    "zh-CN": "通过代理发送请求后收到首字节的耗时"
+  },
+  "Loc.cea9bb520a68321d": {
+    "en": "Exit IP",
+    "zh-CN": "出口 IP"
+  },
+  "Loc.1daaa38f33cd860e": {
+    "en": "Where",
+    "zh-CN": "位置"
+  },
+  "Loc.1e92d7a64a3d8a26": {
+    "en": "No results yet",
+    "zh-CN": "暂无结果"
+  },
+  "Loc.f90b9f5bdaa84c09": {
+    "en": "Tests protocol, login, speed and exit IP with one small request to Cloudflare.",
+    "zh-CN": "向 Cloudflare 发送一个小请求，测试协议、登录、速度和出口 IP。"
+  },
+  "Loc.8201069c2983ee5e": {
+    "en": "Each proxy is tested for its protocol (auto-detected when the line doesn't say), login, speed and exit IP, with one small request through it to Cloudflare (www.cloudflare.com/cdn-cgi/trace).",
+    "zh-CN": "通过各代理向 Cloudflare（www.cloudflare.com/cdn-cgi/trace）发送一个小请求，测试协议（未指定时自动识别）、登录、速度和出口 IP。"
+  },
+  "Loc.e866b07078e39b6b": {
+    "en": "Show the answer the request through it got (status, headers, body)",
+    "zh-CN": "显示通过此代理收到的响应（状态、响应头、响应体）"
+  },
+  "Loc.06e3709a9e8abaa3": {
+    "en": "Show the answer",
+    "zh-CN": "显示应答"
+  },
+  "Loc.df06c9d9008f6eff": {
+    "en": "TCP client",
+    "zh-CN": "TCP 客户端"
+  },
+  "Loc.a3a323081189783a": {
+    "en": "TCP server",
+    "zh-CN": "TCP 服务端"
+  },
+  "Loc.c9dc2fd33df95286": {
+    "en": "UDP client",
+    "zh-CN": "UDP 客户端"
+  },
+  "Loc.b81362a37f63efc3": {
+    "en": "UDP server",
+    "zh-CN": "UDP 服务端"
+  },
+  "Loc.2adc1280d346d502": {
+    "en": "WebSocket",
+    "zh-CN": "WebSocket"
+  },
+  "Loc.cb0150a1d930e9b5": {
+    "en": "A ws:// or wss:// URL (http:// and https:// work too)",
+    "zh-CN": "ws:// 或 wss:// URL（也支持 http:// 和 https://）"
+  },
+  "Loc.5f28a5e35a1da075": {
+    "en": "Subprotocols, request headers and a proxy",
+    "zh-CN": "子协议、请求头和代理"
+  },
+  "Loc.6effbf6731c1ce1c": {
+    "en": "Send a ping frame — the pong shows the round trip",
+    "zh-CN": "发送 ping 帧 — 收到 pong 后显示往返时间"
+  },
+  "Loc.28502371580918f3": {
+    "en": "Subprotocols",
+    "zh-CN": "子协议"
+  },
+  "Loc.d3f412abaa26f69e": {
+    "en": "Optional, comma-separated (Sec-WebSocket-Protocol)",
+    "zh-CN": "可选，以逗号分隔（Sec-WebSocket-Protocol）"
+  },
+  "Loc.89871f79a22d5653": {
+    "en": "Optional HTTP (CONNECT) or SOCKS5 proxy. user:password@ in front of the host signs in.",
+    "zh-CN": "可选的 HTTP（CONNECT）或 SOCKS5 代理。在主机前添加 user:password@ 可登录。"
+  },
+  "Loc.e6c1df1b06a07556": {
+    "en": "Request headers, one per line",
+    "zh-CN": "请求头，每行一个"
+  },
+  "Loc.35b2ad1efd216023": {
+    "en": "Wrap the connection in TLS (like openssl s_client). Certificate problems are shown, never silently accepted.",
+    "zh-CN": "使用 TLS 加密连接（类似 openssl s_client）。证书问题会明确显示，绝不静默接受。"
+  },
+  "Loc.2a87c5b9e1b1ef72": {
+    "en": "All interfaces = reachable from other devices on your network; this device only = 127.0.0.1",
+    "zh-CN": "所有接口 = 网络中的其他设备可访问；仅此设备 = 127.0.0.1"
+  },
+  "Loc.63c785c5d90e4b0c": {
+    "en": "Show data as text (binary data as hex), as a hex dump, or both",
+    "zh-CN": "以文本（将二进制显示为十六进制）、十六进制转储或两者同时显示数据"
+  },
+  "Loc.71988c4d8e0803ba": {
+    "en": "Text",
+    "zh-CN": "文本"
+  },
+  "Loc.69493e6f1a6957ca": {
+    "en": "Hex",
+    "zh-CN": "十六进制"
+  },
+  "Loc.b6c1d862f9f75ec3": {
+    "en": "Both",
+    "zh-CN": "两者"
+  },
+  "Loc.08d93e54ea788c36": {
+    "en": "Copy the transcript",
+    "zh-CN": "复制记录"
+  },
+  "Loc.64cc055d865580c5": {
+    "en": "Save the transcript to a file",
+    "zh-CN": "保存记录到文件"
+  },
+  "Loc.25f75519894056ac": {
+    "en": "Clear the transcript and counters",
+    "zh-CN": "清空记录与计数器"
+  },
+  "Loc.3e3d60462a07742b": {
+    "en": "Connect anyway",
+    "zh-CN": "仍然连接"
+  },
+  "Loc.e4de10471386feb2": {
+    "en": "Connect again, trusting exactly this certificate — for this connection only",
+    "zh-CN": "重新连接并仅信任此证书 — 只对本次连接有效"
+  },
+  "Loc.9c02edd144f39146": {
+    "en": "What the server sent back instead of switching to WebSocket: its status, headers and body",
+    "zh-CN": "服务器未升级为 WebSocket，而是返回的内容：状态、响应头及响应体"
+  },
+  "Loc.02ede025e92d8592": {
+    "en": "Disconnect this client",
+    "zh-CN": "断开此客户端"
+  },
+  "Loc.f4b06ef6d3c81436": {
+    "en": "To",
+    "zh-CN": "发送到"
+  },
+  "Loc.958104d7beaa21f7": {
+    "en": "Disconnect the selected client",
+    "zh-CN": "断开所选客户端"
+  },
+  "Loc.bf4b4c64d929bd3d": {
+    "en": "Send text, raw bytes typed as hex (a binary message on a WebSocket), or JSON checked before it goes",
+    "zh-CN": "发送文本、以十六进制输入的原始字节（WebSocket 中为二进制消息），或发送前先验证的 JSON"
+  },
+  "Loc.db1a21a0bc2ef8fb": {
+    "en": "JSON",
+    "zh-CN": "JSON"
+  },
+  "Loc.ba055a3940bc4ae0": {
+    "en": "Enter sends · Shift+Enter adds a line · Up / Down recall earlier messages",
+    "zh-CN": "Enter 发送 · Shift+Enter 换行 · 上 / 下方向键调取历史消息"
+  },
+  "Loc.5c1c4578ce2b4eb0": {
+    "en": "Line ending added to text you send (also used between the lines of a multi-line message)",
+    "zh-CN": "发送文本时追加的行尾符（也用于多行消息的行间）"
+  },
+  "Loc.19227cff652573a6": {
+    "en": "Indent the JSON (or show where it's broken)",
+    "zh-CN": "缩进 JSON（或指出格式错误位置）"
+  },
+  "Loc.3d7d709f953e7adf": {
+    "en": "Search servers",
+    "zh-CN": "搜索服务器"
+  },
+  "Loc.0fa857941a3b7d87": {
+    "en": "Remove from the saved destinations",
+    "zh-CN": "从已保存目标中移除"
+  },
+  "Loc.9457f70d9b7e2212": {
+    "en": "File hosts: download only.",
+    "zh-CN": "文件主机：仅支持下载。"
+  },
+  "Loc.cc4de1c41464f650": {
+    "en": "A plain test file can't take uploads: Cloudflare and Tele2 measure upload too",
+    "zh-CN": "普通测试文件不支持上传：Cloudflare 和 Tele2 也可测量上传速度"
+  },
+  "Loc.0bc20aad89a8abeb": {
+    "en": "Test against your own server: a big file, or a LibreSpeed, Speedtest or Cloudflare-style server",
+    "zh-CN": "测试您自己的服务器：大文件，或 LibreSpeed、Speedtest、Cloudflare 风格的服务器"
+  },
+  "Loc.b1f2e087a654c799": {
+    "en": "Add your own",
+    "zh-CN": "自行添加"
+  },
+  "Loc.88954d5311306f33": {
+    "en": "Add a destination",
+    "zh-CN": "添加目标"
+  },
+  "Loc.004c775ff3250ad3": {
+    "en": "The URL of a big file (like https://example.com/1GB.bin), or of a LibreSpeed, Speedtest or Cloudflare-style server",
+    "zh-CN": "大文件的 URL（例如 https://example.com/1GB.bin），或 LibreSpeed、Speedtest、Cloudflare 风格服务器的 URL"
+  },
+  "Loc.3c83a582c5f843bd": {
+    "en": "Upload URL",
+    "zh-CN": "上传 URL"
+  },
+  "Loc.0bd35dc6262f9d97": {
+    "en": "For a file: the URL that takes uploads (an HTTP POST). Servers bring their own.",
+    "zh-CN": "测试文件时：接收上传的 URL（HTTP POST）。服务器类型自带上传地址。"
+  },
+  "Loc.108c08b273e85daa": {
+    "en": "Parallel connections",
+    "zh-CN": "并行连接数"
+  },
+  "Loc.72515ce35b50b546": {
+    "en": "The network interface the test runs over (Wi-Fi, Ethernet, a VPN): which of your connections is measured. Default route: the system chooses",
+    "zh-CN": "测速使用的网络接口（Wi-Fi、以太网、VPN）：选择要测量的连接。默认路由：由系统选择"
+  },
+  "Loc.5501a6eb20e4920d": {
+    "en": "Measure latency, then download and upload (about 25 seconds)",
+    "zh-CN": "依次测量延迟、下载和上传（约 25 秒）"
+  },
+  "Loc.c467973d015e9cb7": {
+    "en": "Copy result",
+    "zh-CN": "复制结果"
+  },
+  "Loc.bcd3c0193921e20f": {
+    "en": "Copy the result as text",
+    "zh-CN": "复制结果为文本"
+  },
+  "Loc.ecf1d7c868ee46fc": {
+    "en": "Mbps",
+    "zh-CN": "Mbps"
+  },
+  "Loc.a683c5c5349f6f7f": {
+    "en": "n/a",
+    "zh-CN": "不适用"
+  },
+  "Loc.2eeb28891f481000": {
+    "en": "Not supported by this server",
+    "zh-CN": "此服务器不支持"
+  },
+  "Loc.187c691079967d6a": {
+    "en": "Idle latency: the median round trip to the test server",
+    "zh-CN": "空闲延迟：到测速服务器的往返时间中位数"
+  },
+  "Loc.1a70140188a7237f": {
+    "en": "How much the round trips vary from one to the next",
+    "zh-CN": "相邻两次往返时间的波动程度"
+  },
+  "Loc.91fbe4c855fbe075": {
+    "en": "Jitter",
+    "zh-CN": "抖动"
+  },
+  "Loc.34d194589f803bc1": {
+    "en": "Upload: not supported by this server.",
+    "zh-CN": "上传：此服务器不支持。"
+  },
+  "Loc.9de16053fcc6fc1f": {
+    "en": "Loaded latency",
+    "zh-CN": "负载延迟"
+  },
+  "Loc.1b942731dfde74e5": {
+    "en": "Latency while the download / upload runs: how much a busy link slows everything else (bufferbloat)",
+    "zh-CN": "下载 / 上传期间的延迟：链路繁忙时对其他流量的影响（缓冲膨胀）"
+  },
+  "Loc.bedff982d328a9dd": {
+    "en": "download ",
+    "zh-CN": "下载 "
+  },
+  "Loc.0af9b39d9865fc38": {
+    "en": " · upload ",
+    "zh-CN": " · 上传 "
+  },
+  "Loc.a837a6ced56a6173": {
+    "en": "Bufferbloat ",
+    "zh-CN": "缓冲膨胀 "
+  },
+  "Loc.0c77fe09ab336a3e": {
+    "en": "Client",
+    "zh-CN": "客户端"
+  },
+  "Loc.8b9c3eb9c2bbe65b": {
+    "en": "This connection as the server sees it (Cloudflare tells; the other servers don't)",
+    "zh-CN": "服务器看到的此连接信息（Cloudflare 提供，其他服务器不提供）"
+  },
+  "Loc.90c71fc0fe628bb0": {
+    "en": "Forget the saved results",
+    "zh-CN": "清除已保存结果"
+  },
+  "Loc.99c40ab405926cb5": {
+    "en": "Date",
+    "zh-CN": "日期"
+  },
+  "Loc.6a7507a61f7787e1": {
+    "en": "ping ",
+    "zh-CN": "延迟 "
+  },
+  "Loc.bb06e550deea94bc": {
+    "en": " ms · jitter ",
+    "zh-CN": " ms · 抖动 "
+  },
+  "Loc.1c856d576577236a": {
+    "en": " ms · ",
+    "zh-CN": " ms · "
+  },
+  "Loc.9d74c841dc1cc95e": {
+    "en": "Finished tests show up here (the last 20).",
+    "zh-CN": "已完成的测速会显示在此处（最近 20 次）。"
+  },
+  "Loc.517b41dfc6ad4e71": {
+    "en": "Saved servers: picking one fills the connection",
+    "zh-CN": "已保存的服务器：选择后填入连接信息"
+  },
+  "Loc.8b2bccfa79b5ccf3": {
+    "en": "New connection (clears the form)",
+    "zh-CN": "新建连接（清空表单）"
+  },
+  "Loc.729bceeec8165d77": {
+    "en": "New connection",
+    "zh-CN": "新建连接"
+  },
+  "Loc.726b9af9cb2f0ea8": {
+    "en": "Save server",
+    "zh-CN": "保存服务器"
+  },
+  "Loc.8c42e448b939a8f0": {
+    "en": "Delete the saved server",
+    "zh-CN": "删除已保存服务器"
+  },
+  "Loc.18af7d4e8278034c": {
+    "en": "Delete saved server",
+    "zh-CN": "删除已保存服务器"
+  },
+  "Loc.477bf990a2b3a489": {
+    "en": "Private key",
+    "zh-CN": "私钥"
+  },
+  "Loc.9b8c2635adcbb21d": {
+    "en": "OpenSSH, PEM or PuTTY (.ppk) private key, tried before the password. Leave it empty to sign in with the password only.",
+    "zh-CN": "OpenSSH、PEM 或 PuTTY（.ppk）私钥，优先于密码尝试。留空则仅使用密码登录。"
+  },
+  "Loc.f540092ef77422f8": {
+    "en": "Pick a private key file",
+    "zh-CN": "选择私钥文件"
+  },
+  "Loc.e7611f0537df5fc5": {
+    "en": "Passphrase",
+    "zh-CN": "密钥口令"
+  },
+  "Loc.714a327f528a8529": {
+    "en": "The private key's passphrase, if it has one",
+    "zh-CN": "私钥的口令（若有）"
+  },
+  "Loc.60af8a30e5e6433d": {
+    "en": "Save as",
+    "zh-CN": "另存为"
+  },
+  "Loc.85b78fb764703040": {
+    "en": "A name for the saved server (optional)",
+    "zh-CN": "已保存服务器的名称（可选）"
+  },
+  "Loc.93bf7eeab3a8a367": {
+    "en": "Via SOCKS5 proxy",
+    "zh-CN": "通过 SOCKS5 代理"
+  },
+  "Loc.7e481247388c9166": {
+    "en": "Reach the server through a SOCKS5 proxy",
+    "zh-CN": "通过 SOCKS5 代理连接服务器"
+  },
+  "Loc.e0926fdac700b094": {
+    "en": "Terminal",
+    "zh-CN": "终端"
+  },
+  "Loc.0303e18246708180": {
+    "en": "Not connected",
+    "zh-CN": "未连接"
+  },
+  "Loc.50144a14d23da8f8": {
+    "en": "Enter a host or pick a saved server, then connect.",
+    "zh-CN": "输入主机或选择已保存的服务器，然后连接。"
+  },
+  "Loc.503c7b3151d04796": {
+    "en": ">_",
+    "zh-CN": ">_"
+  },
+  "Loc.339ebe2e0c337f42": {
+    "en": "Enter sends it; Up / Down recall earlier commands",
+    "zh-CN": "Enter 发送；上 / 下方向键调取历史命令"
+  },
+  "Loc.7ef415f743135721": {
+    "en": "Send Ctrl+C (stops the running command)",
+    "zh-CN": "发送 Ctrl+C（停止正在运行的命令）"
+  },
+  "Loc.a976ab921ddfb3c2": {
+    "en": "Send Ctrl+C",
+    "zh-CN": "发送 Ctrl+C"
+  },
+  "Loc.8c14fdf5c613f56e": {
+    "en": "^C",
+    "zh-CN": "^C"
+  },
+  "Loc.5ec929b04d9b6dd1": {
+    "en": "Previous command",
+    "zh-CN": "上一条命令"
+  },
+  "Loc.f635dfd3e8fce117": {
+    "en": "Next command",
+    "zh-CN": "下一条命令"
+  },
+  "Loc.abc7e9892806b047": {
+    "en": "Files",
+    "zh-CN": "文件"
+  },
+  "Loc.ef9a7ae0b5bec50e": {
+    "en": "Up one folder",
+    "zh-CN": "上级目录"
+  },
+  "Loc.cf28f49ec597a6ed": {
+    "en": "New folder",
+    "zh-CN": "新建文件夹"
+  },
+  "Loc.deda3a32d8b12f50": {
+    "en": "Upload files here",
+    "zh-CN": "上传文件到此处"
+  },
+  "Loc.a4541605786ae949": {
+    "en": "Download the selected file",
+    "zh-CN": "下载所选文件"
+  },
+  "Loc.95e154398a4bc009": {
+    "en": "Replace",
+    "zh-CN": "替换"
+  },
+  "Loc.e8ce5dcaf408935f": {
+    "en": "Modified",
+    "zh-CN": "修改时间"
+  },
+  "Loc.abccc78cc93c0793": {
+    "en": "Permissions",
+    "zh-CN": "权限"
+  },
+  "Loc.6f32914e00ed86a3": {
+    "en": "Connect to browse its files over SFTP.",
+    "zh-CN": "连接后通过 SFTP 浏览文件。"
+  },
+  "Loc.ba3bbbe10d8bef66": {
+    "en": "Loading…",
+    "zh-CN": "加载中…"
+  },
+  "Loc.bd88d713ecd33916": {
+    "en": "This folder is empty.",
+    "zh-CN": "此文件夹为空。"
+  },
+  "Loc.70a938eee307320e": {
+    "en": "Forwarding",
+    "zh-CN": "端口转发"
+  },
+  "Loc.b4e66af4f5abb9fa": {
+    "en": "SOCKS5 tunnel (-D)",
+    "zh-CN": "SOCKS5 隧道 (-D)"
+  },
+  "Loc.ca2a3b8b66f322ae": {
+    "en": "A local SOCKS5 proxy that relays through the server (ssh -D)",
+    "zh-CN": "通过服务器中继的本地 SOCKS5 代理（ssh -D）"
+  },
+  "Loc.f1c65e14817efef2": {
+    "en": "Forward",
+    "zh-CN": "转发"
+  },
+  "Loc.3734d9a65361db4a": {
+    "en": "Local (-L)",
+    "zh-CN": "本地 (-L)"
+  },
+  "Loc.57d383669961424d": {
+    "en": "Remote (-R)",
+    "zh-CN": "远端 (-R)"
+  },
+  "Loc.a68092d675dc8b5d": {
+    "en": "Remove this forward",
+    "zh-CN": "移除此转发"
+  },
+  "Loc.54436e3289186ea7": {
+    "en": "Remove forward",
+    "zh-CN": "移除转发"
+  },
+  "Loc.45f3ad8f51aef00b": {
+    "en": "No port forwards",
+    "zh-CN": "暂无端口转发"
+  },
+  "Loc.82fc7b3565028efe": {
+    "en": "Add one above. Forwards run while connected.",
+    "zh-CN": "请在上方添加。端口转发在连接期间运行。"
+  },
+  "Loc.1486770684670d95": {
+    "en": "Refresh now",
+    "zh-CN": "立即刷新"
+  },
+  "Loc.db9a4c7d4c195ebf": {
+    "en": "CPU",
+    "zh-CN": "CPU"
+  },
+  "Loc.8a6bdb6b18da586f": {
+    "en": "Load",
+    "zh-CN": "负载"
+  },
+  "Loc.c3963aedaac6c83c": {
+    "en": "Memory",
+    "zh-CN": "内存"
+  },
+  "Loc.6ec282d40a8a71fe": {
+    "en": "Swap",
+    "zh-CN": "交换空间"
+  },
+  "Loc.7d48657c36cd174f": {
+    "en": "Disks",
+    "zh-CN": "磁盘"
+  },
+  "Loc.667b1d2439d45d25": {
+    "en": "Top processes (CPU)",
+    "zh-CN": "高占用进程 (CPU)"
+  },
+  "Loc.3f302a2a7158a024": {
+    "en": "PID",
+    "zh-CN": "PID"
+  },
+  "Loc.15f303d8c29e16b0": {
+    "en": "CPU%",
+    "zh-CN": "CPU%"
+  },
+  "Loc.24c2d793d71b0ab3": {
+    "en": "MEM%",
+    "zh-CN": "MEM%"
+  },
+  "Loc.713166971d730f81": {
+    "en": "Command",
+    "zh-CN": "命令"
+  },
+  "Loc.45c7f7be78833f38": {
+    "en": "Connect to see CPU, memory, disks and top processes. Nothing is installed.",
+    "zh-CN": "连接后查看 CPU、内存、磁盘和资源占用最高的进程。不安装任何软件。"
+  },
+  "Loc.4601d742e4a6db53": {
+    "en": "Reading the server's status…",
+    "zh-CN": "正在读取服务器状态…"
+  },
+  "Loc.23389a1f5476e4b0": {
+    "en": "Encode",
+    "zh-CN": "编码"
+  },
+  "Loc.f03d8fe5a6319b92": {
+    "en": "Base64",
+    "zh-CN": "Base64"
+  },
+  "Loc.36ecb4f8669133ce": {
+    "en": "Input",
+    "zh-CN": "输入"
+  },
+  "Loc.f7291e385143e4fb": {
+    "en": "Decode takes Base64 or Base64URL; line breaks, missing '=' and data: URIs are fine",
+    "zh-CN": "解码支持 Base64 或 Base64URL；允许换行、缺少 '=' 及 data: URI"
+  },
+  "Loc.254164553b03cd15": {
+    "en": "Base64URL",
+    "zh-CN": "Base64URL"
+  },
+  "Loc.2bad047b9d6355af": {
+    "en": "Encode with the URL-safe alphabet (- and _ instead of + and /, no '=' padding)",
+    "zh-CN": "使用 URL 安全字符集编码（以 - 和 _ 替代 + 和 /，不添加 '=' 填充）"
+  },
+  "Loc.1ae3fcff1a58694e": {
+    "en": "Decode",
+    "zh-CN": "解码"
+  },
+  "Loc.cbc81358c7ccd109": {
+    "en": "Text to encode, %-encoded text to decode, or a full URL to parse",
+    "zh-CN": "要编码的文本、要解码的百分号编码文本，或要解析的完整 URL"
+  },
+  "Loc.10194fb5d79294ad": {
+    "en": "Encode (%20)",
+    "zh-CN": "编码（%20）"
+  },
+  "Loc.5ac9423a0cf66fdf": {
+    "en": "RFC 3986 component encoding (Uri.EscapeDataString) — for path segments and query values",
+    "zh-CN": "RFC 3986 组件编码（Uri.EscapeDataString）— 适用于路径片段和查询值"
+  },
+  "Loc.a5b0d3c503a96024": {
+    "en": "Form encode (+)",
+    "zh-CN": "表单编码（+）"
+  },
+  "Loc.8bafced8160888be": {
+    "en": "application/x-www-form-urlencoded — spaces become '+'",
+    "zh-CN": "application/x-www-form-urlencoded — 空格转换为 '+'"
+  },
+  "Loc.593755d49893f0fe": {
+    "en": "Parse URL",
+    "zh-CN": "解析 URL"
+  },
+  "Loc.8730f453ffb65ed9": {
+    "en": "Text to convert, or to decode: hex (48 65 6c · 48:65 · 0x48, 0x65 · \\x48) or binary (01001000 …)",
+    "zh-CN": "要转换或解码的文本：十六进制（48 65 6c · 48:65 · 0x48, 0x65 · \\x48）或二进制（01001000 …）"
+  },
+  "Loc.be237eda7fff4fd3": {
+    "en": "Separator",
+    "zh-CN": "分隔符"
+  },
+  "Loc.b463d6908c1cf920": {
+    "en": "Uppercase",
+    "zh-CN": "大写"
+  },
+  "Loc.2b942096893f83f0": {
+    "en": "Text → hex",
+    "zh-CN": "文本 → 十六进制"
+  },
+  "Loc.55f3da3787617314": {
+    "en": "Hex → text",
+    "zh-CN": "十六进制 → 文本"
+  },
+  "Loc.bbb41e66b6e1c079": {
+    "en": "Text → binary",
+    "zh-CN": "文本 → 二进制"
+  },
+  "Loc.3b49c0a4043a3e89": {
+    "en": "Binary → text",
+    "zh-CN": "二进制 → 文本"
+  },
+  "Loc.12c4128882041675": {
+    "en": "Hex dump",
+    "zh-CN": "十六进制转储"
+  },
+  "Loc.037c968467aa3fd7": {
+    "en": "Escape",
+    "zh-CN": "转义"
+  },
+  "Loc.08f5627223cb6fe2": {
+    "en": "HTML encode",
+    "zh-CN": "HTML 编码"
+  },
+  "Loc.ff218fbe3fbbebea": {
+    "en": "HTML decode",
+    "zh-CN": "HTML 解码"
+  },
+  "Loc.c3c4dfb8cf045a0d": {
+    "en": "XML escape",
+    "zh-CN": "XML 转义"
+  },
+  "Loc.014c4c31f804ab96": {
+    "en": "XML unescape",
+    "zh-CN": "XML 反转义"
+  },
+  "Loc.729b310527bb6212": {
+    "en": "JSON escape",
+    "zh-CN": "JSON 转义"
+  },
+  "Loc.4540696051ed8b09": {
+    "en": "JSON unescape",
+    "zh-CN": "JSON 反转义"
+  },
+  "Loc.59a53b5a8b8c3ada": {
+    "en": "\\uXXXX escape",
+    "zh-CN": "\\uXXXX 转义"
+  },
+  "Loc.ff6e301ae9e1d40f": {
+    "en": "\\uXXXX unescape",
+    "zh-CN": "\\uXXXX 反转义"
+  },
+  "Loc.b6aabc6e86d31887": {
+    "en": "C# / JS literal",
+    "zh-CN": "C# / JS 字面量"
+  },
+  "Loc.09c0661a2e9497d5": {
+    "en": "Quote as a \"...\" string literal valid in both C# and JavaScript",
+    "zh-CN": "转换为 C# 和 JavaScript 均有效的 \"...\" 字符串字面量"
+  },
+  "Loc.181bf39116326ad4": {
+    "en": "Unescape \\n \\t \\x41",
+    "zh-CN": "反转义 \\n \\t \\x41"
+  },
+  "Loc.3282027f12eefe3e": {
+    "en": "Interpret backslash escapes: \\n \\t \\r \\\\ \\\" \\0 \\x41 \\101 A \\u{1F600}",
+    "zh-CN": "解析反斜杠转义：\\n \\t \\r \\\\ \\\" \\0 \\x41 \\101 A \\u{1F600}"
+  },
+  "Loc.a91069147f9bd924": {
+    "en": "Hash",
+    "zh-CN": "哈希"
+  },
+  "Loc.10537e0a75ac842c": {
+    "en": "HMAC key",
+    "zh-CN": "HMAC 密钥"
+  },
+  "Loc.03fb9e44ee15ff59": {
+    "en": "Optional: with a key the digests become HMAC-…",
+    "zh-CN": "可选：提供密钥后，摘要将变为 HMAC-…"
+  },
+  "Loc.728439d966c89df0": {
+    "en": "Expected hash",
+    "zh-CN": "预期哈希"
+  },
+  "Loc.78694227fe0e533d": {
+    "en": "Optional: a known digest to compare the result with",
+    "zh-CN": "可选：用于比较结果的已知摘要"
+  },
+  "Loc.642710e2ddb5779e": {
+    "en": "MD5",
+    "zh-CN": "MD5"
+  },
+  "Loc.4690219b0143db1f": {
+    "en": "SHA-1",
+    "zh-CN": "SHA-1"
+  },
+  "Loc.bbd07c4fc02c99b9": {
+    "en": "SHA-256",
+    "zh-CN": "SHA-256"
+  },
+  "Loc.6326b325b4a8ba4b": {
+    "en": "SHA-384",
+    "zh-CN": "SHA-384"
+  },
+  "Loc.c0a7d000ea534bb0": {
+    "en": "SHA-512",
+    "zh-CN": "SHA-512"
+  },
+  "Loc.a968776358c7cade": {
+    "en": "SHA3-256",
+    "zh-CN": "SHA3-256"
+  },
+  "Loc.db4d2fbff65b3dcb": {
+    "en": "SHA3-512",
+    "zh-CN": "SHA3-512"
+  },
+  "Loc.18ca10f18413e2f8": {
+    "en": "CRC32",
+    "zh-CN": "CRC32"
+  },
+  "Loc.47f05af8a3d23e97": {
+    "en": "File…",
+    "zh-CN": "文件…"
+  },
+  "Loc.b1e3c3ed80cb0a62": {
+    "en": "Stream a file through MD5 / SHA-1 / SHA-256 / SHA-512 (HMAC when a key is set)",
+    "zh-CN": "流式读取文件并计算 MD5 / SHA-1 / SHA-256 / SHA-512（设置密钥时计算 HMAC）"
+  },
+  "Loc.6e2f80bf9cfaabad": {
+    "en": "Digest",
+    "zh-CN": "摘要"
+  },
+  "Loc.c497d995f5ee9e30": {
+    "en": "Hash ID",
+    "zh-CN": "哈希识别"
+  },
+  "Loc.4786cd5110a4a25d": {
+    "en": "Identify",
+    "zh-CN": "识别"
+  },
+  "Loc.bad5a07eeb003abb": {
+    "en": "Possible types",
+    "zh-CN": "可能类型"
+  },
+  "Loc.1e089e14b7251c58": {
+    "en": "JWT",
+    "zh-CN": "JWT"
+  },
+  "Loc.a0876aa6f10fad2c": {
+    "en": "A JSON Web Token: header.payload.signature",
+    "zh-CN": "JSON Web Token：header.payload.signature"
+  },
+  "Loc.a8ecec7dbf3a21a9": {
+    "en": "Verification key",
+    "zh-CN": "验证密钥"
+  },
+  "Loc.f7e58cfb83ea88de": {
+    "en": "Optional: an HMAC secret or a PEM public key to verify the signature",
+    "zh-CN": "可选：用于验证签名的 HMAC 密钥或 PEM 公钥"
+  },
+  "Loc.c6de80cacece69e7": {
+    "en": "Decoded",
+    "zh-CN": "解码结果"
+  },
+  "Loc.dec45bd3291bf44e": {
+    "en": "JWT sign",
+    "zh-CN": "JWT 签名"
+  },
+  "Loc.ba5caa4285a84d88": {
+    "en": "Header",
+    "zh-CN": "标头"
+  },
+  "Loc.99733344956dde48": {
+    "en": "Payload",
+    "zh-CN": "负载"
+  },
+  "Loc.7e32a729b1226ed1": {
+    "en": "Secret",
+    "zh-CN": "密钥"
+  },
+  "Loc.5b88355c44595bfc": {
+    "en": "The HMAC secret used for HS256 / HS384 / HS512",
+    "zh-CN": "用于 HS256 / HS384 / HS512 的 HMAC 密钥"
+  },
+  "Loc.0c9618e9849a62c6": {
+    "en": "Sign",
+    "zh-CN": "签名"
+  },
+  "Loc.8cb9f3eef4f72946": {
+    "en": "HS256",
+    "zh-CN": "HS256"
+  },
+  "Loc.b86148c4ba72a9be": {
+    "en": "HS384",
+    "zh-CN": "HS384"
+  },
+  "Loc.f0c8e1c754dd5ecb": {
+    "en": "HS512",
+    "zh-CN": "HS512"
+  },
+  "Loc.6d998ab0da3662e0": {
+    "en": "+ iat / exp",
+    "zh-CN": "+ iat / exp"
+  },
+  "Loc.356316ef10935f2e": {
+    "en": "Add iat (now) and exp (in 1 hour) to the payload",
+    "zh-CN": "向载荷添加 iat（当前时间）和 exp（1 小时后）"
+  },
+  "Loc.d5dcbbd9432e2012": {
+    "en": "Add iat and exp claims",
+    "zh-CN": "添加 iat 和 exp 声明"
+  },
+  "Loc.21a1083d81c632b6": {
+    "en": "Signed token",
+    "zh-CN": "已签名令牌"
+  },
+  "Loc.0f2712521d504431": {
+    "en": "Regex",
+    "zh-CN": "正则表达式"
+  },
+  "Loc.4288ade73ff9d328": {
+    "en": "Pattern",
+    "zh-CN": "表达式"
+  },
+  "Loc.cefd665229744cd9": {
+    "en": "Replacement",
+    "zh-CN": "替换文本"
+  },
+  "Loc.6c524965b1a7fc0b": {
+    "en": "Used by Replace: $1, $2 or ${name} insert the matched groups",
+    "zh-CN": "用于替换：$1、$2 或 ${name} 可插入匹配的捕获组"
+  },
+  "Loc.f79dbb9267fd7142": {
+    "en": "Ignore case",
+    "zh-CN": "忽略大小写"
+  },
+  "Loc.d3fd4f923c1b6e82": {
+    "en": "Multiline",
+    "zh-CN": "多行模式"
+  },
+  "Loc.96639103888cc51f": {
+    "en": "^ and $ match at the start and end of every line",
+    "zh-CN": "^ 和 $ 匹配每行的开头和结尾"
+  },
+  "Loc.7c2475e4f442c622": {
+    "en": "Singleline",
+    "zh-CN": "单行模式"
+  },
+  "Loc.464465b2764a590d": {
+    "en": ". matches every character, \\n included",
+    "zh-CN": ". 匹配所有字符，包括 \\n"
+  },
+  "Loc.5793dd3f2c72b27b": {
+    "en": "Explicit capture",
+    "zh-CN": "显式捕获"
+  },
+  "Loc.94d592e35b492ae9": {
+    "en": "Only named groups (?<name>…) capture",
+    "zh-CN": "仅命名组（?<name>…）进行捕获"
+  },
+  "Loc.03c0e806becb1425": {
+    "en": "Match",
+    "zh-CN": "匹配"
+  },
+  "Loc.32afaa7843336480": {
+    "en": "Split",
+    "zh-CN": "拆分"
+  },
+  "Loc.fa4bc5ba9af19d3d": {
+    "en": "Text lab",
+    "zh-CN": "文本实验室"
+  },
+  "Loc.2deaf8fd5ef117b3": {
+    "en": "Chars ",
+    "zh-CN": "字符数 "
+  },
+  "Loc.ef981b99fa85c527": {
+    "en": "No spaces ",
+    "zh-CN": "非空格字符数 "
+  },
+  "Loc.acdaf4ed2646d608": {
+    "en": "Words ",
+    "zh-CN": "单词数 "
+  },
+  "Loc.6d21abadb6967860": {
+    "en": "Lines ",
+    "zh-CN": "行数 "
+  },
+  "Loc.630da97ed9288dde": {
+    "en": "Unique lines ",
+    "zh-CN": "唯一行数 "
+  },
+  "Loc.cc50cdf102412eaf": {
+    "en": "UTF-8 bytes ",
+    "zh-CN": "UTF-8 字节数 "
+  },
+  "Loc.4f7cfdb25adf6230": {
+    "en": "Every action below rewrites this text in place; Undo restores it",
+    "zh-CN": "下方每个操作都会原地改写文本；可撤销以恢复"
+  },
+  "Loc.442a1ae44ac5040a": {
+    "en": "Sort A–Z",
+    "zh-CN": "升序排列"
+  },
+  "Loc.e7aeb665918b0e62": {
+    "en": "Sort Z–A",
+    "zh-CN": "降序排列"
+  },
+  "Loc.88b9ec750b175a6d": {
+    "en": "Natural sort",
+    "zh-CN": "自然排序"
+  },
+  "Loc.19c8549006b68291": {
+    "en": "Numbers sort by value: file2 before file10",
+    "zh-CN": "数字按数值排序：file2 排在 file10 前"
+  },
+  "Loc.317cb3a7efadd989": {
+    "en": "Shuffle",
+    "zh-CN": "随机打乱"
+  },
+  "Loc.f6924418d3523750": {
+    "en": "Reverse lines",
+    "zh-CN": "反转行顺序"
+  },
+  "Loc.09513832e8369ee8": {
+    "en": "Reverse text",
+    "zh-CN": "反转文本"
+  },
+  "Loc.b4bfe61839a60059": {
+    "en": "Distinct",
+    "zh-CN": "去重"
+  },
+  "Loc.308a80406300bef4": {
+    "en": "Distinct (Aa)",
+    "zh-CN": "去重（忽略大小写）"
+  },
+  "Loc.3b8745b0be51af07": {
+    "en": "Remove duplicate lines, ignoring case (keeps the first)",
+    "zh-CN": "移除重复行，不区分大小写（保留首行）"
+  },
+  "Loc.9561f6ebafbbf7b4": {
+    "en": "No empty lines",
+    "zh-CN": "删除空行"
+  },
+  "Loc.f1f8c4d6e5621600": {
+    "en": "Trim lines",
+    "zh-CN": "去除行首尾空白"
+  },
+  "Loc.aaa5478b266f283f": {
+    "en": "Trim",
+    "zh-CN": "去除首尾空白"
+  },
+  "Loc.f938c3286fd72925": {
+    "en": "Clean up",
+    "zh-CN": "清理"
+  },
+  "Loc.40b7e7dcdb4032f5": {
+    "en": "Trim every line and drop the empty ones",
+    "zh-CN": "去除每行首尾空白并删除空行"
+  },
+  "Loc.9cf4aa0de4b74c81": {
+    "en": "Collapse spaces",
+    "zh-CN": "合并空格"
+  },
+  "Loc.0689589bfa4d4d55": {
+    "en": "One line",
+    "zh-CN": "合并为一行"
+  },
+  "Loc.e2a4a03c9d459103": {
+    "en": "Remove all line breaks (joined with a space)",
+    "zh-CN": "移除所有换行（以空格连接）"
+  },
+  "Loc.7fcbfb0ca946a05a": {
+    "en": "Number lines",
+    "zh-CN": "添加行号"
+  },
+  "Loc.9cba1c6593a62cf5": {
+    "en": "UPPER",
+    "zh-CN": "全部大写"
+  },
+  "Loc.8c6fb1e9e37a1aea": {
+    "en": "lower",
+    "zh-CN": "全部小写"
+  },
+  "Loc.b0293c6f1b23d671": {
+    "en": "Add to lines",
+    "zh-CN": "向行添加"
+  },
+  "Loc.ea7586847fe9f4a0": {
+    "en": "Separator for Join lines / delimiter for Split → lines — \\t and \\n are understood",
+    "zh-CN": "连接行 / 拆分为行使用的分隔符 — 支持 \\t 和 \\n"
+  },
+  "Loc.567909a7e0e5f82b": {
+    "en": "Join lines",
+    "zh-CN": "合并行"
+  },
+  "Loc.c3e109c020d5ae46": {
+    "en": "Split → lines",
+    "zh-CN": "拆分为多行"
+  },
+  "Loc.d38f03ffe9ce10e1": {
+    "en": "Ignore case when finding",
+    "zh-CN": "查找时忽略大小写"
+  },
+  "Loc.2ebcba96256246be": {
+    "en": "Replace all",
+    "zh-CN": "全部替换"
+  },
+  "Loc.15f86e24ed25aed1": {
+    "en": "Case",
+    "zh-CN": "大小写"
+  },
+  "Loc.c897dd8675beb83d": {
+    "en": "Title Case",
+    "zh-CN": "每词首字母大写"
+  },
+  "Loc.2f29e30025e720f8": {
+    "en": "Sentence case",
+    "zh-CN": "句首字母大写"
+  },
+  "Loc.987aa078ffa10015": {
+    "en": "camelCase",
+    "zh-CN": "camelCase"
+  },
+  "Loc.49efb87333ca91e9": {
+    "en": "PascalCase",
+    "zh-CN": "PascalCase"
+  },
+  "Loc.fa021f16eecaa222": {
+    "en": "snake__case",
+    "zh-CN": "snake__case"
+  },
+  "Loc.1960a3c5d2e79cca": {
+    "en": "kebab-case",
+    "zh-CN": "kebab-case"
+  },
+  "Loc.04f37ab57f7588b6": {
+    "en": "CONSTANT__CASE",
+    "zh-CN": "CONSTANT__CASE"
+  },
+  "Loc.360b0723902f17ea": {
+    "en": "dot.case",
+    "zh-CN": "dot.case"
+  },
+  "Loc.22f98c4c36db0bf2": {
+    "en": "path/case",
+    "zh-CN": "path/case"
+  },
+  "Loc.3bb91c1555bf7ab3": {
+    "en": "Train-Case",
+    "zh-CN": "Train-Case"
+  },
+  "Loc.a82dcddba426288f": {
+    "en": "slugify",
+    "zh-CN": "生成 URL 短名称"
+  },
+  "Loc.c8e9684bfcefe733": {
+    "en": "iNVERT cASE",
+    "zh-CN": "反转大小写"
+  },
+  "Loc.506a3cebc9bdf4e3": {
+    "en": "aLtErNaTiNg",
+    "zh-CN": "交替大小写"
+  },
+  "Loc.fae1c6f105d6fca1": {
+    "en": "Reverse",
+    "zh-CN": "反转"
+  },
+  "Loc.7ecf46284588f3fa": {
+    "en": "Diff",
+    "zh-CN": "差异比较"
+  },
+  "Loc.88d759ea02cef4b8": {
+    "en": "Original",
+    "zh-CN": "原始文本"
+  },
+  "Loc.2a6141e43be0c212": {
+    "en": "Changed",
+    "zh-CN": "修改文本"
+  },
+  "Loc.d1c895a18c01f35c": {
+    "en": "Ignore whitespace",
+    "zh-CN": "忽略空白"
+  },
+  "Loc.ddeab9c6f2f0a831": {
+    "en": "Ignore blank lines",
+    "zh-CN": "忽略空行"
+  },
+  "Loc.e888155d8c7d2e3c": {
+    "en": "Compare",
+    "zh-CN": "比较"
+  },
+  "Loc.2ee528b0b86f72ea": {
+    "en": "Differences",
+    "zh-CN": "差异"
+  },
+  "Loc.540a7a33fc994c88": {
+    "en": "Beautify also accepts bare keys and 'single quotes'",
+    "zh-CN": "美化也支持未加引号的键和单引号字符串"
+  },
+  "Loc.d2324f4ebb3ce9fd": {
+    "en": "Beautify",
+    "zh-CN": "格式美化"
+  },
+  "Loc.e490e32eab11936e": {
+    "en": "Minify",
+    "zh-CN": "压缩"
+  },
+  "Loc.40611abbdda22526": {
+    "en": "Validate",
+    "zh-CN": "验证"
+  },
+  "Loc.4c73617e5fbf0606": {
+    "en": "Sort keys",
+    "zh-CN": "键排序"
+  },
+  "Loc.d1387035fe69e5be": {
+    "en": "To string",
+    "zh-CN": "转为字符串"
+  },
+  "Loc.fc81222afcef8dbb": {
+    "en": "Escape the whole input into one JSON string literal",
+    "zh-CN": "将整个输入转义为一个 JSON 字符串字面量"
+  },
+  "Loc.2c61661e89c0251c": {
+    "en": "From string",
+    "zh-CN": "解析字符串"
+  },
+  "Loc.e0a53230bb1b2404": {
+    "en": "Unescape a JSON string literal (pretty-prints it when it holds JSON)",
+    "zh-CN": "反转义 JSON 字符串字面量（若内容为 JSON，则进行格式化）"
+  },
+  "Loc.40658e9af8fd9222": {
+    "en": "XML",
+    "zh-CN": "XML"
+  },
+  "Loc.a4363f0f93802edb": {
+    "en": "DTDs are rejected (no XXE)",
+    "zh-CN": "拒绝 DTD（防止 XXE）"
+  },
+  "Loc.441db9f9ee5c398a": {
+    "en": "XML → JSON",
+    "zh-CN": "XML → JSON"
+  },
+  "Loc.5cd425f518c2e59a": {
+    "en": "Convert",
+    "zh-CN": "转换"
+  },
+  "Loc.e5288f049b44e5b8": {
+    "en": "JSON → YAML",
+    "zh-CN": "JSON → YAML"
+  },
+  "Loc.94216e1a69428dee": {
+    "en": "YAML → JSON",
+    "zh-CN": "YAML → JSON"
+  },
+  "Loc.249e7cd81e10b9b6": {
+    "en": "JSON → CSV",
+    "zh-CN": "JSON → CSV"
+  },
+  "Loc.8915a950bf95adbe": {
+    "en": "CSV → JSON",
+    "zh-CN": "CSV → JSON"
+  },
+  "Loc.a97cede5ce78d72a": {
+    "en": "CSV → Markdown",
+    "zh-CN": "CSV → Markdown"
+  },
+  "Loc.565b9d847c999d85": {
+    "en": "CSV or TSV → a Markdown table",
+    "zh-CN": "CSV 或 TSV → Markdown 表格"
+  },
+  "Loc.1197be06ca64e251": {
+    "en": "Query → JSON",
+    "zh-CN": "查询字符串 → JSON"
+  },
+  "Loc.36dadd90d5f610ce": {
+    "en": "JSON → query",
+    "zh-CN": "JSON → 查询字符串"
+  },
+  "Loc.9c24f45a7ea9e466": {
+    "en": "Dev",
+    "zh-CN": "开发工具"
+  },
+  "Loc.642756d117e0df36": {
+    "en": "Network (CIDR)",
+    "zh-CN": "网络 (CIDR)"
+  },
+  "Loc.63fc5acce1d1bad7": {
+    "en": "IP conv",
+    "zh-CN": "IP 转换"
+  },
+  "Loc.df306fe470373cdd": {
+    "en": "Any form: 192.168.1.10 · 3232235786 · 0xC0A8010A · 11000000.10101000.… · 2001:db8::1",
+    "zh-CN": "支持任意形式：192.168.1.10 · 3232235786 · 0xC0A8010A · 11000000.10101000.… · 2001:db8::1"
+  },
+  "Loc.fff7a2d7d622340f": {
+    "en": "Epoch",
+    "zh-CN": "时间戳"
+  },
+  "Loc.fdfb07e4806f7654": {
+    "en": "Timestamp or date",
+    "zh-CN": "时间戳或日期"
+  },
+  "Loc.2465d68b3bc32322": {
+    "en": "A Unix timestamp (s / ms / µs / ns), a date, now, +1h / -3d, or an ISO week like 2026-W39-3",
+    "zh-CN": "Unix 时间戳（s / ms / µs / ns）、日期、now、+1h / -3d，或 2026-W39-3 这样的 ISO 周日期"
+  },
+  "Loc.fe18013d93d22f4f": {
+    "en": "Now",
+    "zh-CN": "现在"
+  },
+  "Loc.f3b30200ac36bd8b": {
+    "en": "Base conv",
+    "zh-CN": "进制转换"
+  },
+  "Loc.bd82cf16699be29e": {
+    "en": "Number",
+    "zh-CN": "数字"
+  },
+  "Loc.eac615c26663e403": {
+    "en": "Any size, negative too: 255 · -42 · 0xFF · 0b1010 · 0o17",
+    "zh-CN": "任意大小，也支持负数：255 · -42 · 0xFF · 0b1010 · 0o17"
+  },
+  "Loc.e24eef1ad1ffd37d": {
+    "en": "From base",
+    "zh-CN": "原进制"
+  },
+  "Loc.1c0bc44fb82ba5ea": {
+    "en": "To base",
+    "zh-CN": "目标进制"
+  },
+  "Loc.dd9d24965dbedc02": {
+    "en": "Cron",
+    "zh-CN": "Cron"
+  },
+  "Loc.c67415bcff328a59": {
+    "en": "Expression",
+    "zh-CN": "表达式"
+  },
+  "Loc.7252e7ce008587e1": {
+    "en": "Preset",
+    "zh-CN": "预设"
+  },
+  "Loc.4b78665bec78390a": {
+    "en": "Minute",
+    "zh-CN": "分钟"
+  },
+  "Loc.f0063b808736318d": {
+    "en": "Hour",
+    "zh-CN": "小时"
+  },
+  "Loc.8f2364e11b8be3ff": {
+    "en": "Day",
+    "zh-CN": "日"
+  },
+  "Loc.310ca503ef36f177": {
+    "en": "Month",
+    "zh-CN": "月"
+  },
+  "Loc.6ff81986ead18583": {
+    "en": "Weekday",
+    "zh-CN": "星期"
+  },
+  "Loc.aa2e157f0d92955a": {
+    "en": "1–12 / JAN",
+    "zh-CN": "1–12 / JAN"
+  },
+  "Loc.7df4d275cea424ed": {
+    "en": "0–7 / SUN",
+    "zh-CN": "0–7 / SUN"
+  },
+  "Loc.279a9b66ebfa1d2d": {
+    "en": "0 and 7 are both Sunday",
+    "zh-CN": "0 和 7 均表示星期日"
+  },
+  "Loc.d8ba708056e95b83": {
+    "en": "Next runs",
+    "zh-CN": "下次运行"
+  },
+  "Loc.49e49bb4401e67bd": {
+    "en": "Generate",
+    "zh-CN": "生成"
+  },
+  "Loc.6831dec64b608dcf": {
+    "en": "1–4096: characters for passwords, PINs and text tokens; bytes for the hex and Base64 tokens",
+    "zh-CN": "1–4096：密码、PIN 和文本令牌按字符数计；十六进制和 Base64 令牌按字节数计"
+  },
+  "Loc.a06b5d7160b9cd68": {
+    "en": "How many to generate (1–1000)",
+    "zh-CN": "生成数量（1–1000）"
+  },
+  "Loc.9491fc41c3912686": {
+    "en": "Symbols",
+    "zh-CN": "符号"
+  },
+  "Loc.6f7fcc7a6d4c026d": {
+    "en": "No look-alikes",
+    "zh-CN": "排除易混字符"
+  },
+  "Loc.bb18a716941655d2": {
+    "en": "Leave out characters that are easy to confuse: 0 O 1 l I",
+    "zh-CN": "排除容易混淆的字符：0 O 1 l I"
+  },
+  "Loc.2aa373295b0cdb3d": {
+    "en": "UUID v4",
+    "zh-CN": "UUID v4"
+  },
+  "Loc.51ed1ac0cab85379": {
+    "en": "UUID v7",
+    "zh-CN": "UUID v7"
+  },
+  "Loc.bef4465c6f0dae2f": {
+    "en": "Time-ordered UUID (RFC 9562) — sorts by creation time",
+    "zh-CN": "按时间排序的 UUID（RFC 9562）— 按创建时间排序"
+  },
+  "Loc.e8658e8ed1448fbe": {
+    "en": "ULID",
+    "zh-CN": "ULID"
+  },
+  "Loc.5cd751748356d7cd": {
+    "en": "Nano ID",
+    "zh-CN": "Nano ID"
+  },
+  "Loc.11d23ccf7b047e4c": {
+    "en": "Alphanumeric",
+    "zh-CN": "字母与数字"
+  },
+  "Loc.709e58acb65ef4a5": {
+    "en": "PIN",
+    "zh-CN": "PIN 码"
+  },
+  "Loc.730a5116f9d42916": {
+    "en": "Hex token",
+    "zh-CN": "十六进制令牌"
+  },
+  "Loc.0971d15426f3ad94": {
+    "en": "Base64 token",
+    "zh-CN": "Base64 令牌"
+  },
+  "Loc.91f2510aceb3ffa0": {
+    "en": "Base64URL token",
+    "zh-CN": "Base64URL 令牌"
+  },
+  "Loc.827ec8d9f99d0521": {
+    "en": "Generated",
+    "zh-CN": "生成结果"
+  },
+  "Loc.a5c64c654b4d63f4": {
+    "en": "Time to crack",
+    "zh-CN": "破解所需时间"
+  },
+  "Loc.8fb5feccfe2ebf92": {
+    "en": "On average (half of all possibilities), by guessing at random. Attackers try common passwords first, so a password you made up yourself falls much faster than these times.",
+    "zh-CN": "随机猜测时的平均耗时（遍历一半可能性）。攻击者会先尝试常见密码，因此自行编造的密码实际被破解的速度通常远快于此估算。"
+  },
+  "Loc.9f4c25fff56f00d0": {
+    "en": "Sent as a multipart upload",
+    "zh-CN": "以 multipart 上传方式发送"
+  },
+  "Loc.6dc0a41827554126": {
+    "en": "Upload a file from this device",
+    "zh-CN": "从此设备上传文件"
+  },
+  "Loc.17ebd3c615e0a1d6": {
+    "en": "The token @BotFather gave you. Saved encrypted on this device.",
+    "zh-CN": "@BotFather 提供给您的令牌。加密保存在此设备上。"
+  },
+  "Loc.a31c6fa80a2a10e6": {
+    "en": "Check the token with getMe and show the bot",
+    "zh-CN": "使用 getMe 检查令牌并显示机器人信息"
+  },
+  "Loc.ec963ffc911b8401": {
+    "en": "Checking…",
+    "zh-CN": "检查中…"
+  },
+  "Loc.2ea82c87af22c358": {
+    "en": "can_join_groups: the bot can be added to groups (@BotFather → /setjoingroups).",
+    "zh-CN": "can_join_groups：允许将机器人添加到群组（@BotFather → /setjoingroups）。"
+  },
+  "Loc.b9492bf1e3c52551": {
+    "en": "Joins groups",
+    "zh-CN": "加入群组"
+  },
+  "Loc.03224835366ebec7": {
+    "en": "can_read_all_group_messages: off means privacy mode, the bot only sees commands and replies in groups (@BotFather → /setprivacy).",
+    "zh-CN": "can_read_all_group_messages：关闭表示隐私模式，机器人在群组中只能看到命令和回复（@BotFather → /setprivacy）。"
+  },
+  "Loc.657d1066376e9992": {
+    "en": "Reads all messages",
+    "zh-CN": "读取所有消息"
+  },
+  "Loc.7989e93b6f1447e0": {
+    "en": "supports_inline_queries: inline mode (@BotFather → /setinline).",
+    "zh-CN": "supports_inline_queries：内联模式（@BotFather → /setinline）。"
+  },
+  "Loc.a6f95c520e073f5c": {
+    "en": "Inline queries",
+    "zh-CN": "内联查询"
+  },
+  "Loc.e118bf13b8630765": {
+    "en": "Send the bot's calls through an HTTP or SOCKS5 proxy",
+    "zh-CN": "通过 HTTP 或 SOCKS5 代理发送机器人的请求"
+  },
+  "Loc.dfaed82e00ff540c": {
+    "en": "host:port. Ports 1080 / 1081 / 9050 mean SOCKS5, others HTTP; or write the scheme (http://, socks5://).",
+    "zh-CN": "host:port。端口 1080 / 1081 / 9050 默认视为 SOCKS5，其他端口视为 HTTP；也可指定协议（http://、socks5://）。"
+  },
+  "Loc.d1e5725b7210a8e1": {
+    "en": "Saved encrypted on this device",
+    "zh-CN": "已在本机加密保存"
+  },
+  "Loc.590fdb947efca347": {
+    "en": "Back to the request",
+    "zh-CN": "返回请求"
+  },
+  "Loc.8879762477924128": {
+    "en": "Search methods",
+    "zh-CN": "搜索方法"
+  },
+  "Loc.8696622f344183c4": {
+    "en": "Methods",
+    "zh-CN": "方法"
+  },
+  "Loc.5740fee75129b8d0": {
+    "en": "Sent calls show up here until you close IT. Click one to reopen it.",
+    "zh-CN": "已发送的调用在关闭 IT 前会一直显示在此处。点击可重新打开。"
+  },
+  "Loc.3e421de8cf7b2953": {
+    "en": "This session only",
+    "zh-CN": "仅本次会话"
+  },
+  "Loc.175b9fdaa0aee4d3": {
+    "en": "Forget the calls of this session",
+    "zh-CN": "清除此会话的调用记录"
+  },
+  "Loc.3dd39a691528f973": {
+    "en": "Pick another method",
+    "zh-CN": "选择其他方法"
+  },
+  "Loc.e1cdcc01e67cf6b4": {
+    "en": "Pick a method",
+    "zh-CN": "选择方法"
+  },
+  "Loc.a0c59d11e10e15d0": {
+    "en": "Edit the parameters as a form, or as the raw JSON request",
+    "zh-CN": "以表单或原始 JSON 请求形式编辑参数"
+  },
+  "Loc.d4bfaabc44623811": {
+    "en": "Method name",
+    "zh-CN": "方法名"
+  },
+  "Loc.c0e02f96552a4e90": {
+    "en": "any Bot API method",
+    "zh-CN": "任意 Bot API 方法"
+  },
+  "Loc.cfb679285b38ef4c": {
+    "en": "No parameters: just press Send.",
+    "zh-CN": "无需参数，直接点击发送。"
+  },
+  "Loc.4850b174b713d88c": {
+    "en": "Required",
+    "zh-CN": "必填"
+  },
+  "Loc.d7cb455aa6905a1b": {
+    "en": "Parameter name",
+    "zh-CN": "参数名"
+  },
+  "Loc.69ee02f5925edfc5": {
+    "en": "Parameter value",
+    "zh-CN": "参数值"
+  },
+  "Loc.3be563c64ac25fa6": {
+    "en": "Add a parameter the form doesn't list",
+    "zh-CN": "添加表单中未列出的参数"
+  },
+  "Loc.f4e0c4d76e5c18cc": {
+    "en": "Add parameter",
+    "zh-CN": "添加参数"
+  },
+  "Loc.7ccff543b5f6f834": {
+    "en": "Request JSON",
+    "zh-CN": "请求 JSON"
+  },
+  "Loc.470fd0115d4cf1da": {
+    "en": "Comments and trailing commas are OK.",
+    "zh-CN": "允许注释和尾随逗号。"
+  },
+  "Loc.2e9471365ee859d5": {
+    "en": "The request is sent as strict JSON.",
+    "zh-CN": "请求以严格 JSON 格式发送。"
+  },
+  "Loc.a07d4f59ed9eb142": {
+    "en": "Indent the JSON (and check it)",
+    "zh-CN": "缩进并检查 JSON"
+  },
+  "Loc.6336fe7d7f8d8b1d": {
+    "en": "Send (Ctrl+Enter)",
+    "zh-CN": "发送 (Ctrl+Enter)"
+  },
+  "Loc.daee7606b339f3c3": {
+    "en": "Reset",
+    "zh-CN": "重置"
+  },
+  "Loc.e47cef0b9f1f3f86": {
+    "en": "Clear this method's fields",
+    "zh-CN": "清空此方法的字段"
+  },
+  "Loc.b8ed5279e897be5d": {
+    "en": "Sending…",
+    "zh-CN": "发送中…"
+  },
+  "Loc.f303b2d8b381fb15": {
+    "en": "Copy the whole response",
+    "zh-CN": "复制完整响应"
+  },
+  "Loc.f0f755afea88944b": {
+    "en": "Copy response",
+    "zh-CN": "复制响应"
+  },
+  "Loc.95dafcaa7e660666": {
+    "en": "Clear response",
+    "zh-CN": "清空响应"
+  },
+  "Loc.a703d45413d35ea7": {
+    "en": "Put last update_id + 1 into getUpdates' offset: the next call confirms these updates, so they aren't returned again",
+    "zh-CN": "将最后一个 update_id + 1 填入 getUpdates 的 offset：下次调用会确认这些更新，使其不再返回"
+  },
+  "Loc.e74e1cc26826e010": {
+    "en": "Telegram keeps this download link valid for about an hour",
+    "zh-CN": "Telegram 会使此下载链接保持有效约一小时"
+  },
+  "Loc.6cf0130193e2de3b": {
+    "en": "Ready to download",
+    "zh-CN": "可供下载"
+  },
+  "Loc.d3f6003b34c510e2": {
+    "en": "Download it (up to 20 MB) and save it",
+    "zh-CN": "下载并保存（最大 20 MB）"
+  },
+  "Loc.39347ce53b294939": {
+    "en": "Save file…",
+    "zh-CN": "保存文件…"
+  },
+  "Loc.074303137346910d": {
+    "en": "Response JSON",
+    "zh-CN": "响应 JSON"
+  },
+  "Loc.fbab171f3d272e6d": {
+    "en": "   chat ",
+    "zh-CN": "   聊天 "
+  },
+  "Loc.30247c219c428501": {
+    "en": "Put this chat's id into chat_id",
+    "zh-CN": "将此聊天的 id 填入 chat_id"
+  },
+  "Loc.bfa3c102e4edec4a": {
+    "en": "Use chat",
+    "zh-CN": "使用此聊天"
+  },
+  "Loc.3c21fa430ccca51a": {
+    "en": "No updates waiting",
+    "zh-CN": "暂无待处理更新"
+  },
+  "Loc.ad9fccb4e22b394f": {
+    "en": "Message your bot in Telegram (or add it to a group), then run getUpdates again.",
+    "zh-CN": "在 Telegram 中给机器人发送消息（或将其添加到群组），然后重新运行 getUpdates。"
+  },
+  "Loc.fb2cf2f35a515524": {
+    "en": "Still empty? A webhook may be set: see getWebhookInfo, or remove it with deleteWebhook.",
+    "zh-CN": "仍为空？可能设置了 webhook：请查看 getWebhookInfo，或使用 deleteWebhook 移除。"
+  },
+  "Loc.720419f5989a531d": {
+    "en": "Paste your bot's token and press Connect.",
+    "zh-CN": "粘贴机器人令牌并点击连接。"
+  },
+  "Loc.b529e73014c6ec1e": {
+    "en": "Pick a method. getUpdates lists who wrote to the bot; Use chat fills chat_id.",
+    "zh-CN": "选择方法。getUpdates 列出向机器人发送消息的用户；“使用聊天”会填入 chat_id。"
+  },
+  "Loc.7a657d62f6b73e41": {
+    "en": "Fill in the fields and press Send (Ctrl+Enter).",
+    "zh-CN": "填入字段并点击发送（Ctrl+Enter）。"
+  },
+  "Loc.a295c7a809fe2635": {
+    "en": "Waiting for Telegram…",
+    "zh-CN": "正在等待 Telegram…"
+  },
+  "Loc.b79294d449512874": {
+    "en": "No response body came back.",
+    "zh-CN": "未返回响应体。"
+  },
+  "Loc.e0723a86a5b9408a": {
+    "en": "Inspect",
+    "zh-CN": "检查"
+  },
+  "Loc.14e2a2401e88c80e": {
+    "en": "A host name, host:port or URL, e.g. mail.example.com:587",
+    "zh-CN": "主机名、host:port 或 URL，例如 mail.example.com:587"
+  },
+  "Loc.2b848139d241be67": {
+    "en": "Host, host:port or URL",
+    "zh-CN": "主机、主机:端口或 URL"
+  },
+  "Loc.db544c564b28ece6": {
+    "en": "SNI",
+    "zh-CN": "SNI"
+  },
+  "Loc.2934c1332282cdb2": {
+    "en": "Server name (SNI)",
+    "zh-CN": "服务器名称 (SNI)"
+  },
+  "Loc.f9abe9a58728b378": {
+    "en": "Server name (SNI). Leave empty to send the host name. Set it to test another name on the same address.",
+    "zh-CN": "服务器名称（SNI）。留空则发送主机名。可设置为同一地址上的其他名称进行测试。"
+  },
+  "Loc.8487724bc34b8bc3": {
+    "en": "STARTTLS",
+    "zh-CN": "STARTTLS"
+  },
+  "Loc.2d5be251c89aa918": {
+    "en": "Automatic: SMTP on 25 / 587, IMAP on 143, POP3 on 110, FTP on 21; TLS from the first byte on every other port",
+    "zh-CN": "自动：25 / 587 端口使用 SMTP，143 使用 IMAP，110 使用 POP3，21 使用 FTP；其他端口从首字节起使用 TLS"
+  },
+  "Loc.b47037e187549abd": {
+    "en": "Inspect a TLS endpoint",
+    "zh-CN": "检查 TLS 端点"
+  },
+  "Loc.7bbd1d9921e9a807": {
+    "en": "Chain, TLS versions, cipher, ALPN, OCSP, revocation and HSTS.",
+    "zh-CN": "证书链、TLS 版本、密码套件、ALPN、OCSP、吊销状态和 HSTS。"
+  },
+  "Loc.16c7b907d7fbb087": {
+    "en": "Copy the error",
+    "zh-CN": "复制错误"
+  },
+  "Loc.f556d729d1f79606": {
+    "en": "Copy everything below as text",
+    "zh-CN": "复制下方全部文本"
+  },
+  "Loc.79ea7fd7b5bf8c7f": {
+    "en": "Copy the whole chain as PEM",
+    "zh-CN": "复制完整 PEM 证书链"
+  },
+  "Loc.44f4ede1a672d378": {
+    "en": "Chain PEM",
+    "zh-CN": "证书链 PEM"
+  },
+  "Loc.6e912ff42de4daeb": {
+    "en": "Certificate chain",
+    "zh-CN": "证书链"
+  },
+  "Loc.68971283841aecdf": {
+    "en": "Subject",
+    "zh-CN": "主体"
+  },
+  "Loc.39e02c46a08382b7": {
+    "en": "Issuer",
+    "zh-CN": "签发者"
+  },
+  "Loc.f5162206318ee964": {
+    "en": "Valid",
+    "zh-CN": "有效"
+  },
+  "Loc.8ea0949377f7f900": {
+    "en": "Serial",
+    "zh-CN": "序列号"
+  },
+  "Loc.48dc1d0756d4ba57": {
+    "en": "Copy this certificate as PEM",
+    "zh-CN": "以 PEM 格式复制此证书"
+  },
+  "Loc.384fb9a44fabe158": {
+    "en": "PEM",
+    "zh-CN": "PEM"
+  },
+  "Loc.3e9ba78fab17df1f": {
+    "en": "Copy the SHA-256 fingerprint",
+    "zh-CN": "复制 SHA-256 指纹"
+  },
+  "Loc.6baa8821a9511427": {
+    "en": "Bulk check",
+    "zh-CN": "批量检查"
+  },
+  "Loc.bba9af131107680a": {
+    "en": "Hosts",
+    "zh-CN": "主机"
+  },
+  "Loc.accc8db79169b1c9": {
+    "en": "One host, host:port or URL per line",
+    "zh-CN": "每行一个主机、主机:端口或 URL"
+  },
+  "Loc.0a0e83708e47cd0a": {
+    "en": "Hosts, one per line",
+    "zh-CN": "每行一个主机"
+  },
+  "Loc.55b80254b08e4390": {
+    "en": "One handshake per host, 8 at a time: expiry, issuer and whether the certificate is trusted",
+    "zh-CN": "每个主机执行一次握手，最多并发 8 个：检查到期时间、颁发者及证书是否可信"
+  },
+  "Loc.f96beee5f366168c": {
+    "en": "Copy the table as CSV",
+    "zh-CN": "复制表格为 CSV"
+  },
+  "Loc.a616e50e439edc15": {
+    "en": "Export the table as a CSV file",
+    "zh-CN": "导出表格为 CSV 文件"
+  },
+  "Loc.51af493c3c2e22a2": {
+    "en": "Clear the results",
+    "zh-CN": "清空结果"
+  },
+  "Loc.bd21d04e3f41f985": {
+    "en": "Sort by host",
+    "zh-CN": "按主机排序"
+  },
+  "Loc.f6725f3af08a06a2": {
+    "en": "Expires",
+    "zh-CN": "到期时间"
+  },
+  "Loc.471bfb6aadcf3b96": {
+    "en": "Sort by expiry (soonest first)",
+    "zh-CN": "按到期时间排序（最早到期优先）"
+  },
+  "Loc.e08c0aa8f558f39f": {
+    "en": "Days",
+    "zh-CN": "天数"
+  },
+  "Loc.01c2c2badac7e316": {
+    "en": "Sort by days left",
+    "zh-CN": "按剩余天数排序"
+  },
+  "Loc.dae0a5c204c92998": {
+    "en": "Sort by issuer",
+    "zh-CN": "按签发者排序"
+  },
+  "Loc.6d8b8807e2eed487": {
+    "en": "Sort by status (problems first)",
+    "zh-CN": "按状态排序（有问题的优先）"
+  },
+  "Loc.bec69036aa27e7fa": {
+    "en": "Sort",
+    "zh-CN": "排序"
+  },
+  "Loc.6956d81401b84d01": {
+    "en": "Expiry",
+    "zh-CN": "有效期"
+  },
+  "Loc.e90e2a188f7cf26b": {
+    "en": "Check many hosts: expiry, issuer and trust for each.",
+    "zh-CN": "批量检查主机：各主机的到期时间、颁发者和信任状态。"
+  },
+  "Loc.ca6f46e27bcc0596": {
+    "en": "Chat and swap files with browsers on your network, or catch the requests a webhook / app sends",
+    "zh-CN": "与局域网中的浏览器聊天和交换文件，或接收 webhook / 应用发出的请求"
+  },
+  "Loc.896b0d9c916d5077": {
+    "en": "Share & chat",
+    "zh-CN": "共享与聊天"
+  },
+  "Loc.f5eaa054d0174183": {
+    "en": "Catch requests",
+    "zh-CN": "接收请求"
+  },
+  "Loc.aeed4d26bb5f0c31": {
+    "en": "Starting",
+    "zh-CN": "正在启动"
+  },
+  "Loc.c02ac164cf303470": {
+    "en": "All interfaces = this device and others on your network; this device only = 127.0.0.1; or one interface's address",
+    "zh-CN": "所有接口 = 此设备及网络中的其他设备；仅此设备 = 127.0.0.1；也可选择某个接口的地址"
+  },
+  "Loc.205ecf3f81bf7ebb": {
+    "en": "HTTPS",
+    "zh-CN": "HTTPS"
+  },
+  "Loc.973fda66847b2db4": {
+    "en": "Encrypt everything with this device's own certificate (browsers warn once). Off = plain HTTP.",
+    "zh-CN": "使用此设备的自有证书加密所有内容（浏览器会警告一次）。关闭 = 明文 HTTP。"
+  },
+  "Loc.fabde4bc95745c34": {
+    "en": "Browsers need the 8-digit PIN (the link and QR carry it). Off = anyone who can reach the port joins.",
+    "zh-CN": "浏览器需输入 8 位 PIN（链接和二维码已包含）。关闭 = 任何可访问此端口的人均可加入。"
+  },
+  "Loc.c6cfcaba979dd090": {
+    "en": "Start sharing",
+    "zh-CN": "开始共享"
+  },
+  "Loc.bbe5fc3b9ef39f99": {
+    "en": "Starting…",
+    "zh-CN": "启动中…"
+  },
+  "Loc.a6a32dbc5618ea39": {
+    "en": "Link",
+    "zh-CN": "链接"
+  },
+  "Loc.963df256c6e209ac": {
+    "en": "Open it on the other device (same Wi-Fi / network). Copy, Open and the QR include the PIN, so they log in directly.",
+    "zh-CN": "在另一台设备上打开（同一 Wi-Fi / 网络）。复制、打开和二维码均包含 PIN，可直接登录。"
+  },
+  "Loc.f22b3d7c2227a730": {
+    "en": "Copy the link (with the PIN)",
+    "zh-CN": "复制链接（含 PIN 码）"
+  },
+  "Loc.f67c015bfb8d1898": {
+    "en": "Open in this device's browser",
+    "zh-CN": "使用本机浏览器打开"
+  },
+  "Loc.9c2248dbbafa0d8e": {
+    "en": "Show the QR code",
+    "zh-CN": "显示二维码"
+  },
+  "Loc.6610fdda4a823f16": {
+    "en": "Scan with the other device's camera",
+    "zh-CN": "用另一台设备的相机扫描"
+  },
+  "Loc.7c417dacf59695e0": {
+    "en": "The page asks for it once (the link and QR carry it). Scripts: the PIN is the Basic-auth password, e.g. curl -k -u :PIN -OJ followed by a download link from the page.",
+    "zh-CN": "页面会要求输入一次（链接和二维码已包含）。脚本中可将 PIN 作为 Basic 身份验证密码，例如 curl -k -u :PIN -OJ 后接页面中的下载链接。"
+  },
+  "Loc.1a404a35a49123ed": {
+    "en": "Copy the PIN",
+    "zh-CN": "复制 PIN 码"
+  },
+  "Loc.6d8849e8828eff1a": {
+    "en": "New PIN",
+    "zh-CN": "新 PIN 码"
+  },
+  "Loc.778ae739e341b3c9": {
+    "en": "A new random PIN: every browser has to enter it again",
+    "zh-CN": "生成新的随机 PIN：所有浏览器都必须重新输入"
+  },
+  "Loc.7b783d9e0b4fcc83": {
+    "en": "Plain HTTP — not encrypted",
+    "zh-CN": "明文 HTTP — 未加密"
+  },
+  "Loc.a06b9616d1cd80aa": {
+    "en": "Turn HTTPS on (when stopped) to encrypt the chat and the files",
+    "zh-CN": "停止后开启 HTTPS 可加密聊天和文件"
+  },
+  "Loc.5fee89c97ea70087": {
+    "en": "· browsers warn once (own certificate)",
+    "zh-CN": "· 浏览器会警告一次（自有证书）"
+  },
+  "Loc.c5d58ddd27a61fd9": {
+    "en": "Scan with the other device's camera: it opens the page logged in",
+    "zh-CN": "用另一台设备的相机扫描：打开页面并自动登录"
+  },
+  "Loc.21e49eb2b299c9f7": {
+    "en": "Log",
+    "zh-CN": "日志"
+  },
+  "Loc.4dc481d8c0d14a09": {
+    "en": "Clear the chat (here and on every page)",
+    "zh-CN": "清空聊天（此处及所有页面）"
+  },
+  "Loc.eba123dd0e53c741": {
+    "en": "Clear the log",
+    "zh-CN": "清空日志"
+  },
+  "Loc.f902d8995ddfc703": {
+    "en": "Open the link",
+    "zh-CN": "打开链接"
+  },
+  "Loc.507fb98f4c5d5b7f": {
+    "en": "Copy the message",
+    "zh-CN": "复制消息"
+  },
+  "Loc.f42e0f66017d9937": {
+    "en": "No messages yet",
+    "zh-CN": "暂无消息"
+  },
+  "Loc.6e31fd0196aa7541": {
+    "en": "Messages from every browser show up here.",
+    "zh-CN": "所有浏览器的消息会显示在此处。"
+  },
+  "Loc.1db391bb8c7c1ddb": {
+    "en": "Share files: each shows as a download link on every page",
+    "zh-CN": "共享文件：每个文件均会作为下载链接显示在所有页面上"
+  },
+  "Loc.f64858a95618fa53": {
+    "en": "Enter sends · Shift+Enter adds a line",
+    "zh-CN": "Enter 发送 · Shift+Enter 换行"
+  },
+  "Loc.0e1d1edc14ed3bf8": {
+    "en": "SHARED",
+    "zh-CN": "已共享"
+  },
+  "Loc.d2506dd2b10b9d85": {
+    "en": "Files every browser can download",
+    "zh-CN": "所有浏览器均可下载的文件"
+  },
+  "Loc.01792a33c228a70e": {
+    "en": "Add files",
+    "zh-CN": "添加文件"
+  },
+  "Loc.6fdb9f20626e1edb": {
+    "en": "Stop sharing all of them",
+    "zh-CN": "停止共享全部文件"
+  },
+  "Loc.a8d7c7d9d6529755": {
+    "en": "Nothing shared yet. Added files appear as downloads on the page.",
+    "zh-CN": "尚未共享文件。添加后会在页面上显示下载链接。"
+  },
+  "Loc.f35be89315e10352": {
+    "en": "Complete downloads of this file",
+    "zh-CN": "此文件的完整下载次数"
+  },
+  "Loc.78d0274902f77d3d": {
+    "en": "Direct link and QR code: downloads this file, no PIN needed",
+    "zh-CN": "直达链接和二维码：无需 PIN 即可下载此文件"
+  },
+  "Loc.548c01cc76fca91d": {
+    "en": "Scan to download this file",
+    "zh-CN": "扫码下载此文件"
+  },
+  "Loc.dbf362d4f210c780": {
+    "en": "Copy link",
+    "zh-CN": "复制链接"
+  },
+  "Loc.8d525e5f158b9afe": {
+    "en": "Copied",
+    "zh-CN": "已复制"
+  },
+  "Loc.4a4892e103b060b2": {
+    "en": "Anyone with this link can download the file, without the PIN.",
+    "zh-CN": "持有此链接的任何人均可下载文件，无需 PIN。"
+  },
+  "Loc.31d1074d03eae200": {
+    "en": "Stop sharing it",
+    "zh-CN": "停止共享"
+  },
+  "Loc.a65d0f154febc9da": {
+    "en": "RECEIVED",
+    "zh-CN": "已接收"
+  },
+  "Loc.4b9ead68f46bc3ca": {
+    "en": "The largest file a browser may send (MB). Free space is checked too.",
+    "zh-CN": "浏览器可发送的最大文件大小（MB）。同时会检查可用空间。"
+  },
+  "Loc.327feb3267c4ebbc": {
+    "en": "Max MB",
+    "zh-CN": "最大 MB"
+  },
+  "Loc.754365d81abb5019": {
+    "en": "Where files sent from a browser are saved",
+    "zh-CN": "从浏览器发送的文件保存位置"
+  },
+  "Loc.ccf283e52331c291": {
+    "en": "What IT received and still keeps: what Clean up would free",
+    "zh-CN": "IT 已接收且仍保留的文件：“清理”可释放的空间"
+  },
+  "Loc.e241ab00707c8dfa": {
+    "en": "Open the folder",
+    "zh-CN": "打开文件夹"
+  },
+  "Loc.40675f7b7ad65708": {
+    "en": "Pick the folder received files go to",
+    "zh-CN": "选择接收文件的目标文件夹"
+  },
+  "Loc.79a3e45ee1dab2a7": {
+    "en": "Delete the files IT received to free the space (only those: nothing else in the folder)",
+    "zh-CN": "删除 IT 接收的文件以释放空间（仅删除这些文件，不影响文件夹内的其他内容）"
+  },
+  "Loc.f3a781f098ef2886": {
+    "en": "Files sent from a browser land in the folder above.",
+    "zh-CN": "从浏览器发送的文件会保存到上方文件夹。"
+  },
+  "Loc.c8f3ae33942d2365": {
+    "en": "Open it with its app",
+    "zh-CN": "使用对应应用打开"
+  },
+  "Loc.9db2113cc5ed1325": {
+    "en": "Show it in its folder",
+    "zh-CN": "在文件夹中显示"
+  },
+  "Loc.4f4b0b7f17d3f6e6": {
+    "en": "Save it somewhere on this device",
+    "zh-CN": "保存到此设备的其他位置"
+  },
+  "Loc.78395d61e2305ff2": {
+    "en": " online · ",
+    "zh-CN": " 在线 · "
+  },
+  "Loc.a886d6781f1bb7a2": {
+    "en": " connections · ↑ ",
+    "zh-CN": " 个连接 · ↑ "
+  },
+  "Loc.bbbab4c29fa1c291": {
+    "en": "Most connections at once (a browser uses up to 6, plus its live connection)",
+    "zh-CN": "最大并发连接数（一个浏览器最多使用 6 个连接，另加一个实时连接）"
+  },
+  "Loc.49c4605816cfbf30": {
+    "en": "Listening",
+    "zh-CN": "监听中"
+  },
+  "Loc.fa795c3f5b25a58c": {
+    "en": "All interfaces = this device and other devices on your network; this device only = 127.0.0.1",
+    "zh-CN": "所有接口 = 此设备及网络中的其他设备；仅此设备 = 127.0.0.1"
+  },
+  "Loc.489f09ac8611cb8f": {
+    "en": "Start catching",
+    "zh-CN": "开始接收"
+  },
+  "Loc.9bcbb3bc11e28c33": {
+    "en": "Send to",
+    "zh-CN": "发送到"
+  },
+  "Loc.c357a760d5724afa": {
+    "en": "Where to send requests — 127.0.0.1 from this device, a LAN address from others",
+    "zh-CN": "请求发送地址 — 此设备使用 127.0.0.1，其他设备使用局域网地址"
+  },
+  "Loc.58967efcd0090b4c": {
+    "en": "Copy the URL",
+    "zh-CN": "复制 URL"
+  },
+  "Loc.87d09064ef775a80": {
+    "en": "Show a QR code of the URL",
+    "zh-CN": "显示此 URL 的二维码"
+  },
+  "Loc.01d1b1144a41bfe1": {
+    "en": "Status, content type, body and delay of the answer every request gets (changes apply at once)",
+    "zh-CN": "每个请求所获响应的状态、内容类型、响应体和延迟（更改立即生效）"
+  },
+  "Loc.cecc822675a0c011": {
+    "en": "Edit reply",
+    "zh-CN": "编辑回复"
+  },
+  "Loc.6f51cb0403204b19": {
+    "en": "Content type",
+    "zh-CN": "内容类型"
+  },
+  "Loc.199702c3a0b38e34": {
+    "en": "Delay (ms)",
+    "zh-CN": "延迟（毫秒）"
+  },
+  "Loc.a948d67b585d2742": {
+    "en": "REQUESTS",
+    "zh-CN": "请求"
+  },
+  "Loc.50da1a01b20cdde8": {
+    "en": "Clear the list",
+    "zh-CN": "清空列表"
+  },
+  "Loc.beeb1f954807e8a8": {
+    "en": "No requests yet",
+    "zh-CN": "暂无请求"
+  },
+  "Loc.235b660a210f977a": {
+    "en": "Point a webhook, an app or curl at the URL.",
+    "zh-CN": "将 webhook、应用或 curl 指向此 URL。"
+  },
+  "Loc.d25e3f96e14062de": {
+    "en": "Select a request to see its details.",
+    "zh-CN": "选择请求查看详情。"
+  },
+  "Loc.79b6c5ff87cfea33": {
+    "en": "Back to the list",
+    "zh-CN": "返回列表"
+  },
+  "Loc.1a0b450d116a2d95": {
+    "en": "A curl command for bash / zsh (not cmd.exe) that sends this request again",
+    "zh-CN": "可再次发送此请求的 bash / zsh curl 命令（不适用于 cmd.exe）"
+  },
+  "Loc.334ea3319d1dc1b9": {
+    "en": "No headers.",
+    "zh-CN": "无标头。"
+  },
+  "Loc.5b31d752ced1dd0b": {
+    "en": "No query parameters.",
+    "zh-CN": "无查询参数。"
+  },
+  "Loc.a4fe65264ef7dbb3": {
+    "en": "Language",
+    "zh-CN": "语言"
+  },
+  "Loc.8d380282adedb6d9": {
+    "en": "Copy info",
+    "zh-CN": "复制信息"
+  },
+  "Loc.99d7297aa0b87966": {
+    "en": "Copy log",
+    "zh-CN": "复制日志"
+  },
+  "Loc.cfa7674387164b15": {
+    "en": "No errors",
+    "zh-CN": "无错误"
+  },
+  "Loc.881d23f6ba57497b": {
+    "en": "Not checked yet",
+    "zh-CN": "尚未检查"
+  },
+  "Loc.ce29b7f85b9eaf7d": {
+    "en": "Up to date",
+    "zh-CN": "已是最新版本"
+  },
+  "Loc.ff8b555d818f0b25": {
+    "en": "Update available",
+    "zh-CN": "有可用更新"
+  },
+  "Loc.c8813c1128d545bf": {
+    "en": "Check failed",
+    "zh-CN": "检查失败"
+  },
+  "Loc.d16948e73a680090": {
+    "en": "Not checked",
+    "zh-CN": "尚未检查"
+  },
+  "Loc.b8b8584d23af2804": {
+    "en": "Enter a host and a port and press Start.",
+    "zh-CN": "输入主机与端口，然后点击开始。"
+  },
+  "Loc.c481d57f4d1b46f6": {
+    "en": "Enter a host and press Start.",
+    "zh-CN": "输入主机，然后点击开始。"
+  },
+  "Loc.b7a0091f953e1efa": {
+    "en": "Host not found",
+    "zh-CN": "找不到主机"
+  },
+  "Loc.4c9bb549ba62e438": {
+    "en": "Invalid address",
+    "zh-CN": "无效地址"
+  },
+  "Loc.7b83c7c7de176038": {
+    "en": "Network unreachable",
+    "zh-CN": "网络不可达"
+  },
+  "Loc.6d5df444ac4eb7fd": {
+    "en": "Error: enter a port (1-65535).",
+    "zh-CN": "错误：请输入端口 (1-65535)。"
+  }
+}

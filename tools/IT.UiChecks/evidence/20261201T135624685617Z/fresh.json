@@ -1,0 +1,1050 @@
+{
+  "phase": "fresh",
+  "pid": 1817674,
+  "passed": 108,
+  "failed": 1,
+  "total": 109,
+  "results": [
+    {
+      "name": "embedded-catalog-nonempty",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "all-embedded-resources-zh-CN",
+      "status": "PASS",
+      "detail": 1707
+    },
+    {
+      "name": "saved-language-fresh",
+      "status": "PASS",
+      "detail": "zh-CN"
+    },
+    {
+      "name": "profile-isolation",
+      "status": "PASS",
+      "detail": "/root/taliabudrive/\u667A\u80FD\u4F53\u5DE5\u4F5C\u53F0/Hermes31/Workspaces/IT-Android/ui-checks/tools/IT.UiChecks/evidence/20261201T135624685617Z/isolated-profile"
+    },
+    {
+      "name": "real-shell-and-about",
+      "status": "PASS",
+      "detail": 22
+    },
+    {
+      "name": "input-binding",
+      "status": "PASS",
+      "detail": "\u7528\u6237\u8F93\u5165.example.invalid / Do not translate \u539F\u6587"
+    },
+    {
+      "name": "create-PING",
+      "status": "PASS",
+      "detail": "PingView"
+    },
+    {
+      "name": "header-PING",
+      "status": "FAIL",
+      "detail": null
+    },
+    {
+      "name": "create-DOCTOR",
+      "status": "PASS",
+      "detail": "DoctorView"
+    },
+    {
+      "name": "header-DOCTOR",
+      "status": "PASS",
+      "detail": "\u7F51\u7EDC\u8BCA\u65AD"
+    },
+    {
+      "name": "create-DNS",
+      "status": "PASS",
+      "detail": "DnsView"
+    },
+    {
+      "name": "header-DNS",
+      "status": "PASS",
+      "detail": "DNS \u4E0E WHOIS"
+    },
+    {
+      "name": "create-SCANNER",
+      "status": "PASS",
+      "detail": "PortScannerView"
+    },
+    {
+      "name": "header-SCANNER",
+      "status": "PASS",
+      "detail": "\u7AEF\u53E3\u626B\u63CF"
+    },
+    {
+      "name": "create-CHECK-HOST",
+      "status": "PASS",
+      "detail": "CheckHostView"
+    },
+    {
+      "name": "header-CHECK-HOST",
+      "status": "PASS",
+      "detail": "\u5168\u7403\u8282\u70B9\u68C0\u6D4B"
+    },
+    {
+      "name": "create-MONITOR",
+      "status": "PASS",
+      "detail": "MonitorView"
+    },
+    {
+      "name": "header-MONITOR",
+      "status": "PASS",
+      "detail": "\u76D1\u63A7"
+    },
+    {
+      "name": "create-NETWORK",
+      "status": "PASS",
+      "detail": "NetworkInfoView"
+    },
+    {
+      "name": "header-NETWORK",
+      "status": "PASS",
+      "detail": "\u7F51\u7EDC"
+    },
+    {
+      "name": "create-DEVICE",
+      "status": "PASS",
+      "detail": "DeviceView"
+    },
+    {
+      "name": "header-DEVICE",
+      "status": "PASS",
+      "detail": "\u8BBE\u5907"
+    },
+    {
+      "name": "create-SPEED TEST",
+      "status": "PASS",
+      "detail": "SpeedTestView"
+    },
+    {
+      "name": "header-SPEED TEST",
+      "status": "PASS",
+      "detail": "\u7F51\u7EDC\u6D4B\u901F"
+    },
+    {
+      "name": "create-CURL",
+      "status": "PASS",
+      "detail": "CurlView"
+    },
+    {
+      "name": "header-CURL",
+      "status": "PASS",
+      "detail": "cURL"
+    },
+    {
+      "name": "create-TLS",
+      "status": "PASS",
+      "detail": "TlsView"
+    },
+    {
+      "name": "header-TLS",
+      "status": "PASS",
+      "detail": "TLS \u68C0\u67E5"
+    },
+    {
+      "name": "create-IP INFO",
+      "status": "PASS",
+      "detail": "IpInfoView"
+    },
+    {
+      "name": "header-IP INFO",
+      "status": "PASS",
+      "detail": "IP \u4FE1\u606F"
+    },
+    {
+      "name": "create-CLOUDFLARE",
+      "status": "PASS",
+      "detail": "CloudflareView"
+    },
+    {
+      "name": "header-CLOUDFLARE",
+      "status": "PASS",
+      "detail": "Cloudflare"
+    },
+    {
+      "name": "create-HETZNER",
+      "status": "PASS",
+      "detail": "HetznerView"
+    },
+    {
+      "name": "header-HETZNER",
+      "status": "PASS",
+      "detail": "Hetzner Cloud"
+    },
+    {
+      "name": "create-TELEGRAM BOT",
+      "status": "PASS",
+      "detail": "TgView"
+    },
+    {
+      "name": "header-TELEGRAM BOT",
+      "status": "PASS",
+      "detail": "Telegram \u673A\u5668\u4EBA"
+    },
+    {
+      "name": "create-SSH",
+      "status": "PASS",
+      "detail": "SshView"
+    },
+    {
+      "name": "header-SSH",
+      "status": "PASS",
+      "detail": "SSH"
+    },
+    {
+      "name": "create-SOCKET",
+      "status": "PASS",
+      "detail": "SocketView"
+    },
+    {
+      "name": "header-SOCKET",
+      "status": "PASS",
+      "detail": "\u5957\u63A5\u5B57"
+    },
+    {
+      "name": "create-WEB SERVER",
+      "status": "PASS",
+      "detail": "WebServerView"
+    },
+    {
+      "name": "header-WEB SERVER",
+      "status": "PASS",
+      "detail": "\u7F51\u9875\u670D\u52A1\u5668"
+    },
+    {
+      "name": "create-PROXY",
+      "status": "PASS",
+      "detail": "ProxyView"
+    },
+    {
+      "name": "header-PROXY",
+      "status": "PASS",
+      "detail": "\u4EE3\u7406"
+    },
+    {
+      "name": "create-STRING LAB",
+      "status": "PASS",
+      "detail": "StringLabView"
+    },
+    {
+      "name": "header-STRING LAB",
+      "status": "PASS",
+      "detail": "\u5B57\u7B26\u4E32\u5B9E\u9A8C\u5BA4"
+    },
+    {
+      "name": "create-NOTES",
+      "status": "PASS",
+      "detail": "NoteView"
+    },
+    {
+      "name": "header-NOTES",
+      "status": "PASS",
+      "detail": "\u7B14\u8BB0"
+    },
+    {
+      "name": "create-HISTORY",
+      "status": "PASS",
+      "detail": "HistoryView"
+    },
+    {
+      "name": "create-BACKUP",
+      "status": "PASS",
+      "detail": "BackupView"
+    },
+    {
+      "name": "header-DATA",
+      "status": "PASS",
+      "detail": "\u5386\u53F2\u4E0E\u5907\u4EFD"
+    },
+    {
+      "name": "all-embedded-resources-en",
+      "status": "PASS",
+      "detail": 1707
+    },
+    {
+      "name": "language-en",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "header-live-en",
+      "status": "PASS",
+      "detail": {
+        "zhTitle": "\u7F51\u7EDC\u8BCA\u65AD",
+        "en": "Doctor"
+      }
+    },
+    {
+      "name": "nav-live-en",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "real-controls-switch-PING",
+      "status": "PASS",
+      "detail": [
+        {
+          "zh": "\u4E3B\u673A",
+          "en": "Host"
+        },
+        {
+          "zh": "\u7AEF\u53E3",
+          "en": "Port"
+        },
+        {
+          "zh": "\u5F00\u59CB",
+          "en": "Start"
+        },
+        {
+          "zh": "\u505C\u6B62",
+          "en": "Stop"
+        },
+        {
+          "zh": "\u4E0A\u7EBF\u65F6\u544A\u8B66",
+          "en": "Alert when up"
+        }
+      ]
+    },
+    {
+      "name": "real-controls-switch-DOCTOR",
+      "status": "PASS",
+      "detail": [
+        {
+          "zh": "\u7AD9\u70B9\u6216\u670D\u52A1\u5668",
+          "en": "Site or server"
+        },
+        {
+          "zh": "\u8BCA\u65AD",
+          "en": "Diagnose"
+        },
+        {
+          "zh": "\u505C\u6B62",
+          "en": "Stop"
+        },
+        {
+          "zh": "\u4EE3\u7406",
+          "en": "Proxy"
+        },
+        {
+          "zh": "\u4EE3\u7406",
+          "en": "Proxy"
+        }
+      ]
+    },
+    {
+      "name": "real-controls-switch-DNS",
+      "status": "PASS",
+      "detail": [
+        {
+          "zh": "\u7F51\u7EDC\u63A5\u53E3",
+          "en": "Interface"
+        },
+        {
+          "zh": "\u57DF\u540D",
+          "en": "Domain"
+        },
+        {
+          "zh": "\u8BB0\u5F55\u7C7B\u578B",
+          "en": "Record types"
+        },
+        {
+          "zh": "\u7C7B\u578B",
+          "en": "Type"
+        },
+        {
+          "zh": "\u89E3\u6790\u5668",
+          "en": "Resolvers"
+        }
+      ]
+    },
+    {
+      "name": "real-controls-switch-SCANNER",
+      "status": "PASS",
+      "detail": [
+        {
+          "zh": "\u914D\u7F6E",
+          "en": "Setup"
+        },
+        {
+          "zh": "\u76EE\u6807",
+          "en": "Targets"
+        },
+        {
+          "zh": "\u4F8B\u5982 10.0.0.1-50 \u00B7 10.0.0.0/24 \u00B7 scanme.nmap.org",
+          "en": "e.g. 10.0.0.1-50 \u00B7 10.0.0.0/24 \u00B7 scanme.nmap.org"
+        },
+        {
+          "zh": "\u7AEF\u53E3",
+          "en": "Ports"
+        },
+        {
+          "zh": "\u534F\u8BAE",
+          "en": "Protocol"
+        }
+      ]
+    },
+    {
+      "name": "real-controls-switch-CHECK-HOST",
+      "status": "PASS",
+      "detail": [
+        {
+          "zh": "\u76EE\u6807",
+          "en": "Target"
+        },
+        {
+          "zh": "\u68C0\u67E5",
+          "en": "Check"
+        },
+        {
+          "zh": "\u6700\u591A\u8282\u70B9\u6570",
+          "en": "Max nodes"
+        },
+        {
+          "zh": "\u8FD0\u884C",
+          "en": "Run"
+        },
+        {
+          "zh": "\u505C\u6B62",
+          "en": "Stop"
+        }
+      ]
+    },
+    {
+      "name": "real-controls-switch-MONITOR",
+      "status": "PASS",
+      "detail": [
+        {
+          "zh": "\u76D1\u63A7\u9879",
+          "en": "Monitors"
+        },
+        {
+          "zh": "\u5728\u7EBF",
+          "en": "Up"
+        },
+        {
+          "zh": "\u79BB\u7EBF",
+          "en": "Down"
+        },
+        {
+          "zh": "\u8B66\u544A",
+          "en": "Warning"
+        },
+        {
+          "zh": "\u7B49\u5F85\u4E2D",
+          "en": "Pending"
+        }
+      ]
+    },
+    {
+      "name": "real-controls-switch-NETWORK",
+      "status": "PASS",
+      "detail": [
+        {
+          "zh": "\u63A5\u53E3",
+          "en": "Interfaces"
+        },
+        {
+          "zh": "\u9002\u914D\u5668",
+          "en": "Adapters"
+        },
+        {
+          "zh": "\u5237\u65B0",
+          "en": "Refresh"
+        },
+        {
+          "zh": "\u5728\u7EBF",
+          "en": "Up"
+        },
+        {
+          "zh": "\u79BB\u7EBF",
+          "en": "Down"
+        }
+      ]
+    },
+    {
+      "name": "real-controls-switch-DEVICE",
+      "status": "PASS",
+      "detail": [
+        {
+          "zh": "\u5168\u90E8\u590D\u5236",
+          "en": "Copy all"
+        },
+        {
+          "zh": "\u5168\u90E8\u590D\u5236",
+          "en": "Copy all"
+        },
+        {
+          "zh": "\u5237\u65B0",
+          "en": "Refresh"
+        },
+        {
+          "zh": "\u6B63\u5728\u8BFB\u53D6\u8BBE\u5907\u4FE1\u606F\u2026",
+          "en": "Reading this device\u2026"
+        }
+      ]
+    },
+    {
+      "name": "real-controls-switch-SPEED TEST",
+      "status": "PASS",
+      "detail": [
+        {
+          "zh": "\u670D\u52A1\u5668",
+          "en": "Server"
+        },
+        {
+          "zh": "\u8FDE\u63A5",
+          "en": "Connections"
+        },
+        {
+          "zh": "\u7F51\u7EDC\u63A5\u53E3",
+          "en": "Interface"
+        },
+        {
+          "zh": "\u5F00\u59CB",
+          "en": "Start"
+        },
+        {
+          "zh": "\u505C\u6B62",
+          "en": "Stop"
+        }
+      ]
+    },
+    {
+      "name": "real-controls-switch-CURL",
+      "status": "PASS",
+      "detail": [
+        {
+          "zh": "\u53D1\u9001",
+          "en": "Send"
+        },
+        {
+          "zh": "\u505C\u6B62",
+          "en": "Stop"
+        },
+        {
+          "zh": "\u586B\u5165\u5B8C\u6574\u8BF7\u6C42\u3002",
+          "en": "Fills in the whole request."
+        },
+        {
+          "zh": "\u53D6\u6D88",
+          "en": "Cancel"
+        },
+        {
+          "zh": "\u5BFC\u5165",
+          "en": "Import"
+        }
+      ]
+    },
+    {
+      "name": "real-controls-switch-TLS",
+      "status": "PASS",
+      "detail": [
+        {
+          "zh": "\u68C0\u67E5",
+          "en": "Inspect"
+        },
+        {
+          "zh": "\u4E3B\u673A",
+          "en": "Host"
+        },
+        {
+          "zh": "\u68C0\u67E5 TLS \u7AEF\u70B9",
+          "en": "Inspect a TLS endpoint"
+        },
+        {
+          "zh": "\u8BC1\u4E66\u94FE\u3001TLS \u7248\u672C\u3001\u5BC6\u7801\u5957\u4EF6\u3001ALPN\u3001OCSP\u3001\u540A\u9500\u72B6\u6001\u548C HSTS\u3002",
+          "en": "Chain, TLS versions, cipher, ALPN, OCSP, revocation and HSTS."
+        },
+        {
+          "zh": "\u8BC1\u4E66\u94FE",
+          "en": "Certificate chain"
+        }
+      ]
+    },
+    {
+      "name": "real-controls-switch-IP INFO",
+      "status": "PASS",
+      "detail": [
+        {
+          "zh": "\u67E5\u8BE2",
+          "en": "Lookup"
+        },
+        {
+          "zh": "IP \u6216\u4E3B\u673A",
+          "en": "IP or host"
+        },
+        {
+          "zh": "\u6765\u6E90",
+          "en": "Source"
+        },
+        {
+          "zh": "\u4F7F\u7528\u4EE3\u7406",
+          "en": "Use a proxy"
+        },
+        {
+          "zh": "\u4F7F\u7528\u4EE3\u7406",
+          "en": "Use a proxy"
+        }
+      ]
+    },
+    {
+      "name": "real-controls-switch-CLOUDFLARE",
+      "status": "PASS",
+      "detail": [
+        {
+          "zh": "\u52A0\u5BC6\u4FDD\u9669\u5E93",
+          "en": "Encrypted vault"
+        },
+        {
+          "zh": "\u8F93\u5165\u4E3B\u5BC6\u7801\u4EE5\u89E3\u9501\u3002",
+          "en": "Enter your master password to unlock."
+        },
+        {
+          "zh": "\u8BBE\u7F6E\u4E3B\u5BC6\u7801\u4EE5\u52A0\u5BC6\u4EE4\u724C\u3002\u9057\u5931\u540E\u65E0\u6CD5\u627E\u56DE\u3002",
+          "en": "Set a master password to encrypt your tokens. It can\u0027t be recovered."
+        },
+        {
+          "zh": "\u4E3B\u5BC6\u7801",
+          "en": "Master password"
+        }
+      ]
+    },
+    {
+      "name": "real-controls-switch-HETZNER",
+      "status": "PASS",
+      "detail": [
+        {
+          "zh": "\u5C1A\u65E0\u9879\u76EE",
+          "en": "No project yet"
+        },
+        {
+          "zh": "\u6DFB\u52A0\u9879\u76EE",
+          "en": "Add project"
+        },
+        {
+          "zh": "\u7F16\u8F91",
+          "en": "Edit"
+        },
+        {
+          "zh": "\u79FB\u9664",
+          "en": "Remove"
+        },
+        {
+          "zh": "\u53D6\u6D88",
+          "en": "Cancel"
+        }
+      ]
+    },
+    {
+      "name": "real-controls-switch-TELEGRAM BOT",
+      "status": "PASS",
+      "detail": [
+        {
+          "zh": "\u8FDE\u63A5",
+          "en": "Connect"
+        },
+        {
+          "zh": "\u68C0\u67E5\u4E2D\u2026",
+          "en": "Checking\u2026"
+        },
+        {
+          "zh": "\u52A0\u5165\u7FA4\u7EC4",
+          "en": "Joins groups"
+        },
+        {
+          "zh": "\u8BFB\u53D6\u6240\u6709\u6D88\u606F",
+          "en": "Reads all messages"
+        },
+        {
+          "zh": "\u5185\u8054\u67E5\u8BE2",
+          "en": "Inline queries"
+        }
+      ]
+    },
+    {
+      "name": "real-controls-switch-SSH",
+      "status": "PASS",
+      "detail": [
+        {
+          "zh": "\u5220\u9664",
+          "en": "Delete"
+        },
+        {
+          "zh": "\u53D6\u6D88",
+          "en": "Cancel"
+        },
+        {
+          "zh": "\u4E3B\u673A",
+          "en": "Host"
+        },
+        {
+          "zh": "\u7AEF\u53E3",
+          "en": "Port"
+        },
+        {
+          "zh": "\u7528\u6237",
+          "en": "User"
+        }
+      ]
+    },
+    {
+      "name": "real-controls-switch-SOCKET",
+      "status": "PASS",
+      "detail": [
+        {
+          "zh": "TCP \u5BA2\u6237\u7AEF",
+          "en": "TCP client"
+        },
+        {
+          "zh": "TCP \u5BA2\u6237\u7AEF",
+          "en": "TCP client"
+        },
+        {
+          "zh": "TCP \u670D\u52A1\u7AEF",
+          "en": "TCP server"
+        },
+        {
+          "zh": "TCP \u670D\u52A1\u7AEF",
+          "en": "TCP server"
+        },
+        {
+          "zh": "UDP \u5BA2\u6237\u7AEF",
+          "en": "UDP client"
+        }
+      ]
+    },
+    {
+      "name": "real-controls-switch-WEB SERVER",
+      "status": "PASS",
+      "detail": [
+        {
+          "zh": "\u5171\u4EAB\u4E0E\u804A\u5929",
+          "en": "Share \u0026 chat"
+        },
+        {
+          "zh": "\u5171\u4EAB\u4E0E\u804A\u5929",
+          "en": "Share \u0026 chat"
+        },
+        {
+          "zh": "\u63A5\u6536\u8BF7\u6C42",
+          "en": "Catch requests"
+        },
+        {
+          "zh": "\u63A5\u6536\u8BF7\u6C42",
+          "en": "Catch requests"
+        },
+        {
+          "zh": "\u8FD0\u884C\u4E2D",
+          "en": "Running"
+        }
+      ]
+    },
+    {
+      "name": "real-controls-switch-PROXY",
+      "status": "PASS",
+      "detail": [
+        {
+          "zh": "\u670D\u52A1\u5668",
+          "en": "Server"
+        },
+        {
+          "zh": "\u670D\u52A1\u5668",
+          "en": "Server"
+        },
+        {
+          "zh": "\u8FD0\u884C\u4E2D",
+          "en": "Running"
+        },
+        {
+          "zh": "\u5DF2\u505C\u6B62",
+          "en": "Stopped"
+        },
+        {
+          "zh": "\u76D1\u542C\u5730\u5740",
+          "en": "Listen on"
+        }
+      ]
+    },
+    {
+      "name": "real-controls-switch-STRING LAB",
+      "status": "PASS",
+      "detail": [
+        {
+          "zh": "\u7F16\u7801",
+          "en": "Encode"
+        },
+        {
+          "zh": "\u8F93\u5165",
+          "en": "Input"
+        },
+        {
+          "zh": "\u7F16\u7801",
+          "en": "Encode"
+        },
+        {
+          "zh": "\u7F16\u7801",
+          "en": "Encode"
+        },
+        {
+          "zh": "\u89E3\u7801",
+          "en": "Decode"
+        }
+      ]
+    },
+    {
+      "name": "real-controls-switch-NOTES",
+      "status": "PASS",
+      "detail": [
+        {
+          "zh": "\u7B14\u8BB0\u5DF2\u9501\u5B9A",
+          "en": "Your notes are locked"
+        },
+        {
+          "zh": "\u8F93\u5165\u4E3B\u5BC6\u94A5\u4EE5\u6253\u5F00\u7B14\u8BB0\u3002",
+          "en": "Enter your master key to open them."
+        },
+        {
+          "zh": "\u4E3B\u5BC6\u94A5",
+          "en": "Master key"
+        },
+        {
+          "zh": "\u5728\u6B64\u8BBE\u5907\u4E0A\u52A0\u5BC6\uFF08AES-256-GCM\uFF09\u3002\u9996\u6B21\u4F7F\u7528\uFF1F\u60A8\u8F93\u5165\u7684\u5BC6\u94A5\u5C06\u6210\u4E3A\u4E3B\u5BC6\u94A5\uFF0C\u9057\u5931\u540E\u65E0\u6CD5\u627E\u56DE\u3002",
+          "en": "Encrypted on this device (AES-256-GCM). First time? The key you enter becomes your master key and can\u0027t be recovered."
+        }
+      ]
+    },
+    {
+      "name": "real-controls-switch-HISTORY",
+      "status": "PASS",
+      "detail": [
+        {
+          "zh": "\u6700\u8FD1\u8F93\u5165",
+          "en": "Recent inputs"
+        },
+        {
+          "zh": "\u5237\u65B0",
+          "en": "Refresh"
+        },
+        {
+          "zh": "\u5168\u90E8\u6E05\u7A7A",
+          "en": "Clear all"
+        },
+        {
+          "zh": "\u5168\u90E8\u6E05\u7A7A",
+          "en": "Clear all"
+        },
+        {
+          "zh": "\u6682\u65E0\u5386\u53F2\u8BB0\u5F55",
+          "en": "No history yet"
+        }
+      ]
+    },
+    {
+      "name": "real-controls-switch-BACKUP",
+      "status": "PASS",
+      "detail": [
+        {
+          "zh": "\u5BFC\u51FA\u5907\u4EFD",
+          "en": "Export backup"
+        },
+        {
+          "zh": "\u5C06\u8BBE\u7F6E\u3001\u5386\u53F2\u8BB0\u5F55\u3001\u4FDD\u9669\u5E93\u548C\u7B14\u8BB0\u4FDD\u5B58\u5230\u4E00\u4E2A\u52A0\u5BC6\u6587\u4EF6\u4E2D\u3002\u5B8C\u5168\u79BB\u7EBF\uFF0C\u65E0\u9700\u8D26\u6237\u3002",
+          "en": "Settings, history, vaults and notes in one encrypted file. Offline, no account."
+        },
+        {
+          "zh": "\u5907\u4EFD\u5BC6\u7801",
+          "en": "Backup password"
+        },
+        {
+          "zh": "\u6062\u590D\u65F6\u9700\u8981\u6B64\u5BC6\u7801\uFF0C\u9057\u5931\u540E\u65E0\u6CD5\u627E\u56DE\u3002",
+          "en": "Needed to restore. It can\u0027t be recovered."
+        },
+        {
+          "zh": "\u5BFC\u51FA\u5907\u4EFD",
+          "en": "Export backup"
+        }
+      ]
+    },
+    {
+      "name": "real-controls-switch-ABOUT",
+      "status": "PASS",
+      "detail": [
+        {
+          "zh": "\u66F4\u65B0",
+          "en": "Updates"
+        },
+        {
+          "zh": "\u68C0\u67E5\u4E2D\u2026",
+          "en": "Checking\u2026"
+        },
+        {
+          "zh": "\u7ACB\u5373\u68C0\u67E5",
+          "en": "Check now"
+        },
+        {
+          "zh": "\u7B80\u4F53\u4E2D\u6587",
+          "en": "English"
+        },
+        {
+          "zh": "\u5E73\u53F0",
+          "en": "Platform"
+        }
+      ]
+    },
+    {
+      "name": "input-object-preserved-en",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "all-embedded-resources-zh-CN",
+      "status": "PASS",
+      "detail": 1707
+    },
+    {
+      "name": "header-switch-back",
+      "status": "PASS",
+      "detail": "\u7F51\u7EDC\u8BCA\u65AD"
+    },
+    {
+      "name": "controls-switch-back-PING",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "controls-switch-back-DOCTOR",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "controls-switch-back-DNS",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "controls-switch-back-SCANNER",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "controls-switch-back-CHECK-HOST",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "controls-switch-back-MONITOR",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "controls-switch-back-NETWORK",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "controls-switch-back-DEVICE",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "controls-switch-back-SPEED TEST",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "controls-switch-back-CURL",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "controls-switch-back-TLS",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "controls-switch-back-IP INFO",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "controls-switch-back-CLOUDFLARE",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "controls-switch-back-HETZNER",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "controls-switch-back-TELEGRAM BOT",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "controls-switch-back-SSH",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "controls-switch-back-SOCKET",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "controls-switch-back-WEB SERVER",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "controls-switch-back-PROXY",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "controls-switch-back-STRING LAB",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "controls-switch-back-NOTES",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "controls-switch-back-HISTORY",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "controls-switch-back-BACKUP",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "controls-switch-back-ABOUT",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "input-object-preserved-zh",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "original-license-opens",
+      "status": "PASS",
+      "detail": 1076
+    },
+    {
+      "name": "profile-language-durable",
+      "status": "PASS",
+      "detail": "en"
+    }
+  ],
+  "limits": "Headless Linux: not Android device/font/touch acceptance; network namespace isolated; App startup services skipped; updater state held Checking."
+}

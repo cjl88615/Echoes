@@ -143,7 +143,7 @@ public class KeepAliveService : Service
 
         var channel = new NotificationChannel(ChannelId, "Background tasks", NotificationImportance.Low)
         {
-            Description = "Keeps Monitor / Scanner running while Echoes is in the background"
+            Description = "Keeps Monitor / Scanner running while IT is in the background"
         };
         channel.SetShowBadge(false);
         manager.CreateNotificationChannel(channel);
@@ -169,7 +169,7 @@ public class KeepAliveService : Service
         }
 
         return builder
-            .SetContentTitle("Echoes")
+            .SetContentTitle("IT")
             .SetContentText(reason)
             .SetSmallIcon(global::Android.Resource.Drawable.StatNotifySync)
             .SetOngoing(true)

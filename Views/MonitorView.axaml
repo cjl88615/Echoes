@@ -788,39 +788,39 @@
             <Grid ColumnDefinitions="*, Auto" RowDefinitions="Auto, Auto, Auto">
                 <Grid x:Name="StatsGrid" ColumnDefinitions="Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto" RowDefinitions="Auto,Auto"
                       HorizontalAlignment="Left" VerticalAlignment="Center">
-                    <StackPanel Classes="stat st1" ToolTip.Tip="Monitors in the list">
+                    <StackPanel Classes="stat st1" ToolTip.Tip="{DynamicResource Loc.3838aba10ba20244}">
                         <TextBlock Classes="statNum" Text="{Binding TargetCount}"/>
-                        <TextBlock Classes="statCap" Text="Monitors"/>
+                        <TextBlock Classes="statCap" Text="{DynamicResource Loc.d2ea1516fbd01374}"/>
                     </StackPanel>
-                    <StackPanel Classes="stat st2" ToolTip.Tip="Answering every enabled check">
+                    <StackPanel Classes="stat st2" ToolTip.Tip="{DynamicResource Loc.5da2b62a3b39d33b}">
                         <TextBlock Classes="statNum up" Classes.on="{Binding HasUp}" Classes.zero="{Binding !HasUp}" Text="{Binding UpCount}"/>
-                        <TextBlock Classes="statCap" Text="Up"/>
+                        <TextBlock Classes="statCap" Text="{DynamicResource Loc.55490a4bf3a8e8cb}"/>
                     </StackPanel>
-                    <StackPanel Classes="stat st3" ToolTip.Tip="Failed the &quot;down after&quot; number of checks in a row">
+                    <StackPanel Classes="stat st3" ToolTip.Tip="{DynamicResource Loc.e4f33cc9850afe1a}">
                         <TextBlock Classes="statNum down" Classes.on="{Binding HasDown}" Classes.zero="{Binding !HasDown}" Text="{Binding DownCount}"/>
-                        <TextBlock Classes="statCap" Text="Down"/>
+                        <TextBlock Classes="statCap" Text="{DynamicResource Loc.b86d11af79188e58}"/>
                     </StackPanel>
                     <StackPanel Classes="stat stw" IsVisible="{Binding HasWarnings}"
-                                ToolTip.Tip="Up, with a warning: a certificate or domain expiring soon, or changed DNS answers (not downtime)">
+                                ToolTip.Tip="{DynamicResource Loc.5d720920ef0d7c3f}">
                         <TextBlock Classes="statNum warn on" Text="{Binding WarningCount}"/>
-                        <TextBlock Classes="statCap" Text="Warning"/>
+                        <TextBlock Classes="statCap" Text="{DynamicResource Loc.e981ddae45d8f4ca}"/>
                     </StackPanel>
-                    <StackPanel Classes="stat st4" ToolTip.Tip="Not checked yet, or failing but not yet marked down">
+                    <StackPanel Classes="stat st4" ToolTip.Tip="{DynamicResource Loc.b18474368cf6be52}">
                         <TextBlock Classes="statNum pending" Classes.on="{Binding HasRetrying}" Classes.zero="{Binding !HasPending}" Text="{Binding PendingCount}"/>
-                        <TextBlock Classes="statCap" Text="Pending"/>
+                        <TextBlock Classes="statCap" Text="{DynamicResource Loc.331551b0de4157c9}"/>
                     </StackPanel>
-                    <StackPanel Classes="stat st5" IsVisible="{Binding HasPaused}" ToolTip.Tip="Paused monitors are not checked">
+                    <StackPanel Classes="stat st5" IsVisible="{Binding HasPaused}" ToolTip.Tip="{DynamicResource Loc.3328f39459e918f2}">
                         <TextBlock Classes="statNum" Text="{Binding PausedCount}"/>
-                        <TextBlock Classes="statCap" Text="Paused"/>
+                        <TextBlock Classes="statCap" Text="{DynamicResource Loc.e159b06187d369a0}"/>
                     </StackPanel>
                     <Border Classes="statSep"/>
-                    <StackPanel Classes="stat st6" ToolTip.Tip="Share of successful checks across all monitors this session">
+                    <StackPanel Classes="stat st6" ToolTip.Tip="{DynamicResource Loc.ff2282b0f83a728a}">
                         <TextBlock Classes="statNum" Text="{Binding UptimeText}"/>
-                        <TextBlock Classes="statCap" Text="Uptime"/>
+                        <TextBlock Classes="statCap" Text="{DynamicResource Loc.d63ab4711473b039}"/>
                     </StackPanel>
-                    <StackPanel Classes="stat st7" ToolTip.Tip="Average response time of the successful checks this session">
+                    <StackPanel Classes="stat st7" ToolTip.Tip="{DynamicResource Loc.4fc78f34d11457ae}">
                         <TextBlock Classes="statNum" Text="{Binding AvgResponseText}"/>
-                        <TextBlock Classes="statCap" Text="Avg response"/>
+                        <TextBlock Classes="statCap" Text="{DynamicResource Loc.0449c134c422b058}"/>
                     </StackPanel>
                 </Grid>
 
@@ -831,18 +831,18 @@
                         <TextBlock Classes="runState" Text="{Binding RunStateText}"/>
                     </StackPanel>
                     <Button x:Name="SettingsBtn" Grid.Column="1" Classes="secondary" Classes.open="{Binding IsSettingsOpen}"
-                            Command="{Binding ToggleSettingsCommand}" ToolTip.Tip="Starting by itself, checks, thresholds, sounds and volume, Telegram alerts"
-                            AutomationProperties.Name="Settings">
+                            Command="{Binding ToggleSettingsCommand}" ToolTip.Tip="{DynamicResource Loc.3b6b7d1856861c17}"
+                            AutomationProperties.Name="{DynamicResource Loc.74a883a037bc227f}">
                         <StackPanel Orientation="Horizontal" Spacing="7">
                             <Path Classes="btnIco" Data="{StaticResource GlyphSliders}"/>
-                            <TextBlock x:Name="SettingsLabel" Text="Settings" VerticalAlignment="Center"/>
+                            <TextBlock x:Name="SettingsLabel" Text="{DynamicResource Loc.74a883a037bc227f}" VerticalAlignment="Center"/>
                         </StackPanel>
                     </Button>
                     <Button Grid.Column="2" Classes="toggle" MinWidth="84" Command="{Binding ToggleMonitorCommand}"
                             Classes.active="{Binding IsMonitoring}">
                         <Panel>
-                            <TextBlock Text="Start" IsVisible="{Binding !IsMonitoring}"/>
-                            <TextBlock Text="Stop" IsVisible="{Binding IsMonitoring}"/>
+                            <TextBlock Text="{DynamicResource Loc.e4bb9f1ece9af926}" IsVisible="{Binding !IsMonitoring}"/>
+                            <TextBlock Text="{DynamicResource Loc.cae7d57bc067a514}" IsVisible="{Binding IsMonitoring}"/>
                         </Panel>
                     </Button>
                 </Grid>
@@ -867,114 +867,114 @@
                       RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto">
                     <!-- starting by itself: first, so it's easy to find -->
                     <CheckBox x:Name="SetStartWithApp" IsChecked="{Binding StartWithApp}"
-                              ToolTip.Tip="Start monitoring as soon as Echoes opens, without visiting this tab">
-                        <TextBlock Text="Start with Echoes"/>
+                              ToolTip.Tip="{DynamicResource Loc.dc704bfb044018ad}">
+                        <TextBlock Text="{DynamicResource Loc.f31e79db6f5821b2}"/>
                     </CheckBox>
                     <CheckBox x:Name="SetOpenAtLogin" IsChecked="{Binding OpenAtLogin}" IsVisible="{Binding ShowOpenAtLogin}"
-                              ToolTip.Tip="Open Echoes in the tray when you sign in to this computer, with monitoring running">
-                        <TextBlock Text="Start at sign-in"/>
+                              ToolTip.Tip="{DynamicResource Loc.200a8d9b6ee3884c}">
+                        <TextBlock Text="{DynamicResource Loc.9697d1b4bd0fc24e}"/>
                     </CheckBox>
                     <CheckBox x:Name="SetStartOnBoot" IsChecked="{Binding StartOnBoot}" IsVisible="{Binding ShowStartOnBoot}"
-                              ToolTip.Tip="After the phone restarts, and after Echoes is updated, monitoring starts in the background without opening Echoes">
-                        <TextBlock Text="Start at boot"/>
+                              ToolTip.Tip="{DynamicResource Loc.ba258842ba70f0c5}">
+                        <TextBlock Text="{DynamicResource Loc.27969926d679a79b}"/>
                     </CheckBox>
                     <Grid x:Name="SetLoginNote" ColumnDefinitions="*, Auto" IsVisible="{Binding HasOpenAtLoginNote}">
                         <TextBlock Classes="inlineMsg" Classes.error="{Binding OpenAtLoginNoteIsError}" VerticalAlignment="Center"
                                    Text="{Binding OpenAtLoginNote}"/>
-                        <Button Grid.Column="1" Classes="linkBtn" Content="Use this copy" Command="{Binding UseThisCopyCommand}"
-                                IsVisible="{Binding CanUseThisCopy}" ToolTip.Tip="Open this copy of Echoes at sign-in instead"/>
+                        <Button Grid.Column="1" Classes="linkBtn" Content="{DynamicResource Loc.fcfad4342c5469f2}" Command="{Binding UseThisCopyCommand}"
+                                IsVisible="{Binding CanUseThisCopy}" ToolTip.Tip="{DynamicResource Loc.261e7f8e4d14035d}"/>
                     </Grid>
                     <Grid x:Name="SetBootNote" ColumnDefinitions="*, Auto" IsVisible="{Binding HasBootNote}">
                         <TextBlock Classes="inlineMsg" Classes.error="{Binding BootNoteIsError}" VerticalAlignment="Center"
                                    Text="{Binding BootNote}"/>
-                        <Button Grid.Column="1" Classes="linkBtn" Content="App settings" Command="{Binding OpenAppSettingsCommand}"
-                                ToolTip.Tip="Open Echoes' page in the phone's settings"/>
+                        <Button Grid.Column="1" Classes="linkBtn" Content="{DynamicResource Loc.d43fb8a961ff2d1f}" Command="{Binding OpenAppSettingsCommand}"
+                                ToolTip.Tip="{DynamicResource Loc.b1fed5e2cedcc4b9}"/>
                     </Grid>
                     <Border x:Name="SetDivStart" Classes="divider"/>
 
                     <!-- what is checked -->
                     <StackPanel x:Name="SetChecks" Classes="setRow" Spacing="16"
-                                ToolTip.Tip="A monitor is up when every enabled check that applies to it passes">
-                        <TextBlock Classes="setLabel head" Text="Checks"/>
-                        <CheckBox IsChecked="{Binding CheckPing}" Content="Ping" ToolTip.Tip="ICMP echo round-trip"/>
-                        <CheckBox IsChecked="{Binding CheckTcp}" Content="TCP" ToolTip.Tip="TCP connect to the port — 80 unless host:port or the URL says otherwise"/>
-                        <CheckBox IsChecked="{Binding CheckHttp}" Content="HTTP" ToolTip.Tip="HTTP GET for URLs and web ports (80, 443, 8000, 8080, 8443); 2xx and 3xx count as up"/>
+                                ToolTip.Tip="{DynamicResource Loc.63cdbbab2c40289f}">
+                        <TextBlock Classes="setLabel head" Text="{DynamicResource Loc.de07d07209556c79}"/>
+                        <CheckBox IsChecked="{Binding CheckPing}" Content="{DynamicResource Loc.6a4c3a4483b04488}" ToolTip.Tip="{DynamicResource Loc.287e2a48209ebb63}"/>
+                        <CheckBox IsChecked="{Binding CheckTcp}" Content="{DynamicResource Loc.2e9430507b92dee1}" ToolTip.Tip="{DynamicResource Loc.2f835f7e0ad66d68}"/>
+                        <CheckBox IsChecked="{Binding CheckHttp}" Content="{DynamicResource Loc.56d6f32151ad8474}" ToolTip.Tip="{DynamicResource Loc.a0a273f9201d4b4e}"/>
                     </StackPanel>
                     <!-- how often, how long: side by side in the form, one under the other in one column -->
                     <StackPanel x:Name="SetTiming">
                         <StackPanel x:Name="SetInterval" Classes="setRow">
-                            <TextBlock Classes="setText timeLead" Text="Interval"/>
+                            <TextBlock Classes="setText timeLead" Text="{DynamicResource Loc.6f45b0005e3b7c18}"/>
                             <NumericUpDown Classes="field num" Value="{Binding Interval}" Minimum="1" Maximum="86400" Increment="1"
-                                           FormatString="0" ShowButtonSpinner="False" ToolTip.Tip="Seconds between check rounds (1 s to 24 h)"
-                                           AutomationProperties.Name="Interval (seconds)"/>
-                            <TextBlock Classes="setText" Text="s"/>
+                                           FormatString="0" ShowButtonSpinner="False" ToolTip.Tip="{DynamicResource Loc.d6f835e4bdd76e3c}"
+                                           AutomationProperties.Name="{DynamicResource Loc.5366bcb797c007fe}"/>
+                            <TextBlock Classes="setText" Text="{DynamicResource Loc.043a718774c572bd}"/>
                         </StackPanel>
                         <StackPanel Classes="setRow">
-                            <TextBlock Classes="setText timeLead" Text="Timeout"/>
+                            <TextBlock Classes="setText timeLead" Text="{DynamicResource Loc.70594d932950a164}"/>
                             <NumericUpDown Classes="field num" Value="{Binding TimeoutMs}" Minimum="200" Maximum="60000" Increment="100"
-                                           FormatString="0" ShowButtonSpinner="False" ToolTip.Tip="How long each check may take (ping, TCP connect, HTTP)"
-                                           AutomationProperties.Name="Timeout (milliseconds)"/>
-                            <TextBlock Classes="setText" Text="ms"/>
+                                           FormatString="0" ShowButtonSpinner="False" ToolTip.Tip="{DynamicResource Loc.7a5bbc7951f4a448}"
+                                           AutomationProperties.Name="{DynamicResource Loc.1562537bc26466f6}"/>
+                            <TextBlock Classes="setText" Text="{DynamicResource Loc.f785c3ce1d580c8f}"/>
                         </StackPanel>
                     </StackPanel>
                     <!-- the two thresholds: their boxes line up (shared first column); the tail wraps in one column -->
                     <Grid x:Name="SetDown" MinHeight="{DynamicResource Control.Height}"
-                          ToolTip.Tip="A failing monitor shows as pending until this many checks in a row have failed, so one dropped packet doesn't alert you">
+                          ToolTip.Tip="{DynamicResource Loc.3bc040f29bdc1fba}">
                         <Grid.ColumnDefinitions>
                             <ColumnDefinition Width="Auto" SharedSizeGroup="SetLead"/>
                             <ColumnDefinition Width="Auto"/>
                             <ColumnDefinition Width="*"/>
                         </Grid.ColumnDefinitions>
-                        <TextBlock Classes="setText" Text="Down after" Margin="0,0,8,0"/>
+                        <TextBlock Classes="setText" Text="{DynamicResource Loc.096ea377c0c3a036}" Margin="0,0,8,0"/>
                         <NumericUpDown Grid.Column="1" Classes="field num count" Value="{Binding DownAfter}" Minimum="1" Maximum="20" Increment="1"
-                                       FormatString="0" ShowButtonSpinner="False" AutomationProperties.Name="Mark down after this many failed checks in a row"/>
+                                       FormatString="0" ShowButtonSpinner="False" AutomationProperties.Name="{DynamicResource Loc.d73401de31d22a1a}"/>
                         <!-- no-break spaces: a narrow window wraps it as "failed checks / in a row" -->
-                        <TextBlock Grid.Column="2" Classes="setText tail" Text="failed checks in&#160;a&#160;row" Margin="8,0,0,0"/>
+                        <TextBlock Grid.Column="2" Classes="setText tail" Text="{DynamicResource Loc.07bc64a1ad472abc}" Margin="8,0,0,0"/>
                     </Grid>
                     <Grid x:Name="SetUp" MinHeight="{DynamicResource Control.Height}"
-                          ToolTip.Tip="A monitor that answers again stays down until this many checks in a row have passed, so a flapping one doesn't alert on every check">
+                          ToolTip.Tip="{DynamicResource Loc.8ed62844ca0baa0c}">
                         <Grid.ColumnDefinitions>
                             <ColumnDefinition Width="Auto" SharedSizeGroup="SetLead"/>
                             <ColumnDefinition Width="Auto"/>
                             <ColumnDefinition Width="*"/>
                         </Grid.ColumnDefinitions>
-                        <TextBlock x:Name="UpLead" Classes="setText" Text="Up after" Margin="0,0,8,0"/>
+                        <TextBlock x:Name="UpLead" Classes="setText" Text="{DynamicResource Loc.c670326d53af3a16}" Margin="0,0,8,0"/>
                         <NumericUpDown Grid.Column="1" Classes="field num count" Value="{Binding UpAfter}" Minimum="1" Maximum="10" Increment="1"
-                                       FormatString="0" ShowButtonSpinner="False" AutomationProperties.Name="Mark up again after this many successful checks in a row"/>
-                        <TextBlock Grid.Column="2" Classes="setText tail" Text="passed checks in&#160;a&#160;row" Margin="8,0,0,0"/>
+                                       FormatString="0" ShowButtonSpinner="False" AutomationProperties.Name="{DynamicResource Loc.9cd011dff6504a50}"/>
+                        <TextBlock Grid.Column="2" Classes="setText tail" Text="{DynamicResource Loc.7a5f8fa86e1b9861}" Margin="8,0,0,0"/>
                     </Grid>
                     <!-- a sound per event, each with a preview; then the volume (0 = no sound) and a test -->
                     <Grid x:Name="SetSounds" ColumnDefinitions="Auto, *">
                         <!-- centered on the first line of switches, however they wrap -->
                         <Panel x:Name="SoundsLead" Height="{DynamicResource Control.Height}" VerticalAlignment="Top">
-                            <TextBlock Classes="setLabel head" Text="Sounds"/>
+                            <TextBlock Classes="setLabel head" Text="{DynamicResource Loc.6f305c4b18748376}"/>
                         </Panel>
                         <WrapPanel x:Name="SetSoundList" Grid.Column="1" Orientation="Horizontal">
-                            <StackPanel ToolTip.Tip="A clear, falling two-tone when a monitor is marked down">
-                                <CheckBox IsChecked="{Binding SoundOnDown}" Content="Down" AutomationProperties.Name="Sound when a monitor goes down"/>
+                            <StackPanel ToolTip.Tip="{DynamicResource Loc.56ace77ab64745a3}">
+                                <CheckBox IsChecked="{Binding SoundOnDown}" Content="{DynamicResource Loc.b86d11af79188e58}" AutomationProperties.Name="{DynamicResource Loc.361ab0825b62316f}"/>
                                 <Button Classes="rowBtn" VerticalAlignment="Center" Command="{Binding PreviewDownSoundCommand}"
-                                        ToolTip.Tip="Play the down sound" AutomationProperties.Name="Play the down sound">
+                                        ToolTip.Tip="{DynamicResource Loc.303b22265d5a411e}" AutomationProperties.Name="{DynamicResource Loc.303b22265d5a411e}">
                                     <Path Data="{StaticResource RowPlay}"/>
                                 </Button>
                             </StackPanel>
-                            <StackPanel ToolTip.Tip="A bright, rising chime when a monitor is marked up again">
-                                <CheckBox IsChecked="{Binding SoundOnUp}" Content="Up" AutomationProperties.Name="Sound when a monitor comes back up"/>
+                            <StackPanel ToolTip.Tip="{DynamicResource Loc.fe6352e8ff0fdcba}">
+                                <CheckBox IsChecked="{Binding SoundOnUp}" Content="{DynamicResource Loc.55490a4bf3a8e8cb}" AutomationProperties.Name="{DynamicResource Loc.bfc6ed002d23ebdc}"/>
                                 <Button Classes="rowBtn" VerticalAlignment="Center" Command="{Binding PreviewUpSoundCommand}"
-                                        ToolTip.Tip="Play the up sound" AutomationProperties.Name="Play the up sound">
+                                        ToolTip.Tip="{DynamicResource Loc.e842e9d4e37e90f3}" AutomationProperties.Name="{DynamicResource Loc.e842e9d4e37e90f3}">
                                     <Path Data="{StaticResource RowPlay}"/>
                                 </Button>
                             </StackPanel>
-                            <StackPanel ToolTip.Tip="A soft double tap for a new warning: a certificate or domain expiring soon, or changed DNS answers">
-                                <CheckBox IsChecked="{Binding SoundOnWarning}" Content="Warning" AutomationProperties.Name="Sound for a new warning"/>
+                            <StackPanel ToolTip.Tip="{DynamicResource Loc.8a0d74e5b79c6d9d}">
+                                <CheckBox IsChecked="{Binding SoundOnWarning}" Content="{DynamicResource Loc.e981ddae45d8f4ca}" AutomationProperties.Name="{DynamicResource Loc.22a18e65c3a1b4c7}"/>
                                 <Button Classes="rowBtn" VerticalAlignment="Center" Command="{Binding PreviewWarningSoundCommand}"
-                                        ToolTip.Tip="Play the warning sound" AutomationProperties.Name="Play the warning sound">
+                                        ToolTip.Tip="{DynamicResource Loc.eb1d43fd6b8e7129}" AutomationProperties.Name="{DynamicResource Loc.eb1d43fd6b8e7129}">
                                     <Path Data="{StaticResource RowPlay}"/>
                                 </Button>
                             </StackPanel>
                         </WrapPanel>
                     </Grid>
                     <Grid x:Name="SetVolume" MinHeight="{DynamicResource Control.Height}"
-                          ToolTip.Tip="How loud the alert sounds are, on top of the system volume. At 0 there is no sound.">
+                          ToolTip.Tip="{DynamicResource Loc.930dcf1ac99603e9}">
                         <!-- the slider takes the room there is, up to 300 px; the value and Test follow right after it -->
                         <Grid.ColumnDefinitions>
                             <ColumnDefinition Width="Auto"/>
@@ -982,17 +982,17 @@
                             <ColumnDefinition Width="Auto"/>
                             <ColumnDefinition Width="Auto"/>
                         </Grid.ColumnDefinitions>
-                        <TextBlock x:Name="VolumeLead" Classes="setLabel head" Text="Volume"/>
+                        <TextBlock x:Name="VolumeLead" Classes="setLabel head" Text="{DynamicResource Loc.b10fb966d72063f5}"/>
                         <Slider x:Name="VolumeSlider" Grid.Column="1" Minimum="0" Maximum="100" Value="{Binding Volume}"
                                 SmallChange="5" LargeChange="10" TickFrequency="1" IsSnapToTickEnabled="True"
-                                AutomationProperties.Name="Alert volume"/>
+                                AutomationProperties.Name="{DynamicResource Loc.1525c9b4ecfb8c7f}"/>
                         <TextBlock Grid.Column="2" Classes="setText" Text="{Binding VolumeText}" MinWidth="44" Margin="10,0,8,0"
                                    FontFamily="{StaticResource MonoFont}" FontSize="12"/>
-                        <Button Grid.Column="3" Classes="secondary" Content="Test" MinWidth="60" Command="{Binding TestSoundCommand}"
-                                IsEnabled="{Binding !IsMuted}" ToolTip.Tip="Play the down sound, then the up sound, at this volume"/>
+                        <Button Grid.Column="3" Classes="secondary" Content="{DynamicResource Loc.532eaabd9574880d}" MinWidth="60" Command="{Binding TestSoundCommand}"
+                                IsEnabled="{Binding !IsMuted}" ToolTip.Tip="{DynamicResource Loc.c7050d6ba5de35f7}"/>
                     </Grid>
                     <TextBlock x:Name="SetHelp" Classes="sectionDesc"
-                               Text="TLS and domain expiry are checked automatically."/>
+                               Text="{DynamicResource Loc.ac04a453b78dadf2}"/>
 
                     <!-- Telegram alerts: on / proxy (+ its fields), bot token (stored sealed, shown masked), chat, test -->
                     <StackPanel x:Name="SetTg" Spacing="8">
@@ -1001,14 +1001,14 @@
                              then what is still missing; the proxy fields come right under it -->
                         <StackPanel Spacing="2">
                             <WrapPanel ItemSpacing="24" LineSpacing="2">
-                                <TextBlock Classes="sectionTitle" Text="Telegram alerts" VerticalAlignment="Center"/>
+                                <TextBlock Classes="sectionTitle" Text="{DynamicResource Loc.db1d64f363be1640}" VerticalAlignment="Center"/>
                                 <StackPanel Orientation="Horizontal" Spacing="24">
                                     <CheckBox x:Name="TgEnabledBox" IsChecked="{Binding TgEnabled}"
-                                              ToolTip.Tip="Send a Telegram message when a monitor goes down, comes back up (with how long it was down) or gets a warning. Events a few seconds apart arrive as one message.">
-                                        <TextBlock Text="Send alerts"/>
+                                              ToolTip.Tip="{DynamicResource Loc.0c0b95c5b35b1413}">
+                                        <TextBlock Text="{DynamicResource Loc.6cc17d2942165bf0}"/>
                                     </CheckBox>
-                                    <CheckBox IsChecked="{Binding TgUseProxy}" ToolTip.Tip="Reach Telegram through an HTTP or SOCKS5 proxy (for where api.telegram.org is blocked), used only for these alerts">
-                                        <TextBlock Text="Use a proxy"/>
+                                    <CheckBox IsChecked="{Binding TgUseProxy}" ToolTip.Tip="{DynamicResource Loc.6ec2d4a2079ee4e7}">
+                                        <TextBlock Text="{DynamicResource Loc.712f2dd05d9747e0}"/>
                                     </CheckBox>
                                 </StackPanel>
                             </WrapPanel>
@@ -1017,46 +1017,46 @@
                         <!-- [address | user | password]; a phone gives the address its own row (styles above) -->
                         <Grid ColumnDefinitions="2*, *, *" RowDefinitions="Auto, Auto" ColumnSpacing="8" IsVisible="{Binding TgUseProxy}">
                             <TextBox x:Name="TgProxyAddr" Classes="field mono" Text="{Binding TgProxy}" TextInputOptions.ContentType="Url"
-                                     PlaceholderText="host:port or socks5://host:port" AutomationProperties.Name="Proxy address"/>
+                                     PlaceholderText="host:port or socks5://host:port" AutomationProperties.Name="{DynamicResource Loc.dba97df7f8090783}"/>
                             <TextBox x:Name="TgProxyUser" Classes="field" Text="{Binding TgProxyUser}" PlaceholderText="User (optional)"
-                                     AutomationProperties.Name="Proxy user"/>
+                                     AutomationProperties.Name="{DynamicResource Loc.2c9a85981c4575fb}"/>
                             <TextBox x:Name="TgProxyPass" Classes="field" PasswordChar="•" Text="{Binding TgProxyPass}"
-                                     PlaceholderText="Password" AutomationProperties.Name="Proxy password"/>
+                                     PlaceholderText="Password" AutomationProperties.Name="{DynamicResource Loc.3978a115c6584496}"/>
                         </Grid>
 
                         <!-- bot token | chat; one under the other on a phone (styles above) -->
                         <Grid ColumnDefinitions="*, *" RowDefinitions="Auto, Auto" ColumnSpacing="16">
                             <StackPanel x:Name="TgTokenField" Spacing="4">
-                                <TextBlock Classes="fieldLabel" Margin="0" Text="Bot token"/>
+                                <TextBlock Classes="fieldLabel" Margin="0" Text="{DynamicResource Loc.5bb9aecca02143b5}"/>
                                 <Grid ColumnDefinitions="*, Auto, Auto" ColumnSpacing="8" IsVisible="{Binding ShowTgTokenSaved}">
-                                    <Border Classes="secretBox" ToolTip.Tip="Saved encrypted on this device; only its last characters are shown">
+                                    <Border Classes="secretBox" ToolTip.Tip="{DynamicResource Loc.d9fbc962a1ceba20}">
                                         <TextBlock Text="{Binding TgTokenMasked}"/>
                                     </Border>
-                                    <Button Grid.Column="1" Classes="secondary" Content="Change" Command="{Binding ChangeTgTokenCommand}"/>
+                                    <Button Grid.Column="1" Classes="secondary" Content="{DynamicResource Loc.c0bf75bd78bf9572}" Command="{Binding ChangeTgTokenCommand}"/>
                                     <Button Grid.Column="2" Classes="ghost dangerText" Command="{Binding RemoveTgTokenCommand}"
-                                            ToolTip.Tip="Remove the saved token" AutomationProperties.Name="Remove the bot token">
+                                            ToolTip.Tip="{DynamicResource Loc.8a54fd67f5197e51}" AutomationProperties.Name="{DynamicResource Loc.0299e62cdaaa3486}">
                                         <Path Classes="btnIco" Data="{StaticResource GlyphTrash}"/>
                                     </Button>
                                 </Grid>
                                 <Grid ColumnDefinitions="*, Auto, Auto" ColumnSpacing="8" IsVisible="{Binding ShowTgTokenBox}">
                                     <TextBox x:Name="TgTokenBox" KeyDown="TgTokenBox_KeyDown" Classes="field mono" PasswordChar="•" Text="{Binding TgTokenInput}"
                                              PlaceholderText="e.g. 123456789:AAH…" MaxLength="200"
-                                             ToolTip.Tip="The token @BotFather gave your bot"
-                                             AutomationProperties.Name="Bot token"/>
-                                    <Button Grid.Column="1" Classes="primary" Content="Save" Command="{Binding SaveTgTokenCommand}"/>
-                                    <Button Grid.Column="2" Classes="ghost" Content="Cancel" Command="{Binding CancelTgTokenCommand}"
+                                             ToolTip.Tip="{DynamicResource Loc.c221c00f5d734497}"
+                                             AutomationProperties.Name="{DynamicResource Loc.5bb9aecca02143b5}"/>
+                                    <Button Grid.Column="1" Classes="primary" Content="{DynamicResource Loc.1509f561f2416598}" Command="{Binding SaveTgTokenCommand}"/>
+                                    <Button Grid.Column="2" Classes="ghost" Content="{DynamicResource Loc.19766ed6ccb2f4a3}" Command="{Binding CancelTgTokenCommand}"
                                             IsVisible="{Binding CanCancelTgToken}"/>
                                 </Grid>
                             </StackPanel>
 
                             <StackPanel x:Name="TgChatField" Spacing="4">
-                                <TextBlock Classes="fieldLabel" Margin="0" Text="Chat"/>
+                                <TextBlock Classes="fieldLabel" Margin="0" Text="{DynamicResource Loc.460b3a7da007b7af}"/>
                                 <Grid ColumnDefinitions="*, Auto" ColumnSpacing="8">
                                     <TextBox x:Name="TgChatBox" Classes="field mono" Text="{Binding TgChatId}" MaxLength="64"
-                                             PlaceholderText="Chat ID or @channel" helpers:InputAssist.PhonePlaceholder="ID or @channel" AutomationProperties.Name="Chat ID"/>
-                                    <Button Grid.Column="1" Classes="secondary" Content="Find my chat" Command="{Binding FindTgChatCommand}"
+                                             PlaceholderText="Chat ID or @channel" helpers:InputAssist.PhonePlaceholder="ID or @channel" AutomationProperties.Name="{DynamicResource Loc.8fd1a38b785b17c9}"/>
+                                    <Button Grid.Column="1" Classes="secondary" Content="{DynamicResource Loc.145ed29c01cd8177}" Command="{Binding FindTgChatCommand}"
                                             IsEnabled="{Binding CanFindTgChat}"
-                                            ToolTip.Tip="Send your bot any message in Telegram first; this picks up the chat it came from"/>
+                                            ToolTip.Tip="{DynamicResource Loc.e39a983254dd7c58}"/>
                                 </Grid>
                                 <TextBlock Classes="sectionDesc" Text="{Binding TgChatName}" IsVisible="{Binding HasTgChatName}"/>
                                 <ComboBox x:Name="TgChatPicker" Classes="field" HorizontalAlignment="Stretch" ItemsSource="{Binding TgChats}"
@@ -1072,14 +1072,14 @@
                         </Grid>
 
                         <StackPanel Spacing="6">
-                            <Button Classes="secondary" HorizontalAlignment="Left" Content="Send test"
+                            <Button Classes="secondary" HorizontalAlignment="Left" Content="{DynamicResource Loc.22d7b11d40c98b51}"
                                     Command="{Binding SendTgTestCommand}" IsEnabled="{Binding CanSendTgTest}"
-                                    ToolTip.Tip="Send a test message to the chat" AutomationProperties.Name="Send a test message"/>
+                                    ToolTip.Tip="{DynamicResource Loc.f85ab35e469d8468}" AutomationProperties.Name="{DynamicResource Loc.76c999c146c4f730}"/>
                             <TextBlock x:Name="TgStatusText" Classes="inlineMsg" Classes.error="{Binding TgStatusIsError}"
                                        Classes.ok="{Binding TgStatusIsOk}" Text="{Binding TgStatus}" IsVisible="{Binding HasTgStatus}"/>
                         </StackPanel>
                     </StackPanel>
-                    <Button x:Name="SetDone" Classes="secondary" HorizontalAlignment="Right" MinWidth="84" Content="Done"
+                    <Button x:Name="SetDone" Classes="secondary" HorizontalAlignment="Right" MinWidth="84" Content="{DynamicResource Loc.11a6767d5674c7e4}"
                             Command="{Binding ToggleSettingsCommand}"/>
                 </Grid>
             </ScrollViewer>
@@ -1091,7 +1091,7 @@
             <TabItem>
                 <TabItem.Header>
                     <StackPanel Orientation="Horizontal" Spacing="8" VerticalAlignment="Center">
-                        <TextBlock Text="Monitors" VerticalAlignment="Center"/>
+                        <TextBlock Text="{DynamicResource Loc.d2ea1516fbd01374}" VerticalAlignment="Center"/>
                         <Border Classes="badge" Padding="7,1">
                             <TextBlock Text="{Binding TargetCount}" FontFamily="{StaticResource MonoFont}"/>
                         </Border>
@@ -1109,26 +1109,26 @@
                                          FontFamily="{StaticResource MonoFont}" Text="{Binding NewTarget}"
                                          helpers:InputAssist.PasteMode="Lines" helpers:InputAssist.PasteButton="True"
                                          PlaceholderText="Host, host:port or URL"
-                                         ToolTip.Tip="Add a host, host:port or URL, or paste a whole list. Enter adds and starts monitoring."/>
+                                         ToolTip.Tip="{DynamicResource Loc.a9720664db1ef84e}"/>
                                 <Button Grid.Column="1" Classes="secondary" Margin="8,0,0,0" VerticalAlignment="Top"
-                                        Command="{Binding AddTargetsCommand}" ToolTip.Tip="Add the monitors typed or pasted on the left">
+                                        Command="{Binding AddTargetsCommand}" ToolTip.Tip="{DynamicResource Loc.10a5a035149fffab}">
                                     <StackPanel Orientation="Horizontal" Spacing="6">
                                         <Path Classes="btnIco" Data="{StaticResource GlyphPlus}"/>
-                                        <TextBlock Text="Add" VerticalAlignment="Center"/>
+                                        <TextBlock Text="{DynamicResource Loc.9fd728c66c9a256b}" VerticalAlignment="Center"/>
                                     </StackPanel>
                                 </Button>
                                 <Button x:Name="EditBtn" Grid.Column="2" Classes="ghost" Margin="8,0,0,0" VerticalAlignment="Top"
-                                        Command="{Binding OpenEditListCommand}" ToolTip.Tip="Edit the whole list as text, one monitor per line"
-                                        AutomationProperties.Name="Edit list">
+                                        Command="{Binding OpenEditListCommand}" ToolTip.Tip="{DynamicResource Loc.c9b9fcf1b0562989}"
+                                        AutomationProperties.Name="{DynamicResource Loc.4ea320ac703da634}">
                                     <StackPanel Orientation="Horizontal" Spacing="6">
                                         <Path Classes="btnIco" Data="{StaticResource GlyphEdit}"/>
-                                        <TextBlock x:Name="EditLabel" Text="Edit list" VerticalAlignment="Center"/>
+                                        <TextBlock x:Name="EditLabel" Text="{DynamicResource Loc.4ea320ac703da634}" VerticalAlignment="Center"/>
                                     </StackPanel>
                                 </Button>
                             </Grid>
                             <Grid Grid.Row="1" ColumnDefinitions="*, Auto" Margin="12,-4,10,8" IsVisible="{Binding HasAddMessage}">
                                 <TextBlock Classes="inlineMsg" Classes.error="{Binding AddMessageIsError}" Text="{Binding AddMessage}" VerticalAlignment="Center"/>
-                                <Button Grid.Column="1" Classes="linkBtn" Content="Undo" Command="{Binding UndoRemoveCommand}" IsVisible="{Binding CanUndoRemove}"/>
+                                <Button Grid.Column="1" Classes="linkBtn" Content="{DynamicResource Loc.a8283ade31856f71}" Command="{Binding UndoRemoveCommand}" IsVisible="{Binding CanUndoRemove}"/>
                             </Grid>
                             <Border Grid.Row="2" Classes="divider" IsVisible="{Binding !IsEditingList}"/>
 
@@ -1137,13 +1137,13 @@
                                 <Grid RowDefinitions="Auto, Auto, *" IsVisible="{Binding ShowList}">
                                     <Grid x:Name="ListHead" Classes="mgrid" ColumnDefinitions="Auto, 1.6*, 3.4*, Auto, Auto, Auto, Auto, Auto"
                                           MinHeight="28" Margin="12,0">
-                                        <TextBlock Classes="colhead cPill" Text="Status" Width="62"/>
-                                        <TextBlock Classes="colhead cName" Text="Monitor" Margin="10,0"/>
-                                        <TextBlock Classes="colhead cChips" Text="Last check"/>
-                                        <TextBlock Classes="colhead cSpark" Text="Response"/>
-                                        <TextBlock Classes="colhead cHist" Text="History"/>
-                                        <TextBlock Classes="colhead cUp" Text="Uptime"/>
-                                        <TextBlock Classes="colhead cAge" Text="Checked"/>
+                                        <TextBlock Classes="colhead cPill" Text="{DynamicResource Loc.920e413c7d411b61}" Width="62"/>
+                                        <TextBlock Classes="colhead cName" Text="{DynamicResource Loc.4c2e1df4570bebd6}" Margin="10,0"/>
+                                        <TextBlock Classes="colhead cChips" Text="{DynamicResource Loc.c982b23dfadd0a00}"/>
+                                        <TextBlock Classes="colhead cSpark" Text="{DynamicResource Loc.9061383b8e228ef3}"/>
+                                        <TextBlock Classes="colhead cHist" Text="{DynamicResource Loc.0e76960093379060}"/>
+                                        <TextBlock Classes="colhead cUp" Text="{DynamicResource Loc.d63ab4711473b039}"/>
+                                        <TextBlock Classes="colhead cAge" Text="{DynamicResource Loc.0efd92a335901ac9}"/>
                                         <Border Classes="cAct"/>
                                     </Grid>
                                     <Border x:Name="ListHeadRule" Grid.Row="1" Classes="divider"/>
@@ -1167,9 +1167,9 @@
                                                                 <TextBlock Text="{Binding HttpText}"/>
                                                             </Border>
                                                             <Border Classes="chip warn" IsVisible="{Binding ShowDnsChip}" ToolTip.Tip="{Binding DnsChipTip}">
-                                                                <TextBlock Text="DNS changed"/>
+                                                                <TextBlock Text="{DynamicResource Loc.0d8a3ae5363024e4}"/>
                                                             </Border>
-                                                            <Border Classes="chip warn" IsVisible="{Binding ShowDomainChip}" ToolTip.Tip="Domain registration expiring (RDAP)">
+                                                            <Border Classes="chip warn" IsVisible="{Binding ShowDomainChip}" ToolTip.Tip="{DynamicResource Loc.31c25617d0d3ea26}">
                                                                 <TextBlock Text="{Binding DomainChipText}"/>
                                                             </Border>
                                                             <Border Classes="chip" Classes.warn="{Binding CertWarn}" Classes.fail="{Binding CertFailed}"
@@ -1186,9 +1186,9 @@
                                                         <TextBlock Classes="msum cSum" Classes.fail="{Binding SummaryFailed}" Classes.warn="{Binding SummaryWarn}"
                                                                    Text="{Binding SummaryText}"/>
                                                         <ctl:MonitorSparkline Classes="cSpark" Points="30" History="{Binding History}" Version="{Binding HistoryVersion}"
-                                                                              ToolTip.Tip="Response time, last 30 checks"/>
+                                                                              ToolTip.Tip="{DynamicResource Loc.ea85f0be8144a8fc}"/>
                                                         <ctl:MonitorHistoryBar Classes="cHist" History="{Binding History}" Version="{Binding HistoryVersion}"
-                                                                               ToolTip.Tip="Recent checks, newest on the right: green up, red down, amber not settled yet (failing, or answering again)"/>
+                                                                               ToolTip.Tip="{DynamicResource Loc.b1694e597e1b094f}"/>
                                                         <TextBlock Classes="mnum cUp" Text="{Binding UptimeText}"/>
                                                         <TextBlock Classes="mnum mage cAge" Text="{Binding LastCheckedText}"/>
                                                         <StackPanel Classes="cAct" Orientation="Horizontal" Spacing="2" HorizontalAlignment="Right" VerticalAlignment="Center">
@@ -1200,7 +1200,7 @@
                                                                     <Path Data="{StaticResource RowPlay}" IsVisible="{Binding IsPaused}"/>
                                                                 </Panel>
                                                             </Button>
-                                                            <Button Classes="rowBtn remove" ToolTip.Tip="Remove monitor" AutomationProperties.Name="Remove monitor"
+                                                            <Button Classes="rowBtn remove" ToolTip.Tip="{DynamicResource Loc.e96a298807750190}" AutomationProperties.Name="{DynamicResource Loc.e96a298807750190}"
                                                                     Command="{Binding ((vm:MonitorViewModel)DataContext).RemoveTargetCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
                                                                     CommandParameter="{Binding}">
                                                                 <Path Data="{StaticResource RowClose}"/>
@@ -1217,19 +1217,19 @@
                                 <StackPanel IsVisible="{Binding ShowEmpty}" HorizontalAlignment="Center" VerticalAlignment="Center"
                                             Spacing="8" Margin="24" MaxWidth="400">
                                     <Path Classes="emptyIco" Data="{StaticResource IcoMonitor}"/>
-                                    <TextBlock Classes="emptyTitle" Text="No monitors yet"/>
+                                    <TextBlock Classes="emptyTitle" Text="{DynamicResource Loc.b8d5a705ba8a03c7}"/>
                                     <TextBlock Classes="emptyText"
-                                               Text="Add a host, host:port or URL above (or paste a list), then press Start."/>
-                                    <Button Classes="ghost" HorizontalAlignment="Center" Margin="0,6,0,0" Content="Add examples"
-                                            Command="{Binding AddExamplesCommand}" ToolTip.Tip="google.com, 1.1.1.1:53 and https://api.ipify.org"/>
+                                               Text="{DynamicResource Loc.b7e8077aa5778cdd}"/>
+                                    <Button Classes="ghost" HorizontalAlignment="Center" Margin="0,6,0,0" Content="{DynamicResource Loc.a6d718a3066b128b}"
+                                            Command="{Binding AddExamplesCommand}" ToolTip.Tip="{DynamicResource Loc.0c5b28e19af7efa2}"/>
                                 </StackPanel>
 
                                 <!-- bulk editor -->
                                 <Grid IsVisible="{Binding IsEditingList}" RowDefinitions="Auto, *, Auto, Auto" Margin="12">
                                     <StackPanel Spacing="2" Margin="0,0,0,10">
-                                        <TextBlock Classes="sectionTitle" Text="Edit monitor list"/>
+                                        <TextBlock Classes="sectionTitle" Text="{DynamicResource Loc.acce28652ad6c397}"/>
                                         <TextBlock Classes="sectionDesc"
-                                                   Text="One per line; kept monitors keep their history."/>
+                                                   Text="{DynamicResource Loc.3a5ee7dd4b699f9d}"/>
                                     </StackPanel>
                                     <TextBox x:Name="EditBox" Grid.Row="1" Classes="field multiline" AcceptsReturn="True" TextWrapping="NoWrap"
                                              MinHeight="120" FontSize="12" FontFamily="{StaticResource MonoFont}" VerticalContentAlignment="Top"
@@ -1240,11 +1240,11 @@
                                                Text="{Binding EditMessage}" IsVisible="{Binding HasEditMessage}"/>
                                     <Grid Grid.Row="3" ColumnDefinitions="*, Auto, Auto" ColumnSpacing="8" Margin="0,10,0,0">
                                         <TextBlock x:Name="EditHint" Classes="sectionDesc" VerticalAlignment="Center"
-                                                   Text="Enter saves · Shift+Enter adds a line"
-                                                   ToolTip.Tip="Enter saves the list and starts monitoring; Shift+Enter adds a line"/>
-                                        <Button Grid.Column="1" Classes="ghost" Content="Cancel" Command="{Binding CancelEditListCommand}"/>
-                                        <Button Grid.Column="2" Classes="primary" Content="Save" Command="{Binding SaveEditListCommand}"
-                                                ToolTip.Tip="Save the list and start monitoring" AutomationProperties.Name="Save list"/>
+                                                   Text="{DynamicResource Loc.d74240bb5ecae9ba}"
+                                                   ToolTip.Tip="{DynamicResource Loc.8ab844328d3bce60}"/>
+                                        <Button Grid.Column="1" Classes="ghost" Content="{DynamicResource Loc.19766ed6ccb2f4a3}" Command="{Binding CancelEditListCommand}"/>
+                                        <Button Grid.Column="2" Classes="primary" Content="{DynamicResource Loc.1509f561f2416598}" Command="{Binding SaveEditListCommand}"
+                                                ToolTip.Tip="{DynamicResource Loc.1274784d4092c0ed}" AutomationProperties.Name="{DynamicResource Loc.6dfcb92faa7c26dd}"/>
                                     </Grid>
                                 </Grid>
                             </Panel>
@@ -1259,7 +1259,7 @@
                                 <Button x:Name="BackBtn" Classes="ghost" HorizontalAlignment="Left" Command="{Binding CloseDetailCommand}">
                                     <StackPanel Orientation="Horizontal" Spacing="6">
                                         <Path Classes="btnIco" Data="{StaticResource GlyphBack}"/>
-                                        <TextBlock Text="All monitors" VerticalAlignment="Center"/>
+                                        <TextBlock Text="{DynamicResource Loc.796417fb2a742df3}" VerticalAlignment="Center"/>
                                     </StackPanel>
                                 </Button>
 
@@ -1272,7 +1272,7 @@
                                         </Border>
                                         <TextBlock Grid.Column="1" Classes="detailTitle" Text="{Binding Detail.Title}"/>
                                         <Button x:Name="CloseBtn" Grid.Column="2" Classes="rowBtn" VerticalAlignment="Top"
-                                                Command="{Binding CloseDetailCommand}" ToolTip.Tip="Close (Esc)" AutomationProperties.Name="Close details">
+                                                Command="{Binding CloseDetailCommand}" ToolTip.Tip="{DynamicResource Loc.961b2a04403ed07f}" AutomationProperties.Name="{DynamicResource Loc.edc82d69e76d6286}">
                                             <Path Data="{StaticResource RowClose}"/>
                                         </Button>
                                     </Grid>
@@ -1294,7 +1294,7 @@
                                     <Button Classes="ghost dangerText" Command="{Binding RemoveTargetCommand}" CommandParameter="{Binding SelectedTarget}">
                                         <StackPanel Orientation="Horizontal" Spacing="6">
                                             <Path Classes="btnIco" Data="{StaticResource GlyphTrash}"/>
-                                            <TextBlock Text="Remove" VerticalAlignment="Center"/>
+                                            <TextBlock Text="{DynamicResource Loc.c3812fc4acb861d5}" VerticalAlignment="Center"/>
                                         </StackPanel>
                                     </Button>
                                 </StackPanel>
@@ -1303,73 +1303,73 @@
                                 <Border x:Name="WarnBox" Classes="warnBox" IsVisible="{Binding Detail.HasWarnings}">
                                     <StackPanel Spacing="8">
                                         <TextBlock Classes="warnText" Text="{Binding Detail.WarningText}"/>
-                                        <Button Classes="secondary" HorizontalAlignment="Left" Content="Accept new answers"
+                                        <Button Classes="secondary" HorizontalAlignment="Left" Content="{DynamicResource Loc.8ab950d2be179eb5}"
                                                 Command="{Binding AcceptDnsAnswersCommand}" CommandParameter="{Binding SelectedTarget}"
                                                 IsVisible="{Binding Detail.CanAcceptDns}"
-                                                ToolTip.Tip="The current DNS answers become the accepted ones; the warning clears"/>
+                                                ToolTip.Tip="{DynamicResource Loc.c629844e8dc1d7fb}"/>
                                     </StackPanel>
                                 </Border>
 
                                 <!-- the slower checks: automatic (TLS, domain) and this monitor's own (DNS watch, keyword) -->
                                 <StackPanel x:Name="ChecksBlock" Spacing="6">
                                     <Grid ColumnDefinitions="*, Auto">
-                                        <TextBlock Classes="fieldLabel" Margin="0" VerticalAlignment="Center" Text="Checks"/>
+                                        <TextBlock Classes="fieldLabel" Margin="0" VerticalAlignment="Center" Text="{DynamicResource Loc.de07d07209556c79}"/>
                                         <Button Grid.Column="1" Classes="linkBtn" MinHeight="0" Padding="6,1" Margin="0,-2,-6,-2"
-                                                Content="Edit" Command="{Binding EditChecksCommand}"
-                                                IsVisible="{Binding !IsEditingChecks}" ToolTip.Tip="A keyword the page must (not) contain, and watching the DNS answers"/>
+                                                Content="{DynamicResource Loc.464c4ffd019e1e96}" Command="{Binding EditChecksCommand}"
+                                                IsVisible="{Binding !IsEditingChecks}" ToolTip.Tip="{DynamicResource Loc.f421d3e493836bc9}"/>
                                     </Grid>
                                     <Grid ColumnDefinitions="Auto, *" RowDefinitions="Auto, Auto, Auto, Auto" RowSpacing="4" IsVisible="{Binding !IsEditingChecks}">
-                                        <TextBlock Grid.Row="0" Classes="probeName" Text="TLS" IsVisible="{Binding Detail.ShowCertLine}"/>
+                                        <TextBlock Grid.Row="0" Classes="probeName" Text="{DynamicResource Loc.d1c18ec0b1092683}" IsVisible="{Binding Detail.ShowCertLine}"/>
                                         <TextBlock Grid.Row="0" Grid.Column="1" Classes="probeVal" Classes.fail="{Binding Detail.CertLineFailed}"
                                                    Classes.warn="{Binding Detail.CertLineWarn}" Text="{Binding Detail.CertLine}" IsVisible="{Binding Detail.ShowCertLine}"/>
-                                        <TextBlock Grid.Row="1" Classes="probeName" Text="Domain" IsVisible="{Binding Detail.ShowDomainLine}"/>
+                                        <TextBlock Grid.Row="1" Classes="probeName" Text="{DynamicResource Loc.79fa33618d8eaa1f}" IsVisible="{Binding Detail.ShowDomainLine}"/>
                                         <TextBlock Grid.Row="1" Grid.Column="1" Classes="probeVal" Classes.warn="{Binding Detail.DomainLineWarn}"
                                                    Text="{Binding Detail.DomainLine}" IsVisible="{Binding Detail.ShowDomainLine}"/>
-                                        <TextBlock Grid.Row="2" Classes="probeName" Text="DNS"/>
+                                        <TextBlock Grid.Row="2" Classes="probeName" Text="{DynamicResource Loc.020965a2f08f4028}"/>
                                         <TextBlock Grid.Row="2" Grid.Column="1" Classes="probeVal" Classes.warn="{Binding Detail.DnsLineWarn}" Text="{Binding Detail.DnsLine}"/>
-                                        <TextBlock Grid.Row="3" Classes="probeName" Text="Keyword"/>
+                                        <TextBlock Grid.Row="3" Classes="probeName" Text="{DynamicResource Loc.a668022aed26067d}"/>
                                         <TextBlock Grid.Row="3" Grid.Column="1" Classes="probeVal" Text="{Binding Detail.KeywordLine}"/>
                                     </Grid>
 
                                     <!-- edit this monitor's own checks -->
                                     <StackPanel x:Name="ChecksEditor" Spacing="10" IsVisible="{Binding IsEditingChecks}">
                                         <StackPanel Spacing="4">
-                                            <TextBlock Classes="fieldLabel" Margin="0" Text="Keyword"/>
+                                            <TextBlock Classes="fieldLabel" Margin="0" Text="{DynamicResource Loc.a668022aed26067d}"/>
                                             <!-- the text and its rule side by side -->
                                             <Grid ColumnDefinitions="*, Auto" ColumnSpacing="8">
                                                 <TextBox x:Name="KeywordBox" KeyDown="KeywordBox_KeyDown" Classes="field" Text="{Binding EditKeyword}" MaxLength="200"
                                                          PlaceholderText="Text on the page" IsEnabled="{Binding CanEditKeyword}"
-                                                         ToolTip.Tip="Text the page must (not) contain; not case-sensitive"
-                                                         AutomationProperties.Name="Keyword"/>
+                                                         ToolTip.Tip="{DynamicResource Loc.8d36e050a6ba9f9d}"
+                                                         AutomationProperties.Name="{DynamicResource Loc.a668022aed26067d}"/>
                                                 <ComboBox Grid.Column="1" Classes="field" MinWidth="150" SelectedIndex="{Binding EditKeywordModeIndex}"
-                                                          IsEnabled="{Binding CanEditKeyword}" AutomationProperties.Name="Keyword rule">
-                                                    <ComboBoxItem Content="Must contain"/>
-                                                    <ComboBoxItem Content="Must not contain"/>
+                                                          IsEnabled="{Binding CanEditKeyword}" AutomationProperties.Name="{DynamicResource Loc.68942288ec5d6328}">
+                                                    <ComboBoxItem Content="{DynamicResource Loc.9a6bbda8577bf0ff}"/>
+                                                    <ComboBoxItem Content="{DynamicResource Loc.6d200fc56c691a9d}"/>
                                                 </ComboBox>
                                             </Grid>
                                             <TextBlock Classes="sectionDesc" IsVisible="{Binding CanEditKeyword}"
-                                                       Text="Searched in the first 512 KB; a miss fails the check."/>
+                                                       Text="{DynamicResource Loc.cf8f0129dc73740c}"/>
                                             <TextBlock Classes="sectionDesc" IsVisible="{Binding !CanEditKeyword}"
-                                                       Text="Only for URLs and web ports (80, 443, 8000, 8080, 8443)."/>
+                                                       Text="{DynamicResource Loc.5bfb0b2bebe92f28}"/>
                                         </StackPanel>
                                         <StackPanel Spacing="4">
-                                            <TextBlock Classes="fieldLabel" Margin="0" Text="Watch DNS"/>
+                                            <TextBlock Classes="fieldLabel" Margin="0" Text="{DynamicResource Loc.224469fb18425eda}"/>
                                             <ComboBox Classes="field" MinWidth="170" HorizontalAlignment="Left" SelectedIndex="{Binding EditDnsIndex}"
-                                                      IsEnabled="{Binding CanEditDns}" AutomationProperties.Name="Watch DNS answers"
-                                                      ToolTip.Tip="The first answers are accepted; a warning shows when they change, until you accept the new ones">
-                                                <ComboBoxItem Content="Off"/>
-                                                <ComboBoxItem Content="A / AAAA (addresses)"/>
-                                                <ComboBoxItem Content="CNAME"/>
-                                                <ComboBoxItem Content="NS (name servers)"/>
+                                                      IsEnabled="{Binding CanEditDns}" AutomationProperties.Name="{DynamicResource Loc.8c21b345c1d6bfa5}"
+                                                      ToolTip.Tip="{DynamicResource Loc.dcb2a0fe9a3da243}">
+                                                <ComboBoxItem Content="{DynamicResource Loc.ca7981b46ecf2c17}"/>
+                                                <ComboBoxItem Content="{DynamicResource Loc.db0bb1143492a002}"/>
+                                                <ComboBoxItem Content="{DynamicResource Loc.76b26edb75578663}"/>
+                                                <ComboBoxItem Content="{DynamicResource Loc.dfb23a881f711d0a}"/>
                                             </ComboBox>
                                             <TextBlock Classes="sectionDesc" IsVisible="{Binding CanEditDns}"
-                                                       Text="Warns when the answers change from the accepted ones."/>
-                                            <TextBlock Classes="sectionDesc" IsVisible="{Binding !CanEditDns}" Text="Not for an IP address."/>
+                                                       Text="{DynamicResource Loc.30b5b93b80565835}"/>
+                                            <TextBlock Classes="sectionDesc" IsVisible="{Binding !CanEditDns}" Text="{DynamicResource Loc.21fd6be29195540b}"/>
                                         </StackPanel>
                                         <TextBlock Classes="inlineMsg error" Text="{Binding EditChecksNote}" IsVisible="{Binding HasEditChecksNote}"/>
                                         <StackPanel Orientation="Horizontal" Spacing="8" HorizontalAlignment="Right">
-                                            <Button Classes="ghost" Content="Cancel" Command="{Binding CancelEditChecksCommand}"/>
-                                            <Button Classes="primary" Content="Save" Command="{Binding SaveChecksCommand}"/>
+                                            <Button Classes="ghost" Content="{DynamicResource Loc.19766ed6ccb2f4a3}" Command="{Binding CancelEditChecksCommand}"/>
+                                            <Button Classes="primary" Content="{DynamicResource Loc.1509f561f2416598}" Command="{Binding SaveChecksCommand}"/>
                                         </StackPanel>
                                     </StackPanel>
                                 </StackPanel>
@@ -1384,7 +1384,7 @@
 
                                 <StackPanel Spacing="6">
                                     <Grid ColumnDefinitions="*, Auto">
-                                        <TextBlock Classes="fieldLabel" Margin="0" Text="Response time"/>
+                                        <TextBlock Classes="fieldLabel" Margin="0" Text="{DynamicResource Loc.b8e3c6d2e8a44efc}"/>
                                         <TextBlock Grid.Column="1" Classes="dcap" Text="{Binding Detail.ResponseNow, StringFormat='Current {0}'}"/>
                                     </Grid>
                                     <Border Classes="chartBox">
@@ -1394,44 +1394,44 @@
                                 </StackPanel>
 
                                 <Grid ColumnDefinitions="*, *, *" RowDefinitions="Auto, Auto, Auto" RowSpacing="10" ColumnSpacing="8">
-                                    <StackPanel Grid.Row="0" Grid.Column="0" ToolTip.Tip="Share of successful checks this session">
+                                    <StackPanel Grid.Row="0" Grid.Column="0" ToolTip.Tip="{DynamicResource Loc.38e93093385de359}">
                                         <TextBlock Classes="dval" Text="{Binding Detail.Uptime}"/>
-                                        <TextBlock Classes="dcap" Text="Uptime"/>
+                                        <TextBlock Classes="dcap" Text="{DynamicResource Loc.d63ab4711473b039}"/>
                                     </StackPanel>
                                     <StackPanel Grid.Row="0" Grid.Column="1">
                                         <TextBlock Classes="dval" Text="{Binding Detail.Checks}"/>
-                                        <TextBlock Classes="dcap" Text="Checks"/>
+                                        <TextBlock Classes="dcap" Text="{DynamicResource Loc.de07d07209556c79}"/>
                                     </StackPanel>
                                     <StackPanel Grid.Row="0" Grid.Column="2">
                                         <TextBlock Classes="dval" Text="{Binding Detail.Failures}"/>
-                                        <TextBlock Classes="dcap" Text="Failed"/>
+                                        <TextBlock Classes="dcap" Text="{DynamicResource Loc.031a8f0f659df890}"/>
                                     </StackPanel>
                                     <StackPanel Grid.Row="1" Grid.Column="0">
                                         <TextBlock Classes="dval" Text="{Binding Detail.Min}"/>
-                                        <TextBlock Classes="dcap" Text="Min"/>
+                                        <TextBlock Classes="dcap" Text="{DynamicResource Loc.dea79332147ffe1f}"/>
                                     </StackPanel>
                                     <StackPanel Grid.Row="1" Grid.Column="1">
                                         <TextBlock Classes="dval" Text="{Binding Detail.Avg}"/>
-                                        <TextBlock Classes="dcap" Text="Avg"/>
+                                        <TextBlock Classes="dcap" Text="{DynamicResource Loc.41835ff14ac6b8c7}"/>
                                     </StackPanel>
                                     <StackPanel Grid.Row="1" Grid.Column="2">
                                         <TextBlock Classes="dval" Text="{Binding Detail.Max}"/>
-                                        <TextBlock Classes="dcap" Text="Max"/>
+                                        <TextBlock Classes="dcap" Text="{DynamicResource Loc.a1a5936d3b0f8a69}"/>
                                     </StackPanel>
-                                    <StackPanel Grid.Row="2" Grid.Column="0" ToolTip.Tip="95 % of the recent checks answered at least this fast">
+                                    <StackPanel Grid.Row="2" Grid.Column="0" ToolTip.Tip="{DynamicResource Loc.b881ccc401ab79fb}">
                                         <TextBlock Classes="dval" Text="{Binding Detail.P95}"/>
-                                        <TextBlock Classes="dcap" Text="p95"/>
+                                        <TextBlock Classes="dcap" Text="{DynamicResource Loc.f771f4d32eee4ed2}"/>
                                     </StackPanel>
                                     <StackPanel Grid.Row="2" Grid.Column="1" Grid.ColumnSpan="2">
                                         <TextBlock Classes="dval" Text="{Binding Detail.LastChecked}"/>
-                                        <TextBlock Classes="dcap" Text="Last check"/>
+                                        <TextBlock Classes="dcap" Text="{DynamicResource Loc.c982b23dfadd0a00}"/>
                                     </StackPanel>
                                 </Grid>
 
                                 <Border Classes="divider"/>
 
                                 <StackPanel Spacing="6">
-                                    <TextBlock Classes="fieldLabel" Margin="0" Text="Last result"/>
+                                    <TextBlock Classes="fieldLabel" Margin="0" Text="{DynamicResource Loc.ab9c681a6929b3c5}"/>
                                     <Grid ColumnDefinitions="Auto, *" RowDefinitions="Auto, Auto, Auto" RowSpacing="4">
                                         <TextBlock Grid.Row="0" Classes="probeName" Text="{Binding Detail.HttpLabel}" IsVisible="{Binding Detail.ShowHttp}"/>
                                         <TextBlock Grid.Row="0" Grid.Column="1" Classes="probeVal" Classes.fail="{Binding Detail.HttpFailed}"
@@ -1439,20 +1439,20 @@
                                         <TextBlock Grid.Row="1" Classes="probeName" Text="{Binding Detail.TcpLabel}" IsVisible="{Binding Detail.ShowTcp}"/>
                                         <TextBlock Grid.Row="1" Grid.Column="1" Classes="probeVal" Classes.fail="{Binding Detail.TcpFailed}"
                                                    Text="{Binding Detail.TcpResult}" IsVisible="{Binding Detail.ShowTcp}"/>
-                                        <TextBlock Grid.Row="2" Classes="probeName" Text="Ping" IsVisible="{Binding Detail.ShowPing}"/>
+                                        <TextBlock Grid.Row="2" Classes="probeName" Text="{DynamicResource Loc.6a4c3a4483b04488}" IsVisible="{Binding Detail.ShowPing}"/>
                                         <TextBlock Grid.Row="2" Grid.Column="1" Classes="probeVal" Classes.fail="{Binding Detail.PingFailed}"
                                                    Text="{Binding Detail.PingResult}" IsVisible="{Binding Detail.ShowPing}"/>
                                     </Grid>
                                     <TextBlock Classes="sectionDesc" Text="{Binding Detail.LastError, StringFormat='Last error: {0}'}"/>
                                     <Button x:Name="LastPageBtn" Classes="linkBtn" HorizontalAlignment="Left" MinHeight="0" Padding="6,1" Margin="-6,-2,0,0"
-                                            Content="Show the page it got" Click="OnShowLastResponse" IsVisible="{Binding Detail.HasLastResponse}"
-                                            ToolTip.Tip="What the failing HTTP check got back: its status, headers and the first 64 KB of the page"/>
+                                            Content="{DynamicResource Loc.fa25bbbd13a0f211}" Click="OnShowLastResponse" IsVisible="{Binding Detail.HasLastResponse}"
+                                            ToolTip.Tip="{DynamicResource Loc.f0a0f4fd02987ac8}"/>
                                 </StackPanel>
 
                                 <Border Classes="divider"/>
 
                                 <StackPanel Spacing="2">
-                                    <TextBlock Classes="fieldLabel" Margin="0,0,0,2" Text="Recent events"/>
+                                    <TextBlock Classes="fieldLabel" Margin="0,0,0,2" Text="{DynamicResource Loc.8ecce94dc301d033}"/>
                                     <ItemsControl ItemsSource="{Binding SelectedEvents}">
                                         <ItemsControl.ItemTemplate>
                                             <DataTemplate x:DataType="vm:MonitorEvent">
@@ -1468,7 +1468,7 @@
                                             </DataTemplate>
                                         </ItemsControl.ItemTemplate>
                                     </ItemsControl>
-                                    <TextBlock Classes="sectionDesc" Text="No state changes yet." IsVisible="{Binding !HasSelectedEvents}"/>
+                                    <TextBlock Classes="sectionDesc" Text="{DynamicResource Loc.b67339ed373d3ab4}" IsVisible="{Binding !HasSelectedEvents}"/>
                                 </StackPanel>
                             </StackPanel>
                         </ScrollViewer>
@@ -1480,7 +1480,7 @@
             <TabItem>
                 <TabItem.Header>
                     <StackPanel Orientation="Horizontal" Spacing="8" VerticalAlignment="Center">
-                        <TextBlock Text="Events" VerticalAlignment="Center"/>
+                        <TextBlock Text="{DynamicResource Loc.8d14f6e72de8f18a}" VerticalAlignment="Center"/>
                         <Border Classes="badge" Padding="7,1" IsVisible="{Binding HasEvents}">
                             <TextBlock Text="{Binding Events.Count}" FontFamily="{StaticResource MonoFont}"/>
                         </Border>
@@ -1492,9 +1492,9 @@
                     <Grid RowDefinitions="Auto, Auto, *">
                         <Grid ColumnDefinitions="*, Auto" ColumnSpacing="12" Margin="14,6,8,6" MinHeight="{DynamicResource Control.Height}">
                             <TextBlock Classes="sectionDesc" VerticalAlignment="Center"
-                                       Text="Newest first · the last 500 this session"
-                                       ToolTip.Tip="Monitors going down, coming back up and warnings, kept for this session (the last 500)"/>
-                            <Button Grid.Column="1" Classes="ghost" Content="Clear" Command="{Binding ClearEventsCommand}" IsEnabled="{Binding HasEvents}"/>
+                                       Text="{DynamicResource Loc.9bf65a866aa5dd77}"
+                                       ToolTip.Tip="{DynamicResource Loc.c14baa1657f8c816}"/>
+                            <Button Grid.Column="1" Classes="ghost" Content="{DynamicResource Loc.83b12c2216efb4fd}" Command="{Binding ClearEventsCommand}" IsEnabled="{Binding HasEvents}"/>
                         </Grid>
                         <Border Grid.Row="1" Classes="divider"/>
                         <Panel Grid.Row="2">
@@ -1517,9 +1517,9 @@
                             <StackPanel IsVisible="{Binding !HasEvents}" HorizontalAlignment="Center" VerticalAlignment="Center"
                                         Spacing="8" Margin="24" MaxWidth="380">
                                 <Path Classes="emptyIco" Data="{StaticResource IcoHistory}"/>
-                                <TextBlock Classes="emptyTitle" Text="No events yet"/>
+                                <TextBlock Classes="emptyTitle" Text="{DynamicResource Loc.de54ef8dc9c24dcf}"/>
                                 <TextBlock Classes="emptyText"
-                                           Text="Outages, recoveries and warnings are logged here."/>
+                                           Text="{DynamicResource Loc.c8d15d74d3cded0d}"/>
                             </StackPanel>
                         </Panel>
                     </Grid>

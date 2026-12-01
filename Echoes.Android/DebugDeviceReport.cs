@@ -10,10 +10,10 @@ namespace Echoes.Android;
 /// <summary>
 /// Debug builds only: the Device page's report, written to logcat on a broadcast, so it can be checked on a phone over
 /// adb without its screen (a locked phone stays locked):
-/// <c>adb shell am broadcast -n com.sinaxhpm.echoes.dev/com.sinaxhpm.echoes.debug.DeviceReport</c>, then
+/// <c>adb shell am broadcast -n com.cjl88615.it/com.cjl88615.it.debug.DeviceReport</c>, then
 /// <c>adb logcat -s EchoesDevice</c>.
 /// </summary>
-[BroadcastReceiver(Name = "com.sinaxhpm.echoes.debug.DeviceReport", Exported = true)]
+[BroadcastReceiver(Name = "com.cjl88615.it.debug.DeviceReport", Exported = true)]
 internal sealed class DebugDeviceReport : BroadcastReceiver
 {
     public override void OnReceive(Context? context, Intent? intent)

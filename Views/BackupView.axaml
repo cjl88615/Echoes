@@ -174,21 +174,21 @@
                         <Border Classes="tile accent">
                             <Path Classes="glyph" Data="{StaticResource BakGlyphExport}"/>
                         </Border>
-                        <TextBlock Classes="sectionTitle" Text="Export backup" VerticalAlignment="Center"/>
+                        <TextBlock Classes="sectionTitle" Text="{DynamicResource Loc.d6dfd0f0828004b8}" VerticalAlignment="Center"/>
                     </StackPanel>
                     <TextBlock DockPanel.Dock="Top" Classes="body" Margin="0,14,0,0"
-                               Text="Settings, history, vaults and notes in one encrypted file. Offline, no account."
-                               ToolTip.Tip="Settings, input history, DNS servers, SSH host pins, the Cloudflare vault and your notes, in one AES-256-GCM encrypted file. Fully offline, no account needed."/>
+                               Text="{DynamicResource Loc.c9f27f3fb0aa06ce}"
+                               ToolTip.Tip="{DynamicResource Loc.1d49fbfde245685d}"/>
                     <StackPanel DockPanel.Dock="Top" Margin="0,18,0,0">
-                        <TextBlock Classes="fieldLabel" Text="Backup password"/>
+                        <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.3e39703b6e87031e}"/>
                         <TextBox Classes="field" Text="{Binding Password}" IsUndoEnabled="False" PasswordChar="●" PlaceholderText="At least 6 characters"/>
-                        <TextBlock Classes="hint" Text="Needed to restore. It can't be recovered."/>
+                        <TextBlock Classes="hint" Text="{DynamicResource Loc.ff7f65ac07c08cde}"/>
                     </StackPanel>
                     <Button DockPanel.Dock="Bottom" Name="ExportBtn" Click="OnExport" IsEnabled="{Binding !IsBusy}"
                             Classes="primary action" Margin="0,20,0,0">
                         <StackPanel Orientation="Horizontal" Spacing="8">
                             <Path Classes="glyph" Data="{StaticResource BakGlyphExport}"/>
-                            <TextBlock Text="Export backup" VerticalAlignment="Center"/>
+                            <TextBlock Text="{DynamicResource Loc.d6dfd0f0828004b8}" VerticalAlignment="Center"/>
                         </StackPanel>
                     </Button>
                     <Panel/>
@@ -202,30 +202,30 @@
                         <Border Classes="tile">
                             <Path Classes="glyph" Data="{StaticResource BakGlyphRestore}"/>
                         </Border>
-                        <TextBlock Classes="sectionTitle" Text="Restore backup" VerticalAlignment="Center"/>
+                        <TextBlock Classes="sectionTitle" Text="{DynamicResource Loc.6da1c554212cfc98}" VerticalAlignment="Center"/>
                     </StackPanel>
                     <TextBlock DockPanel.Dock="Top" Classes="body" Margin="0,14,0,0"
-                               Text="Pick an .echoesbak file and enter its password."/>
+                               Text="{DynamicResource Loc.1c32f09cd8f5b661}"/>
                     <StackPanel DockPanel.Dock="Top" Margin="0,18,0,0">
-                        <TextBlock Classes="fieldLabel" Text="Backup password"/>
+                        <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.3e39703b6e87031e}"/>
                         <TextBox Classes="field" Text="{Binding Password}" IsUndoEnabled="False" PasswordChar="●" PlaceholderText="Password used to export"/>
                     </StackPanel>
                     <Border DockPanel.Dock="Top" Margin="0,14,0,0" Padding="12,10" CornerRadius="{StaticResource Radius.Md}" BorderThickness="1"
                             Background="{DynamicResource Warning.Soft}" BorderBrush="{DynamicResource Warning.Border}"
-                            ToolTip.Tip="Existing SSH host pins are kept. Proxy, TLS-skip and Telegram alert switches come back turned off.">
+                            ToolTip.Tip="{DynamicResource Loc.428a35fd9a5faf37}">
                         <Grid ColumnDefinitions="Auto, *" ColumnSpacing="10">
                             <Path Grid.Column="0" Classes="glyph" Data="{StaticResource BakGlyphWarning}"
                                   Stroke="{DynamicResource Warning}" VerticalAlignment="Top"/>
                             <TextBlock Grid.Column="1" FontSize="{StaticResource Font.Small}" Foreground="{DynamicResource Warning}"
                                        TextWrapping="Wrap" LineHeight="17"
-                                       Text="Replaces this device's data. Restart Echoes afterwards."/>
+                                       Text="{DynamicResource Loc.8af52949cbdf8d82}"/>
                         </Grid>
                     </Border>
                     <Button DockPanel.Dock="Bottom" Name="ImportBtn" Click="OnImport" IsEnabled="{Binding !IsBusy}"
                             Classes="secondary action" Margin="0,20,0,0">
                         <StackPanel Orientation="Horizontal" Spacing="8">
                             <Path Classes="glyph" Data="{StaticResource BakGlyphRestore}"/>
-                            <TextBlock Text="Restore" VerticalAlignment="Center"/>
+                            <TextBlock Text="{DynamicResource Loc.a76e13b9839270eb}" VerticalAlignment="Center"/>
                         </StackPanel>
                     </Button>
                     <Panel/>
@@ -240,11 +240,11 @@
                         <Panel>
                             <TextBlock Text="{Binding Status}" IsVisible="{Binding !IsBusy}"
                                        FontSize="{StaticResource Font.Body}" TextWrapping="Wrap" LineHeight="19"/>
-                            <TextBlock Text="Working…" IsVisible="{Binding IsBusy}"
+                            <TextBlock Text="{DynamicResource Loc.5474eef8d0f179c7}" IsVisible="{Binding IsBusy}"
                                        FontSize="{StaticResource Font.Body}" TextWrapping="Wrap" LineHeight="19"/>
                         </Panel>
                         <!-- Android, after a restore: Echoes starts again with the restored data -->
-                        <Button Classes="primary" Content="Restart now" HorizontalAlignment="Left"
+                        <Button Classes="primary" Content="{DynamicResource Loc.09af1002abafb2da}" HorizontalAlignment="Left"
                                 IsVisible="{Binding CanRestartNow}" Command="{Binding RestartNowCommand}"/>
                     </StackPanel>
                 </Grid>

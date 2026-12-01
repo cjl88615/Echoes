@@ -1,0 +1,35 @@
+{
+  "phase": "restore-zh",
+  "pid": 1815229,
+  "passed": 5,
+  "failed": 0,
+  "total": 5,
+  "results": [
+    {
+      "name": "saved-language-restore-zh",
+      "status": "PASS",
+      "detail": "zh-CN"
+    },
+    {
+      "name": "profile-isolation",
+      "status": "PASS",
+      "detail": "/root/taliabudrive/\u667A\u80FD\u4F53\u5DE5\u4F5C\u53F0/Hermes31/Workspaces/IT-Android/ui-checks/tools/IT.UiChecks/evidence/20261201T135348626070Z/isolated-profile"
+    },
+    {
+      "name": "real-shell-and-about",
+      "status": "PASS",
+      "detail": 22
+    },
+    {
+      "name": "restored-control-label",
+      "status": "PASS",
+      "detail": "Ping"
+    },
+    {
+      "name": "profile-language-durable",
+      "status": "PASS",
+      "detail": "zh-CN"
+    }
+  ],
+  "limits": "Headless Linux: not Android device/font/touch acceptance; network namespace isolated; App startup services skipped; updater state held Checking."
+}

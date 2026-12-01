@@ -436,7 +436,7 @@
         <Border Grid.Row="0" Classes="card" Padding="12">
             <StackPanel Spacing="8">
                 <StackPanel>
-                    <TextBlock Classes="fieldLabel" Text="Site or server"/>
+                    <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.f4a4c2af15d4a10d}"/>
                     <Grid ColumnDefinitions="*, Auto" ColumnSpacing="8">
                         <AutoCompleteBox x:Name="TargetBox" Classes="field"
                                          helpers:InputAssist.SelectAllOnFocus="True" helpers:InputAssist.PasteMode="Endpoint"
@@ -444,17 +444,17 @@
                                          Text="{Binding Target}" ItemsSource="{Binding TargetHistory}"
                                          FilterMode="ContainsOrdinal" MinimumPrefixLength="0"
                                          PlaceholderText="A site, URL or host:port, e.g. example.com"
-                                         AutomationProperties.Name="Site or server to diagnose">
+                                         AutomationProperties.Name="{DynamicResource Loc.6f6a30675dd577f7}">
                             <AutoCompleteBox.KeyBindings>
                                 <KeyBinding Gesture="Enter" Command="{Binding ToggleRunCommand}"/>
                             </AutoCompleteBox.KeyBindings>
                         </AutoCompleteBox>
                         <Button Grid.Column="1" x:Name="RunButton" Classes="toggle" MinWidth="100"
                                 Command="{Binding ToggleRunCommand}" Classes.active="{Binding IsRunning}"
-                                ToolTip.Tip="Run every check and say what's wrong">
+                                ToolTip.Tip="{DynamicResource Loc.72eea33313a92a12}">
                             <Panel>
-                                <TextBlock Text="Diagnose" IsVisible="{Binding !IsRunning}"/>
-                                <TextBlock Text="Stop" IsVisible="{Binding IsRunning}"/>
+                                <TextBlock Text="{DynamicResource Loc.64dd65edfeaabd10}" IsVisible="{Binding !IsRunning}"/>
+                                <TextBlock Text="{DynamicResource Loc.cae7d57bc067a514}" IsVisible="{Binding IsRunning}"/>
                             </Panel>
                         </Button>
                     </Grid>
@@ -465,13 +465,13 @@
                      by the styles above (wide / narrow), not here, so either layout can win. -->
                 <Grid x:Name="OptionsRow" helpers:Responsive.BreakWidth="680" ColumnDefinitions="Auto, *, Auto, Auto"
                       RowDefinitions="Auto, Auto" ColumnSpacing="12">
-                    <CheckBox x:Name="ProxyToggle" Content="Proxy" IsChecked="{Binding UseProxy}"
-                              ToolTip.Tip="Also run the checks through a proxy: http://, https://, socks4:// or socks5://"/>
+                    <CheckBox x:Name="ProxyToggle" Content="{DynamicResource Loc.a68ee4167406a050}" IsChecked="{Binding UseProxy}"
+                              ToolTip.Tip="{DynamicResource Loc.22b95aa0e00c538d}"/>
                     <ComboBox x:Name="IfaceBox" Classes="field optIface" HorizontalAlignment="Stretch" VerticalAlignment="Center"
                               ItemsSource="{Binding Iface.Options}" SelectedItem="{Binding Iface.Selected}"
                               IsEnabled="{Binding !IsRunning}" DropDownOpened="IfaceBox_DropDownOpened"
-                              AutomationProperties.Name="Interface"
-                              ToolTip.Tip="The network interface every check leaves from (Wi-Fi, Ethernet, a VPN). With one chosen, the lookups the system's resolver would make go to that interface's DNS servers, through it. Default route: the system chooses">
+                              AutomationProperties.Name="{DynamicResource Loc.c26b3ed4ce70e202}"
+                              ToolTip.Tip="{DynamicResource Loc.057d7da54211b68b}">
                         <ComboBox.ItemTemplate>
                             <DataTemplate x:DataType="vm:IfaceOption">
                                 <TextBlock Text="{Binding Label}" TextTrimming="CharacterEllipsis" ToolTip.Tip="{Binding Tip}"/>
@@ -481,7 +481,7 @@
                         <ComboBox.SelectionBoxItemTemplate>
                             <DataTemplate x:DataType="vm:IfaceOption">
                                 <Grid ColumnDefinitions="Auto, *">
-                                    <TextBlock Classes="inLabel" Margin="0,0,8,0" Text="Interface"/>
+                                    <TextBlock Classes="inLabel" Margin="0,0,8,0" Text="{DynamicResource Loc.c26b3ed4ce70e202}"/>
                                     <TextBlock Grid.Column="1" Text="{Binding Label}" TextTrimming="CharacterEllipsis"
                                                VerticalAlignment="Center"/>
                                 </Grid>
@@ -491,18 +491,18 @@
                     <TextBox x:Name="OverrideBox" Classes="field optIp" Text="{Binding OverrideIp}"
                              helpers:InputAssist.SelectAllOnFocus="True" helpers:InputAssist.PasteMode="Ip"
                              PlaceholderText="from DNS"
-                             ToolTip.Tip="Connect to this IP instead of the DNS answer (like curl --resolve); TLS and HTTP still use the site's name"
-                             AutomationProperties.Name="IP to connect to">
+                             ToolTip.Tip="{DynamicResource Loc.9df1d553a9fb84a2}"
+                             AutomationProperties.Name="{DynamicResource Loc.100adede8359fae4}">
                         <TextBox.InnerLeftContent>
-                            <TextBlock Classes="inLabel" Text="IP"/>
+                            <TextBlock Classes="inLabel" Text="{DynamicResource Loc.bf5505174a73b283}"/>
                         </TextBox.InnerLeftContent>
                         <TextBox.KeyBindings>
                             <KeyBinding Gesture="Enter" Command="{Binding ToggleRunCommand}"/>
                         </TextBox.KeyBindings>
                     </TextBox>
                     <Button Grid.Column="3" x:Name="ImportButton" Classes="ghost" Command="{Binding OpenImportCommand}"
-                            ToolTip.Tip="Send a request copied from the browser (developer tools › Network › Copy as cURL, fetch, PowerShell or HAR) with all its headers"
-                            AutomationProperties.Name="Import a request">
+                            ToolTip.Tip="{DynamicResource Loc.bc4dbe03f237e44a}"
+                            AutomationProperties.Name="{DynamicResource Loc.0182c5d82124d640}">
                         <TextBlock Classes="importLabel"/>
                     </Button>
                 </Grid>
@@ -515,13 +515,13 @@
                                      Text="{Binding ProxyAddress}" ItemsSource="{Binding ProxyHistory}"
                                      FilterMode="ContainsOrdinal" MinimumPrefixLength="0"
                                      PlaceholderText="Proxy, e.g. socks5://127.0.0.1:1080"
-                                     ToolTip.Tip="http://, https://, socks4:// or socks5:// — host:port alone is detected"
-                                     AutomationProperties.Name="Proxy address"/>
+                                     ToolTip.Tip="{DynamicResource Loc.bfa047d3ecb967ac}"
+                                     AutomationProperties.Name="{DynamicResource Loc.dba97df7f8090783}"/>
                     <TextBox x:Name="ProxyUserBox" Classes="field proxyUser" Text="{Binding ProxyUser}" PlaceholderText="User"
-                             ToolTip.Tip="Only if the proxy wants a login" AutomationProperties.Name="Proxy user"/>
+                             ToolTip.Tip="{DynamicResource Loc.44bed6fad00262dc}" AutomationProperties.Name="{DynamicResource Loc.2c9a85981c4575fb}"/>
                     <TextBox x:Name="ProxyPassBox" Classes="field proxyPass" Text="{Binding ProxyPass}" PlaceholderText="Password"
-                             PasswordChar="•" IsUndoEnabled="False" ToolTip.Tip="Stored encrypted on this device"
-                             AutomationProperties.Name="Proxy password"/>
+                             PasswordChar="•" IsUndoEnabled="False" ToolTip.Tip="{DynamicResource Loc.ee7c438f8a2073e1}"
+                             AutomationProperties.Name="{DynamicResource Loc.3978a115c6584496}"/>
                 </Grid>
 
                 <!-- a request copied from the browser: pasted here, kept sealed on this device -->
@@ -529,8 +529,8 @@
                     <TextBox x:Name="ImportBox" Classes="field multiline mono" Classes.invalid="{Binding HasImportError}"
                              Text="{Binding ImportText}" AcceptsReturn="True" TextWrapping="Wrap" Height="104"
                              FontSize="{StaticResource Font.Small}"
-                             ToolTip.Tip="In the browser: developer tools (F12) › Network › right-click the request › Copy. Its cookies stay on this device, sealed"
-                             AutomationProperties.Name="Request to import">
+                             ToolTip.Tip="{DynamicResource Loc.e83ee2a39391b959}"
+                             AutomationProperties.Name="{DynamicResource Loc.480a8456d155bab1}">
                         <TextBox.KeyBindings>
                             <KeyBinding Gesture="Escape" Command="{Binding CloseImportCommand}"/>
                             <KeyBinding Gesture="Ctrl+Enter" Command="{Binding ImportRequestCommand}"/>
@@ -539,22 +539,22 @@
                     <Grid ColumnDefinitions="*, Auto, Auto" ColumnSpacing="8">
                         <TextBlock Classes="hint error" Text="{Binding ImportError}" IsVisible="{Binding HasImportError}"/>
                         <Panel Classes="importAbout" IsVisible="{Binding !HasImportError}">
-                            <TextBlock Classes="hint" Text="HTTPS / HTTP sends it as it is."
-                                       ToolTip.Tip="Its method, path and query, every header (cookies too) and its body, to the site's address (or the IP above)"/>
+                            <TextBlock Classes="hint" Text="{DynamicResource Loc.7cce60704fa992e5}"
+                                       ToolTip.Tip="{DynamicResource Loc.bff375da0ea6a3a0}"/>
                         </Panel>
-                        <Button Grid.Column="1" Classes="ghost" Content="Cancel" Command="{Binding CloseImportCommand}"/>
-                        <Button Grid.Column="2" Classes="primary" Content="Import" Command="{Binding ImportRequestCommand}"/>
+                        <Button Grid.Column="1" Classes="ghost" Content="{DynamicResource Loc.19766ed6ccb2f4a3}" Command="{Binding CloseImportCommand}"/>
+                        <Button Grid.Column="2" Classes="primary" Content="{DynamicResource Loc.2cff9baabf56ca00}" Command="{Binding ImportRequestCommand}"/>
                     </Grid>
                 </StackPanel>
 
                 <!-- the imported request: what it is (all of it, masked, in the tooltip), and a way to drop it -->
                 <Border x:Name="RequestLine" Classes="reqLine" IsVisible="{Binding ShowRequestLine}">
                     <Grid ColumnDefinitions="Auto, *, Auto" ColumnSpacing="8">
-                        <Border Classes="badge accent" Padding="6,1"><TextBlock Text="Request"/></Border>
+                        <Border Classes="badge accent" Padding="6,1"><TextBlock Text="{DynamicResource Loc.59f03d642b41e22f}"/></Border>
                         <TextBlock Grid.Column="1" Classes="reqText" Classes.idle="{Binding !RequestApplies}"
                                    Text="{Binding RequestLineText}" ToolTip.Tip="{Binding RequestTip}"/>
                         <Button Grid.Column="2" Classes="icon drop" Command="{Binding DropRequestCommand}"
-                                ToolTip.Tip="Drop the imported request" AutomationProperties.Name="Drop the imported request">
+                                ToolTip.Tip="{DynamicResource Loc.737acc2de7bfab72}" AutomationProperties.Name="{DynamicResource Loc.737acc2de7bfab72}">
                             <Path Data="{StaticResource DocGlyphClose}" Width="14" Height="14" Stretch="None"/>
                         </Button>
                     </Grid>
@@ -576,7 +576,7 @@
                                Classes.down="{Binding CardDown}" Classes.unknown="{Binding CardUnknown}"/>
                     <SelectableTextBlock x:Name="VerdictText" Classes="vText" Text="{Binding CardText}"/>
                     <TextBlock Classes="vAdvice" IsVisible="{Binding HasAdvice}">
-                        <Run Text="What to do: " FontWeight="SemiBold" Foreground="{DynamicResource Text.Primary}"/><Run Text="{Binding CardAdvice}"/>
+                        <Run Text="{DynamicResource Loc.9c703428da4db2b1}" FontWeight="SemiBold" Foreground="{DynamicResource Text.Primary}"/><Run Text="{Binding CardAdvice}"/>
                     </TextBlock>
                 </StackPanel>
             </Grid>
@@ -589,17 +589,17 @@
                      under it (placed by the OutputBar styles, not here, so either layout can win) -->
                 <Grid Grid.Row="0" x:Name="OutputBar" ColumnDefinitions="Auto, *, Auto, Auto" RowDefinitions="Auto, Auto"
                       Margin="12,6,8,6" ColumnSpacing="8">
-                    <ListBox x:Name="ViewSwitch" Classes="modeSwitch" SelectedIndex="{Binding ViewIndex}" AutomationProperties.Name="Show">
+                    <ListBox x:Name="ViewSwitch" Classes="modeSwitch" SelectedIndex="{Binding ViewIndex}" AutomationProperties.Name="{DynamicResource Loc.0df6f1cad36c49da}">
                         <ListBox.ItemsPanel>
                             <ItemsPanelTemplate><UniformGrid Rows="1"/></ItemsPanelTemplate>
                         </ListBox.ItemsPanel>
-                        <ListBoxItem ToolTip.Tip="Every check, its finding and its steps">Checks</ListBoxItem>
-                        <ListBoxItem ToolTip.Tip="Every step of the last run with its time, as text you can select and copy">Log</ListBoxItem>
-                        <ListBoxItem ToolTip.Tip="What the site sent back to the HTTP and HTTPS checks: the page, a block page, an error, as it came">Response</ListBoxItem>
+                        <ListBoxItem ToolTip.Tip="{DynamicResource Loc.1944b8f350e14640}">Checks</ListBoxItem>
+                        <ListBoxItem ToolTip.Tip="{DynamicResource Loc.f4fb6668bed6cdfb}">Log</ListBoxItem>
+                        <ListBoxItem ToolTip.Tip="{DynamicResource Loc.a4c6da061f2b2a75}">Response</ListBoxItem>
                     </ListBox>
-                    <CheckBox x:Name="DetailsToggle" Classes="barDetails" Content="Details" IsChecked="{Binding ShowDetails}"
+                    <CheckBox x:Name="DetailsToggle" Classes="barDetails" Content="{DynamicResource Loc.45989de49fb7f66d}" IsChecked="{Binding ShowDetails}"
                               VerticalAlignment="Center" MinHeight="0" IsVisible="{Binding ShowChecks}"
-                              ToolTip.Tip="Show every step of every check (a problem check opens on its own)"/>
+                              ToolTip.Tip="{DynamicResource Loc.e11106d864299453}"/>
                     <Button x:Name="CopyButton" Classes="ghost barCopy" Content="{Binding CopyText}"
                             Command="{Binding CopyCommand}" IsEnabled="{Binding CanCopy}" ToolTip.Tip="{Binding CopyTip}"
                             IsVisible="{Binding !ShowResponse}"/>
@@ -612,7 +612,7 @@
                         <Panel Margin="14,10,12,12">
                             <SelectableTextBlock Classes="logText" Text="{Binding LogText}" IsVisible="{Binding HasLog}"/>
                             <TextBlock Classes="hint" IsVisible="{Binding !HasLog}" VerticalAlignment="Top"
-                                       Text="Run a diagnosis: every step is logged here with its time."/>
+                                       Text="{DynamicResource Loc.cd6ad744d6bc7421}"/>
                         </Panel>
                     </DataTemplate></ctl:Deferred>
                 </ScrollViewer>
@@ -622,7 +622,7 @@
                         <Grid Margin="12,8,12,12" RowDefinitions="Auto, *" RowSpacing="8">
                             <ComboBox Classes="field" ItemsSource="{Binding Responses}" SelectedItem="{Binding SelectedResponse}"
                                       IsVisible="{Binding HasManyResponses}" HorizontalAlignment="Stretch" MaxWidth="560"
-                                      AutomationProperties.Name="Which answer">
+                                      AutomationProperties.Name="{DynamicResource Loc.ca60bfd46639c058}">
                                 <ComboBox.ItemTemplate>
                                     <DataTemplate x:DataType="vm:HttpResponseViewModel">
                                         <TextBlock Text="{Binding PickText}" TextTrimming="CharacterEllipsis"/>
@@ -635,7 +635,7 @@
                                 <ctl:ResponseView DataContext="{Binding SelectedResponse}"/>
                             </Panel>
                             <TextBlock Grid.Row="1" Classes="hint" IsVisible="{Binding !HasResponses}" VerticalAlignment="Top"
-                                       Text="Run a diagnosis: what the site sends back to the HTTP and HTTPS checks shows here (its body and its headers)."/>
+                                       Text="{DynamicResource Loc.edf51bf518fe815e}"/>
                         </Grid>
                     </DataTemplate>
                 </ctl:Deferred>

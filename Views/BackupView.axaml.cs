@@ -10,7 +10,7 @@ namespace Echoes.Views;
 
 public partial class BackupView : UserControl
 {
-    private static readonly FilePickerFileType EchoesBackup = new("Echoes backup")
+    private static readonly FilePickerFileType EchoesBackup = new("IT backup")
     {
         Patterns = new[] { "*.echoesbak" }
     };
@@ -70,7 +70,7 @@ public partial class BackupView : UserControl
         {
             file = await top.StorageProvider.SaveFilePickerAsync(new FilePickerSaveOptions
             {
-                Title = "Export Echoes backup",
+                Title = "Export IT backup",
                 SuggestedFileName = "echoes-backup",
                 DefaultExtension = "echoesbak",
                 FileTypeChoices = new[] { EchoesBackup }
@@ -104,7 +104,7 @@ public partial class BackupView : UserControl
         {
             files = await top.StorageProvider.OpenFilePickerAsync(new FilePickerOpenOptions
             {
-                Title = "Import Echoes backup",
+                Title = "Import IT backup",
                 AllowMultiple = false,
                 FileTypeFilter = new[] { EchoesBackup }
             });
@@ -120,9 +120,9 @@ public partial class BackupView : UserControl
                 data = await BackupVault.ReadFileAsync(stream);   // magic checked first, size capped
             string note = await vm.ApplyImportAsync(data);   // throws on wrong password / bad file
             // a phone user doesn't "restart an app": Android does it with a tap, iOS says how
-            string restart = AppPlatform.RestartApp is not null ? "Restart Echoes to load it"
-                : OperatingSystem.IsIOS() ? "Close Echoes in the app switcher and open it again to load it"
-                : "Restart Echoes now to load it";
+            string restart = AppPlatform.RestartApp is not null ? "Restart IT to load it"
+                : OperatingSystem.IsIOS() ? "Close IT in the app switcher and open it again to load it"
+                : "Restart IT now to load it";
             vm.Status = $"Imported ✓  {restart}: until then, changes aren't saved."
                         + (note.Length > 0 ? "\n" + note : string.Empty);
             vm.CanRestartNow = AppPlatform.RestartApp is not null;

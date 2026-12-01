@@ -627,40 +627,40 @@
                 <Grid ColumnDefinitions="Auto, *, Auto, Auto" RowDefinitions="Auto, Auto" ColumnSpacing="8">
                     <ComboBox x:Name="MethodBox" Classes="field" ItemsSource="{Binding HttpMethods}" SelectedItem="{Binding HttpMethod}"
                               MinWidth="104" FontFamily="{StaticResource MonoFont}" FontWeight="SemiBold"
-                              AutomationProperties.Name="Method"/>
+                              AutomationProperties.Name="{DynamicResource Loc.52a0f9b65b278850}"/>
                     <AutoCompleteBox x:Name="UrlBox" Classes="field" helpers:InputAssist.SelectAllOnFocus="True" Text="{Binding Url}"
                                      ItemsSource="{Binding UrlHistory}" FilterMode="ContainsOrdinal" MinimumPrefixLength="0"
                                      PlaceholderText="URL or curl command"
-                                     ToolTip.Tip="Enter a URL, or paste a curl command (bash, cmd or PowerShell) to import it whole"
-                                     AutomationProperties.Name="URL">
+                                     ToolTip.Tip="{DynamicResource Loc.01515cc1223f5c20}"
+                                     AutomationProperties.Name="{DynamicResource Loc.e7a241debad56609}">
                         <AutoCompleteBox.KeyBindings>
                             <KeyBinding Gesture="Enter" Command="{Binding ToggleCurlCommand}"/>
                         </AutoCompleteBox.KeyBindings>
                         <AutoCompleteBox.InnerRightContent>
                             <Button x:Name="UrlPasteButton" Classes="pasteBtn" Focusable="False" Click="OnUrlPasteClick"
-                                    ToolTip.Tip="Paste a URL — or a curl command, imported whole" AutomationProperties.Name="Paste">
+                                    ToolTip.Tip="{DynamicResource Loc.517a078437e2f0ae}" AutomationProperties.Name="{DynamicResource Loc.f3380f7b44bd70af}">
                                 <Path Data="{StaticResource CurlPasteIcon}" Stretch="Uniform" Width="14" Height="14"/>
                             </Button>
                         </AutoCompleteBox.InnerRightContent>
                     </AutoCompleteBox>
                     <Button x:Name="SendButton" Classes="toggle" Command="{Binding ToggleCurlCommand}"
-                            MinWidth="88" Classes.active="{Binding IsWorking}" ToolTip.Tip="Send (Enter, Ctrl+Enter)">
+                            MinWidth="88" Classes.active="{Binding IsWorking}" ToolTip.Tip="{DynamicResource Loc.d4b5455db3fe388d}">
                         <Panel>
-                            <TextBlock Text="Send" IsVisible="{Binding !IsWorking}"/>
-                            <TextBlock Text="Stop" IsVisible="{Binding IsWorking}"/>
+                            <TextBlock Text="{DynamicResource Loc.f6f4688ff23d50c6}" IsVisible="{Binding !IsWorking}"/>
+                            <TextBlock Text="{DynamicResource Loc.cae7d57bc067a514}" IsVisible="{Binding IsWorking}"/>
                         </Panel>
                     </Button>
-                    <Button x:Name="MoreButton" Grid.Column="3" Classes="icon" ToolTip.Tip="Import, save, copy as curl"
-                            AutomationProperties.Name="More actions">
+                    <Button x:Name="MoreButton" Grid.Column="3" Classes="icon" ToolTip.Tip="{DynamicResource Loc.72c1a3d540972151}"
+                            AutomationProperties.Name="{DynamicResource Loc.f8d46c2570e70736}">
                         <Path Classes="glyph dots" Data="{StaticResource CurlGlyphMore}"/>
                         <Button.Flyout>
                             <MenuFlyout Placement="BottomEdgeAlignedRight">
-                                <MenuItem Header="Import curl command…" Command="{Binding OpenImportCommand}"/>
-                                <MenuItem Header="Copy as curl" Command="{Binding CopyAsCurlCommand}"/>
+                                <MenuItem Header="{DynamicResource Loc.f2a36b9013e5cfa2}" Command="{Binding OpenImportCommand}"/>
+                                <MenuItem Header="{DynamicResource Loc.966759cd69cea693}" Command="{Binding CopyAsCurlCommand}"/>
                                 <Separator/>
                                 <MenuItem Header="{Binding SaveMenuText}" Command="{Binding SaveRequestCommand}" InputGesture="Ctrl+S"/>
-                                <MenuItem Header="Save as new…" Command="{Binding OpenSaveCommand}"/>
-                                <MenuItem Header="New request" Command="{Binding NewRequestCommand}"/>
+                                <MenuItem Header="{DynamicResource Loc.8aeaee33f0cfa0c1}" Command="{Binding OpenSaveCommand}"/>
+                                <MenuItem Header="{DynamicResource Loc.5977ded363b21808}" Command="{Binding NewRequestCommand}"/>
                             </MenuFlyout>
                         </Button.Flyout>
                     </Button>
@@ -669,7 +669,7 @@
                 <!-- what isn't default (a click opens Options) + the saved request this is -->
                 <WrapPanel IsVisible="{Binding HasOptionChips}" ItemSpacing="6" LineSpacing="6">
                     <Button Classes="chip saved" IsVisible="{Binding HasSavedName}" Command="{Binding OpenSaveCommand}"
-                            ToolTip.Tip="Opened from Saved — Ctrl+S saves the changes to it">
+                            ToolTip.Tip="{DynamicResource Loc.5a6230c0c1a3813c}">
                         <TextBlock Text="{Binding CurrentSavedName}" MaxWidth="220" TextTrimming="CharacterEllipsis"/>
                     </Button>
                     <ItemsControl ItemsSource="{Binding OptionChips}">
@@ -678,7 +678,7 @@
                         </ItemsControl.ItemsPanel>
                         <ItemsControl.ItemTemplate>
                             <DataTemplate x:DataType="x:String">
-                                <Button Classes="chip" Content="{Binding}" Click="OnChipClick" ToolTip.Tip="Change in Request › Options"/>
+                                <Button Classes="chip" Content="{Binding}" Click="OnChipClick" ToolTip.Tip="{DynamicResource Loc.79333f60bab2c818}"/>
                             </DataTemplate>
                         </ItemsControl.ItemTemplate>
                     </ItemsControl>
@@ -690,7 +690,7 @@
                         <SelectableTextBlock Text="{Binding NoteText}" TextWrapping="Wrap" VerticalAlignment="Center"
                                              FontSize="{StaticResource Font.Small}" Foreground="{DynamicResource Text.Secondary}"/>
                         <Button Grid.Column="1" Classes="quiet" Height="24" Width="24" Command="{Binding DismissNoteCommand}"
-                                ToolTip.Tip="Dismiss" AutomationProperties.Name="Dismiss">
+                                ToolTip.Tip="{DynamicResource Loc.48845bff334a50a5}" AutomationProperties.Name="{DynamicResource Loc.48845bff334a50a5}">
                             <Path Classes="glyph" Data="{StaticResource CurlGlyphClose}"/>
                         </Button>
                     </Grid>
@@ -701,8 +701,8 @@
                     <TextBox Classes="field multiline code" Text="{Binding ImportText}" AcceptsReturn="True" TextWrapping="Wrap"
                              Height="120" Classes.invalid="{Binding HasImportError}"
                              PlaceholderText="Paste a curl command"
-                             ToolTip.Tip="A curl command in bash, cmd or PowerShell form, e.g. from a browser's Copy as cURL, Postman or the docs"
-                             AutomationProperties.Name="curl command to import">
+                             ToolTip.Tip="{DynamicResource Loc.efc5d0f7343b0bd6}"
+                             AutomationProperties.Name="{DynamicResource Loc.d62da4e205c6ab80}">
                         <TextBox.KeyBindings>
                             <KeyBinding Gesture="Escape" Command="{Binding CloseImportCommand}"/>
                             <KeyBinding Gesture="Ctrl+Enter" Command="{Binding ImportFromPanelCommand}"/>
@@ -712,24 +712,24 @@
                         <TextBlock Classes="hint" Text="{Binding ImportError}" IsVisible="{Binding HasImportError}"
                                    Foreground="{DynamicResource Danger}" VerticalAlignment="Center"/>
                         <TextBlock Classes="hint" IsVisible="{Binding !HasImportError}" VerticalAlignment="Center"
-                                   Text="Fills in the whole request."
-                                   ToolTip.Tip="Method, URL, headers, cookies, body, auth and options are filled in"/>
-                        <Button Grid.Column="1" Classes="ghost" Content="Cancel" Command="{Binding CloseImportCommand}"/>
-                        <Button Grid.Column="2" Classes="primary" Content="Import" Command="{Binding ImportFromPanelCommand}"/>
+                                   Text="{DynamicResource Loc.4a5b634db3d728f0}"
+                                   ToolTip.Tip="{DynamicResource Loc.6398e0a3bebfc913}"/>
+                        <Button Grid.Column="1" Classes="ghost" Content="{DynamicResource Loc.19766ed6ccb2f4a3}" Command="{Binding CloseImportCommand}"/>
+                        <Button Grid.Column="2" Classes="primary" Content="{DynamicResource Loc.2cff9baabf56ca00}" Command="{Binding ImportFromPanelCommand}"/>
                     </Grid>
                 </StackPanel>
 
                 <!-- Save panel -->
                 <Grid IsVisible="{Binding IsSaveOpen}" ColumnDefinitions="*, Auto, Auto" ColumnSpacing="8">
                     <TextBox x:Name="SaveNameBox" Classes="field" Text="{Binding SaveName}" PlaceholderText="Name"
-                             AutomationProperties.Name="Name for the saved request">
+                             AutomationProperties.Name="{DynamicResource Loc.270df548b67988ac}">
                         <TextBox.KeyBindings>
                             <KeyBinding Gesture="Enter" Command="{Binding ConfirmSaveCommand}"/>
                             <KeyBinding Gesture="Escape" Command="{Binding CloseSaveCommand}"/>
                         </TextBox.KeyBindings>
                     </TextBox>
-                    <Button Grid.Column="1" Classes="ghost" Content="Cancel" Command="{Binding CloseSaveCommand}"/>
-                    <Button Grid.Column="2" Classes="primary" Content="Save" Command="{Binding ConfirmSaveCommand}"/>
+                    <Button Grid.Column="1" Classes="ghost" Content="{DynamicResource Loc.19766ed6ccb2f4a3}" Command="{Binding CloseSaveCommand}"/>
+                    <Button Grid.Column="2" Classes="primary" Content="{DynamicResource Loc.1509f561f2416598}" Command="{Binding ConfirmSaveCommand}"/>
                 </Grid>
             </StackPanel>
         </Border>
@@ -741,7 +741,7 @@
             </TabControl.ItemsPanel>
 
             <!-- ======== REQUEST ======== -->
-            <TabItem Header="Request">
+            <TabItem Header="{DynamicResource Loc.59f03d642b41e22f}">
                 <ctl:Deferred><DataTemplate x:DataType="vm:CurlViewModel">
                 <TabControl SelectedIndex="{Binding RequestTabIndex}" Padding="0,10,0,0">
                     <TabControl.ItemsPanel>
@@ -752,7 +752,7 @@
                     <TabItem>
                         <TabItem.Header>
                             <StackPanel Orientation="Horizontal" Spacing="5">
-                                <TextBlock Text="Params"/>
+                                <TextBlock Text="{DynamicResource Loc.7ffdd4b4c44c366a}"/>
                                 <Border Classes="count" IsVisible="{Binding ParamsBadge, Converter={x:Static StringConverters.IsNotNullOrEmpty}}">
                                     <TextBlock Text="{Binding ParamsBadge}"/>
                                 </Border>
@@ -761,8 +761,8 @@
                         <ctl:Deferred><DataTemplate x:DataType="vm:CurlViewModel">
                         <Grid RowDefinitions="Auto, *, Auto" RowSpacing="6">
                             <Grid ColumnDefinitions="28, 4*, 5*, Auto" ColumnSpacing="6">
-                                <TextBlock Grid.Column="1" Classes="colHead" Text="Key"/>
-                                <TextBlock Grid.Column="2" Classes="colHead kvValueHead" Text="Value"/>
+                                <TextBlock Grid.Column="1" Classes="colHead" Text="{DynamicResource Loc.99a52df3ff3d4994}"/>
+                                <TextBlock Grid.Column="2" Classes="colHead kvValueHead" Text="{DynamicResource Loc.8e37953d23daca5f}"/>
                                 <Border Grid.Column="3" Width="{DynamicResource Control.Height}"/>
                             </Grid>
                             <ScrollViewer Grid.Row="1" HorizontalScrollBarVisibility="Disabled">
@@ -771,11 +771,11 @@
                                     <ItemsControl.ItemTemplate>
                                         <DataTemplate x:DataType="vm:CurlKvRow">
                                             <Grid Classes="kv" ColumnDefinitions="28, 4*, 5*, Auto" RowDefinitions="Auto, Auto" ColumnSpacing="6">
-                                                <CheckBox Classes="rowCheck" IsChecked="{Binding Enabled}" IsVisible="{Binding IsReal}" ToolTip.Tip="Include this parameter"/>
+                                                <CheckBox Classes="rowCheck" IsChecked="{Binding Enabled}" IsVisible="{Binding IsReal}" ToolTip.Tip="{DynamicResource Loc.3e6ddb6193bae15c}"/>
                                                 <TextBox Classes="field kvName" Text="{Binding Name}" PlaceholderText="Add param"/>
                                                 <TextBox Classes="field kvValue" Text="{Binding Value}" PlaceholderText="Value"/>
                                                 <Button Grid.Column="3" Classes="quiet danger" Command="{Binding RemoveCommand}"
-                                                        IsVisible="{Binding IsReal}" ToolTip.Tip="Remove" AutomationProperties.Name="Remove parameter">
+                                                        IsVisible="{Binding IsReal}" ToolTip.Tip="{DynamicResource Loc.c3812fc4acb861d5}" AutomationProperties.Name="{DynamicResource Loc.674964c2c65eda36}">
                                                     <Path Classes="glyph" Data="{StaticResource CurlGlyphClose}"/>
                                                 </Button>
                                                 <Border Grid.Column="3" Width="{DynamicResource Control.Height}" IsVisible="{Binding IsNew}"/>
@@ -783,7 +783,7 @@
                                         </DataTemplate>
                                     </ItemsControl.ItemTemplate>
                                 </ItemsControl>
-                                <TextBlock Classes="hint" Margin="34,2,0,0" Text="Kept in sync with the URL."/>
+                                <TextBlock Classes="hint" Margin="34,2,0,0" Text="{DynamicResource Loc.a13e9fc1fa3c84b9}"/>
                                 </StackPanel>
                             </ScrollViewer>
                         </Grid>
@@ -794,7 +794,7 @@
                     <TabItem>
                         <TabItem.Header>
                             <StackPanel Orientation="Horizontal" Spacing="5">
-                                <TextBlock Text="Headers"/>
+                                <TextBlock Text="{DynamicResource Loc.194e9fe656a1bcab}"/>
                                 <Border Classes="count" IsVisible="{Binding HeadersBadge, Converter={x:Static StringConverters.IsNotNullOrEmpty}}">
                                     <TextBlock Text="{Binding HeadersBadge}"/>
                                 </Border>
@@ -803,15 +803,15 @@
                         <ctl:Deferred><DataTemplate x:DataType="vm:CurlViewModel">
                         <Grid RowDefinitions="Auto, *, Auto" RowSpacing="6">
                             <Grid ColumnDefinitions="28, 4*, 5*, Auto" ColumnSpacing="6">
-                                <TextBlock Grid.Column="1" Classes="colHead" Text="Name" IsVisible="{Binding !HeadersBulk}"/>
-                                <Panel Grid.Column="2" Classes="kvValueHead"><TextBlock Classes="colHead" Text="Value" IsVisible="{Binding !HeadersBulk}"/></Panel>
+                                <TextBlock Grid.Column="1" Classes="colHead" Text="{DynamicResource Loc.dcd1d5223f73b3a9}" IsVisible="{Binding !HeadersBulk}"/>
+                                <Panel Grid.Column="2" Classes="kvValueHead"><TextBlock Classes="colHead" Text="{DynamicResource Loc.8e37953d23daca5f}" IsVisible="{Binding !HeadersBulk}"/></Panel>
                                 <TextBlock Grid.ColumnSpan="3" Classes="colHead" IsVisible="{Binding HeadersBulk}"
-                                           Text="Name: value per line · # turns it off"/>
+                                           Text="{DynamicResource Loc.5bd8eff258524c6f}"/>
                                 <Button Grid.Column="3" Classes="ghost compact" Command="{Binding ToggleHeadersBulkCommand}"
-                                        ToolTip.Tip="Edit all headers as text (paste many at once)">
+                                        ToolTip.Tip="{DynamicResource Loc.4a526c2df6a8b649}">
                                     <Panel>
-                                        <TextBlock Text="Bulk edit" IsVisible="{Binding !HeadersBulk}"/>
-                                        <TextBlock Text="Done" IsVisible="{Binding HeadersBulk}"/>
+                                        <TextBlock Text="{DynamicResource Loc.abdecf7fce8d5b8e}" IsVisible="{Binding !HeadersBulk}"/>
+                                        <TextBlock Text="{DynamicResource Loc.11a6767d5674c7e4}" IsVisible="{Binding HeadersBulk}"/>
                                     </Panel>
                                 </Button>
                             </Grid>
@@ -821,14 +821,14 @@
                                     <ItemsControl.ItemTemplate>
                                         <DataTemplate x:DataType="vm:CurlKvRow">
                                             <Grid Classes="kv" ColumnDefinitions="28, 4*, 5*, Auto" RowDefinitions="Auto, Auto" ColumnSpacing="6">
-                                                <CheckBox Classes="rowCheck" IsChecked="{Binding Enabled}" IsVisible="{Binding IsReal}" ToolTip.Tip="Send this header"/>
+                                                <CheckBox Classes="rowCheck" IsChecked="{Binding Enabled}" IsVisible="{Binding IsReal}" ToolTip.Tip="{DynamicResource Loc.a34fa651069bed06}"/>
                                                 <AutoCompleteBox Classes="field kvName" Text="{Binding Name}" PlaceholderText="Add header"
                                                                  ItemsSource="{x:Static vm:CurlViewModel.CommonHeaderNames}"
                                                                  FilterMode="StartsWith" MinimumPrefixLength="1"/>
                                                 <AutoCompleteBox Classes="field kvValue" Text="{Binding Value}" PlaceholderText="Value"
                                                                  ItemsSource="{Binding ValueSuggestions}" FilterMode="StartsWith" MinimumPrefixLength="0"/>
                                                 <Button Grid.Column="3" Classes="quiet danger" Command="{Binding RemoveCommand}"
-                                                        IsVisible="{Binding IsReal}" ToolTip.Tip="Remove" AutomationProperties.Name="Remove header">
+                                                        IsVisible="{Binding IsReal}" ToolTip.Tip="{DynamicResource Loc.c3812fc4acb861d5}" AutomationProperties.Name="{DynamicResource Loc.e42db5eb1789af39}">
                                                     <Path Classes="glyph" Data="{StaticResource CurlGlyphClose}"/>
                                                 </Button>
                                                 <Border Grid.Column="3" Width="{DynamicResource Control.Height}" IsVisible="{Binding IsNew}"/>
@@ -840,7 +840,7 @@
                                 </StackPanel>
                             </ScrollViewer>
                             <TextBox Grid.Row="1" Classes="field multiline code" IsVisible="{Binding HeadersBulk}" Text="{Binding HeadersBulkText}"
-                                     ToolTip.Tip="One header per line as Name: value. Start a line with # to switch it off."
+                                     ToolTip.Tip="{DynamicResource Loc.408c97858015a494}"
                                      AcceptsReturn="True" TextWrapping="NoWrap" ScrollViewer.HorizontalScrollBarVisibility="Auto"
                                      PlaceholderText="Content-Type: application/json&#x0a;Authorization: Bearer …&#x0a;# X-Off: not sent"/>
                         </Grid>
@@ -851,7 +851,7 @@
                     <TabItem>
                         <TabItem.Header>
                             <StackPanel Orientation="Horizontal" Spacing="5">
-                                <TextBlock Text="Body"/>
+                                <TextBlock Text="{DynamicResource Loc.6ccaa6415b5ee449}"/>
                                 <Border Classes="count" IsVisible="{Binding BodyBadge, Converter={x:Static StringConverters.IsNotNullOrEmpty}}">
                                     <TextBlock Text="{Binding BodyBadge}"/>
                                 </Border>
@@ -860,32 +860,32 @@
                         <ctl:Deferred><DataTemplate x:DataType="vm:CurlViewModel">
                         <Grid RowDefinitions="Auto, *, Auto" RowSpacing="8">
                             <WrapPanel ItemSpacing="8" LineSpacing="8">
-                                <ListBox Classes="switch" SelectedIndex="{Binding BodyModeIndex}" AutomationProperties.Name="Body type">
-                                    <ListBoxItem Content="None"/>
-                                    <ListBoxItem Content="Raw" ToolTip.Tip="JSON, XML, text …"/>
-                                    <ListBoxItem Content="Form" ToolTip.Tip="application/x-www-form-urlencoded"/>
-                                    <ListBoxItem Content="Multipart" ToolTip.Tip="multipart/form-data — fields and files"/>
-                                    <ListBoxItem Content="File" ToolTip.Tip="A file sent as the whole body"/>
+                                <ListBox Classes="switch" SelectedIndex="{Binding BodyModeIndex}" AutomationProperties.Name="{DynamicResource Loc.4cf56472aa1cd813}">
+                                    <ListBoxItem Content="{DynamicResource Loc.dc937b59892604f5}"/>
+                                    <ListBoxItem Content="{DynamicResource Loc.848123d14f84faa2}" ToolTip.Tip="{DynamicResource Loc.96171357781d48f4}"/>
+                                    <ListBoxItem Content="{DynamicResource Loc.2e0e960ab3204127}" ToolTip.Tip="{DynamicResource Loc.70f1a50a42c5c345}"/>
+                                    <ListBoxItem Content="{DynamicResource Loc.31d45ab3fe83017d}" ToolTip.Tip="{DynamicResource Loc.e1acd921d494450f}"/>
+                                    <ListBoxItem Content="{DynamicResource Loc.50009ce1da4d15e1}" ToolTip.Tip="{DynamicResource Loc.0b7849609769e543}"/>
                                 </ListBox>
                                 <ComboBox Classes="field" ItemsSource="{Binding RawTypeNames}" SelectedIndex="{Binding RawTypeIndex}"
                                           IsVisible="{Binding BodyIsRaw}" MinWidth="112" HorizontalAlignment="Left"
-                                          ToolTip.Tip="Sets Content-Type (unless a header does)"/>
+                                          ToolTip.Tip="{DynamicResource Loc.9067bae5690179ec}"/>
                                 <Button Classes="secondary compact" Command="{Binding FormatBodyCommand}" IsVisible="{Binding BodyIsRaw}"
-                                        IsEnabled="{Binding CanFormatBody}" Content="Format" ToolTip.Tip="Pretty-print the JSON / XML"/>
+                                        IsEnabled="{Binding CanFormatBody}" Content="{DynamicResource Loc.2f343666aaa88c44}" ToolTip.Tip="{DynamicResource Loc.1d2dfbda64b67e19}"/>
                             </WrapPanel>
 
                             <Panel Grid.Row="1">
                                 <TextBlock IsVisible="{Binding BodyIsNone}" Classes="hint" HorizontalAlignment="Center" VerticalAlignment="Center"
-                                           TextAlignment="Center" Text="No body. Pick a type above to send one."/>
+                                           TextAlignment="Center" Text="{DynamicResource Loc.8d5e44470e474a03}"/>
 
                                 <TextBox IsVisible="{Binding BodyIsRaw}" Classes="field multiline code" Classes.invalid="{Binding BodyStatusError}"
                                          Text="{Binding RequestBody}" AcceptsReturn="True" AcceptsTab="True" TextWrapping="Wrap"
-                                         PlaceholderText="{}{ &quot;name&quot;: &quot;value&quot; }" AutomationProperties.Name="Request body"/>
+                                         PlaceholderText="{}{ &quot;name&quot;: &quot;value&quot; }" AutomationProperties.Name="{DynamicResource Loc.a9b31e3716c01a6b}"/>
 
                                 <Grid IsVisible="{Binding BodyIsForm}" RowDefinitions="Auto, *" RowSpacing="6">
                                     <Grid ColumnDefinitions="28, 4*, 5*, Auto" ColumnSpacing="6">
-                                        <TextBlock Grid.Column="1" Classes="colHead" Text="Field"/>
-                                        <TextBlock Grid.Column="2" Classes="colHead kvValueHead" Text="Value"/>
+                                        <TextBlock Grid.Column="1" Classes="colHead" Text="{DynamicResource Loc.f45fc1dfdc96db27}"/>
+                                        <TextBlock Grid.Column="2" Classes="colHead kvValueHead" Text="{DynamicResource Loc.8e37953d23daca5f}"/>
                                         <Border Grid.Column="3" Width="{DynamicResource Control.Height}"/>
                                     </Grid>
                                     <ScrollViewer Grid.Row="1" HorizontalScrollBarVisibility="Disabled">
@@ -897,7 +897,7 @@
                                                         <TextBox Classes="field kvName" Text="{Binding Name}" PlaceholderText="Add field"/>
                                                         <TextBox Classes="field kvValue" Text="{Binding Value}" PlaceholderText="Value"/>
                                                         <Button Grid.Column="3" Classes="quiet danger" Command="{Binding RemoveCommand}"
-                                                                IsVisible="{Binding IsReal}" ToolTip.Tip="Remove" AutomationProperties.Name="Remove field">
+                                                                IsVisible="{Binding IsReal}" ToolTip.Tip="{DynamicResource Loc.c3812fc4acb861d5}" AutomationProperties.Name="{DynamicResource Loc.7afbf56864f2313d}">
                                                             <Path Classes="glyph" Data="{StaticResource CurlGlyphClose}"/>
                                                         </Button>
                                                         <Border Grid.Column="3" Width="{DynamicResource Control.Height}" IsVisible="{Binding IsNew}"/>
@@ -910,8 +910,8 @@
 
                                 <Grid IsVisible="{Binding BodyIsMultipart}" RowDefinitions="Auto, *" RowSpacing="6">
                                     <Grid ColumnDefinitions="28, 4*, 5*, Auto" ColumnSpacing="6">
-                                        <TextBlock Grid.Column="1" Classes="colHead" Text="Field"/>
-                                        <TextBlock Grid.Column="2" Classes="colHead kvValueHead" Text="Text or file"/>
+                                        <TextBlock Grid.Column="1" Classes="colHead" Text="{DynamicResource Loc.f45fc1dfdc96db27}"/>
+                                        <TextBlock Grid.Column="2" Classes="colHead kvValueHead" Text="{DynamicResource Loc.3168254d14025d79}"/>
                                         <Border Grid.Column="3" Width="{DynamicResource Control.Height}"/>
                                     </Grid>
                                     <ScrollViewer Grid.Row="1" HorizontalScrollBarVisibility="Disabled">
@@ -929,7 +929,7 @@
                                                                     <Path Classes="glyph" Data="{StaticResource CurlGlyphFile}"/>
                                                                     <TextBlock Grid.Column="1" Text="{Binding FileLabel}"/>
                                                                     <Button Grid.Column="2" Classes="quiet" Height="24" Width="24" Command="{Binding ClearFileCommand}"
-                                                                            ToolTip.Tip="Remove the file" AutomationProperties.Name="Remove the file">
+                                                                            ToolTip.Tip="{DynamicResource Loc.26d14bacf3d1db4c}" AutomationProperties.Name="{DynamicResource Loc.26d14bacf3d1db4c}">
                                                                         <Path Classes="glyph" Data="{StaticResource CurlGlyphClose}"/>
                                                                     </Button>
                                                                 </Grid>
@@ -938,21 +938,21 @@
                                                                     HorizontalAlignment="Stretch" HorizontalContentAlignment="Left">
                                                                 <StackPanel Orientation="Horizontal" Spacing="6">
                                                                     <Path Classes="glyph" Data="{StaticResource CurlGlyphFile}"/>
-                                                                    <TextBlock Text="Choose file…" VerticalAlignment="Center"/>
+                                                                    <TextBlock Text="{DynamicResource Loc.5c6623857cc7b764}" VerticalAlignment="Center"/>
                                                                 </StackPanel>
                                                             </Button>
                                                             <Button Grid.Column="1" Classes="quiet" Click="OnChoosePartFile" IsVisible="{Binding IsText}"
-                                                                    ToolTip.Tip="Send a file in this field instead" AutomationProperties.Name="Use a file">
+                                                                    ToolTip.Tip="{DynamicResource Loc.d794ad63e2c1fd5c}" AutomationProperties.Name="{DynamicResource Loc.de57623619130980}">
                                                                 <Path Classes="glyph" Data="{StaticResource CurlGlyphFile}"/>
                                                             </Button>
                                                             <Button Grid.Column="1" Classes="quiet" Command="{Binding UseTextCommand}" IsVisible="{Binding IsFile}"
-                                                                    ToolTip.Tip="Send text in this field instead" AutomationProperties.Name="Use text">
-                                                                <TextBlock Text="Aa" FontSize="{StaticResource Font.Small}" FontWeight="SemiBold"
+                                                                    ToolTip.Tip="{DynamicResource Loc.7d088d474bb0dda3}" AutomationProperties.Name="{DynamicResource Loc.dc5ab70797e4698d}">
+                                                                <TextBlock Text="{DynamicResource Loc.81acaafba961bb83}" FontSize="{StaticResource Font.Small}" FontWeight="SemiBold"
                                                                            Foreground="{DynamicResource Text.Muted}" VerticalAlignment="Center"/>
                                                             </Button>
                                                         </Grid>
                                                         <Button Grid.Column="3" Classes="quiet danger" Command="{Binding RemoveCommand}"
-                                                                IsVisible="{Binding IsReal}" ToolTip.Tip="Remove" AutomationProperties.Name="Remove field">
+                                                                IsVisible="{Binding IsReal}" ToolTip.Tip="{DynamicResource Loc.c3812fc4acb861d5}" AutomationProperties.Name="{DynamicResource Loc.7afbf56864f2313d}">
                                                             <Path Classes="glyph" Data="{StaticResource CurlGlyphClose}"/>
                                                         </Button>
                                                         <Border Grid.Column="3" Width="{DynamicResource Control.Height}" IsVisible="{Binding IsNew}"/>
@@ -970,22 +970,22 @@
                                                 <Path Classes="glyph" Data="{StaticResource CurlGlyphFile}"/>
                                                 <TextBlock Grid.Column="1" Text="{Binding BodyFileLabel}"/>
                                                 <Button Grid.Column="2" Classes="quiet" Height="24" Width="24" Command="{Binding ClearBodyFileCommand}"
-                                                        ToolTip.Tip="Remove the file" AutomationProperties.Name="Remove the file">
+                                                        ToolTip.Tip="{DynamicResource Loc.26d14bacf3d1db4c}" AutomationProperties.Name="{DynamicResource Loc.26d14bacf3d1db4c}">
                                                     <Path Classes="glyph" Data="{StaticResource CurlGlyphClose}"/>
                                                 </Button>
                                             </Grid>
                                         </Border>
                                         <TextBlock Classes="hint" IsVisible="{Binding !HasBodyFile}" VerticalAlignment="Center"
-                                                   Text="No file chosen"/>
+                                                   Text="{DynamicResource Loc.51d36a3243a76993}"/>
                                         <Button Grid.Column="1" Classes="secondary compact" Click="OnChooseBodyFile"
-                                                ToolTip.Tip="Its bytes are sent as the whole body. Content-Type follows the file's extension unless a header sets it.">
+                                                ToolTip.Tip="{DynamicResource Loc.2161ae5bb9dbefe7}">
                                             <StackPanel Orientation="Horizontal" Spacing="6">
                                                 <Path Classes="glyph" Data="{StaticResource CurlGlyphFile}"/>
-                                                <TextBlock Text="Choose file…" VerticalAlignment="Center"/>
+                                                <TextBlock Text="{DynamicResource Loc.5c6623857cc7b764}" VerticalAlignment="Center"/>
                                             </StackPanel>
                                         </Button>
                                     </Grid>
-                                    <TextBlock Classes="hint" Text="Content-Type follows the extension."/>
+                                    <TextBlock Classes="hint" Text="{DynamicResource Loc.75bb895861b84806}"/>
                                 </StackPanel>
                             </Panel>
 
@@ -1003,7 +1003,7 @@
                     <TabItem>
                         <TabItem.Header>
                             <StackPanel Orientation="Horizontal" Spacing="5">
-                                <TextBlock Text="Auth"/>
+                                <TextBlock Text="{DynamicResource Loc.8eb3ea9bbde63159}"/>
                                 <Border Classes="count" IsVisible="{Binding AuthBadge, Converter={x:Static StringConverters.IsNotNullOrEmpty}}">
                                     <TextBlock Text="{Binding AuthBadge}"/>
                                 </Border>
@@ -1012,29 +1012,29 @@
                         <ctl:Deferred><DataTemplate x:DataType="vm:CurlViewModel">
                         <ScrollViewer HorizontalScrollBarVisibility="Disabled">
                             <StackPanel Spacing="12">
-                                <ListBox Classes="switch" SelectedIndex="{Binding AuthModeIndex}" AutomationProperties.Name="Auth type">
-                                    <ListBoxItem Content="None"/>
-                                    <ListBoxItem Content="Basic"/>
-                                    <ListBoxItem Content="Bearer" ToolTip.Tip="Bearer token"/>
+                                <ListBox Classes="switch" SelectedIndex="{Binding AuthModeIndex}" AutomationProperties.Name="{DynamicResource Loc.8ff1f9a47f14327a}">
+                                    <ListBoxItem Content="{DynamicResource Loc.dc937b59892604f5}"/>
+                                    <ListBoxItem Content="{DynamicResource Loc.0e35f6e9742e074d}"/>
+                                    <ListBoxItem Content="{DynamicResource Loc.710e0dbdd4229985}" ToolTip.Tip="{DynamicResource Loc.b22ac30e61f624d5}"/>
                                 </ListBox>
                                 <Grid Classes="authBasic" IsVisible="{Binding AuthIsBasic}" ColumnDefinitions="*, *" RowDefinitions="Auto, Auto" ColumnSpacing="12">
                                     <StackPanel>
-                                        <TextBlock Classes="fieldLabel" Text="Username"/>
-                                        <TextBox Classes="field" Text="{Binding AuthUser}" AutomationProperties.Name="Username"/>
+                                        <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.e3b89e9d33f88e52}"/>
+                                        <TextBox Classes="field" Text="{Binding AuthUser}" AutomationProperties.Name="{DynamicResource Loc.e3b89e9d33f88e52}"/>
                                     </StackPanel>
                                     <StackPanel>
-                                        <TextBlock Classes="fieldLabel" Text="Password"/>
-                                        <TextBox Classes="field" Text="{Binding AuthPass}" PasswordChar="●" IsUndoEnabled="False" AutomationProperties.Name="Password"/>
+                                        <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.e7cf3ef4f17c3999}"/>
+                                        <TextBox Classes="field" Text="{Binding AuthPass}" PasswordChar="●" IsUndoEnabled="False" AutomationProperties.Name="{DynamicResource Loc.e7cf3ef4f17c3999}"/>
                                     </StackPanel>
                                 </Grid>
                                 <StackPanel IsVisible="{Binding AuthIsBearer}">
-                                    <TextBlock Classes="fieldLabel" Text="Token"/>
+                                    <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.d2089be672953d11}"/>
                                     <TextBox Classes="field code" Text="{Binding AuthToken}" PasswordChar="●" IsUndoEnabled="False"
-                                             PlaceholderText="eyJhbGciOi…" AutomationProperties.Name="Bearer token"/>
+                                             PlaceholderText="eyJhbGciOi…" AutomationProperties.Name="{DynamicResource Loc.b22ac30e61f624d5}"/>
                                 </StackPanel>
                                 <TextBlock Classes="hint" FontFamily="{StaticResource MonoFont}" Text="{Binding AuthPreview}"/>
-                                <TextBlock Classes="hint" Text="Not stored unless you save the request."
-                                           ToolTip.Tip="Credentials stay in memory: they are kept only in requests you save."/>
+                                <TextBlock Classes="hint" Text="{DynamicResource Loc.c5e8883db50366a3}"
+                                           ToolTip.Tip="{DynamicResource Loc.9d0e46147e0a48a5}"/>
                             </StackPanel>
                         </ScrollViewer>
                         </DataTemplate></ctl:Deferred>
@@ -1044,7 +1044,7 @@
                     <TabItem>
                         <TabItem.Header>
                             <StackPanel Orientation="Horizontal" Spacing="5">
-                                <TextBlock Text="Cookies"/>
+                                <TextBlock Text="{DynamicResource Loc.141395eb35564fe5}"/>
                                 <Border Classes="count" IsVisible="{Binding CookiesBadge, Converter={x:Static StringConverters.IsNotNullOrEmpty}}">
                                     <TextBlock Text="{Binding CookiesBadge}"/>
                                 </Border>
@@ -1053,8 +1053,8 @@
                         <ctl:Deferred><DataTemplate x:DataType="vm:CurlViewModel">
                         <Grid RowDefinitions="Auto, *, Auto" RowSpacing="6">
                             <Grid ColumnDefinitions="28, 4*, 5*, Auto" ColumnSpacing="6">
-                                <TextBlock Grid.Column="1" Classes="colHead" Text="Name"/>
-                                <TextBlock Grid.Column="2" Classes="colHead kvValueHead" Text="Value"/>
+                                <TextBlock Grid.Column="1" Classes="colHead" Text="{DynamicResource Loc.dcd1d5223f73b3a9}"/>
+                                <TextBlock Grid.Column="2" Classes="colHead kvValueHead" Text="{DynamicResource Loc.8e37953d23daca5f}"/>
                                 <Border Grid.Column="3" Width="{DynamicResource Control.Height}"/>
                             </Grid>
                             <ScrollViewer Grid.Row="1" HorizontalScrollBarVisibility="Disabled">
@@ -1067,7 +1067,7 @@
                                                 <TextBox Classes="field kvName" Text="{Binding Name}" PlaceholderText="Add cookie"/>
                                                 <TextBox Classes="field kvValue" Text="{Binding Value}" PlaceholderText="Value"/>
                                                 <Button Grid.Column="3" Classes="quiet danger" Command="{Binding RemoveCommand}"
-                                                        IsVisible="{Binding IsReal}" ToolTip.Tip="Remove" AutomationProperties.Name="Remove cookie">
+                                                        IsVisible="{Binding IsReal}" ToolTip.Tip="{DynamicResource Loc.c3812fc4acb861d5}" AutomationProperties.Name="{DynamicResource Loc.a74b570f0e5755df}">
                                                     <Path Classes="glyph" Data="{StaticResource CurlGlyphClose}"/>
                                                 </Button>
                                                 <Border Grid.Column="3" Width="{DynamicResource Control.Height}" IsVisible="{Binding IsNew}"/>
@@ -1075,8 +1075,8 @@
                                         </DataTemplate>
                                     </ItemsControl.ItemTemplate>
                                 </ItemsControl>
-                                <TextBlock Classes="hint" Margin="34,2,0,0" Text="Sent as one Cookie header."
-                                           ToolTip.Tip="Cookies a server sets are under Response › Headers › Cookies."/>
+                                <TextBlock Classes="hint" Margin="34,2,0,0" Text="{DynamicResource Loc.1dd1e25c7f8dad62}"
+                                           ToolTip.Tip="{DynamicResource Loc.a612e0c7c5692eaa}"/>
                                 </StackPanel>
                             </ScrollViewer>
                         </Grid>
@@ -1084,68 +1084,68 @@
                     </TabItem>
 
                     <!-- options -->
-                    <TabItem Header="Options">
+                    <TabItem Header="{DynamicResource Loc.d0db8b5e364b6989}">
                         <ctl:Deferred><DataTemplate x:DataType="vm:CurlViewModel">
                         <ScrollViewer HorizontalScrollBarVisibility="Disabled">
                             <StackPanel Spacing="14">
                                 <WrapPanel ItemSpacing="20" LineSpacing="10">
                                     <StackPanel Orientation="Horizontal" Spacing="8" IsVisible="{Binding CanChooseEngine}">
-                                        <TextBlock Classes="inlineLabel" Text="Engine"/>
+                                        <TextBlock Classes="inlineLabel" Text="{DynamicResource Loc.8e75ebbdb21505d2}"/>
                                         <ListBox Classes="switch" SelectedIndex="{Binding EngineIndex}"
-                                                 ToolTip.Tip="The system curl binary, or .NET's HttpClient. A feature this curl lacks (HTTP/2, HTTP/3) is sent with .NET automatically.">
-                                            <ListBoxItem Content="curl"/>
-                                            <ListBoxItem Content=".NET"/>
+                                                 ToolTip.Tip="{DynamicResource Loc.b427c69514fb68b4}">
+                                            <ListBoxItem Content="{DynamicResource Loc.427e4b79b1f0fc90}"/>
+                                            <ListBoxItem Content="{DynamicResource Loc.357e7188a643a3f1}"/>
                                         </ListBox>
                                     </StackPanel>
                                     <StackPanel Orientation="Horizontal" Spacing="8">
-                                        <TextBlock Classes="inlineLabel" Text="HTTP"/>
+                                        <TextBlock Classes="inlineLabel" Text="{DynamicResource Loc.56d6f32151ad8474}"/>
                                         <ComboBox Classes="field" ItemsSource="{Binding HttpVersionNames}" SelectedIndex="{Binding HttpVersionIndex}" MinWidth="104"
-                                                  ToolTip.Tip="Auto = HTTP/2 over TLS where the engine can, else HTTP/1.1. HTTP/3 falls back when the server or system can't."/>
+                                                  ToolTip.Tip="{DynamicResource Loc.a9f5017885ddc754}"/>
                                     </StackPanel>
                                     <StackPanel Orientation="Horizontal" Spacing="8">
-                                        <TextBlock Classes="inlineLabel" Text="Timeout"/>
+                                        <TextBlock Classes="inlineLabel" Text="{DynamicResource Loc.70594d932950a164}"/>
                                         <NumericUpDown Classes="field" Value="{Binding TimeoutSec}" Minimum="0" Maximum="3600" ShowButtonSpinner="False"
                                                        Width="64" HorizontalContentAlignment="Center" FormatString="0"
-                                                       ToolTip.Tip="Whole request, in seconds (0 = no limit)"/>
-                                        <TextBlock Classes="inlineLabel" Text="s"/>
+                                                       ToolTip.Tip="{DynamicResource Loc.41b4c8ffac7215c0}"/>
+                                        <TextBlock Classes="inlineLabel" Text="{DynamicResource Loc.043a718774c572bd}"/>
                                     </StackPanel>
                                 </WrapPanel>
                                 <!-- every on/off option in one wrapping row; the proxy fields open right under it -->
                                 <WrapPanel ItemSpacing="20" LineSpacing="6">
-                                    <CheckBox IsChecked="{Binding FollowRedirects}" Content="Follow redirects" ToolTip.Tip="curl -L — follow 3xx responses"/>
-                                    <CheckBox IsChecked="{Binding Compressed}" Content="Compressed" ToolTip.Tip="curl --compressed — ask for gzip / deflate / br and decode it"/>
-                                    <CheckBox IsChecked="{Binding SkipSslVerify}" Content="Insecure" ToolTip.Tip="curl -k — don't verify the server's TLS certificate"/>
-                                    <CheckBox x:Name="ProxyToggle" IsChecked="{Binding UseProxy}" Content="Proxy" ToolTip.Tip="Send through an HTTP or SOCKS proxy"/>
+                                    <CheckBox IsChecked="{Binding FollowRedirects}" Content="{DynamicResource Loc.2c54f49163681ee8}" ToolTip.Tip="{DynamicResource Loc.9243e4687005fd39}"/>
+                                    <CheckBox IsChecked="{Binding Compressed}" Content="{DynamicResource Loc.e2d1ca133e0396e4}" ToolTip.Tip="{DynamicResource Loc.6e6805009f6c7ebc}"/>
+                                    <CheckBox IsChecked="{Binding SkipSslVerify}" Content="{DynamicResource Loc.5863964b46c0520a}" ToolTip.Tip="{DynamicResource Loc.9320b3efc063d03c}"/>
+                                    <CheckBox x:Name="ProxyToggle" IsChecked="{Binding UseProxy}" Content="{DynamicResource Loc.a68ee4167406a050}" ToolTip.Tip="{DynamicResource Loc.bad23cb74a9c56db}"/>
                                 </WrapPanel>
                                 <Grid ColumnDefinitions="2*, *, *" RowDefinitions="Auto, Auto" ColumnSpacing="12" IsVisible="{Binding UseProxy}">
                                     <StackPanel x:Name="ProxyAddrField">
-                                        <TextBlock Classes="fieldLabel" Text="Address"/>
+                                        <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.56ef8f20955f2564}"/>
                                         <AutoCompleteBox Classes="field" helpers:InputAssist.SelectAllOnFocus="True" Text="{Binding Proxy}" TextInputOptions.ContentType="Url"
                                                          ItemsSource="{Binding ProxyHistory}" FilterMode="ContainsOrdinal" MinimumPrefixLength="0"
                                                          PlaceholderText="host:port"
-                                                         ToolTip.Tip="host:port or socks5://host:port. Ports 1080 / 1081 / 9050 mean SOCKS5, others HTTP — or write the scheme."
-                                                         AutomationProperties.Name="Proxy address"/>
+                                                         ToolTip.Tip="{DynamicResource Loc.521bd87c3adca638}"
+                                                         AutomationProperties.Name="{DynamicResource Loc.dba97df7f8090783}"/>
                                     </StackPanel>
                                     <StackPanel x:Name="ProxyUserField">
-                                        <TextBlock Classes="fieldLabel" Text="User"/>
+                                        <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.b512d97e7cbf97c2}"/>
                                         <TextBox Classes="field" Text="{Binding ProxyUser}" PlaceholderText="Optional"/>
                                     </StackPanel>
                                     <StackPanel x:Name="ProxyPassField">
-                                        <TextBlock Classes="fieldLabel" Text="Password"/>
+                                        <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.e7cf3ef4f17c3999}"/>
                                         <TextBox Classes="field" Text="{Binding ProxyPass}" PlaceholderText="Optional" IsUndoEnabled="False" PasswordChar="●"/>
                                     </StackPanel>
                                 </Grid>
                                 <Grid ColumnDefinitions="3*, 2*" RowDefinitions="Auto, Auto" ColumnSpacing="12"
                                       Classes.noNic="{Binding !CanChooseInterface}">
                                     <StackPanel x:Name="InterfaceField" IsVisible="{Binding CanChooseInterface}">
-                                        <TextBlock Classes="fieldLabel" Text="Interface"/>
+                                        <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.c26b3ed4ce70e202}"/>
                                         <ComboBox Classes="field" ItemsSource="{Binding Interfaces}" SelectedItem="{Binding SelectedInterface}"
-                                                  ToolTip.Tip="Outgoing network interface (binds the source IP). Auto = let the OS route."/>
+                                                  ToolTip.Tip="{DynamicResource Loc.ff7ca6a9f6f9d0a8}"/>
                                     </StackPanel>
                                     <StackPanel x:Name="OverrideField">
-                                        <TextBlock Classes="fieldLabel" Text="Override IP"/>
+                                        <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.fcfe1163a557d4b4}"/>
                                         <TextBox Classes="field" helpers:InputAssist.SelectAllOnFocus="True" Text="{Binding OverrideIp}" TextInputOptions.ContentType="Url" PlaceholderText="IP or IP:port"
-                                                 ToolTip.Tip="Optional. Connect to this address instead of resolving the host (curl --resolve / --connect-to)"/>
+                                                 ToolTip.Tip="{DynamicResource Loc.35a74abfdd23ec00}"/>
                                     </StackPanel>
                                 </Grid>
                             </StackPanel>
@@ -1157,26 +1157,26 @@
             </TabItem>
 
             <!-- ======== RESPONSE ======== -->
-            <TabItem Header="Response">
+            <TabItem Header="{DynamicResource Loc.9061383b8e228ef3}">
                 <Grid>
                     <TabControl SelectedIndex="{Binding ResponseTabIndex}" Padding="0,10,0,0">
                         <TabControl.ItemsPanel>
                             <ItemsPanelTemplate><WrapPanel/></ItemsPanelTemplate>
                         </TabControl.ItemsPanel>
 
-                        <TabItem Header="Body">
+                        <TabItem Header="{DynamicResource Loc.6ccaa6415b5ee449}">
                             <Grid RowDefinitions="Auto, Auto, *" RowSpacing="8">
                                 <!-- toolbar -->
                                 <Grid IsVisible="{Binding ShowBodyToolbar}" ColumnDefinitions="Auto, *, Auto, Auto" RowDefinitions="Auto, Auto" ColumnSpacing="6">
                                     <ListBox Classes="switch" SelectedIndex="{Binding BodyViewIndex}" IsVisible="{Binding PrettyAvailable}">
-                                        <ListBoxItem Content="Pretty"/>
-                                        <ListBoxItem Content="Raw"/>
+                                        <ListBoxItem Content="{DynamicResource Loc.cf87a8289eeb0944}"/>
+                                        <ListBoxItem Content="{DynamicResource Loc.848123d14f84faa2}"/>
                                     </ListBox>
                                     <TextBlock x:Name="BodyKind" Grid.Column="1" Classes="hint" Text="{Binding BodyKindText}" VerticalAlignment="Center"
                                                TextTrimming="CharacterEllipsis" TextWrapping="NoWrap" Margin="4,0,0,0"/>
                                     <Border x:Name="SearchBox" IsVisible="{Binding HasBodyText}">
                                         <TextBox x:Name="SearchInput" Classes="field" Text="{Binding SearchText}" PlaceholderText="Search"
-                                                 AutomationProperties.Name="Search the body">
+                                                 AutomationProperties.Name="{DynamicResource Loc.8572f961bac9dcc9}">
                                             <TextBox.InnerLeftContent>
                                                 <Path Classes="glyph" Data="{StaticResource CurlGlyphSearch}" Margin="8,0,0,0" Stroke="{DynamicResource Text.Muted}"/>
                                             </TextBox.InnerLeftContent>
@@ -1184,12 +1184,12 @@
                                                 <StackPanel Orientation="Horizontal" Spacing="0" VerticalAlignment="Center" Margin="0,0,2,0">
                                                     <TextBlock Classes="hint" Text="{Binding #BodyView.MatchSummary}" VerticalAlignment="Center"
                                                                TextWrapping="NoWrap" Margin="0,0,4,0"/>
-                                                    <Button Classes="quiet" Width="24" Height="24" Click="OnFindPrev" ToolTip.Tip="Previous (Shift+Enter)"
-                                                            AutomationProperties.Name="Previous match">
+                                                    <Button Classes="quiet" Width="24" Height="24" Click="OnFindPrev" ToolTip.Tip="{DynamicResource Loc.8ebef4493a98e4ae}"
+                                                            AutomationProperties.Name="{DynamicResource Loc.daa2f8c3fc897cc7}">
                                                         <Path Classes="glyph" Data="{StaticResource CurlGlyphUp}"/>
                                                     </Button>
-                                                    <Button Classes="quiet" Width="24" Height="24" Click="OnFindNext" ToolTip.Tip="Next (Enter)"
-                                                            AutomationProperties.Name="Next match">
+                                                    <Button Classes="quiet" Width="24" Height="24" Click="OnFindNext" ToolTip.Tip="{DynamicResource Loc.bd373864ee6b565a}"
+                                                            AutomationProperties.Name="{DynamicResource Loc.825e5abd0762be6e}">
                                                         <Path Classes="glyph" Data="{StaticResource CurlGlyphDown}"/>
                                                     </Button>
                                                 </StackPanel>
@@ -1197,17 +1197,17 @@
                                         </TextBox>
                                     </Border>
                                     <StackPanel Grid.Column="3" Orientation="Horizontal" Spacing="2">
-                                        <ToggleButton Classes="quiet" IsChecked="{Binding WrapBody}" IsVisible="{Binding HasBodyText}" ToolTip.Tip="Wrap long lines"
-                                                      AutomationProperties.Name="Wrap lines" Width="{DynamicResource Control.Height}" Height="{DynamicResource Control.Height}"
+                                        <ToggleButton Classes="quiet" IsChecked="{Binding WrapBody}" IsVisible="{Binding HasBodyText}" ToolTip.Tip="{DynamicResource Loc.59f3fdfea75e1912}"
+                                                      AutomationProperties.Name="{DynamicResource Loc.6727132ac799a256}" Width="{DynamicResource Control.Height}" Height="{DynamicResource Control.Height}"
                                                       Padding="0" Background="Transparent" BorderThickness="0" CornerRadius="{StaticResource Radius.Md}">
                                             <Path Classes="glyph" Data="{StaticResource CurlGlyphWrap}"/>
                                         </ToggleButton>
                                         <Button Classes="quiet" Command="{Binding CopyBodyCommand}" IsEnabled="{Binding CanCopyBody}"
-                                                ToolTip.Tip="Copy the body" AutomationProperties.Name="Copy the body">
+                                                ToolTip.Tip="{DynamicResource Loc.7f69f7cd5731173f}" AutomationProperties.Name="{DynamicResource Loc.7f69f7cd5731173f}">
                                             <Path Classes="glyph" Data="{StaticResource CurlGlyphCopy}"/>
                                         </Button>
-                                        <Button Classes="quiet" Click="OnSaveBody" IsEnabled="{Binding CanSaveBody}" ToolTip.Tip="Save the body to a file"
-                                                AutomationProperties.Name="Save the body">
+                                        <Button Classes="quiet" Click="OnSaveBody" IsEnabled="{Binding CanSaveBody}" ToolTip.Tip="{DynamicResource Loc.322a5ee46cc7126f}"
+                                                AutomationProperties.Name="{DynamicResource Loc.fde2200667b6c5f9}">
                                             <Path Classes="glyph" Data="{StaticResource CurlGlyphSave}"/>
                                         </Button>
                                     </StackPanel>
@@ -1240,12 +1240,12 @@
                                                RenderOptions.BitmapInterpolationMode="HighQuality"/>
                                     </Border>
                                     <StackPanel IsVisible="{Binding ShowEmptyResponse}" HorizontalAlignment="Center" VerticalAlignment="Center" Spacing="6" MaxWidth="380">
-                                        <TextBlock Text="No response yet" HorizontalAlignment="Center" FontSize="{StaticResource Font.Title}"
+                                        <TextBlock Text="{DynamicResource Loc.c818615ca518879b}" HorizontalAlignment="Center" FontSize="{StaticResource Font.Title}"
                                                    FontWeight="SemiBold" Foreground="{DynamicResource Text.Primary}"/>
                                         <TextBlock Classes="hint" TextAlignment="Center"
-                                                   Text="Send a request, or paste a curl command into the URL box."/>
+                                                   Text="{DynamicResource Loc.e9d8e2f96d03fd21}"/>
                                     </StackPanel>
-                                    <TextBlock IsVisible="{Binding ShowWaiting}" Classes="hint" Text="Waiting for the response…"
+                                    <TextBlock IsVisible="{Binding ShowWaiting}" Classes="hint" Text="{DynamicResource Loc.f9629301921ad427}"
                                                HorizontalAlignment="Center" VerticalAlignment="Center"/>
                                 </Panel>
                             </Grid>
@@ -1254,7 +1254,7 @@
                         <TabItem>
                             <TabItem.Header>
                                 <StackPanel Orientation="Horizontal" Spacing="5">
-                                    <TextBlock Text="Headers"/>
+                                    <TextBlock Text="{DynamicResource Loc.194e9fe656a1bcab}"/>
                                     <Border Classes="count" IsVisible="{Binding ResponseHeadersBadge, Converter={x:Static StringConverters.IsNotNullOrEmpty}}">
                                         <TextBlock Text="{Binding ResponseHeadersBadge}"/>
                                     </Border>
@@ -1264,12 +1264,12 @@
                             <Grid RowDefinitions="Auto, *" RowSpacing="8">
                                 <Grid ColumnDefinitions="*, Auto">
                                     <ListBox Classes="switch" SelectedIndex="{Binding HeadersViewIndex}">
-                                        <ListBoxItem Content="Response"/>
-                                        <ListBoxItem Content="Sent"/>
+                                        <ListBoxItem Content="{DynamicResource Loc.9061383b8e228ef3}"/>
+                                        <ListBoxItem Content="{DynamicResource Loc.c16bc82bf1f04ede}"/>
                                         <ListBoxItem Content="{Binding CookiesCountText}"/>
                                     </ListBox>
-                                    <Button Grid.Column="1" Classes="quiet" Command="{Binding CopyHeadersCommand}" ToolTip.Tip="Copy as text"
-                                            AutomationProperties.Name="Copy the headers">
+                                    <Button Grid.Column="1" Classes="quiet" Command="{Binding CopyHeadersCommand}" ToolTip.Tip="{DynamicResource Loc.a1e9fce48e5974a1}"
+                                            AutomationProperties.Name="{DynamicResource Loc.b1a8c651ce38cf93}">
                                         <Path Classes="glyph" Data="{StaticResource CurlGlyphCopy}"/>
                                     </Button>
                                 </Grid>
@@ -1325,7 +1325,7 @@
                                                 </ItemsControl.ItemTemplate>
                                             </ItemsControl>
                                         </ScrollViewer>
-                                        <TextBlock Classes="hint" Text="The response set no cookies."
+                                        <TextBlock Classes="hint" Text="{DynamicResource Loc.70cd5ac8237e19de}"
                                                    HorizontalAlignment="Center" VerticalAlignment="Center">
                                             <TextBlock.IsVisible>
                                                 <MultiBinding Converter="{x:Static BoolConverters.And}">
@@ -1340,11 +1340,11 @@
                             </DataTemplate></ctl:Deferred>
                         </TabItem>
 
-                        <TabItem Header="Timing">
+                        <TabItem Header="{DynamicResource Loc.fc4e84255a41a3a2}">
                             <ctl:Deferred><DataTemplate x:DataType="vm:CurlViewModel">
                             <ScrollViewer HorizontalScrollBarVisibility="Disabled">
                                 <StackPanel Spacing="12">
-                                    <TextBlock Classes="hint" Text="Send a request to see where the time went." IsVisible="{Binding !HasTiming}"/>
+                                    <TextBlock Classes="hint" Text="{DynamicResource Loc.18d33604beddbb73}" IsVisible="{Binding !HasTiming}"/>
                                     <ItemsControl ItemsSource="{Binding TimingRows}" IsVisible="{Binding HasTiming}">
                                         <ItemsControl.ItemTemplate>
                                             <DataTemplate x:DataType="vm:CurlTimingRow">
@@ -1365,7 +1365,7 @@
                                                              TextWrapping="Wrap"/>
                                     </StackPanel>
                                     <StackPanel Spacing="6" IsVisible="{Binding HasHops}">
-                                        <TextBlock Classes="colHead" Text="Redirects"/>
+                                        <TextBlock Classes="colHead" Text="{DynamicResource Loc.4340f2850559b250}"/>
                                         <ItemsControl ItemsSource="{Binding Hops}">
                                             <ItemsControl.ItemTemplate>
                                                 <DataTemplate x:DataType="vm:CurlHopRow">
@@ -1385,7 +1385,7 @@
                             </DataTemplate></ctl:Deferred>
                         </TabItem>
 
-                        <TabItem Header="Logs">
+                        <TabItem Header="{DynamicResource Loc.ea2100dc89ae9fe2}">
                             <ctl:Deferred><DataTemplate x:DataType="vm:CurlViewModel">
                             <Border Classes="card output" ClipToBounds="True">
                                 <TextBox Classes="out" Text="{Binding FullLog}" IsReadOnly="True" AcceptsReturn="True"
@@ -1394,7 +1394,7 @@
                             </DataTemplate></ctl:Deferred>
                         </TabItem>
 
-                        <TabItem Header="TLS">
+                        <TabItem Header="{DynamicResource Loc.d1c18ec0b1092683}">
                             <ctl:Deferred><DataTemplate x:DataType="vm:CurlViewModel">
                             <Border Classes="card output" ClipToBounds="True">
                                 <TextBox Classes="out" Text="{Binding SslLog}" IsReadOnly="True" AcceptsReturn="True"
@@ -1407,7 +1407,7 @@
                              URL, so it reflects the exact document the configured request returned — via the same proxy /
                              override IP / interface. White page canvas (WebPage.Background) like a real browser. WebNotice takes
                              the page's place when no native web engine comes up (e.g. WebKitGTK missing on Linux). -->
-                        <TabItem Header="Preview">
+                        <TabItem Header="{DynamicResource Loc.324b134f57c70c72}">
                             <Border Classes="card" Background="{StaticResource WebPage.Background}" Padding="0" ClipToBounds="True">
                                 <Panel x:Name="WebHost">
                                     <NativeWebView x:Name="Web"/>
@@ -1424,18 +1424,18 @@
             </TabItem>
 
             <!-- ======== CODE ======== -->
-            <TabItem Header="Code">
+            <TabItem Header="{DynamicResource Loc.340f463033e0fd5d}">
                 <ctl:Deferred><DataTemplate x:DataType="vm:CurlViewModel">
                 <Grid RowDefinitions="Auto, *" RowSpacing="10">
                     <Grid ColumnDefinitions="Auto, *, Auto" ColumnSpacing="8">
                         <ComboBox Classes="field" ItemsSource="{Binding SnippetLanguages}" SelectedItem="{Binding SnippetLanguage}" MinWidth="160"/>
                         <TextBlock Grid.Column="1" Classes="hint codeHint" VerticalAlignment="Center" TextTrimming="CharacterEllipsis" TextWrapping="NoWrap"
-                                   Text="Paste curl into the URL box to import it."
-                                   ToolTip.Tip="The request as it would be sent. Paste a curl one back into the URL box to import it."/>
+                                   Text="{DynamicResource Loc.5807d27ef03b6cf2}"
+                                   ToolTip.Tip="{DynamicResource Loc.66426fdfded07318}"/>
                         <Button Grid.Column="2" Classes="secondary" Command="{Binding CopySnippetCommand}">
                             <StackPanel Orientation="Horizontal" Spacing="6">
                                 <Path Classes="glyph" Data="{StaticResource CurlGlyphCopy}"/>
-                                <TextBlock Text="Copy" VerticalAlignment="Center"/>
+                                <TextBlock Text="{DynamicResource Loc.e21f935f11d7e966}" VerticalAlignment="Center"/>
                             </StackPanel>
                         </Button>
                     </Grid>
@@ -1450,7 +1450,7 @@
             </TabItem>
 
             <!-- ======== SAVED + HISTORY ======== -->
-            <TabItem Header="Saved">
+            <TabItem Header="{DynamicResource Loc.b5c120b316c237a0}">
                 <ctl:Deferred><DataTemplate x:DataType="vm:CurlViewModel">
                 <Grid RowDefinitions="Auto, *, Auto" RowSpacing="8">
                     <Grid ColumnDefinitions="*, Auto" ColumnSpacing="8">
@@ -1458,9 +1458,9 @@
                             <ListBoxItem Content="{Binding SavedTabText}"/>
                             <ListBoxItem Content="{Binding HistoryTabText}"/>
                         </ListBox>
-                        <Button Grid.Column="1" Classes="secondary compact" Content="Save current…" Command="{Binding OpenSaveCommand}"
+                        <Button Grid.Column="1" Classes="secondary compact" Content="{DynamicResource Loc.4df61f98df897be8}" Command="{Binding OpenSaveCommand}"
                                 IsVisible="{Binding LibraryShowSaved}"/>
-                        <Button Grid.Column="1" Classes="ghost compact" Content="Clear" Command="{Binding ClearRecentCommand}"
+                        <Button Grid.Column="1" Classes="ghost compact" Content="{DynamicResource Loc.83b12c2216efb4fd}" Command="{Binding ClearRecentCommand}"
                                 IsVisible="{Binding LibraryShowHistory}" IsEnabled="{Binding !NoRecent}"/>
                     </Grid>
 
@@ -1474,7 +1474,7 @@
                                             <Grid ColumnDefinitions="*, Auto, Auto" ColumnSpacing="2">
                                                 <Button Classes="libRow" IsVisible="{Binding IsNotEditing}"
                                                         Command="{Binding $parent[UserControl].((vm:CurlViewModel)DataContext).OpenSavedCommand}"
-                                                        CommandParameter="{Binding}" ToolTip.Tip="Open">
+                                                        CommandParameter="{Binding}" ToolTip.Tip="{DynamicResource Loc.ed077f3d8125d60d}">
                                                     <Grid ColumnDefinitions="56, *" ColumnSpacing="8">
                                                         <TextBlock Classes="method" Text="{Binding MethodName}" Classes.get="{Binding IsGet}" Classes.post="{Binding IsPost}"
                                                                    Classes.put="{Binding IsPut}" Classes.patch="{Binding IsPatch}" Classes.delete="{Binding IsDelete}"/>
@@ -1485,20 +1485,20 @@
                                                     </Grid>
                                                 </Button>
                                                 <TextBox Classes="field renameBox" Text="{Binding EditName}" IsVisible="{Binding IsEditing}" Margin="6,4" LostFocus="OnRenameLostFocus"
-                                                         KeyDown="OnRenameKeyDown" AutomationProperties.Name="New name"/>
+                                                         KeyDown="OnRenameKeyDown" AutomationProperties.Name="{DynamicResource Loc.04eea2a4ae80ebbe}"/>
                                                 <Button Grid.Column="1" Classes="quiet" IsVisible="{Binding IsEditing}"
                                                         Command="{Binding $parent[UserControl].((vm:CurlViewModel)DataContext).CommitRenameCommand}" CommandParameter="{Binding}"
-                                                        ToolTip.Tip="Keep the name" AutomationProperties.Name="Keep the name">
+                                                        ToolTip.Tip="{DynamicResource Loc.c8d0bb76d35b7e7e}" AutomationProperties.Name="{DynamicResource Loc.c8d0bb76d35b7e7e}">
                                                     <Path Classes="glyph" Data="{StaticResource CurlGlyphCheck}"/>
                                                 </Button>
                                                 <Button Grid.Column="1" Classes="quiet" IsVisible="{Binding IsNotEditing}"
                                                         Command="{Binding $parent[UserControl].((vm:CurlViewModel)DataContext).RenameSavedCommand}" CommandParameter="{Binding}"
-                                                        ToolTip.Tip="Rename" AutomationProperties.Name="Rename">
+                                                        ToolTip.Tip="{DynamicResource Loc.3064d79a295cefe4}" AutomationProperties.Name="{DynamicResource Loc.3064d79a295cefe4}">
                                                     <Path Classes="glyph" Data="{StaticResource CurlGlyphEdit}"/>
                                                 </Button>
                                                 <Button Grid.Column="2" Classes="quiet danger"
                                                         Command="{Binding $parent[UserControl].((vm:CurlViewModel)DataContext).DeleteSavedCommand}" CommandParameter="{Binding}"
-                                                        ToolTip.Tip="Delete" AutomationProperties.Name="Delete">
+                                                        ToolTip.Tip="{DynamicResource Loc.e2d0a54968ead24e}" AutomationProperties.Name="{DynamicResource Loc.e2d0a54968ead24e}">
                                                     <Path Classes="glyph" Data="{StaticResource CurlGlyphTrash}"/>
                                                 </Button>
                                             </Grid>
@@ -1514,7 +1514,7 @@
                                     <Binding Path="NoSaved"/>
                                 </MultiBinding>
                             </StackPanel.IsVisible>
-                            <TextBlock Text="No saved requests" HorizontalAlignment="Center" FontSize="{StaticResource Font.Title}"
+                            <TextBlock Text="{DynamicResource Loc.5b83fe8e0eb23247}" HorizontalAlignment="Center" FontSize="{StaticResource Font.Title}"
                                        FontWeight="SemiBold" Foreground="{DynamicResource Text.Primary}"/>
                             <TextBlock Classes="hint" TextAlignment="Center" Text="{Binding SaveHint}"/>
                         </StackPanel>
@@ -1527,7 +1527,7 @@
                                         <Border Classes="libItem">
                                             <Grid ColumnDefinitions="*, Auto" ColumnSpacing="2">
                                                 <Button Classes="libRow" Command="{Binding $parent[UserControl].((vm:CurlViewModel)DataContext).OpenRecentCommand}"
-                                                        CommandParameter="{Binding}" ToolTip.Tip="Open">
+                                                        CommandParameter="{Binding}" ToolTip.Tip="{DynamicResource Loc.ed077f3d8125d60d}">
                                                     <Grid ColumnDefinitions="56, 34, *" ColumnSpacing="8">
                                                         <TextBlock Classes="method" Text="{Binding MethodName}" Classes.get="{Binding IsGet}" Classes.post="{Binding IsPost}"
                                                                    Classes.put="{Binding IsPut}" Classes.patch="{Binding IsPatch}" Classes.delete="{Binding IsDelete}"/>
@@ -1540,7 +1540,7 @@
                                                     </Grid>
                                                 </Button>
                                                 <Button Grid.Column="1" Classes="quiet" Command="{Binding $parent[UserControl].((vm:CurlViewModel)DataContext).RerunRecentCommand}"
-                                                        CommandParameter="{Binding}" ToolTip.Tip="Send again" AutomationProperties.Name="Send again">
+                                                        CommandParameter="{Binding}" ToolTip.Tip="{DynamicResource Loc.feead925e2600648}" AutomationProperties.Name="{DynamicResource Loc.feead925e2600648}">
                                                     <Path Classes="glyph" Data="{StaticResource CurlGlyphRerun}"/>
                                                 </Button>
                                             </Grid>
@@ -1556,15 +1556,15 @@
                                     <Binding Path="NoRecent"/>
                                 </MultiBinding>
                             </StackPanel.IsVisible>
-                            <TextBlock Text="Nothing sent yet" HorizontalAlignment="Center" FontSize="{StaticResource Font.Title}"
+                            <TextBlock Text="{DynamicResource Loc.be2706000569954f}" HorizontalAlignment="Center" FontSize="{StaticResource Font.Title}"
                                        FontWeight="SemiBold" Foreground="{DynamicResource Text.Primary}"/>
-                            <TextBlock Classes="hint" TextAlignment="Center" Text="Your last 50 requests show up here."/>
+                            <TextBlock Classes="hint" TextAlignment="Center" Text="{DynamicResource Loc.32d6b217851728b1}"/>
                         </StackPanel>
                     </Panel>
 
                     <TextBlock Grid.Row="2" Classes="hint"
-                               Text="Saved: full request, auth too · History: method, URL, status."
-                               ToolTip.Tip="Saved requests are stored in your Echoes profile — headers, body and auth included. History keeps only method, URL and status between sessions."/>
+                               Text="{DynamicResource Loc.1aa8e163d9920932}"
+                               ToolTip.Tip="{DynamicResource Loc.c63a5548faa9fed9}"/>
                 </Grid>
                 </DataTemplate></ctl:Deferred>
             </TabItem>

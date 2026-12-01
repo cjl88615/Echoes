@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <OutputType>Exe</OutputType>
-    <!-- Avalonia.Android 12.x ships only for net10.0-android; the desktop head stays net8.0. -->
+    <!-- Avalonia.Android 12.x requires net10.0-android. -->
     <TargetFramework>net10.0-android</TargetFramework>
     <!-- Avalonia 12's androidx.lifecycle dependency requires API 23+. -->
     <SupportedOSPlatformVersion>23</SupportedOSPlatformVersion>
@@ -12,19 +12,19 @@
     <AssemblyName>Echoes</AssemblyName>
     <RootNamespace>Echoes.Android</RootNamespace>
 
-    <ApplicationId>com.sinaxhpm.echoes</ApplicationId>
-    <!-- 22: the first Google Play upload (1.2.0 plus the Play changes); the next release goes on from here -->
-    <ApplicationVersion>22</ApplicationVersion>
-    <ApplicationDisplayVersion>1.2.0</ApplicationDisplayVersion>
-    <!-- the assembly version follows it (About box, update check, User-Agent); CI sets it from the tag -->
+    <ApplicationId>com.cjl88615.it</ApplicationId>
+    <ApplicationTitle>IT</ApplicationTitle>
+    <!-- New package identity: independent version sequence. -->
+    <ApplicationVersion>1</ApplicationVersion>
+    <ApplicationDisplayVersion>1.0.0</ApplicationDisplayVersion>
+    <!-- Assembly version follows the Android display version. -->
     <Version>$(ApplicationDisplayVersion)</Version>
     <AndroidPackageFormat>apk</AndroidPackageFormat>
     <!-- Ship only real-device ABIs; x86/x86_64 are emulator-only and roughly double the native payload. -->
     <RuntimeIdentifiers>android-arm64;android-arm</RuntimeIdentifiers>
   </PropertyGroup>
 
-  <!-- The Google Play build (.github/workflows/play.yml): -p:StoreBuild=true compiles with STORE, as for the Mac App Store,
-       so AppInfo.IsStoreBuild leaves out the update check and the Releases link (Play allows updates only through Play). -->
+  <!-- Optional store distribution policy: suppress in-app external updates when StoreBuild=true. -->
   <PropertyGroup Condition="'$(StoreBuild)' == 'true'">
     <DefineConstants>$(DefineConstants);STORE</DefineConstants>
   </PropertyGroup>
@@ -47,7 +47,7 @@
     <Using Remove="Android.Widget" />
   </ItemGroup>
 
-  <!-- Shared source from the desktop project (Program.cs / app.manifest are desktop-only and excluded). -->
+  <!-- Shared application sources; the test library is not an Android project reference. -->
   <ItemGroup>
     <Compile Include="..\App.axaml.cs" Link="App.axaml.cs" />
     <Compile Include="..\ViewLocator.cs" Link="ViewLocator.cs" />
@@ -61,9 +61,9 @@
 
     <AvaloniaResource Include="..\Assets\**" Link="Assets\%(RecursiveDir)%(Filename)%(Extension)" />
     <AvaloniaResource Remove="..\Assets\echoes.ico" />
-    <!-- the multi-size icon of the Windows tray and window (Desktop/TrayService.cs): not used here -->
+    <!-- Legacy desktop icon is not used on Android. -->
     <AvaloniaResource Remove="..\Assets\echoes-windows.ico" />
-    <!-- Same as the desktop head: build-time / unused assets are not embedded (~7 MB off the APK). -->
+    <!-- Build-time / unused assets are not embedded. -->
     <AvaloniaResource Remove="..\Assets\logo.png;..\Assets\logo.icns;..\Assets\echoes.mp4;..\Assets\avalonia-logo.ico" />
   </ItemGroup>
 

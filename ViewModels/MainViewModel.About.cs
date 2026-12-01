@@ -12,7 +12,7 @@ public enum UpdateCheckState { NotChecked, Checking, UpToDate, Available, Failed
 // platform details a bug report needs. Both shells host the same AboutView over their content.
 public partial class MainViewModel
 {
-    private const string RepoUrl = "https://github.com/SinaXhpm/Echoes";
+    private const string RepoUrl = "https://github.com/cjl88615/Echoes";
 
     // A good answer is reused for a while; the box re-checks on open after this, or after a failure.
     private static readonly TimeSpan RecheckAfter = TimeSpan.FromMinutes(30);
@@ -25,10 +25,10 @@ public partial class MainViewModel
                               nameof(IsUpdateBadgeAccent), nameof(UpdateBadge))]
     private UpdateCheckState _updateState;
 
-    [ObservableProperty] private string _updateDetail = "Not checked yet";
+    [ObservableProperty] private string _updateDetail = LocalizationService.Text("Not checked yet");
     [ObservableProperty] private string? _updateDetailTip;
-    [ObservableProperty] private string _copyInfoLabel = "Copy info";
-    [ObservableProperty] private string _copyLogLabel = "Copy log";
+    [ObservableProperty] private string _copyInfoLabel = LocalizationService.Text("Copy info");
+    [ObservableProperty] private string _copyLogLabel = LocalizationService.Text("Copy log");
 
     public bool IsCheckingUpdate => UpdateState == UpdateCheckState.Checking;
     public bool IsUpToDate => UpdateState == UpdateCheckState.UpToDate;
@@ -37,11 +37,11 @@ public partial class MainViewModel
 
     public string UpdateBadge => UpdateState switch
     {
-        UpdateCheckState.Checking => "Checking…",
-        UpdateCheckState.UpToDate => "Up to date",
-        UpdateCheckState.Available => "Update available",
-        UpdateCheckState.Failed => "Check failed",
-        _ => "Not checked",
+        UpdateCheckState.Checking => LocalizationService.Text("Checking…"),
+        UpdateCheckState.UpToDate => LocalizationService.Text("Up to date"),
+        UpdateCheckState.Available => LocalizationService.Text("Update available"),
+        UpdateCheckState.Failed => LocalizationService.Text("Check failed"),
+        _ => LocalizationService.Text("Not checked"),
     };
 
     /// <summary>False in an app store's build (<see cref="AppInfo.IsStoreBuild"/>): the update section and the Releases link are hidden.</summary>
@@ -80,7 +80,21 @@ public partial class MainViewModel
     private void OpenIssues() => OpenUrl(RepoUrl + "/issues/new");
 
     [RelayCommand]
-    private void OpenLicense() => OpenUrl(RepoUrl + "/blob/master/LICENSE");
+    private void OpenLicense() => IsLicenseOpen = !IsLicenseOpen;
+
+    [ObservableProperty] private bool _isLicenseOpen;
+    public string LicenseText
+    {
+        get
+        {
+            using var stream = Avalonia.Platform.AssetLoader.Open(new Uri("avares://Echoes/Assets/Localization/LICENSE.txt"));
+            using var reader = new System.IO.StreamReader(stream);
+            string license = reader.ReadToEnd();
+            using var notices = Avalonia.Platform.AssetLoader.Open(new Uri("avares://Echoes/Assets/Localization/THIRD-PARTY-NOTICES.txt"));
+            using var noticeReader = new System.IO.StreamReader(notices);
+            return license + Environment.NewLine + Environment.NewLine + noticeReader.ReadToEnd();
+        }
+    }
 
     [RelayCommand]
     private void OpenPrivacy() => OpenUrl(RepoUrl + "/blob/master/PRIVACY.md");
@@ -92,9 +106,9 @@ public partial class MainViewModel
     private async Task CopyInfo()
     {
         await ClipboardHelper.SetTextAsync(AppInfo.Summary(CurrentVersion));
-        CopyInfoLabel = "Copied";
+        CopyInfoLabel = LocalizationService.Text("Copied");
         await Task.Delay(1500);
-        CopyInfoLabel = "Copy info";
+        CopyInfoLabel = LocalizationService.Text("Copy info");
     }
 
     // The version and platform, then the end of the crash log (secrets are already left out of it): what a bug report needs
@@ -105,14 +119,14 @@ public partial class MainViewModel
         string log = await Task.Run(() => CrashLog.ReadTail());
         if (log.Length == 0)
         {
-            CopyLogLabel = "No errors";
+            CopyLogLabel = LocalizationService.Text("No errors");
         }
         else
         {
             await ClipboardHelper.SetTextAsync(AppInfo.Summary(CurrentVersion) + Environment.NewLine + Environment.NewLine + log);
-            CopyLogLabel = "Copied";
+            CopyLogLabel = LocalizationService.Text("Copied");
         }
         await Task.Delay(1500);
-        CopyLogLabel = "Copy log";
+        CopyLogLabel = LocalizationService.Text("Copy log");
     }
 }

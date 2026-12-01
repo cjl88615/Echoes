@@ -26,7 +26,7 @@ public partial class PingViewModel : ObservableObject
     [ObservableProperty] private bool _isPinging;
     [ObservableProperty] private bool _notifyOnline;
     [ObservableProperty] private bool _notifyOffline;
-    [ObservableProperty] private string _statsSummary = "Packets: Sent = 0, Received = 0, Lost = 0";
+    [ObservableProperty] private string _statsSummary = (LocalizationService.Language == "zh-CN" ? "数据包：已发送 = 0，已接收 = 0，丢失 = 0" : "Packets: Sent = 0, Received = 0, Lost = 0");
 
     /// <summary>The mode switch: 0 Ping, 1 Traceroute, 2 MTR, 3 TCP. Taken at Start (the switch is locked while a run
     /// goes on) and remembered for the next launch.</summary>
@@ -62,10 +62,10 @@ public partial class PingViewModel : ObservableObject
     /// (InputAssist.PortTarget); the other modes drop it, as they always did.</summary>
     public string? PortTargetName => IsTcpMode ? "TcpPortBox" : null;
 
-    public string HostPlaceholder => AppPlatform.IsMobile ? (IsTcpMode ? "Host" : "Host name or IP")
+    public string HostPlaceholder => AppPlatform.IsMobile ? (IsTcpMode ? LocalizationService.Text("Host") : LocalizationService.Text("Host name or IP"))
                                    : IsTcpMode ? "e.g. example.com" : "e.g. 8.8.8.8";
 
-    public string EmptyHint => IsTcpMode ? "Enter a host and a port and press Start." : "Enter a host and press Start.";
+    public string EmptyHint => IsTcpMode ? LocalizationService.Text("Enter a host and a port and press Start.") : LocalizationService.Text("Enter a host and press Start.");
 
     /// <summary>The MTR table and its run.</summary>
     public MtrViewModel Mtr { get; }
@@ -189,7 +189,7 @@ public partial class PingViewModel : ObservableObject
             ResetPingStats();
             string typed = TcpPortText?.Trim() ?? string.Empty;
             if (typed.Length > 24) typed = typed[..24] + "…";
-            LogItems.Add(typed.Length == 0 ? "Error: enter a port (1-65535)." : $"Error: the port must be a number from 1 to 65535, not \"{typed}\".");
+            LogItems.Add(typed.Length == 0 ? LocalizationService.Text("Error: enter a port (1-65535).") : $"Error: the port must be a number from 1 to 65535, not \"{typed}\".");
             return;
         }
 
@@ -208,7 +208,7 @@ public partial class PingViewModel : ObservableObject
             ResetPingStats();
             if (mode == PingMode.Mtr) mtrRun = Mtr.Reset();
         });
-        StatsSummary = "Packets: Sent = 0, Received = 0, Lost = 0";
+        StatsSummary = (LocalizationService.Language == "zh-CN" ? "数据包：已发送 = 0，已接收 = 0，丢失 = 0" : "Packets: Sent = 0, Received = 0, Lost = 0");
 
         _cts = new CancellationTokenSource();
         var token = _cts.Token;
@@ -260,9 +260,9 @@ public partial class PingViewModel : ObservableObject
             var e = ex is PingException pe && pe.InnerException != null ? pe.InnerException : ex;
             string message = e switch
             {
-                System.Net.Sockets.SocketException s when s.SocketErrorCode == System.Net.Sockets.SocketError.HostNotFound => "Host not found",
-                System.Net.Sockets.SocketException s when s.SocketErrorCode == System.Net.Sockets.SocketError.AddressFamilyNotSupported => "Invalid address",
-                System.Net.Sockets.SocketException s when s.SocketErrorCode == System.Net.Sockets.SocketError.NetworkUnreachable => "Network unreachable",
+                System.Net.Sockets.SocketException s when s.SocketErrorCode == System.Net.Sockets.SocketError.HostNotFound => LocalizationService.Text("Host not found"),
+                System.Net.Sockets.SocketException s when s.SocketErrorCode == System.Net.Sockets.SocketError.AddressFamilyNotSupported => LocalizationService.Text("Invalid address"),
+                System.Net.Sockets.SocketException s when s.SocketErrorCode == System.Net.Sockets.SocketError.NetworkUnreachable => LocalizationService.Text("Network unreachable"),
                 _ => e.Message
             };
             UpdateLog($"Error: {message}", token);
@@ -289,7 +289,7 @@ public partial class PingViewModel : ObservableObject
         catch (OperationCanceledException) { return; }
         catch (Exception ex)
         {
-            UpdateLog("Error: " + (ex is PingTargetException ? ex.Message : "Host not found"), token);
+            UpdateLog("Error: " + (ex is PingTargetException ? ex.Message : LocalizationService.Text("Host not found")), token);
             return;
         }
 
@@ -355,7 +355,7 @@ public partial class PingViewModel : ObservableObject
                 _received++;
                 int size = r.Applied.HasFlag(IcmpApplied.Size) ? s.Size : IcmpPinger.PayloadSize;
                 string ttl = r.Ttl >= 0 ? r.Ttl.ToString(CultureInfo.InvariantCulture) : "?";
-                UpdateLog($"{size + header} bytes from {r.Address}: icmp_seq={seq} ttl={ttl} time={r.RoundtripMs} ms", token);
+                UpdateLog((LocalizationService.Language == "zh-CN" ? $"来自 {r.Address} 的 {size + header} 字节: icmp_seq={seq} ttl={ttl} time={r.RoundtripMs} ms" : $"{size + header} bytes from {r.Address}: icmp_seq={seq} ttl={ttl} time={r.RoundtripMs} ms"), token);
             }
             else
             {
@@ -378,8 +378,8 @@ public partial class PingViewModel : ObservableObject
                 {
                     // UDP silence can also mean the probe was filtered on the way, not that the host is down.
                     UpdateLog(r.Method == PingMethod.Udp
-                        ? $"Request timeout from {host}: seq={seq} (no answer: host down, or UDP filtered)"
-                        : $"Request timeout from {host}: icmp_seq={seq}", token);
+                        ? (LocalizationService.Language == "zh-CN" ? $"{host} 请求超时: seq={seq}（无应答：主机离线或 UDP 被过滤）" : $"Request timeout from {host}: seq={seq} (no answer: host down, or UDP filtered)")
+                        : (LocalizationService.Language == "zh-CN" ? $"{host} 请求超时: icmp_seq={seq}" : $"Request timeout from {host}: icmp_seq={seq}"), token);
                     if (r.Method == PingMethod.Udp && !firewallNoted)
                     {
                         firewallNoted = true;
@@ -387,11 +387,11 @@ public partial class PingViewModel : ObservableObject
                     }
                 }
                 else if (r.NotSent)
-                    UpdateLog($"Not sent: {seqLabel}={seq} ({r.Error})", token);   // the chosen interface can't be used right now
+                    UpdateLog((LocalizationService.Language == "zh-CN" ? $"未发送: {seqLabel}={seq} ({r.Error})" : $"Not sent: {seqLabel}={seq} ({r.Error})"), token);   // the chosen interface can't be used right now
                 else if (IsHop(r.Address))
                     UpdateLog($"From {r.Address}: {seqLabel}={seq} {Describe(r.Error)}", token);   // a router's verdict, like ping's "From …"
                 else
-                    UpdateLog($"No reply from {host}: {seqLabel}={seq} ({Describe(r.Error)})", token);
+                    UpdateLog((LocalizationService.Language == "zh-CN" ? $"{host} 无响应: {seqLabel}={seq} ({Describe(r.Error)})" : $"No reply from {host}: {seqLabel}={seq} ({Describe(r.Error)})"), token);
             }
 
             UpdateStats(token, host, r.Success ? r.RoundtripMs : double.NaN, tcp: false);
@@ -590,7 +590,7 @@ public partial class PingViewModel : ObservableObject
     {
         long lost = _sent - _received;
         double lossPercent = _sent > 0 ? ((double)lost / _sent) * 100 : 0;
-        var text = $"Packets: Sent = {_sent}, Received = {_received}, Lost = {lost} ({lossPercent:F0}% loss)";
+        var text = (LocalizationService.Language == "zh-CN" ? $"数据包：已发送 = {_sent}，已接收 = {_received}，丢失 = {lost}（丢包率 {lossPercent:F0}%）" : $"Packets: Sent = {_sent}, Received = {_received}, Lost = {lost} ({lossPercent:F0}% loss)");
 
         if (!double.IsNaN(rttMs)) _rtt.Add(rttMs);
         var inv = CultureInfo.InvariantCulture;
@@ -605,9 +605,9 @@ public partial class PingViewModel : ObservableObject
             // ping's closing lines, for the copied log (TCP: connects instead of packets)
             tcp
                 ? $"--- {host} tcp ping statistics ---{Environment.NewLine}" +
-                  $"{_sent} probes, {_received} connected, {Percent(lossPercent)} failed" + rttLine
+                  (LocalizationService.Language == "zh-CN" ? $"{_sent} 次探测，{_received} 次连接成功，失败率 {Percent(lossPercent)}" : $"{_sent} probes, {_received} connected, {Percent(lossPercent)} failed") + rttLine
                 : $"--- {host} ping statistics ---{Environment.NewLine}" +
-                  $"{_sent} packets transmitted, {_received} received, {Percent(lossPercent)} packet loss" + rttLine);
+                  (LocalizationService.Language == "zh-CN" ? $"已发送 {_sent} 个数据包，收到 {_received} 个，丢包率 {Percent(lossPercent)}" : $"{_sent} packets transmitted, {_received} received, {Percent(lossPercent)} packet loss") + rttLine);
 
         // StatsSummary is data-bound; this runs from the background ping loop, so marshal it.
         // Skip if this session was cancelled — a stale post must not overwrite a newer run.

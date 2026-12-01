@@ -1,55 +1,71 @@
-name: Android (test build)
-
-# Experimental Android build of the shared Avalonia UI.
-# NOTE: most desktop features (curl, ICMP ping, port scanner, SSH, sound) do NOT
-# work under Android's sandbox — this only verifies the UI builds and produces an APK.
-
+name: IT Android Release APK
 on:
   workflow_dispatch:
   push:
-    branches: [ master, main ]
-    paths:
-      - 'Echoes.Android/**'
-      - 'App.axaml'
-      - 'App.axaml.cs'
-      - 'ViewModels/**'
-      - 'Views/**'
-      - 'Helpers/**'
-      - '.github/workflows/android.yml'
-
-# Least privilege: this job only reads the repo and uploads a workflow artifact.
+    branches: [main, master]
+  pull_request:
 permissions:
   contents: read
-
+concurrency:
+  group: it-android-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
+  regression:
+    uses: ./.github/workflows/tests.yml
   android:
+    needs: regression
     runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      LANG: C.UTF-8
+      LC_ALL: C.UTF-8
     steps:
-    - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4
-
-    - name: Setup .NET
-      uses: actions/setup-dotnet@67a3573c9a986a3f9c594539f4ab511d57bb3ce9 # v4
-      with:
-        dotnet-version: 10.0.x
-
-    - name: Setup JDK 17
-      uses: actions/setup-java@c1e323688fd81a25caa38c78aa6df2d33d3e20d9 # v4
-      with:
-        distribution: temurin
-        java-version: 17
-
-    - name: Install Android workload
-      run: dotnet workload install android
-
-    # EmbedAssembliesIntoApk=true disables Fast Deployment so the Debug APK is a
-    # standalone, adb-installable artifact (otherwise managed assemblies are absent
-    # and the app aborts with "No assemblies found ... Fast Deployment").
-    - name: Build APK (Debug, debug-signed, standalone)
-      run: dotnet build Echoes.Android/Echoes.Android.csproj -c Debug -f net10.0-android -p:EmbedAssembliesIntoApk=true
-
-    - name: Upload APK
-      uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
-      with:
-        name: Echoes-Android-APK
-        path: '**/*.apk'
-        if-no-files-found: warn
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4
+      - uses: actions/setup-dotnet@67a3573c9a986a3f9c594539f4ab511d57bb3ce9 # v4
+        with:
+          dotnet-version: 10.0.x
+      - uses: actions/setup-java@c1e323688fd81a25caa38c78aa6df2d33d3e20d9 # v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - name: Install Android workload
+        run: dotnet workload install android
+      - name: Build Release APK
+        run: >-
+          dotnet build Echoes.Android/Echoes.Android.csproj
+          -c Release -f net10.0-android -r android-arm64
+          -p:AndroidPackageFormats=apk -p:AndroidBuildApplicationPackage=true
+          -p:EmbedAssembliesIntoApk=true
+      - name: Collect unsigned artifact
+        run: |
+          set -euo pipefail
+          apk=Echoes.Android/bin/Release/net10.0-android/android-arm64/com.cjl88615.it.apk
+          test -s "$apk"
+          mkdir -p artifacts
+          cp "$apk" artifacts/IT-1.0.0-unsigned.apk
+          cp LICENSE THIRD-PARTY-NOTICES.md artifacts/
+      - name: Sign trusted owner build
+        if: github.event_name != 'pull_request'
+        env:
+          IT_KEYSTORE_BASE64: ${{ secrets.IT_ANDROID_KEYSTORE }}
+          IT_KEYSTORE_PASSWORD: ${{ secrets.IT_ANDROID_KEYSTORE_PASSWORD }}
+          IT_KEY_ALIAS: ${{ secrets.IT_ANDROID_KEY_ALIAS }}
+        run: |
+          set -euo pipefail
+          test -n "$IT_KEYSTORE_BASE64"
+          export IT_KEYSTORE_PATH="$RUNNER_TEMP/it-release.p12"
+          trap 'rm -f "$IT_KEYSTORE_PATH"' EXIT
+          umask 077
+          printf '%s' "$IT_KEYSTORE_BASE64" | base64 --decode > "$IT_KEYSTORE_PATH"
+          python3 scripts/sign_apk.py --input artifacts/IT-1.0.0-unsigned.apk --output artifacts/IT-1.0.0.apk
+          rm artifacts/IT-1.0.0-unsigned.apk
+      - name: Hash unsigned pull-request artifact
+        if: github.event_name == 'pull_request'
+        run: |
+          printf '%s\n' 'Unsigned pull-request build; not installable and not a release.' > artifacts/SIGNING-REQUIRED.txt
+          (cd artifacts && sha256sum IT-1.0.0-unsigned.apk > SHA256SUMS)
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: IT-Android-APK
+          path: artifacts/
+          if-no-files-found: error

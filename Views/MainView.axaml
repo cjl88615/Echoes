@@ -37,24 +37,24 @@
 									<DockPanel>
 										<Button Name="PART_ScrollBack" DockPanel.Dock="Left" Classes="barBtn tabRowBtn tabScroll"
 												Margin="0,0,2,3" IsVisible="False" Focusable="False"
-												ToolTip.Tip="Show the tabs to the left" AutomationProperties.Name="Scroll the tabs left">
+												ToolTip.Tip="{DynamicResource Loc.b276bdf027e24af4}" AutomationProperties.Name="{DynamicResource Loc.44e9b99ef9cfe68d}">
 											<Path Classes="ico" Data="M14.5 6 L8.5 12 L14.5 18"/>
 										</Button>
 										<Button Name="PART_ScrollForward" DockPanel.Dock="Right" Classes="barBtn tabRowBtn tabScroll"
 												Margin="2,0,0,3" IsVisible="False" Focusable="False"
-												ToolTip.Tip="Show the tabs to the right" AutomationProperties.Name="Scroll the tabs right">
+												ToolTip.Tip="{DynamicResource Loc.24a828f08761eb58}" AutomationProperties.Name="{DynamicResource Loc.31d571c303e10416}">
 											<Path Classes="ico" Data="M9.5 6 L15.5 12 L9.5 18"/>
 										</Button>
 										<ItemsPresenter Name="PART_ItemsPresenter" ClipToBounds="True" VerticalAlignment="Bottom"
 														ItemsPanel="{TemplateBinding ItemsPanel}"/>
 									</DockPanel>
 									<Button Name="PART_NewTab" Classes="barBtn tabRowBtn" Margin="4,0,0,3"
-											ToolTip.Tip="New tab" AutomationProperties.Name="New tab">
+											ToolTip.Tip="{DynamicResource Loc.1e08fda9c966d3ba}" AutomationProperties.Name="{DynamicResource Loc.1e08fda9c966d3ba}">
 										<Path Classes="ico" Data="M12 5 L12 19 M5 12 L19 12"/>
 									</Button>
 									<!-- every tab by name, shown while the row is too full to show them all (MainView.ShowTabList) -->
 									<Button Name="PART_TabList" Classes="barBtn tabRowBtn" Margin="0,0,0,3" IsVisible="False"
-											ToolTip.Tip="All tabs" AutomationProperties.Name="All tabs">
+											ToolTip.Tip="{DynamicResource Loc.5334575f6b26bcb4}" AutomationProperties.Name="{DynamicResource Loc.5334575f6b26bcb4}">
 										<Path Classes="ico" Data="M6.5 9.5 L12 15 L17.5 9.5"/>
 									</Button>
 								</ctl:TabBarPanel>
@@ -73,14 +73,14 @@
 									</Button>
 									<Button Name="PART_About" Classes="barBtn" Command="{Binding OpenAboutCommand}"
 											ToolTip.Tip="{Binding CurrentVersion, StringFormat='About Echoes v{0}, updates'}"
-											AutomationProperties.Name="About Echoes">
+											AutomationProperties.Name="{DynamicResource Loc.b7c28b836e4f26ee}">
 										<Path Classes="ico" Data="{StaticResource IcoAbout}"/>
 									</Button>
 									<!-- light / dark: the icon (a sun in the dark theme, a moon in the light one) and the tip are
 									     per-theme resources (Styles/Tokens.axaml), so the switch needs no state of its own -->
 									<Button Name="PART_ThemeToggle" Classes="barBtn"
 											Command="{Binding ToggleThemeCommand}" ToolTip.Tip="{DynamicResource Theme.ToggleTip}"
-											AutomationProperties.Name="Switch between the light and dark theme">
+											AutomationProperties.Name="{DynamicResource Loc.b926520809e76dc2}">
 										<Path Classes="ico" Data="{DynamicResource IcoThemeToggle}"/>
 									</Button>
 								</StackPanel>
@@ -146,7 +146,7 @@
 										   Text="{TemplateBinding Header}" TextTrimming="CharacterEllipsis"
 										   Foreground="{TemplateBinding Foreground}"/>
 								<Button Name="PART_Close" Classes="tabClose" IsVisible="False" VerticalAlignment="Center"
-										ToolTip.Tip="Close tab" AutomationProperties.Name="Close tab">
+										ToolTip.Tip="{DynamicResource Loc.50a3f9523122bd07}" AutomationProperties.Name="{DynamicResource Loc.50a3f9523122bd07}">
 									<Path Classes="ico" Data="{StaticResource IcoClose}"/>
 								</Button>
 							</ctl:TabRowPanel>
@@ -543,7 +543,7 @@
 			<Panel MaxWidth="1234" Margin="16,10,16,0">
 				<TextBox Name="LauncherSearch" Classes="field"
 						 PlaceholderText="Search tools: a name, a task, or a tool you know (dig, nmap, Postman)"
-						 AutomationProperties.Name="Search tools">
+						 AutomationProperties.Name="{DynamicResource Loc.fbd165231fa1ce0d}">
 					<TextBox.InnerLeftContent>
 						<Path Classes="ico launchSearchIco" Data="{StaticResource IcoScanner}"/>
 					</TextBox.InnerLeftContent>

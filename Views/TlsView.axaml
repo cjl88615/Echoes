@@ -395,15 +395,15 @@
     <TabControl x:Name="TlsTabs" Padding="0" SelectedIndex="{Binding TabIndex}">
 
         <!-- ============================ INSPECT ============================ -->
-        <TabItem Header="Inspect">
+        <TabItem Header="{DynamicResource Loc.e0723a86a5b9408a}">
             <Grid x:Name="InRoot" helpers:Responsive.BreakWidth="600" RowDefinitions="Auto, *" Margin="0,12,0,0">
                 <Border Grid.Row="0" Classes="card" Padding="12">
                     <Grid x:Name="InForm" helpers:Responsive.BreakWidth="700" ColumnDefinitions="*, Auto, Auto, Auto" RowDefinitions="Auto, Auto, Auto">
                         <StackPanel x:Name="InHost">
-                            <TextBlock Classes="fieldLabel" Text="Host"/>
+                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.4a823118b9ba8baa}"/>
                             <AutoCompleteBox x:Name="TargetBox" Classes="field"
-                                             ToolTip.Tip="A host name, host:port or URL, e.g. mail.example.com:587"
-                                             AutomationProperties.Name="Host, host:port or URL"
+                                             ToolTip.Tip="{DynamicResource Loc.14e2a2401e88c80e}"
+                                             AutomationProperties.Name="{DynamicResource Loc.2b848139d241be67}"
                                              helpers:InputAssist.SelectAllOnFocus="True" helpers:InputAssist.PasteMode="Endpoint"
                                              helpers:InputAssist.PasteButton="True"
                                              Text="{Binding Target}" ItemsSource="{Binding TargetHistory}"
@@ -416,19 +416,19 @@
                             </AutoCompleteBox>
                         </StackPanel>
                         <StackPanel x:Name="InSni">
-                            <TextBlock Classes="fieldLabel" Text="SNI"/>
+                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.db544c564b28ece6}"/>
                             <TextBox Classes="field mono" Text="{Binding Sni}" TextInputOptions.ContentType="Url" PlaceholderText="Automatic"
-                                     helpers:InputAssist.SelectAllOnFocus="True" AutomationProperties.Name="Server name (SNI)"
-                                     ToolTip.Tip="Server name (SNI). Leave empty to send the host name. Set it to test another name on the same address.">
+                                     helpers:InputAssist.SelectAllOnFocus="True" AutomationProperties.Name="{DynamicResource Loc.2934c1332282cdb2}"
+                                     ToolTip.Tip="{DynamicResource Loc.f9abe9a58728b378}">
                                 <TextBox.KeyBindings>
                                     <KeyBinding Gesture="Enter" Command="{Binding InspectCommand}"/>
                                 </TextBox.KeyBindings>
                             </TextBox>
                         </StackPanel>
                         <StackPanel x:Name="InStart">
-                            <TextBlock Classes="fieldLabel" Text="STARTTLS"/>
+                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.8487724bc34b8bc3}"/>
                             <ComboBox Classes="field" ItemsSource="{Binding StartTlsOptions}" SelectedIndex="{Binding StartTlsIndex}"
-                                      ToolTip.Tip="Automatic: SMTP on 25 / 587, IMAP on 143, POP3 on 110, FTP on 21; TLS from the first byte on every other port"/>
+                                      ToolTip.Tip="{DynamicResource Loc.2d5be251c89aa918}"/>
                         </StackPanel>
                         <Button x:Name="InGo" Classes="toggle" Classes.active="{Binding IsBusy}" VerticalAlignment="Bottom"
                                 Command="{Binding InspectCommand}">
@@ -442,10 +442,10 @@
                     <StackPanel Spacing="6" Margin="24" HorizontalAlignment="Center" VerticalAlignment="Center"
                                 IsVisible="{Binding ShowEmpty}">
                         <Path Classes="emptyIcon" Data="{StaticResource IcoTls}"/>
-                        <TextBlock Text="Inspect a TLS endpoint" HorizontalAlignment="Center" FontSize="{StaticResource Font.Body}"
+                        <TextBlock Text="{DynamicResource Loc.b47037e187549abd}" HorizontalAlignment="Center" FontSize="{StaticResource Font.Body}"
                                    FontWeight="SemiBold" Foreground="{DynamicResource Text.Secondary}"/>
                         <TextBlock Classes="hint" HorizontalAlignment="Center" TextAlignment="Center" MaxWidth="400"
-                                   Text="Chain, TLS versions, cipher, ALPN, OCSP, revocation and HSTS."/>
+                                   Text="{DynamicResource Loc.7bbd1d9921e9a807}"/>
                     </StackPanel>
                     <!-- working -->
                     <StackPanel Spacing="6" Margin="24" HorizontalAlignment="Center" VerticalAlignment="Center"
@@ -464,7 +464,7 @@
                                     <Path Classes="glyph" Data="{StaticResource TlIcoAlert}"/>
                                     <SelectableTextBlock Grid.Column="1" Text="{Binding Error}"/>
                                     <Button Grid.Column="2" Classes="ghost" Padding="10,0" VerticalAlignment="Top"
-                                            Command="{Binding CopyErrorCommand}" ToolTip.Tip="Copy the error">
+                                            Command="{Binding CopyErrorCommand}" ToolTip.Tip="{DynamicResource Loc.16c7b907d7fbb087}">
                                         <Path Classes="glyph" Data="{StaticResource TlIcoCopy}"/>
                                     </Button>
                                 </Grid>
@@ -485,17 +485,17 @@
                                                        IsVisible="{Binding AddressText, Converter={x:Static StringConverters.IsNotNullOrEmpty}}"/>
                                         </StackPanel>
                                         <StackPanel x:Name="ResActions" Orientation="Horizontal" Spacing="6" VerticalAlignment="Center">
-                                            <Button Classes="ghost" Command="{Binding CopyReportCommand}" ToolTip.Tip="Copy everything below as text">
+                                            <Button Classes="ghost" Command="{Binding CopyReportCommand}" ToolTip.Tip="{DynamicResource Loc.f556d729d1f79606}">
                                                 <StackPanel Orientation="Horizontal" Spacing="6">
                                                     <Path Classes="glyph" Data="{StaticResource TlIcoCopy}"/>
-                                                    <TextBlock Text="Report" VerticalAlignment="Center"/>
+                                                    <TextBlock Text="{DynamicResource Loc.b6ce788d9786917c}" VerticalAlignment="Center"/>
                                                 </StackPanel>
                                             </Button>
                                             <Button Classes="ghost" Command="{Binding CopyChainPemCommand}" IsEnabled="{Binding HasChain}"
-                                                    ToolTip.Tip="Copy the whole chain as PEM">
+                                                    ToolTip.Tip="{DynamicResource Loc.79ea7fd7b5bf8c7f}">
                                                 <StackPanel Orientation="Horizontal" Spacing="6">
                                                     <Path Classes="glyph" Data="{StaticResource TlIcoCopy}"/>
-                                                    <TextBlock Text="Chain PEM" VerticalAlignment="Center"/>
+                                                    <TextBlock Text="{DynamicResource Loc.44f4ede1a672d378}" VerticalAlignment="Center"/>
                                                 </StackPanel>
                                             </Button>
                                         </StackPanel>
@@ -519,7 +519,7 @@
 
                                     <StackPanel Spacing="6">
                                         <Grid Classes="fact" ColumnDefinitions="Auto, *" IsVisible="{Binding HasVersions}">
-                                            <TextBlock Classes="key" Text="Versions" Margin="0,4,0,0"/>
+                                            <TextBlock Classes="key" Text="{DynamicResource Loc.f89ea27036ac1d31}" Margin="0,4,0,0"/>
                                             <ItemsControl Grid.Column="1" ItemsSource="{Binding Versions}" Margin="0,0,0,-6">
                                                 <ItemsControl.ItemsPanel>
                                                     <ItemsPanelTemplate><WrapPanel/></ItemsPanelTemplate>
@@ -560,7 +560,7 @@
                             <!-- chain -->
                             <StackPanel Spacing="8" IsVisible="{Binding HasChain}">
                                 <StackPanel Orientation="Horizontal" Spacing="8" Margin="2,0,0,0">
-                                    <TextBlock Classes="sectionTitle" Text="Certificate chain" VerticalAlignment="Center"/>
+                                    <TextBlock Classes="sectionTitle" Text="{DynamicResource Loc.6e912ff42de4daeb}" VerticalAlignment="Center"/>
                                     <Border Classes="badge" Padding="7,1">
                                         <TextBlock Text="{Binding Chain.Count}" FontFamily="{StaticResource MonoFont}"/>
                                     </Border>
@@ -594,36 +594,36 @@
                                                         <StackPanel Spacing="10">
                                                             <Grid Classes="kv" ColumnDefinitions="Auto, *" RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto"
                                                                   RowSpacing="5" ColumnSpacing="12">
-                                                                <TextBlock Grid.Row="0" Classes="key" Text="Subject"/>
+                                                                <TextBlock Grid.Row="0" Classes="key" Text="{DynamicResource Loc.68971283841aecdf}"/>
                                                                 <SelectableTextBlock Grid.Row="0" Grid.Column="1" Classes="val" Text="{Binding Subject}"/>
-                                                                <TextBlock Grid.Row="1" Classes="key" Text="Issuer"/>
+                                                                <TextBlock Grid.Row="1" Classes="key" Text="{DynamicResource Loc.39e02c46a08382b7}"/>
                                                                 <SelectableTextBlock Grid.Row="1" Grid.Column="1" Classes="val" Text="{Binding Issuer}"/>
-                                                                <TextBlock Grid.Row="2" Classes="key" Text="Valid"/>
+                                                                <TextBlock Grid.Row="2" Classes="key" Text="{DynamicResource Loc.f5162206318ee964}"/>
                                                                 <SelectableTextBlock Grid.Row="2" Grid.Column="1" Classes="val" Text="{Binding Validity}"/>
                                                                 <TextBlock Grid.Row="3" Classes="key" Text="{Binding SansLabel}" IsVisible="{Binding HasSans}"/>
                                                                 <SelectableTextBlock Grid.Row="3" Grid.Column="1" Classes="val mono" Text="{Binding SansShown}" IsVisible="{Binding HasSans}"/>
-                                                                <TextBlock Grid.Row="4" Classes="key" Text="Key"/>
+                                                                <TextBlock Grid.Row="4" Classes="key" Text="{DynamicResource Loc.99a52df3ff3d4994}"/>
                                                                 <SelectableTextBlock Grid.Row="4" Grid.Column="1" Classes="val" Text="{Binding KeyAndSignature}"/>
-                                                                <TextBlock Grid.Row="5" Classes="key" Text="Serial"/>
+                                                                <TextBlock Grid.Row="5" Classes="key" Text="{DynamicResource Loc.8ea0949377f7f900}"/>
                                                                 <SelectableTextBlock Grid.Row="5" Grid.Column="1" Classes="val mono" Text="{Binding Serial}"/>
-                                                                <TextBlock Grid.Row="6" Classes="key" Text="SHA-256"/>
+                                                                <TextBlock Grid.Row="6" Classes="key" Text="{DynamicResource Loc.bbd07c4fc02c99b9}"/>
                                                                 <SelectableTextBlock Grid.Row="6" Grid.Column="1" Classes="val mono" Text="{Binding Sha256}"/>
-                                                                <TextBlock Grid.Row="7" Classes="key" Text="SHA-1"/>
+                                                                <TextBlock Grid.Row="7" Classes="key" Text="{DynamicResource Loc.4690219b0143db1f}"/>
                                                                 <SelectableTextBlock Grid.Row="7" Grid.Column="1" Classes="val mono" Text="{Binding Sha1}"/>
-                                                                <TextBlock Grid.Row="8" Classes="key" Text="Source"/>
+                                                                <TextBlock Grid.Row="8" Classes="key" Text="{DynamicResource Loc.0e570ca6fabe24f9}"/>
                                                                 <SelectableTextBlock Grid.Row="8" Grid.Column="1" Classes="val" Text="{Binding Source}"/>
                                                             </Grid>
                                                             <StackPanel Orientation="Horizontal" Spacing="6">
-                                                                <Button Classes="secondary" Command="{Binding CopyPemCommand}" ToolTip.Tip="Copy this certificate as PEM">
+                                                                <Button Classes="secondary" Command="{Binding CopyPemCommand}" ToolTip.Tip="{DynamicResource Loc.48dc1d0756d4ba57}">
                                                                     <StackPanel Orientation="Horizontal" Spacing="6">
                                                                         <Path Classes="glyph" Data="{StaticResource TlIcoCopy}"/>
-                                                                        <TextBlock Text="PEM" VerticalAlignment="Center"/>
+                                                                        <TextBlock Text="{DynamicResource Loc.384fb9a44fabe158}" VerticalAlignment="Center"/>
                                                                     </StackPanel>
                                                                 </Button>
-                                                                <Button Classes="ghost" Command="{Binding CopyFingerprintCommand}" ToolTip.Tip="Copy the SHA-256 fingerprint">
+                                                                <Button Classes="ghost" Command="{Binding CopyFingerprintCommand}" ToolTip.Tip="{DynamicResource Loc.3e9ba78fab17df1f}">
                                                                     <StackPanel Orientation="Horizontal" Spacing="6">
                                                                         <Path Classes="glyph" Data="{StaticResource TlIcoCopy}"/>
-                                                                        <TextBlock Text="SHA-256" VerticalAlignment="Center"/>
+                                                                        <TextBlock Text="{DynamicResource Loc.bbd07c4fc02c99b9}" VerticalAlignment="Center"/>
                                                                     </StackPanel>
                                                                 </Button>
                                                             </StackPanel>
@@ -643,14 +643,14 @@
         </TabItem>
 
         <!-- ============================ BULK ============================ -->
-        <TabItem Header="Bulk check">
+        <TabItem Header="{DynamicResource Loc.6baa8821a9511427}">
             <ctl:Deferred><DataTemplate x:DataType="vm:TlsViewModel">
             <Grid x:Name="BkRoot" helpers:Responsive.BreakWidth="640" ColumnDefinitions="Auto, *" RowDefinitions="Auto, *" Margin="0,12,0,0">
                 <Border x:Name="BkInput" Classes="card" Padding="12">
                     <Grid RowDefinitions="Auto, *, Auto, Auto">
-                        <TextBlock Classes="fieldLabel" Text="Hosts"/>
+                        <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.bba9af131107680a}"/>
                         <TextBox x:Name="BkHosts" Grid.Row="1" Classes="field multiline mono" Text="{Binding BulkInput}"
-                                 ToolTip.Tip="One host, host:port or URL per line" AutomationProperties.Name="Hosts, one per line"
+                                 ToolTip.Tip="{DynamicResource Loc.accc8db79169b1c9}" AutomationProperties.Name="{DynamicResource Loc.0a0e83708e47cd0a}"
                                  AcceptsReturn="True" TextWrapping="NoWrap" MinHeight="96"
                                  helpers:InputAssist.PasteMode="Lines" helpers:InputAssist.PasteButton="True"
                                  PlaceholderText="example.com&#x0a;mail.example.com:587&#x0a;https://intranet.local:8443"
@@ -658,7 +658,7 @@
                                  IsEnabled="{Binding IsBulkIdle}"/>
                         <Button Grid.Row="2" Classes="toggle" Classes.active="{Binding IsBulkBusy}" HorizontalAlignment="Stretch"
                                 Margin="0,12,0,0" Command="{Binding RunBulkCommand}"
-                                ToolTip.Tip="One handshake per host, 8 at a time: expiry, issuer and whether the certificate is trusted">
+                                ToolTip.Tip="{DynamicResource Loc.55b80254b08e4390}">
                             <TextBlock Text="{Binding BulkText}" HorizontalAlignment="Center"/>
                         </Button>
                         <TextBlock Grid.Row="3" Classes="bkError" Text="{Binding BulkError}" Margin="2,8,0,0"
@@ -672,13 +672,13 @@
                             <TextBlock Classes="hint" Text="{Binding BulkStatus}" VerticalAlignment="Center" TextTrimming="CharacterEllipsis"
                                        MaxLines="2" Margin="0,0,8,0"/>
                             <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="6">
-                                <Button Classes="icon" Command="{Binding CopyBulkCommand}" IsEnabled="{Binding HasBulkRows}" ToolTip.Tip="Copy the table as CSV">
+                                <Button Classes="icon" Command="{Binding CopyBulkCommand}" IsEnabled="{Binding HasBulkRows}" ToolTip.Tip="{DynamicResource Loc.f96beee5f366168c}">
                                     <Path Classes="glyph" Data="{StaticResource TlIcoCopy}"/>
                                 </Button>
-                                <Button Classes="icon" Click="OnExportClick" IsEnabled="{Binding HasBulkRows}" ToolTip.Tip="Export the table as a CSV file">
+                                <Button Classes="icon" Click="OnExportClick" IsEnabled="{Binding HasBulkRows}" ToolTip.Tip="{DynamicResource Loc.a616e50e439edc15}">
                                     <Path Classes="glyph" Data="{StaticResource TlIcoSave}"/>
                                 </Button>
-                                <Button Classes="icon" Command="{Binding ClearBulkCommand}" IsEnabled="{Binding IsBulkIdle}" ToolTip.Tip="Clear the results">
+                                <Button Classes="icon" Command="{Binding ClearBulkCommand}" IsEnabled="{Binding IsBulkIdle}" ToolTip.Tip="{DynamicResource Loc.51af493c3c2e22a2}">
                                     <Path Classes="glyph" Data="{StaticResource TlIcoClear}"/>
                                 </Button>
                             </StackPanel>
@@ -689,18 +689,18 @@
                         <Panel Grid.Row="2" IsVisible="{Binding HasBulkRows}">
                             <Panel Classes="colRow">
                                 <Grid ColumnDefinitions="1.4*, Auto, Auto, *, Auto" Margin="12,7">
-                                    <Button Grid.Column="0" Classes="colhead cHost" Content="Host" Command="{Binding SortByCommand}" CommandParameter="host" ToolTip.Tip="Sort by host"/>
-                                    <Button Grid.Column="1" Classes="colhead cExp" Content="Expires" Command="{Binding SortByCommand}" CommandParameter="days" ToolTip.Tip="Sort by expiry (soonest first)"/>
-                                    <Button Grid.Column="2" Classes="colhead cDays" Content="Days" Command="{Binding SortByCommand}" CommandParameter="days" ToolTip.Tip="Sort by days left"/>
-                                    <Button Grid.Column="3" Classes="colhead cIssuer" Content="Issuer" Command="{Binding SortByCommand}" CommandParameter="issuer" ToolTip.Tip="Sort by issuer"/>
-                                    <Button Grid.Column="4" Classes="colhead cStatus" Content="Status" Command="{Binding SortByCommand}" CommandParameter="status" ToolTip.Tip="Sort by status (problems first)"/>
+                                    <Button Grid.Column="0" Classes="colhead cHost" Content="{DynamicResource Loc.4a823118b9ba8baa}" Command="{Binding SortByCommand}" CommandParameter="host" ToolTip.Tip="{DynamicResource Loc.bd21d04e3f41f985}"/>
+                                    <Button Grid.Column="1" Classes="colhead cExp" Content="{DynamicResource Loc.f6725f3af08a06a2}" Command="{Binding SortByCommand}" CommandParameter="days" ToolTip.Tip="{DynamicResource Loc.471bfb6aadcf3b96}"/>
+                                    <Button Grid.Column="2" Classes="colhead cDays" Content="{DynamicResource Loc.e08c0aa8f558f39f}" Command="{Binding SortByCommand}" CommandParameter="days" ToolTip.Tip="{DynamicResource Loc.01c2c2badac7e316}"/>
+                                    <Button Grid.Column="3" Classes="colhead cIssuer" Content="{DynamicResource Loc.39e02c46a08382b7}" Command="{Binding SortByCommand}" CommandParameter="issuer" ToolTip.Tip="{DynamicResource Loc.dae0a5c204c92998}"/>
+                                    <Button Grid.Column="4" Classes="colhead cStatus" Content="{DynamicResource Loc.920e413c7d411b61}" Command="{Binding SortByCommand}" CommandParameter="status" ToolTip.Tip="{DynamicResource Loc.6d8b8807e2eed487}"/>
                                 </Grid>
                             </Panel>
                             <StackPanel Classes="sortRow" Orientation="Horizontal" Spacing="16" Margin="12,8">
-                                <TextBlock Classes="hint" Text="Sort" VerticalAlignment="Center"/>
-                                <Button Classes="colhead" Content="Host" Command="{Binding SortByCommand}" CommandParameter="host"/>
-                                <Button Classes="colhead" Content="Expiry" Command="{Binding SortByCommand}" CommandParameter="days"/>
-                                <Button Classes="colhead" Content="Status" Command="{Binding SortByCommand}" CommandParameter="status"/>
+                                <TextBlock Classes="hint" Text="{DynamicResource Loc.bec69036aa27e7fa}" VerticalAlignment="Center"/>
+                                <Button Classes="colhead" Content="{DynamicResource Loc.4a823118b9ba8baa}" Command="{Binding SortByCommand}" CommandParameter="host"/>
+                                <Button Classes="colhead" Content="{DynamicResource Loc.6956d81401b84d01}" Command="{Binding SortByCommand}" CommandParameter="days"/>
+                                <Button Classes="colhead" Content="{DynamicResource Loc.920e413c7d411b61}" Command="{Binding SortByCommand}" CommandParameter="status"/>
                             </StackPanel>
                         </Panel>
 
@@ -734,10 +734,10 @@
                             <StackPanel Spacing="6" Margin="24" HorizontalAlignment="Center" VerticalAlignment="Center"
                                         IsVisible="{Binding !HasBulkRows}" IsHitTestVisible="False">
                                 <Path Classes="emptyIcon" Data="{StaticResource IcoTls}"/>
-                                <TextBlock Text="No results yet" HorizontalAlignment="Center" FontSize="{StaticResource Font.Body}"
+                                <TextBlock Text="{DynamicResource Loc.1e92d7a64a3d8a26}" HorizontalAlignment="Center" FontSize="{StaticResource Font.Body}"
                                            FontWeight="SemiBold" Foreground="{DynamicResource Text.Secondary}"/>
                                 <TextBlock Classes="hint" HorizontalAlignment="Center" TextAlignment="Center" MaxWidth="320"
-                                           Text="Check many hosts: expiry, issuer and trust for each."/>
+                                           Text="{DynamicResource Loc.e90e2a188f7cf26b}"/>
                             </StackPanel>
                         </Panel>
                     </Grid>

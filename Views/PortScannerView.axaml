@@ -19,33 +19,33 @@
             <Border Classes="detail">
                 <StackPanel Spacing="6">
                     <StackPanel IsVisible="{Binding HasVersion}" Spacing="2">
-                        <TextBlock Classes="k" Text="Version"/>
+                        <TextBlock Classes="k" Text="{DynamicResource Loc.dd167905de0defca}"/>
                         <SelectableTextBlock Text="{Binding Version}"/>
                     </StackPanel>
                     <StackPanel IsVisible="{Binding HasDetail}" Spacing="2">
-                        <TextBlock Classes="k" Text="Details"/>
+                        <TextBlock Classes="k" Text="{DynamicResource Loc.45989de49fb7f66d}"/>
                         <SelectableTextBlock Text="{Binding Detail}"/>
                     </StackPanel>
                     <TextBlock Classes="note" Text="{Binding Note}" IsVisible="{Binding HasNote}"/>
                     <!-- label + value pairs wrap as units on a phone -->
                     <WrapPanel ItemSpacing="18" LineSpacing="2">
-                        <TextBlock><Run Text="Reason  " Foreground="{DynamicResource Text.Muted}"/><Run Text="{Binding Reason}"/></TextBlock>
+                        <TextBlock><Run Text="{DynamicResource Loc.3bd40df389a32f04}" Foreground="{DynamicResource Text.Muted}"/><Run Text="{Binding Reason}"/></TextBlock>
                         <TextBlock IsVisible="{Binding LatencyText, Converter={x:Static StringConverters.IsNotNullOrEmpty}}">
-                            <Run Text="Latency  " Foreground="{DynamicResource Text.Muted}"/><Run Text="{Binding LatencyText}"/>
+                            <Run Text="{DynamicResource Loc.3e1fa14a02a0f4f8}" Foreground="{DynamicResource Text.Muted}"/><Run Text="{Binding LatencyText}"/>
                         </TextBlock>
-                        <TextBlock><Run Text="Endpoint  " Foreground="{DynamicResource Text.Muted}"/><Run Text="{Binding Endpoint}"/></TextBlock>
+                        <TextBlock><Run Text="{DynamicResource Loc.bbcbffff7dc55a5c}" Foreground="{DynamicResource Text.Muted}"/><Run Text="{Binding Endpoint}"/></TextBlock>
                     </WrapPanel>
                     <!-- the row menu's actions in reach: a phone has no right-click, and a long press is easy to miss -->
                     <StackPanel Orientation="Horizontal" Spacing="8">
                         <Button Classes="ghost" Padding="10,0" Command="{Binding CopyEndpointCommand}"
-                                ToolTip.Tip="Copy address:port" AutomationProperties.Name="Copy address:port">
+                                ToolTip.Tip="{DynamicResource Loc.250b7898c8b2bd82}" AutomationProperties.Name="{DynamicResource Loc.250b7898c8b2bd82}">
                             <StackPanel Orientation="Horizontal" Spacing="6">
                                 <Path Classes="btnIco" Data="{StaticResource GlyphCopy}"/>
-                                <TextBlock Text="Copy" VerticalAlignment="Center"/>
+                                <TextBlock Text="{DynamicResource Loc.e21f935f11d7e966}" VerticalAlignment="Center"/>
                             </StackPanel>
                         </Button>
                         <Button Classes="ghost" Padding="10,0" Command="{Binding OpenInBrowserCommand}" IsVisible="{Binding IsWeb}">
-                            <TextBlock Text="Open in browser" VerticalAlignment="Center"/>
+                            <TextBlock Text="{DynamicResource Loc.62a2dc1bd5977c03}" VerticalAlignment="Center"/>
                         </Button>
                     </StackPanel>
                 </StackPanel>
@@ -361,7 +361,7 @@
 
         <!-- ===================== SETUP ===================== -->
         <!-- One ScrollViewer for the whole form, so nothing can overlap the action button at any height. -->
-        <TabItem Header="Setup">
+        <TabItem Header="{DynamicResource Loc.7013af4c42fe4380}">
             <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
               <!-- at least as tall as the viewport, so the targets card stretches to the bottom -->
               <Border Padding="0,12,0,4" MinHeight="{Binding $parent[ScrollViewer].Bounds.Height}">
@@ -432,15 +432,15 @@
                     <Grid x:Name="ScanTargetsCol">
                         <Border Classes="card" Padding="12">
                             <Grid RowDefinitions="Auto,*,Auto">
-                                <TextBlock Grid.Row="0" Classes="fieldLabel" Text="Targets"/>
+                                <TextBlock Grid.Row="0" Classes="fieldLabel" Text="{DynamicResource Loc.27445f6ab61d9a5c}"/>
                                 <TextBox Grid.Row="1" x:Name="ScanTargets" Classes="field multiline" Text="{Binding TargetInput}" AcceptsReturn="True"
                                          VerticalContentAlignment="Top"
                                          FontFamily="{StaticResource MonoFont}" FontSize="12" TextWrapping="Wrap"
                                          helpers:InputAssist.SelectAllOnFocus="True" helpers:InputAssist.PasteMode="Targets" helpers:InputAssist.PasteButton="True"
                                          PlaceholderText="IP, host, range or CIDR — one per line"
-                                         ToolTip.Tip="One target per line: an IP, a host name, a range (10.0.0.1-50) or a CIDR block (10.0.0.0/24). Enter starts the scan; Shift+Enter adds a line."/>
+                                         ToolTip.Tip="{DynamicResource Loc.7fa5d5f4d5796915}"/>
                                 <TextBlock Grid.Row="2" Classes="hint" Margin="2,8,0,0"
-                                           Text="e.g. 10.0.0.1-50 · 10.0.0.0/24 · scanme.nmap.org"/>
+                                           Text="{DynamicResource Loc.8e00a810cdf2f0d4}"/>
                             </Grid>
                         </Border>
                     </Grid>
@@ -452,14 +452,14 @@
 
                                 <!-- PORTS: type freely, or pick a preset from the drop-down -->
                                 <StackPanel>
-                                    <TextBlock Classes="fieldLabel" Text="Ports"/>
+                                    <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.de5648dd8c8ea01b}"/>
                                     <AutoCompleteBox Classes="field" Text="{Binding PortInput}"
                                                      ItemsSource="{Binding PortPresets}"
                                                      ValueMemberBinding="{Binding Ports}"
                                                      FilterMode="ContainsOrdinal" MinimumPrefixLength="0"
                                                      FontFamily="{StaticResource MonoFont}"
                                                      PlaceholderText="top-100 · 80,443 · 1-1024 · U:53"
-                                                     ToolTip.Tip="Type ports or pick a preset. top-100 = the most common ports · 1-1024 = a range · U:53 = UDP only · T:80 = TCP only">
+                                                     ToolTip.Tip="{DynamicResource Loc.d3c8a4fc163b4990}">
                                         <AutoCompleteBox.ItemTemplate>
                                             <DataTemplate x:DataType="vm:PortPreset">
                                                 <Grid ColumnDefinitions="104,*" ColumnSpacing="8">
@@ -479,24 +479,24 @@
                                 <!-- PROTOCOL + OPTIONS: side by side (the nmap flags are in the tooltips) -->
                                 <Grid x:Name="ProtoOpts" ColumnDefinitions="Auto, *" RowDefinitions="Auto, Auto" ColumnSpacing="24">
                                     <StackPanel Grid.Column="0">
-                                        <TextBlock Classes="fieldLabel" Text="Protocol"/>
+                                        <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.cf0883343f4abef7}"/>
                                         <StackPanel x:Name="ProtoBoxes">
-                                            <CheckBox IsChecked="{Binding UseTcp}" Content="TCP" ToolTip.Tip="TCP connect scan (-sT): open, closed or filtered"/>
-                                            <CheckBox IsChecked="{Binding UseUdp}" Content="UDP"
-                                                      ToolTip.Tip="UDP scan (-sU): protocol probes for common services; closed ports answer with ICMP port unreachable"/>
+                                            <CheckBox IsChecked="{Binding UseTcp}" Content="{DynamicResource Loc.2e9430507b92dee1}" ToolTip.Tip="{DynamicResource Loc.a115b40695766be9}"/>
+                                            <CheckBox IsChecked="{Binding UseUdp}" Content="{DynamicResource Loc.dc4030f9688d6e67}"
+                                                      ToolTip.Tip="{DynamicResource Loc.205281d7a2a7d5e8}"/>
                                         </StackPanel>
                                     </StackPanel>
                                     <StackPanel x:Name="OptionsField">
-                                        <TextBlock Classes="fieldLabel" Text="Options"/>
+                                        <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.d0db8b5e364b6989}"/>
                                         <Grid ColumnDefinitions="*, *" RowDefinitions="Auto, Auto" ColumnSpacing="8" RowSpacing="2">
-                                            <CheckBox Grid.Row="0" Grid.Column="0" IsChecked="{Binding ServiceDetection}" Content="Versions"
-                                                      ToolTip.Tip="Version detection (-sV): identify the service and version on open ports (banners, HTTP server and page title, TLS certificate)"/>
-                                            <CheckBox Grid.Row="0" Grid.Column="1" IsChecked="{Binding PingScanOnly}" Content="Ping only"
-                                                      ToolTip.Tip="Ping scan (-sn): host discovery only — which hosts are up, no port scan"/>
-                                            <CheckBox Grid.Row="1" Grid.Column="0" IsChecked="{Binding SkipDiscovery}" Content="Skip ping"
-                                                      ToolTip.Tip="Skip host discovery (-Pn): treat every target as up and port-scan it, even if it doesn't answer discovery"/>
-                                            <CheckBox Grid.Row="1" Grid.Column="1" IsChecked="{Binding Repeat}" Content="Repeat"
-                                                      ToolTip.Tip="Scan again after each pass and highlight what changed"/>
+                                            <CheckBox Grid.Row="0" Grid.Column="0" IsChecked="{Binding ServiceDetection}" Content="{DynamicResource Loc.f89ea27036ac1d31}"
+                                                      ToolTip.Tip="{DynamicResource Loc.efebae15640e0b6e}"/>
+                                            <CheckBox Grid.Row="0" Grid.Column="1" IsChecked="{Binding PingScanOnly}" Content="{DynamicResource Loc.d29a31ee77d6a4d7}"
+                                                      ToolTip.Tip="{DynamicResource Loc.36dcdd2a27831646}"/>
+                                            <CheckBox Grid.Row="1" Grid.Column="0" IsChecked="{Binding SkipDiscovery}" Content="{DynamicResource Loc.a934602539d59fe2}"
+                                                      ToolTip.Tip="{DynamicResource Loc.1cd2424aa226f561}"/>
+                                            <CheckBox Grid.Row="1" Grid.Column="1" IsChecked="{Binding Repeat}" Content="{DynamicResource Loc.b6b7a0065808a62e}"
+                                                      ToolTip.Tip="{DynamicResource Loc.3a9cf5e8642dd958}"/>
                                         </Grid>
                                     </StackPanel>
                                 </Grid>
@@ -508,12 +508,12 @@
                                     <!-- the interface every probe leaves from (nmap -e): taken when a scan starts; the list is
                                          read again whenever it opens -->
                                     <StackPanel x:Name="IfaceField">
-                                        <TextBlock Classes="fieldLabel" Text="Interface"/>
+                                        <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.c26b3ed4ce70e202}"/>
                                         <ComboBox x:Name="IfaceBox" Classes="field" HorizontalAlignment="Stretch"
                                                   ItemsSource="{Binding Iface.Options}" SelectedItem="{Binding Iface.Selected}"
                                                   IsEnabled="{Binding !IsScanning}" DropDownOpened="IfaceBox_DropDownOpened"
-                                                  AutomationProperties.Name="Interface"
-                                                  ToolTip.Tip="The network interface every probe leaves from (-e): scan the network behind Wi-Fi, Ethernet or a VPN adapter. Default route: the system chooses">
+                                                  AutomationProperties.Name="{DynamicResource Loc.c26b3ed4ce70e202}"
+                                                  ToolTip.Tip="{DynamicResource Loc.9894183c62e63ab4}">
                                             <ComboBox.ItemTemplate>
                                                 <DataTemplate x:DataType="vm:IfaceOption">
                                                     <TextBlock Text="{Binding Label}" TextTrimming="CharacterEllipsis" ToolTip.Tip="{Binding Tip}"/>
@@ -522,19 +522,19 @@
                                         </ComboBox>
                                     </StackPanel>
                                     <StackPanel x:Name="TimingField">
-                                        <TextBlock Classes="fieldLabel" Text="Timing"/>
+                                        <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.fc4e84255a41a3a2}"/>
                                         <ComboBox Classes="field" ItemsSource="{Binding TimingOptions}" SelectedItem="{Binding SelectedTiming}"
-                                                  ToolTip.Tip="T0 Paranoid → T5 Insane: parallelism, timeout and retries"/>
+                                                  ToolTip.Tip="{DynamicResource Loc.adf0455682eb11fc}"/>
                                     </StackPanel>
                                     <StackPanel x:Name="IntervalField">
-                                        <TextBlock Classes="fieldLabel" Text="Interval (s)"/>
+                                        <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.7a52d31e8aed9427}"/>
                                         <NumericUpDown Classes="field" Value="{Binding RepeatInterval}" Minimum="1" Maximum="86400" ShowButtonSpinner="False"
-                                                       IsEnabled="{Binding Repeat}" ToolTip.Tip="Seconds between passes when Repeat is on"/>
+                                                       IsEnabled="{Binding Repeat}" ToolTip.Tip="{DynamicResource Loc.3a6c1c90d5c222e0}"/>
                                     </StackPanel>
                                     <StackPanel x:Name="TimeoutField">
-                                        <TextBlock Classes="fieldLabel" Text="Timeout (ms)"/>
+                                        <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.3b453bc8bd286be4}"/>
                                         <NumericUpDown Classes="field" Value="{Binding TimeoutMs}" Minimum="50" Maximum="120000" Increment="100" ShowButtonSpinner="False"
-                                                       ToolTip.Tip="Longest wait per probe; it adapts down to each host's round trip"/>
+                                                       ToolTip.Tip="{DynamicResource Loc.87e01fdad518f595}"/>
                                     </StackPanel>
                                 </Grid>
                             </StackPanel>
@@ -546,8 +546,8 @@
                         <Button Grid.Row="0" Classes="toggle" Command="{Binding ToggleScanCommand}"
                                 Classes.active="{Binding IsScanning}" HorizontalAlignment="Stretch">
                             <Panel>
-                                <TextBlock Text="Start scan" IsVisible="{Binding !IsScanning}"/>
-                                <TextBlock Text="Stop" IsVisible="{Binding IsScanning}"/>
+                                <TextBlock Text="{DynamicResource Loc.271045495dc835fb}" IsVisible="{Binding !IsScanning}"/>
+                                <TextBlock Text="{DynamicResource Loc.cae7d57bc067a514}" IsVisible="{Binding IsScanning}"/>
                             </Panel>
                         </Button>
                         <!-- slim live progress under the button while a scan runs -->
@@ -568,7 +568,7 @@
         <TabItem>
             <TabItem.Header>
                 <StackPanel Orientation="Horizontal" Spacing="8" VerticalAlignment="Center">
-                    <TextBlock Text="Results" VerticalAlignment="Center"/>
+                    <TextBlock Text="{DynamicResource Loc.219c4a6c86a716e9}" VerticalAlignment="Center"/>
                     <Border Classes="badge" Padding="7,1" IsVisible="{Binding HasResults}">
                         <TextBlock Text="{Binding BadgeText}" FontFamily="{StaticResource MonoFont}"/>
                     </Border>
@@ -583,35 +583,35 @@
                                Text="{Binding StatusMessage}" ToolTip.Tip="{Binding StatusMessage}"/>
                     <WrapPanel x:Name="ResultsCounters" ItemSpacing="6" LineSpacing="6" VerticalAlignment="Center">
                         <Border Classes="badge" IsVisible="{Binding MultiHost}"
-                                ToolTip.Tip="Hosts that answered (of all targets)">
-                            <TextBlock><Run Text="{Binding HostsUpCount}"/><Run Text=" / "/><Run Text="{Binding HostsTotal}"/><Run Text=" up"/></TextBlock>
+                                ToolTip.Tip="{DynamicResource Loc.d80e170d502aa75e}">
+                            <TextBlock><Run Text="{Binding HostsUpCount}"/><Run Text=" / "/><Run Text="{Binding HostsTotal}"/><Run Text="{DynamicResource Loc.e1912f6b585dab3c}"/></TextBlock>
                         </Border>
-                        <Border Classes="badge success" IsVisible="{Binding !IsPingScan}" ToolTip.Tip="Open ports">
-                            <TextBlock><Run Text="{Binding OpenCount}"/><Run Text=" open"/></TextBlock>
+                        <Border Classes="badge success" IsVisible="{Binding !IsPingScan}" ToolTip.Tip="{DynamicResource Loc.ea2d982b199777cf}">
+                            <TextBlock><Run Text="{Binding OpenCount}"/><Run Text="{DynamicResource Loc.dee82cf50f327f84}"/></TextBlock>
                         </Border>
                         <Border Classes="badge warning" IsVisible="{Binding HasOpenFiltered}"
-                                ToolTip.Tip="open|filtered: UDP ports that sent no reply and no ICMP error — open, or silently dropped by a filter">
-                            <TextBlock><Run Text="{Binding OpenFilteredCount}"/><Run Text=" open|filtered"/></TextBlock>
+                                ToolTip.Tip="{DynamicResource Loc.89240c8a43d88ce4}">
+                            <TextBlock><Run Text="{Binding OpenFilteredCount}"/><Run Text="{DynamicResource Loc.1f70e02f561084a4}"/></TextBlock>
                         </Border>
-                        <Border Classes="badge warning" IsVisible="{Binding HasFiltered}" ToolTip.Tip="Filtered: no answer, or a firewall's ICMP error">
-                            <TextBlock><Run Text="{Binding FilteredCount}"/><Run Text=" filtered"/></TextBlock>
+                        <Border Classes="badge warning" IsVisible="{Binding HasFiltered}" ToolTip.Tip="{DynamicResource Loc.5db9fab8775518b8}">
+                            <TextBlock><Run Text="{Binding FilteredCount}"/><Run Text="{DynamicResource Loc.e31c9575db79ac9f}"/></TextBlock>
                         </Border>
-                        <Border Classes="badge" IsVisible="{Binding HasClosed}" ToolTip.Tip="Closed: the host answered that nothing listens there">
-                            <TextBlock><Run Text="{Binding ClosedCount}"/><Run Text=" closed"/></TextBlock>
+                        <Border Classes="badge" IsVisible="{Binding HasClosed}" ToolTip.Tip="{DynamicResource Loc.c020b3bd7e104b60}">
+                            <TextBlock><Run Text="{Binding ClosedCount}"/><Run Text="{DynamicResource Loc.fff2b1bb58f08c1a}"/></TextBlock>
                         </Border>
                     </WrapPanel>
-                    <Button x:Name="ResultsExport" Classes="secondary export" IsEnabled="{Binding CanExport}" ToolTip.Tip="Save the last finished scan">
+                    <Button x:Name="ResultsExport" Classes="secondary export" IsEnabled="{Binding CanExport}" ToolTip.Tip="{DynamicResource Loc.fb0379bc20a67ee1}">
                         <StackPanel Orientation="Horizontal" Spacing="8">
                             <Path Classes="btnIco" Data="{StaticResource GlyphExport}"/>
-                            <TextBlock Text="Export" VerticalAlignment="Center"/>
+                            <TextBlock Text="{DynamicResource Loc.3664895579f0a7e6}" VerticalAlignment="Center"/>
                         </StackPanel>
                         <Button.Flyout>
                             <MenuFlyout Placement="BottomEdgeAlignedRight">
-                                <MenuItem Header="JSON (hosts, ports, changes)…" Click="ExportJson_Click"/>
-                                <MenuItem Header="CSV (every probe)…" Click="ExportCsv_Click"/>
-                                <MenuItem Header="Text report (nmap style)…" Click="ExportText_Click"/>
+                                <MenuItem Header="{DynamicResource Loc.1c128ccdb7804283}" Click="ExportJson_Click"/>
+                                <MenuItem Header="{DynamicResource Loc.49a883d49ccc5017}" Click="ExportCsv_Click"/>
+                                <MenuItem Header="{DynamicResource Loc.53bd3fc8342dd100}" Click="ExportText_Click"/>
                                 <Separator/>
-                                <MenuItem Header="Copy report" Command="{Binding CopyReportCommand}"/>
+                                <MenuItem Header="{DynamicResource Loc.ffedb1c8424a6b44}" Command="{Binding CopyReportCommand}"/>
                             </MenuFlyout>
                         </Button.Flyout>
                     </Button>
@@ -625,8 +625,8 @@
                         <TextBlock Text="{Binding ProgressText}" FontSize="{StaticResource Font.Caption}" Foreground="{DynamicResource Text.Muted}"
                                    FontFamily="{StaticResource MonoFont}" TextTrimming="CharacterEllipsis"/>
                     </StackPanel>
-                    <Button Grid.Column="1" Classes="secondary" Padding="14,0" VerticalAlignment="Center" Content="Stop"
-                            Command="{Binding StopScanCommand}" ToolTip.Tip="Stop the scan (what's found so far stays)"/>
+                    <Button Grid.Column="1" Classes="secondary" Padding="14,0" VerticalAlignment="Center" Content="{DynamicResource Loc.cae7d57bc067a514}"
+                            Command="{Binding StopScanCommand}" ToolTip.Tip="{DynamicResource Loc.7fed8a7280529245}"/>
                 </Grid>
 
                 <!-- why some results can't be taken at face value -->
@@ -641,38 +641,38 @@
                 <Grid Grid.Row="3" ColumnDefinitions="*, Auto, Auto" RowDefinitions="Auto, Auto" ColumnSpacing="10" Margin="0,0,0,10">
                     <TextBox x:Name="FilterBox" Classes="field" Text="{Binding FilterText}" Padding="6,0,4,0"
                              PlaceholderText="Filter: host, port, service…"
-                             ToolTip.Tip="Filter by address, name, port, service or version">
+                             ToolTip.Tip="{DynamicResource Loc.655ecb05cfa74b9a}">
                         <TextBox.InnerLeftContent>
                             <Path Classes="inIco" Data="{StaticResource GlyphSearch}"/>
                         </TextBox.InnerLeftContent>
                         <TextBox.InnerRightContent>
-                            <Button Classes="clear" Command="{Binding ClearFilterCommand}" ToolTip.Tip="Clear the filter"
+                            <Button Classes="clear" Command="{Binding ClearFilterCommand}" ToolTip.Tip="{DynamicResource Loc.398128fa7a5fc138}"
                                     IsVisible="{Binding FilterText, Converter={x:Static StringConverters.IsNotNullOrEmpty}}">
                                 <Path Data="{StaticResource GlyphClear}"/>
                             </Button>
                         </TextBox.InnerRightContent>
                     </TextBox>
                     <StackPanel x:Name="ViewChips" Orientation="Horizontal" Spacing="6" VerticalAlignment="Center">
-                        <Button Classes="chip" Classes.on="{Binding ViewAll}" Command="{Binding SetViewCommand}" CommandParameter="all" Content="All"/>
-                        <Button Classes="chip" Classes.on="{Binding ViewOpen}" Command="{Binding SetViewCommand}" CommandParameter="open" Content="Open"
+                        <Button Classes="chip" Classes.on="{Binding ViewAll}" Command="{Binding SetViewCommand}" CommandParameter="all" Content="{DynamicResource Loc.a52ace420f2175d0}"/>
+                        <Button Classes="chip" Classes.on="{Binding ViewOpen}" Command="{Binding SetViewCommand}" CommandParameter="open" Content="{DynamicResource Loc.ed077f3d8125d60d}"
                                 IsVisible="{Binding !IsPingScan}"/>
                         <Button Classes="chip" Classes.on="{Binding ViewChanges}" Command="{Binding SetViewCommand}" CommandParameter="changes"
                                 IsVisible="{Binding HasChanges}" ToolTip.Tip="{Binding ChangesText}">
-                            <TextBlock><Run Text="Changes  "/><Run Text="{Binding ChangesText}" Foreground="{DynamicResource Info}"/></TextBlock>
+                            <TextBlock><Run Text="{DynamicResource Loc.e261581b4ca91d68}"/><Run Text="{Binding ChangesText}" Foreground="{DynamicResource Info}"/></TextBlock>
                         </Button>
                     </StackPanel>
-                    <Button x:Name="ResultsExportNarrow" Classes="secondary export" IsEnabled="{Binding CanExport}" ToolTip.Tip="Save the last finished scan">
+                    <Button x:Name="ResultsExportNarrow" Classes="secondary export" IsEnabled="{Binding CanExport}" ToolTip.Tip="{DynamicResource Loc.fb0379bc20a67ee1}">
                         <StackPanel Orientation="Horizontal" Spacing="8">
                             <Path Classes="btnIco" Data="{StaticResource GlyphExport}"/>
-                            <TextBlock Text="Export" VerticalAlignment="Center"/>
+                            <TextBlock Text="{DynamicResource Loc.3664895579f0a7e6}" VerticalAlignment="Center"/>
                         </StackPanel>
                         <Button.Flyout>
                             <MenuFlyout Placement="BottomEdgeAlignedRight">
-                                <MenuItem Header="JSON (hosts, ports, changes)…" Click="ExportJson_Click"/>
-                                <MenuItem Header="CSV (every probe)…" Click="ExportCsv_Click"/>
-                                <MenuItem Header="Text report (nmap style)…" Click="ExportText_Click"/>
+                                <MenuItem Header="{DynamicResource Loc.1c128ccdb7804283}" Click="ExportJson_Click"/>
+                                <MenuItem Header="{DynamicResource Loc.49a883d49ccc5017}" Click="ExportCsv_Click"/>
+                                <MenuItem Header="{DynamicResource Loc.53bd3fc8342dd100}" Click="ExportText_Click"/>
                                 <Separator/>
-                                <MenuItem Header="Copy report" Command="{Binding CopyReportCommand}"/>
+                                <MenuItem Header="{DynamicResource Loc.ffedb1c8424a6b44}" Command="{Binding CopyReportCommand}"/>
                             </MenuFlyout>
                         </Button.Flyout>
                     </Button>
@@ -686,15 +686,15 @@
                         <Grid x:Name="ColHead" Grid.Row="0" ColumnDefinitions="Auto, Auto, *, Auto" MinHeight="32"
                               IsVisible="{Binding !IsPingScan}">
                             <Button Grid.Column="0" Classes="colhead cport" Command="{Binding SortByCommand}" CommandParameter="Port"
-                                    Content="{Binding PortHeader}" ToolTip.Tip="Sort each host's ports by number"/>
+                                    Content="{Binding PortHeader}" ToolTip.Tip="{DynamicResource Loc.c88045a08439ef82}"/>
                             <Button Grid.Column="1" Classes="colhead cstate" Command="{Binding SortByCommand}" CommandParameter="State"
-                                    Content="{Binding StateHeader}" ToolTip.Tip="Sort by state"/>
+                                    Content="{Binding StateHeader}" ToolTip.Tip="{DynamicResource Loc.0a6905084c5db77b}"/>
                             <Grid Grid.Column="2" ColumnDefinitions="Auto, *">
                                 <Button Grid.Column="0" Classes="colhead csvc" Command="{Binding SortByCommand}" CommandParameter="Service"
-                                        Content="{Binding ServiceHeader}" ToolTip.Tip="Sort by service"/>
-                                <TextBlock x:Name="ColVersion" Grid.Column="1" Classes="colhead" Text="Version"/>
+                                        Content="{Binding ServiceHeader}" ToolTip.Tip="{DynamicResource Loc.f5a00fbef1beb00a}"/>
+                                <TextBlock x:Name="ColVersion" Grid.Column="1" Classes="colhead" Text="{DynamicResource Loc.dd167905de0defca}"/>
                             </Grid>
-                            <TextBlock x:Name="ColLatency" Grid.Column="3" Classes="colhead" Text="Latency" TextAlignment="Right"/>
+                            <TextBlock x:Name="ColLatency" Grid.Column="3" Classes="colhead" Text="{DynamicResource Loc.e0e7d293043c8cf6}" TextAlignment="Right"/>
                         </Grid>
                         <Border Grid.Row="1" Classes="divider" IsVisible="{Binding !IsPingScan}"/>
 
@@ -729,16 +729,16 @@
         </TabItem>
 
         <!-- ===================== REPORT ===================== -->
-        <TabItem Header="Report">
+        <TabItem Header="{DynamicResource Loc.b6ce788d9786917c}">
             <ctl:Deferred><DataTemplate x:DataType="vm:PortScannerViewModel">
             <Grid Margin="0,12,0,0" RowDefinitions="Auto, *" RowSpacing="10">
                 <Grid ColumnDefinitions="*, Auto" ColumnSpacing="10">
-                    <TextBlock Classes="status" Text="Last finished pass, nmap style"/>
+                    <TextBlock Classes="status" Text="{DynamicResource Loc.fb4f71c222445bf8}"/>
                     <Button Grid.Column="1" Classes="secondary" Command="{Binding CopyReportCommand}" Padding="12,0"
                             IsEnabled="{Binding ReportText, Converter={x:Static StringConverters.IsNotNullOrEmpty}}">
                         <StackPanel Orientation="Horizontal" Spacing="8">
                             <Path Classes="btnIco" Data="{StaticResource GlyphCopy}"/>
-                            <TextBlock Text="Copy" VerticalAlignment="Center"/>
+                            <TextBlock Text="{DynamicResource Loc.e21f935f11d7e966}" VerticalAlignment="Center"/>
                         </StackPanel>
                     </Button>
                 </Grid>

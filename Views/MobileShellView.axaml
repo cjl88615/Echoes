@@ -142,11 +142,10 @@
 				<DockPanel>
 					<!-- brand -->
 					<StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Spacing="12" Margin="20,22,16,10">
-						<Image Source="avares://Echoes/Assets/logo-256.png" Width="34" Height="34"
-							   RenderOptions.BitmapInterpolationMode="HighQuality"/>
+						<Border Width="40" Height="40" CornerRadius="10" Background="{DynamicResource Accent}"><TextBlock Text="{DynamicResource Loc.f415bf7b07a9b2c0}" FontSize="20" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center"/></Border>
 						<StackPanel VerticalAlignment="Center">
-							<TextBlock Text="Echoes" FontSize="18" FontWeight="SemiBold" Foreground="{DynamicResource Text.Primary}"/>
-							<TextBlock Text="network toolkit" FontSize="12" Foreground="{DynamicResource Text.Muted}"/>
+							<TextBlock Text="{DynamicResource Loc.f415bf7b07a9b2c0}" FontSize="18" FontWeight="SemiBold" Foreground="{DynamicResource Text.Primary}"/>
+							<TextBlock Text="{DynamicResource Loc.57e8d3249512e5f0}" FontSize="12" Foreground="{DynamicResource Text.Muted}"/>
 						</StackPanel>
 					</StackPanel>
 
@@ -163,19 +162,19 @@
 						</Button>
 						<!-- light / dark: icon and label are per-theme resources (Styles/Tokens.axaml) -->
 						<Button Classes="sideLink" Command="{Binding ToggleThemeCommand}" Padding="14,12"
-								AutomationProperties.Name="Switch between the light and dark theme">
+								AutomationProperties.Name="{DynamicResource Loc.b926520809e76dc2}">
 							<StackPanel Orientation="Horizontal" Spacing="12">
 								<Path Classes="ico" Data="{DynamicResource IcoThemeToggle}"/>
 								<TextBlock Classes="sideLabel" Text="{DynamicResource Theme.ToggleLabel}" FontSize="14" VerticalAlignment="Center"/>
 							</StackPanel>
 						</Button>
 						<Button Classes="sideLink" Command="{Binding OpenAboutCommand}" Click="About_Click"
-								AutomationProperties.Name="About" Padding="14,12">
+								AutomationProperties.Name="{DynamicResource Loc.4efca0d10c5feb8e}" Padding="14,12">
 							<Grid ColumnDefinitions="Auto,*,Auto">
 								<Path Grid.Column="0" Classes="ico" Data="{StaticResource IcoAbout}"/>
-								<TextBlock Grid.Column="1" Classes="sideLabel" Text="About" FontSize="14" Margin="12,0,0,0" VerticalAlignment="Center"/>
+								<TextBlock Grid.Column="1" Classes="sideLabel" Text="{DynamicResource Loc.4efca0d10c5feb8e}" FontSize="14" Margin="12,0,0,0" VerticalAlignment="Center"/>
 								<TextBlock Grid.Column="2" Classes="sideLabel version" VerticalAlignment="Center">
-									<Run Text="v"/><Run Text="{Binding CurrentVersion}"/>
+									<Run Text="{DynamicResource Loc.4c94485e0c21ae6c}"/><Run Text="{Binding CurrentVersion}"/>
 								</TextBlock>
 							</Grid>
 						</Button>
@@ -191,164 +190,164 @@
 							 ScrollViewer.HorizontalScrollBarVisibility="Disabled">
 
 						<!-- DIAGNOSE -->
-						<ctl:NavListItem Tag="PING" Group="Diagnose" Title="Ping"
-										 Subtitle="Live stats, TCP ping, traceroute and MTR" AutomationProperties.Name="Ping">
+						<ctl:NavListItem Tag="PING" Group="{DynamicResource Loc.64dd65edfeaabd10}" Title="{DynamicResource Loc.6a4c3a4483b04488}"
+										 Subtitle="{DynamicResource Loc.25714fdf22b43be1}" AutomationProperties.Name="{DynamicResource Loc.6a4c3a4483b04488}">
 							<StackPanel Orientation="Horizontal" Spacing="12">
 								<Path Classes="ico" Data="{StaticResource IcoPing}"/>
-								<TextBlock Text="Ping" VerticalAlignment="Center"/>
+								<TextBlock Text="{DynamicResource Loc.6a4c3a4483b04488}" VerticalAlignment="Center"/>
 							</StackPanel>
 						</ctl:NavListItem>
-						<ctl:NavListItem Tag="DOCTOR" Title="Doctor"
-										 Subtitle="Why a site won't open for you" AutomationProperties.Name="Doctor">
+						<ctl:NavListItem Tag="DOCTOR" Title="{DynamicResource Loc.24669ff48290c187}"
+										 Subtitle="{DynamicResource Loc.c8ccbb2f3029ab02}" AutomationProperties.Name="{DynamicResource Loc.24669ff48290c187}">
 							<StackPanel Orientation="Horizontal" Spacing="12">
 								<Path Classes="ico" Data="{StaticResource IcoDoctor}"/>
-								<TextBlock Text="Doctor" VerticalAlignment="Center"/>
+								<TextBlock Text="{DynamicResource Loc.24669ff48290c187}" VerticalAlignment="Center"/>
 							</StackPanel>
 						</ctl:NavListItem>
-						<ctl:NavListItem Tag="DNS" Title="DNS &amp; WHOIS"
-										 Subtitle="DoH / DoT lookups, mail check, WHOIS" AutomationProperties.Name="DNS">
+						<ctl:NavListItem Tag="DNS" Title="{DynamicResource Loc.f8f347aae291eeb5}"
+										 Subtitle="{DynamicResource Loc.6c7a0fb84f8eb840}" AutomationProperties.Name="{DynamicResource Loc.020965a2f08f4028}">
 							<StackPanel Orientation="Horizontal" Spacing="12">
 								<Path Classes="ico" Data="{StaticResource IcoDns}"/>
-								<TextBlock Text="DNS" VerticalAlignment="Center"/>
+								<TextBlock Text="{DynamicResource Loc.020965a2f08f4028}" VerticalAlignment="Center"/>
 							</StackPanel>
 						</ctl:NavListItem>
-						<ctl:NavListItem Tag="SCANNER" Title="Port Scanner"
-										 Subtitle="TCP / UDP scan, service detection" AutomationProperties.Name="Port Scanner">
+						<ctl:NavListItem Tag="SCANNER" Title="{DynamicResource Loc.046140f783b3aca9}"
+										 Subtitle="{DynamicResource Loc.f4810d9364c59ca1}" AutomationProperties.Name="{DynamicResource Loc.046140f783b3aca9}">
 							<StackPanel Orientation="Horizontal" Spacing="12">
 								<Path Classes="ico" Data="{StaticResource IcoScanner}"/>
-								<TextBlock Text="Scanner" VerticalAlignment="Center"/>
+								<TextBlock Text="{DynamicResource Loc.71d4cf953e59506f}" VerticalAlignment="Center"/>
 							</StackPanel>
 						</ctl:NavListItem>
-						<ctl:NavListItem Tag="CHECK-HOST" Title="Check Host"
-										 Subtitle="Checks from nodes around the world" AutomationProperties.Name="Check Host">
+						<ctl:NavListItem Tag="CHECK-HOST" Title="{DynamicResource Loc.c3a98ad45cdaec28}"
+										 Subtitle="{DynamicResource Loc.7c894a839da32a11}" AutomationProperties.Name="{DynamicResource Loc.c3a98ad45cdaec28}">
 							<StackPanel Orientation="Horizontal" Spacing="12">
 								<Path Classes="ico" Data="{StaticResource IcoCheckHost}"/>
-								<TextBlock Text="Check Host" VerticalAlignment="Center"/>
+								<TextBlock Text="{DynamicResource Loc.c3a98ad45cdaec28}" VerticalAlignment="Center"/>
 							</StackPanel>
 						</ctl:NavListItem>
-						<ctl:NavListItem Tag="MONITOR" Title="Monitor"
-										 Subtitle="Uptime, expiry checks, Telegram alerts" AutomationProperties.Name="Monitor">
+						<ctl:NavListItem Tag="MONITOR" Title="{DynamicResource Loc.4c2e1df4570bebd6}"
+										 Subtitle="{DynamicResource Loc.254c9c4fe9d8072c}" AutomationProperties.Name="{DynamicResource Loc.4c2e1df4570bebd6}">
 							<StackPanel Orientation="Horizontal" Spacing="12">
 								<Path Classes="ico" Data="{StaticResource IcoMonitor}"/>
-								<TextBlock Text="Monitor" VerticalAlignment="Center"/>
+								<TextBlock Text="{DynamicResource Loc.4c2e1df4570bebd6}" VerticalAlignment="Center"/>
 							</StackPanel>
 						</ctl:NavListItem>
-						<ctl:NavListItem Tag="NETWORK" Title="Network"
-										 Subtitle="Interfaces, Wi-Fi, ports and routes" AutomationProperties.Name="Network">
+						<ctl:NavListItem Tag="NETWORK" Title="{DynamicResource Loc.1744b96470b51bf3}"
+										 Subtitle="{DynamicResource Loc.e2b34334088f8dab}" AutomationProperties.Name="{DynamicResource Loc.1744b96470b51bf3}">
 							<StackPanel Orientation="Horizontal" Spacing="12">
 								<Path Classes="ico" Data="{StaticResource IcoNetwork}"/>
-								<TextBlock Text="Network" VerticalAlignment="Center"/>
+								<TextBlock Text="{DynamicResource Loc.1744b96470b51bf3}" VerticalAlignment="Center"/>
 							</StackPanel>
 						</ctl:NavListItem>
-						<ctl:NavListItem Tag="DEVICE" Title="Device"
-										 Subtitle="Hardware, system, battery and sensors" AutomationProperties.Name="Device">
+						<ctl:NavListItem Tag="DEVICE" Title="{DynamicResource Loc.6ba0bdeccb426d7b}"
+										 Subtitle="{DynamicResource Loc.ca869f18f63a7420}" AutomationProperties.Name="{DynamicResource Loc.6ba0bdeccb426d7b}">
 							<StackPanel Orientation="Horizontal" Spacing="12">
 								<Path Classes="ico" Data="{StaticResource IcoDevice}"/>
-								<TextBlock Text="Device" VerticalAlignment="Center"/>
+								<TextBlock Text="{DynamicResource Loc.6ba0bdeccb426d7b}" VerticalAlignment="Center"/>
 							</StackPanel>
 						</ctl:NavListItem>
-						<ctl:NavListItem Tag="SPEED TEST" Title="Speed Test"
-										 Subtitle="Internet speed and latency" AutomationProperties.Name="Speed Test">
+						<ctl:NavListItem Tag="SPEED TEST" Title="{DynamicResource Loc.d23ced7772a783f3}"
+										 Subtitle="{DynamicResource Loc.82249b6da71ee77f}" AutomationProperties.Name="{DynamicResource Loc.d23ced7772a783f3}">
 							<StackPanel Orientation="Horizontal" Spacing="12">
 								<Path Classes="ico" Data="{StaticResource IcoSpeed}"/>
-								<TextBlock Text="Speed Test" VerticalAlignment="Center"/>
+								<TextBlock Text="{DynamicResource Loc.d23ced7772a783f3}" VerticalAlignment="Center"/>
 							</StackPanel>
 						</ctl:NavListItem>
 
 						<!-- WEB & API -->
-						<ctl:NavListItem Tag="CURL" Group="Web &amp; API" Title="cURL"
-										 Subtitle="HTTP requests, responses and TLS" AutomationProperties.Name="cURL">
+						<ctl:NavListItem Tag="CURL" Group="{DynamicResource Loc.fd61f125a39cd49b}" Title="{DynamicResource Loc.addc90cfd45b0f45}"
+										 Subtitle="{DynamicResource Loc.42537e0be8c771d9}" AutomationProperties.Name="{DynamicResource Loc.addc90cfd45b0f45}">
 							<StackPanel Orientation="Horizontal" Spacing="12">
 								<Path Classes="ico" Data="{StaticResource IcoCurl}"/>
-								<TextBlock Text="cURL" VerticalAlignment="Center"/>
+								<TextBlock Text="{DynamicResource Loc.addc90cfd45b0f45}" VerticalAlignment="Center"/>
 							</StackPanel>
 						</ctl:NavListItem>
-						<ctl:NavListItem Tag="TLS" Title="TLS Inspector"
-										 Subtitle="Certificates, expiry, versions, ciphers" AutomationProperties.Name="TLS Inspector">
+						<ctl:NavListItem Tag="TLS" Title="{DynamicResource Loc.37f0e15cefffd1b6}"
+										 Subtitle="{DynamicResource Loc.941dcc10adb5be5d}" AutomationProperties.Name="{DynamicResource Loc.37f0e15cefffd1b6}">
 							<StackPanel Orientation="Horizontal" Spacing="12">
 								<Path Classes="ico" Data="{StaticResource IcoTls}"/>
-								<TextBlock Text="TLS Inspector" VerticalAlignment="Center"/>
+								<TextBlock Text="{DynamicResource Loc.37f0e15cefffd1b6}" VerticalAlignment="Center"/>
 							</StackPanel>
 						</ctl:NavListItem>
-						<ctl:NavListItem Tag="IP INFO" Title="IP Info"
-										 Subtitle="Public IP and GeoIP lookups" AutomationProperties.Name="IP Info">
+						<ctl:NavListItem Tag="IP INFO" Title="{DynamicResource Loc.0cbae9f9387c359f}"
+										 Subtitle="{DynamicResource Loc.9f4bd2fdbf9ffbf5}" AutomationProperties.Name="{DynamicResource Loc.0cbae9f9387c359f}">
 							<StackPanel Orientation="Horizontal" Spacing="12">
 								<Path Classes="ico" Data="{StaticResource IcoIpInfo}"/>
-								<TextBlock Text="IP Info" VerticalAlignment="Center"/>
+								<TextBlock Text="{DynamicResource Loc.0cbae9f9387c359f}" VerticalAlignment="Center"/>
 							</StackPanel>
 						</ctl:NavListItem>
-						<ctl:NavListItem Tag="CLOUDFLARE" Title="Cloudflare"
-										 Subtitle="DNS, DDNS, SSL/TLS, security, rules" AutomationProperties.Name="Cloudflare">
+						<ctl:NavListItem Tag="CLOUDFLARE" Title="{DynamicResource Loc.f9191531404c4016}"
+										 Subtitle="{DynamicResource Loc.8d7dd36a7cf994bf}" AutomationProperties.Name="{DynamicResource Loc.f9191531404c4016}">
 							<StackPanel Orientation="Horizontal" Spacing="12">
 								<Path Classes="ico" Data="{StaticResource IcoCloudflare}"/>
-								<TextBlock Text="Cloudflare" VerticalAlignment="Center"/>
+								<TextBlock Text="{DynamicResource Loc.f9191531404c4016}" VerticalAlignment="Center"/>
 							</StackPanel>
 						</ctl:NavListItem>
-						<ctl:NavListItem Tag="HETZNER" Title="Hetzner Cloud"
-										 Subtitle="Servers, firewalls, DNS, DDNS" AutomationProperties.Name="Hetzner Cloud">
+						<ctl:NavListItem Tag="HETZNER" Title="{DynamicResource Loc.f4b707e6d01f7b42}"
+										 Subtitle="{DynamicResource Loc.744e5f12fb83d2c2}" AutomationProperties.Name="{DynamicResource Loc.f4b707e6d01f7b42}">
 							<StackPanel Orientation="Horizontal" Spacing="12">
 								<Path Classes="ico" Data="{StaticResource IcoHetzner}"/>
-								<TextBlock Text="Hetzner Cloud" VerticalAlignment="Center"/>
+								<TextBlock Text="{DynamicResource Loc.f4b707e6d01f7b42}" VerticalAlignment="Center"/>
 							</StackPanel>
 						</ctl:NavListItem>
-						<ctl:NavListItem Tag="TELEGRAM BOT" Title="Telegram Bot"
-										 Subtitle="Bot API calls, uploads, updates" AutomationProperties.Name="Telegram Bot">
+						<ctl:NavListItem Tag="TELEGRAM BOT" Title="{DynamicResource Loc.cec2be6f871d276b}"
+										 Subtitle="{DynamicResource Loc.27e08e313f4c5fed}" AutomationProperties.Name="{DynamicResource Loc.cec2be6f871d276b}">
 							<StackPanel Orientation="Horizontal" Spacing="12">
 								<Path Classes="ico" Data="{StaticResource IcoTelegram}"/>
-								<TextBlock Text="Telegram Bot" VerticalAlignment="Center"/>
+								<TextBlock Text="{DynamicResource Loc.cec2be6f871d276b}" VerticalAlignment="Center"/>
 							</StackPanel>
 						</ctl:NavListItem>
 
 						<!-- SERVE & CONNECT -->
-						<ctl:NavListItem Tag="SSH" Group="Serve &amp; Connect" Title="SSH"
-										 Subtitle="Terminal, files, forwards, health" AutomationProperties.Name="SSH">
+						<ctl:NavListItem Tag="SSH" Group="{DynamicResource Loc.65faf22f46eb4f40}" Title="{DynamicResource Loc.01c4d3c21642b217}"
+										 Subtitle="{DynamicResource Loc.b59bdffdea20daf7}" AutomationProperties.Name="{DynamicResource Loc.01c4d3c21642b217}">
 							<StackPanel Orientation="Horizontal" Spacing="12">
 								<Path Classes="ico" Data="{StaticResource IcoSsh}"/>
-								<TextBlock Text="SSH" VerticalAlignment="Center"/>
+								<TextBlock Text="{DynamicResource Loc.01c4d3c21642b217}" VerticalAlignment="Center"/>
 							</StackPanel>
 						</ctl:NavListItem>
-						<ctl:NavListItem Tag="SOCKET" Title="Socket"
-										 Subtitle="TCP / UDP client and server, WebSocket" AutomationProperties.Name="Socket">
+						<ctl:NavListItem Tag="SOCKET" Title="{DynamicResource Loc.a06def07d5dd1dd0}"
+										 Subtitle="{DynamicResource Loc.174ddb27ac2e1ed8}" AutomationProperties.Name="{DynamicResource Loc.a06def07d5dd1dd0}">
 							<StackPanel Orientation="Horizontal" Spacing="12">
 								<Path Classes="ico" Data="{StaticResource IcoSocket}"/>
-								<TextBlock Text="Socket" VerticalAlignment="Center"/>
+								<TextBlock Text="{DynamicResource Loc.a06def07d5dd1dd0}" VerticalAlignment="Center"/>
 							</StackPanel>
 						</ctl:NavListItem>
-						<ctl:NavListItem Tag="WEB SERVER" Title="Web Server"
-										 Subtitle="Share files and chat, or catch webhooks" AutomationProperties.Name="Web Server">
+						<ctl:NavListItem Tag="WEB SERVER" Title="{DynamicResource Loc.fc0480b126ed3b2f}"
+										 Subtitle="{DynamicResource Loc.5cbea9659c5315d1}" AutomationProperties.Name="{DynamicResource Loc.fc0480b126ed3b2f}">
 							<StackPanel Orientation="Horizontal" Spacing="12">
 								<Path Classes="ico" Data="{StaticResource IcoWebServer}"/>
-								<TextBlock Text="Web Server" VerticalAlignment="Center"/>
+								<TextBlock Text="{DynamicResource Loc.fc0480b126ed3b2f}" VerticalAlignment="Center"/>
 							</StackPanel>
 						</ctl:NavListItem>
-						<ctl:NavListItem Tag="PROXY" Title="Proxy"
-										 Subtitle="SOCKS5 / HTTP server and checker" AutomationProperties.Name="Proxy">
+						<ctl:NavListItem Tag="PROXY" Title="{DynamicResource Loc.a68ee4167406a050}"
+										 Subtitle="{DynamicResource Loc.4da304f5b3110b05}" AutomationProperties.Name="{DynamicResource Loc.a68ee4167406a050}">
 							<StackPanel Orientation="Horizontal" Spacing="12">
 								<Path Classes="ico" Data="{StaticResource IcoProxy}"/>
-								<TextBlock Text="Proxy" VerticalAlignment="Center"/>
+								<TextBlock Text="{DynamicResource Loc.a68ee4167406a050}" VerticalAlignment="Center"/>
 							</StackPanel>
 						</ctl:NavListItem>
 
 						<!-- WORKSPACE -->
-						<ctl:NavListItem Tag="STRING LAB" Group="Workspace" Title="String Lab"
-										 Subtitle="Encode, hash, convert, diff, generate" AutomationProperties.Name="String Lab">
+						<ctl:NavListItem Tag="STRING LAB" Group="{DynamicResource Loc.87bb59ba2f92f2a5}" Title="{DynamicResource Loc.1584f6e389c422c2}"
+										 Subtitle="{DynamicResource Loc.b043ad49db0918f2}" AutomationProperties.Name="{DynamicResource Loc.1584f6e389c422c2}">
 							<StackPanel Orientation="Horizontal" Spacing="12">
 								<Path Classes="ico" Data="{StaticResource IcoStringLab}"/>
-								<TextBlock Text="String Lab" VerticalAlignment="Center"/>
+								<TextBlock Text="{DynamicResource Loc.1584f6e389c422c2}" VerticalAlignment="Center"/>
 							</StackPanel>
 						</ctl:NavListItem>
-						<ctl:NavListItem Tag="NOTES" Title="Notes"
-										 Subtitle="Encrypted notes" AutomationProperties.Name="Notes">
+						<ctl:NavListItem Tag="NOTES" Title="{DynamicResource Loc.8a7525b1492fb848}"
+										 Subtitle="{DynamicResource Loc.f0fbf68bf7af6e1a}" AutomationProperties.Name="{DynamicResource Loc.8a7525b1492fb848}">
 							<StackPanel Orientation="Horizontal" Spacing="12">
 								<Path Classes="ico" Data="{StaticResource IcoNotes}"/>
-								<TextBlock Text="Notes" VerticalAlignment="Center"/>
+								<TextBlock Text="{DynamicResource Loc.8a7525b1492fb848}" VerticalAlignment="Center"/>
 							</StackPanel>
 						</ctl:NavListItem>
-						<ctl:NavListItem Tag="DATA" Title="History &amp; Backup"
-										 Subtitle="Recent inputs and encrypted backups" AutomationProperties.Name="History and Backup">
+						<ctl:NavListItem Tag="DATA" Title="{DynamicResource Loc.d497398fc0470f38}"
+										 Subtitle="{DynamicResource Loc.df0a14beca574497}" AutomationProperties.Name="{DynamicResource Loc.bad997e8ed8b01ad}">
 							<StackPanel Orientation="Horizontal" Spacing="12">
 								<Path Classes="ico" Data="{StaticResource IcoBackup}"/>
-								<TextBlock Text="History &amp; Backup" VerticalAlignment="Center"/>
+								<TextBlock Text="{DynamicResource Loc.d497398fc0470f38}" VerticalAlignment="Center"/>
 							</StackPanel>
 						</ctl:NavListItem>
 					</ListBox>
@@ -364,7 +363,7 @@
 						BorderBrush="{DynamicResource Border.Subtle}" BorderThickness="0,0,0,1">
 					<Grid Height="60" ColumnDefinitions="Auto,*" Margin="8,0,16,0">
 						<Button Grid.Column="0" x:Name="MenuButton" Click="TogglePane" Width="46" Height="46"
-								AutomationProperties.Name="Open navigation">
+								AutomationProperties.Name="{DynamicResource Loc.0ed77fd2619ba8ab}">
 							<Path Data="M4 7h16 M4 12h16 M4 17h16" Stroke="{DynamicResource Text.Primary}" StrokeThickness="1.8"
 								  StrokeLineCap="Round" Width="24" Height="24" Stretch="None"/>
 						</Button>
@@ -406,8 +405,8 @@
 					<Decorator/>	<!-- NOTES -->
 					<!-- DATA: HISTORY + BACKUP merged into one page (index-aligned with the Nav list) -->
 					<TabControl Padding="0">
-						<TabItem Header="History"><Decorator x:Name="HistoryHost"/></TabItem>
-						<TabItem Header="Backup"><Decorator x:Name="BackupHost"/></TabItem>
+						<TabItem Header="{DynamicResource Loc.0e76960093379060}"><Decorator x:Name="HistoryHost"/></TabItem>
+						<TabItem Header="{DynamicResource Loc.838557924a5cdfb2}"><Decorator x:Name="BackupHost"/></TabItem>
 					</TabControl>
 				</Carousel>
 			</Grid>

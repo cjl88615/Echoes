@@ -162,31 +162,31 @@
 		<TabControl Grid.Row="0" Classes="seg cats" SelectedIndex="{Binding CategoryIndex}">
 
 			<!-- ============ ENCODE ============ -->
-			<TabItem Header="Encode">
+			<TabItem Header="{DynamicResource Loc.23389a1f5476e4b0}">
 				<ctl:Deferred><DataTemplate x:DataType="vm:StringLabViewModel">
 				<TabControl Classes="tools" SelectedIndex="{Binding EncodeToolIndex}">
 
-					<TabItem Header="Base64">
+					<TabItem Header="{DynamicResource Loc.f03d8fe5a6319b92}">
 						<ctl:Deferred><DataTemplate x:DataType="vm:StringLabViewModel">
 						<Grid RowDefinitions="*, Auto, *" RowSpacing="12">
 							<DockPanel Grid.Row="0">
-								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="Input"/>
+								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="{DynamicResource Loc.36ecb4f8669133ce}"/>
 								<TextBox Classes="field multiline" helpers:InputAssist.PasteButton="True" Text="{Binding B64Input, Mode=TwoWay}"
 										 PlaceholderText="Text to encode, or Base64 to decode"
-										 ToolTip.Tip="Decode takes Base64 or Base64URL; line breaks, missing '=' and data: URIs are fine"/>
+										 ToolTip.Tip="{DynamicResource Loc.f7291e385143e4fb}"/>
 							</DockPanel>
 							<WrapPanel Grid.Row="1" Classes="actions">
-								<Button Command="{Binding B64ActionCommand}" CommandParameter="enc" Content="Encode" Classes="primary"/>
-								<Button Command="{Binding B64ActionCommand}" CommandParameter="encurl" Content="Base64URL" Classes="secondary"
-										ToolTip.Tip="Encode with the URL-safe alphabet (- and _ instead of + and /, no '=' padding)"/>
-								<Button Command="{Binding B64ActionCommand}" CommandParameter="dec" Content="Decode" Classes="secondary"/>
+								<Button Command="{Binding B64ActionCommand}" CommandParameter="enc" Content="{DynamicResource Loc.23389a1f5476e4b0}" Classes="primary"/>
+								<Button Command="{Binding B64ActionCommand}" CommandParameter="encurl" Content="{DynamicResource Loc.254164553b03cd15}" Classes="secondary"
+										ToolTip.Tip="{DynamicResource Loc.2bad047b9d6355af}"/>
+								<Button Command="{Binding B64ActionCommand}" CommandParameter="dec" Content="{DynamicResource Loc.1ae3fcff1a58694e}" Classes="secondary"/>
 								<StackPanel Classes="util">
-									<Button Command="{Binding ClearCommand}" CommandParameter="b64" Content="Clear" Classes="ghost"/>
-									<Button Command="{Binding CopyTextCommand}" CommandParameter="{Binding B64Output}" Content="Copy" Classes="ghost"/>
+									<Button Command="{Binding ClearCommand}" CommandParameter="b64" Content="{DynamicResource Loc.83b12c2216efb4fd}" Classes="ghost"/>
+									<Button Command="{Binding CopyTextCommand}" CommandParameter="{Binding B64Output}" Content="{DynamicResource Loc.e21f935f11d7e966}" Classes="ghost"/>
 								</StackPanel>
 							</WrapPanel>
 							<DockPanel Grid.Row="2">
-								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="Result"/>
+								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="{DynamicResource Loc.6e7d50e84f4731ef}"/>
 								<TextBox Text="{Binding B64Output, Mode=OneWay, Converter={x:Static helpers:DisplayCapConverter.ByteRows}}" IsReadOnly="True"
 										 PlaceholderText="Binary data shows as a hex dump"/>
 							</DockPanel>
@@ -194,29 +194,29 @@
 						</DataTemplate></ctl:Deferred>
 					</TabItem>
 
-					<TabItem Header="URL">
+					<TabItem Header="{DynamicResource Loc.e7a241debad56609}">
 						<ctl:Deferred><DataTemplate x:DataType="vm:StringLabViewModel">
 						<Grid RowDefinitions="*, Auto, *" RowSpacing="12">
 							<DockPanel Grid.Row="0">
-								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="Input"/>
+								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="{DynamicResource Loc.36ecb4f8669133ce}"/>
 								<TextBox Classes="field multiline" helpers:InputAssist.PasteButton="True" Text="{Binding UrlInput, Mode=TwoWay}"
 										 PlaceholderText="Text, %-encoded text or a URL"
-										 ToolTip.Tip="Text to encode, %-encoded text to decode, or a full URL to parse"/>
+										 ToolTip.Tip="{DynamicResource Loc.cbc81358c7ccd109}"/>
 							</DockPanel>
 							<WrapPanel Grid.Row="1" Classes="actions">
-								<Button Command="{Binding UrlActionCommand}" CommandParameter="enc" Content="Encode (%20)" Classes="primary"
-										ToolTip.Tip="RFC 3986 component encoding (Uri.EscapeDataString) — for path segments and query values"/>
-								<Button Command="{Binding UrlActionCommand}" CommandParameter="form" Content="Form encode (+)" Classes="secondary"
-										ToolTip.Tip="application/x-www-form-urlencoded — spaces become '+'"/>
-								<Button Command="{Binding UrlActionCommand}" CommandParameter="dec" Content="Decode" Classes="secondary"/>
-								<Button Command="{Binding UrlActionCommand}" CommandParameter="parse" Content="Parse URL" Classes="secondary"/>
+								<Button Command="{Binding UrlActionCommand}" CommandParameter="enc" Content="{DynamicResource Loc.10194fb5d79294ad}" Classes="primary"
+										ToolTip.Tip="{DynamicResource Loc.5ac9423a0cf66fdf}"/>
+								<Button Command="{Binding UrlActionCommand}" CommandParameter="form" Content="{DynamicResource Loc.a5b0d3c503a96024}" Classes="secondary"
+										ToolTip.Tip="{DynamicResource Loc.8bafced8160888be}"/>
+								<Button Command="{Binding UrlActionCommand}" CommandParameter="dec" Content="{DynamicResource Loc.1ae3fcff1a58694e}" Classes="secondary"/>
+								<Button Command="{Binding UrlActionCommand}" CommandParameter="parse" Content="{DynamicResource Loc.593755d49893f0fe}" Classes="secondary"/>
 								<StackPanel Classes="util">
-									<Button Command="{Binding ClearCommand}" CommandParameter="url" Content="Clear" Classes="ghost"/>
-									<Button Command="{Binding CopyTextCommand}" CommandParameter="{Binding UrlOutput}" Content="Copy" Classes="ghost"/>
+									<Button Command="{Binding ClearCommand}" CommandParameter="url" Content="{DynamicResource Loc.83b12c2216efb4fd}" Classes="ghost"/>
+									<Button Command="{Binding CopyTextCommand}" CommandParameter="{Binding UrlOutput}" Content="{DynamicResource Loc.e21f935f11d7e966}" Classes="ghost"/>
 								</StackPanel>
 							</WrapPanel>
 							<DockPanel Grid.Row="2">
-								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="Result"/>
+								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="{DynamicResource Loc.6e7d50e84f4731ef}"/>
 								<TextBox Text="{Binding UrlOutput, Mode=OneWay, Converter={x:Static helpers:DisplayCapConverter.Instance}}" IsReadOnly="True"
 										 PlaceholderText="Result, or the URL's parts"/>
 							</DockPanel>
@@ -224,35 +224,35 @@
 						</DataTemplate></ctl:Deferred>
 					</TabItem>
 
-					<TabItem Header="Hex">
+					<TabItem Header="{DynamicResource Loc.69493e6f1a6957ca}">
 						<ctl:Deferred><DataTemplate x:DataType="vm:StringLabViewModel">
 						<Grid RowDefinitions="*, Auto, Auto, *" RowSpacing="12">
 							<DockPanel Grid.Row="0">
-								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="Input"/>
+								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="{DynamicResource Loc.36ecb4f8669133ce}"/>
 								<TextBox Classes="field multiline mono" helpers:InputAssist.PasteButton="True" Text="{Binding HexInput, Mode=TwoWay}"
 										 PlaceholderText="Text, hex (48 65 6c) or binary"
-										 ToolTip.Tip="Text to convert, or to decode: hex (48 65 6c · 48:65 · 0x48, 0x65 · \x48) or binary (01001000 …)"/>
+										 ToolTip.Tip="{DynamicResource Loc.8730f453ffb65ed9}"/>
 							</DockPanel>
 							<WrapPanel Grid.Row="1" Classes="options">
 								<StackPanel>
-									<TextBlock Classes="fieldLabel" Text="Separator"/>
+									<TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.be237eda7fff4fd3}"/>
 									<ComboBox Classes="field" Width="150" ItemsSource="{Binding HexSeparators}" SelectedItem="{Binding HexSeparator}"/>
 								</StackPanel>
-								<CheckBox IsChecked="{Binding HexUpper}" Content="Uppercase"/>
+								<CheckBox IsChecked="{Binding HexUpper}" Content="{DynamicResource Loc.b463d6908c1cf920}"/>
 							</WrapPanel>
 							<WrapPanel Grid.Row="2" Classes="actions">
-								<Button Command="{Binding HexActionCommand}" CommandParameter="tohex" Content="Text → hex" Classes="primary"/>
-								<Button Command="{Binding HexActionCommand}" CommandParameter="fromhex" Content="Hex → text" Classes="secondary"/>
-								<Button Command="{Binding HexActionCommand}" CommandParameter="tobin" Content="Text → binary" Classes="secondary"/>
-								<Button Command="{Binding HexActionCommand}" CommandParameter="frombin" Content="Binary → text" Classes="secondary"/>
-								<Button Command="{Binding HexActionCommand}" CommandParameter="dump" Content="Hex dump" Classes="secondary"/>
+								<Button Command="{Binding HexActionCommand}" CommandParameter="tohex" Content="{DynamicResource Loc.2b942096893f83f0}" Classes="primary"/>
+								<Button Command="{Binding HexActionCommand}" CommandParameter="fromhex" Content="{DynamicResource Loc.55f3da3787617314}" Classes="secondary"/>
+								<Button Command="{Binding HexActionCommand}" CommandParameter="tobin" Content="{DynamicResource Loc.bbb41e66b6e1c079}" Classes="secondary"/>
+								<Button Command="{Binding HexActionCommand}" CommandParameter="frombin" Content="{DynamicResource Loc.3b49c0a4043a3e89}" Classes="secondary"/>
+								<Button Command="{Binding HexActionCommand}" CommandParameter="dump" Content="{DynamicResource Loc.12c4128882041675}" Classes="secondary"/>
 								<StackPanel Classes="util">
-									<Button Command="{Binding ClearCommand}" CommandParameter="hex" Content="Clear" Classes="ghost"/>
-									<Button Command="{Binding CopyTextCommand}" CommandParameter="{Binding HexOutput}" Content="Copy" Classes="ghost"/>
+									<Button Command="{Binding ClearCommand}" CommandParameter="hex" Content="{DynamicResource Loc.83b12c2216efb4fd}" Classes="ghost"/>
+									<Button Command="{Binding CopyTextCommand}" CommandParameter="{Binding HexOutput}" Content="{DynamicResource Loc.e21f935f11d7e966}" Classes="ghost"/>
 								</StackPanel>
 							</WrapPanel>
 							<DockPanel Grid.Row="3">
-								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="Result"/>
+								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="{DynamicResource Loc.6e7d50e84f4731ef}"/>
 								<TextBox Text="{Binding HexOutput, Mode=OneWay, Converter={x:Static helpers:DisplayCapConverter.ByteRows}}" IsReadOnly="True"
 										 PlaceholderText="Hex, binary or decoded text"/>
 							</DockPanel>
@@ -260,36 +260,36 @@
 						</DataTemplate></ctl:Deferred>
 					</TabItem>
 
-					<TabItem Header="Escape">
+					<TabItem Header="{DynamicResource Loc.037c968467aa3fd7}">
 						<ctl:Deferred><DataTemplate x:DataType="vm:StringLabViewModel">
 						<Grid RowDefinitions="*, Auto, *" RowSpacing="12">
 							<DockPanel Grid.Row="0">
-								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="Input"/>
+								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="{DynamicResource Loc.36ecb4f8669133ce}"/>
 								<TextBox Classes="field multiline mono" helpers:InputAssist.PasteButton="True" Text="{Binding EscInput, Mode=TwoWay}"
 										 PlaceholderText="Text to escape or unescape"/>
 							</DockPanel>
 							<ScrollViewer Grid.Row="1" Classes="ops">
 								<WrapPanel Classes="actions">
-									<Button Command="{Binding EscActionCommand}" CommandParameter="htmlenc" Content="HTML encode" Classes="secondary"/>
-									<Button Command="{Binding EscActionCommand}" CommandParameter="htmldec" Content="HTML decode" Classes="secondary"/>
-									<Button Command="{Binding EscActionCommand}" CommandParameter="xmlenc" Content="XML escape" Classes="secondary"/>
-									<Button Command="{Binding EscActionCommand}" CommandParameter="xmldec" Content="XML unescape" Classes="secondary"/>
-									<Button Command="{Binding EscActionCommand}" CommandParameter="jsonenc" Content="JSON escape" Classes="secondary"/>
-									<Button Command="{Binding EscActionCommand}" CommandParameter="jsondec" Content="JSON unescape" Classes="secondary"/>
-									<Button Command="{Binding EscActionCommand}" CommandParameter="uenc" Content="\uXXXX escape" Classes="secondary"/>
-									<Button Command="{Binding EscActionCommand}" CommandParameter="udec" Content="\uXXXX unescape" Classes="secondary"/>
-									<Button Command="{Binding EscActionCommand}" CommandParameter="literal" Content="C# / JS literal" Classes="secondary"
-											ToolTip.Tip="Quote as a &quot;...&quot; string literal valid in both C# and JavaScript"/>
-									<Button Command="{Binding EscActionCommand}" CommandParameter="unescape" Content="Unescape \n \t \x41" Classes="secondary"
-											ToolTip.Tip="Interpret backslash escapes: \n \t \r \\ \&quot; \0 \x41 \101 A \u{1F600}"/>
+									<Button Command="{Binding EscActionCommand}" CommandParameter="htmlenc" Content="{DynamicResource Loc.08f5627223cb6fe2}" Classes="secondary"/>
+									<Button Command="{Binding EscActionCommand}" CommandParameter="htmldec" Content="{DynamicResource Loc.ff218fbe3fbbebea}" Classes="secondary"/>
+									<Button Command="{Binding EscActionCommand}" CommandParameter="xmlenc" Content="{DynamicResource Loc.c3c4dfb8cf045a0d}" Classes="secondary"/>
+									<Button Command="{Binding EscActionCommand}" CommandParameter="xmldec" Content="{DynamicResource Loc.014c4c31f804ab96}" Classes="secondary"/>
+									<Button Command="{Binding EscActionCommand}" CommandParameter="jsonenc" Content="{DynamicResource Loc.729b310527bb6212}" Classes="secondary"/>
+									<Button Command="{Binding EscActionCommand}" CommandParameter="jsondec" Content="{DynamicResource Loc.4540696051ed8b09}" Classes="secondary"/>
+									<Button Command="{Binding EscActionCommand}" CommandParameter="uenc" Content="{DynamicResource Loc.59a53b5a8b8c3ada}" Classes="secondary"/>
+									<Button Command="{Binding EscActionCommand}" CommandParameter="udec" Content="{DynamicResource Loc.ff6e301ae9e1d40f}" Classes="secondary"/>
+									<Button Command="{Binding EscActionCommand}" CommandParameter="literal" Content="{DynamicResource Loc.b6aabc6e86d31887}" Classes="secondary"
+											ToolTip.Tip="{DynamicResource Loc.09c0661a2e9497d5}"/>
+									<Button Command="{Binding EscActionCommand}" CommandParameter="unescape" Content="{DynamicResource Loc.181bf39116326ad4}" Classes="secondary"
+											ToolTip.Tip="{DynamicResource Loc.3282027f12eefe3e}"/>
 									<StackPanel Classes="util">
-										<Button Command="{Binding ClearCommand}" CommandParameter="esc" Content="Clear" Classes="ghost"/>
-										<Button Command="{Binding CopyTextCommand}" CommandParameter="{Binding EscOutput}" Content="Copy" Classes="ghost"/>
+										<Button Command="{Binding ClearCommand}" CommandParameter="esc" Content="{DynamicResource Loc.83b12c2216efb4fd}" Classes="ghost"/>
+										<Button Command="{Binding CopyTextCommand}" CommandParameter="{Binding EscOutput}" Content="{DynamicResource Loc.e21f935f11d7e966}" Classes="ghost"/>
 									</StackPanel>
 								</WrapPanel>
 							</ScrollViewer>
 							<DockPanel Grid.Row="2">
-								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="Result"/>
+								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="{DynamicResource Loc.6e7d50e84f4731ef}"/>
 								<TextBox Text="{Binding EscOutput, Mode=OneWay, Converter={x:Static helpers:DisplayCapConverter.Instance}}" IsReadOnly="True"
 										 PlaceholderText="Escaped or unescaped text"/>
 							</DockPanel>
@@ -297,12 +297,12 @@
 						</DataTemplate></ctl:Deferred>
 					</TabItem>
 
-					<TabItem Header="Hash">
+					<TabItem Header="{DynamicResource Loc.a91069147f9bd924}">
 						<!-- the input is usually short; the digest table gets the larger share -->
 						<ctl:Deferred><DataTemplate x:DataType="vm:StringLabViewModel">
 						<Grid RowDefinitions="*, Auto, Auto, 2*" RowSpacing="12">
 							<DockPanel Grid.Row="0">
-								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="Input"/>
+								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="{DynamicResource Loc.36ecb4f8669133ce}"/>
 								<TextBox Classes="field multiline" helpers:InputAssist.PasteButton="True" Text="{Binding HashInput, Mode=TwoWay}"
 										 PlaceholderText="Text to hash (UTF-8), or use File…"/>
 							</DockPanel>
@@ -334,39 +334,39 @@
 									</Style>
 								</Grid.Styles>
 								<StackPanel x:Name="HashKeyCol">
-									<TextBlock Classes="fieldLabel" Text="HMAC key"/>
+									<TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.10537e0a75ac842c}"/>
 									<TextBox x:Name="HashKeyBox" Classes="field mono" Text="{Binding HashKey, Mode=TwoWay}"
 											 PlaceholderText="Optional"
-											 ToolTip.Tip="Optional: with a key the digests become HMAC-…"/>
+											 ToolTip.Tip="{DynamicResource Loc.03fb9e44ee15ff59}"/>
 								</StackPanel>
 								<StackPanel x:Name="HashExpectedCol">
-									<TextBlock Classes="fieldLabel" Text="Expected hash"/>
+									<TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.728439d966c89df0}"/>
 									<TextBox x:Name="HashExpectedBox" Classes="field mono" Text="{Binding HashExpected, Mode=TwoWay}"
 											 PlaceholderText="Optional"
-											 ToolTip.Tip="Optional: a known digest to compare the result with"/>
+											 ToolTip.Tip="{DynamicResource Loc.78694227fe0e533d}"/>
 								</StackPanel>
 								<StackPanel x:Name="HashFormatCol" Grid.Column="2">
-									<TextBlock Classes="fieldLabel" Text="Format"/>
+									<TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.2f343666aaa88c44}"/>
 									<ComboBox Classes="field" Width="112" ItemsSource="{Binding HashFormats}" SelectedItem="{Binding HashFormat}"/>
 								</StackPanel>
 							</Grid>
 							<ScrollViewer Grid.Row="2" Classes="ops">
 								<WrapPanel Classes="actions">
-									<Button Command="{Binding HashActionCommand}" CommandParameter="all" Content="All" Classes="primary"/>
-									<Button Command="{Binding HashActionCommand}" CommandParameter="md5" Content="MD5" Classes="secondary"/>
-									<Button Command="{Binding HashActionCommand}" CommandParameter="sha1" Content="SHA-1" Classes="secondary"/>
-									<Button Command="{Binding HashActionCommand}" CommandParameter="sha256" Content="SHA-256" Classes="secondary"/>
-									<Button Command="{Binding HashActionCommand}" CommandParameter="sha384" Content="SHA-384" Classes="secondary"/>
-									<Button Command="{Binding HashActionCommand}" CommandParameter="sha512" Content="SHA-512" Classes="secondary"/>
-									<Button Command="{Binding HashActionCommand}" CommandParameter="sha3-256" Content="SHA3-256" Classes="secondary"/>
-									<Button Command="{Binding HashActionCommand}" CommandParameter="sha3-512" Content="SHA3-512" Classes="secondary"/>
-									<Button Command="{Binding HashActionCommand}" CommandParameter="crc32" Content="CRC32" Classes="secondary"/>
-									<Button Click="HashFile_Click" Content="File…" Classes="secondary" IsEnabled="{Binding !IsHashingFile}"
-											ToolTip.Tip="Stream a file through MD5 / SHA-1 / SHA-256 / SHA-512 (HMAC when a key is set)"/>
-									<Button Command="{Binding CancelHashFileCommand}" Content="Cancel" Classes="ghost" IsVisible="{Binding IsHashingFile}"/>
+									<Button Command="{Binding HashActionCommand}" CommandParameter="all" Content="{DynamicResource Loc.a52ace420f2175d0}" Classes="primary"/>
+									<Button Command="{Binding HashActionCommand}" CommandParameter="md5" Content="{DynamicResource Loc.642710e2ddb5779e}" Classes="secondary"/>
+									<Button Command="{Binding HashActionCommand}" CommandParameter="sha1" Content="{DynamicResource Loc.4690219b0143db1f}" Classes="secondary"/>
+									<Button Command="{Binding HashActionCommand}" CommandParameter="sha256" Content="{DynamicResource Loc.bbd07c4fc02c99b9}" Classes="secondary"/>
+									<Button Command="{Binding HashActionCommand}" CommandParameter="sha384" Content="{DynamicResource Loc.6326b325b4a8ba4b}" Classes="secondary"/>
+									<Button Command="{Binding HashActionCommand}" CommandParameter="sha512" Content="{DynamicResource Loc.c0a7d000ea534bb0}" Classes="secondary"/>
+									<Button Command="{Binding HashActionCommand}" CommandParameter="sha3-256" Content="{DynamicResource Loc.a968776358c7cade}" Classes="secondary"/>
+									<Button Command="{Binding HashActionCommand}" CommandParameter="sha3-512" Content="{DynamicResource Loc.db4d2fbff65b3dcb}" Classes="secondary"/>
+									<Button Command="{Binding HashActionCommand}" CommandParameter="crc32" Content="{DynamicResource Loc.18ca10f18413e2f8}" Classes="secondary"/>
+									<Button Click="HashFile_Click" Content="{DynamicResource Loc.47f05af8a3d23e97}" Classes="secondary" IsEnabled="{Binding !IsHashingFile}"
+											ToolTip.Tip="{DynamicResource Loc.b1e3c3ed80cb0a62}"/>
+									<Button Command="{Binding CancelHashFileCommand}" Content="{DynamicResource Loc.19766ed6ccb2f4a3}" Classes="ghost" IsVisible="{Binding IsHashingFile}"/>
 									<StackPanel Classes="util">
-										<Button Command="{Binding ClearCommand}" CommandParameter="hash" Content="Clear" Classes="ghost"/>
-										<Button Command="{Binding CopyTextCommand}" CommandParameter="{Binding HashOutput}" Content="Copy" Classes="ghost"/>
+										<Button Command="{Binding ClearCommand}" CommandParameter="hash" Content="{DynamicResource Loc.83b12c2216efb4fd}" Classes="ghost"/>
+										<Button Command="{Binding CopyTextCommand}" CommandParameter="{Binding HashOutput}" Content="{DynamicResource Loc.e21f935f11d7e966}" Classes="ghost"/>
 									</StackPanel>
 								</WrapPanel>
 							</ScrollViewer>
@@ -379,7 +379,7 @@
 										IsVisible="{Binding HashCompare, Converter={x:Static StringConverters.IsNotNullOrEmpty}}">
 									<TextBlock Text="{Binding HashCompare}" FontSize="{StaticResource Font.Small}" TextWrapping="Wrap"/>
 								</Border>
-								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="Digest"/>
+								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="{DynamicResource Loc.6e2f80bf9cfaabad}"/>
 								<TextBox Text="{Binding HashOutput, Mode=OneWay, Converter={x:Static helpers:DisplayCapConverter.Instance}}" IsReadOnly="True"
 										 PlaceholderText="Digests appear here"/>
 							</DockPanel>
@@ -387,11 +387,11 @@
 						</DataTemplate></ctl:Deferred>
 					</TabItem>
 
-					<TabItem Header="Hash ID">
+					<TabItem Header="{DynamicResource Loc.c497d995f5ee9e30}">
 						<ctl:Deferred><DataTemplate x:DataType="vm:StringLabViewModel">
 						<Grid RowDefinitions="Auto, Auto, *" RowSpacing="12">
 							<StackPanel Grid.Row="0">
-								<TextBlock Classes="fieldLabel" Text="Hash"/>
+								<TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.a91069147f9bd924}"/>
 								<TextBox Classes="field mono" helpers:InputAssist.PasteButton="True" Text="{Binding HashIdInput, Mode=TwoWay}" PlaceholderText="Paste a hash to identify">
 									<TextBox.KeyBindings>
 										<KeyBinding Gesture="Enter" Command="{Binding RunHashIdCommand}"/>
@@ -399,14 +399,14 @@
 								</TextBox>
 							</StackPanel>
 							<WrapPanel Grid.Row="1" Classes="actions">
-								<Button Command="{Binding RunHashIdCommand}" Content="Identify" Classes="primary"/>
+								<Button Command="{Binding RunHashIdCommand}" Content="{DynamicResource Loc.4786cd5110a4a25d}" Classes="primary"/>
 								<StackPanel Classes="util">
-									<Button Command="{Binding ClearCommand}" CommandParameter="hashid" Content="Clear" Classes="ghost"/>
-									<Button Command="{Binding CopyTextCommand}" CommandParameter="{Binding HashIdOutput}" Content="Copy" Classes="ghost"/>
+									<Button Command="{Binding ClearCommand}" CommandParameter="hashid" Content="{DynamicResource Loc.83b12c2216efb4fd}" Classes="ghost"/>
+									<Button Command="{Binding CopyTextCommand}" CommandParameter="{Binding HashIdOutput}" Content="{DynamicResource Loc.e21f935f11d7e966}" Classes="ghost"/>
 								</StackPanel>
 							</WrapPanel>
 							<DockPanel Grid.Row="2">
-								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="Possible types"/>
+								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="{DynamicResource Loc.bad5a07eeb003abb}"/>
 								<TextBox Text="{Binding HashIdOutput, Mode=OneWay, Converter={x:Static helpers:DisplayCapConverter.Instance}}" IsReadOnly="True"
 										 PlaceholderText="Likely hash types, best match first"/>
 							</DockPanel>
@@ -414,30 +414,30 @@
 						</DataTemplate></ctl:Deferred>
 					</TabItem>
 
-					<TabItem Header="JWT">
+					<TabItem Header="{DynamicResource Loc.1e089e14b7251c58}">
 						<ctl:Deferred><DataTemplate x:DataType="vm:StringLabViewModel">
 						<Grid RowDefinitions="Auto, Auto, Auto, *" RowSpacing="12">
 							<StackPanel Grid.Row="0">
-								<TextBlock Classes="fieldLabel" Text="Token"/>
+								<TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.d2089be672953d11}"/>
 								<TextBox Classes="field multiline mono" helpers:InputAssist.PasteButton="True" Text="{Binding JwtInput, Mode=TwoWay}" AcceptsReturn="False" Height="80"
 										 PlaceholderText="Paste a JWT (eyJhbGci…)"
-										 ToolTip.Tip="A JSON Web Token: header.payload.signature">
+										 ToolTip.Tip="{DynamicResource Loc.a0876aa6f10fad2c}">
 									<TextBox.KeyBindings>
 										<KeyBinding Gesture="Enter" Command="{Binding RunJwtCommand}"/>
 									</TextBox.KeyBindings>
 								</TextBox>
 							</StackPanel>
 							<StackPanel Grid.Row="1">
-								<TextBlock Classes="fieldLabel" Text="Verification key"/>
+								<TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.a8ecec7dbf3a21a9}"/>
 								<TextBox Classes="field mono" Text="{Binding JwtKey, Mode=TwoWay}"
 										 PlaceholderText="Optional: secret or PEM key"
-										 ToolTip.Tip="Optional: an HMAC secret or a PEM public key to verify the signature"/>
+										 ToolTip.Tip="{DynamicResource Loc.f7e58cfb83ea88de}"/>
 							</StackPanel>
 							<WrapPanel Grid.Row="2" Classes="actions">
-								<Button Command="{Binding RunJwtCommand}" Content="Decode" Classes="primary"/>
+								<Button Command="{Binding RunJwtCommand}" Content="{DynamicResource Loc.1ae3fcff1a58694e}" Classes="primary"/>
 								<StackPanel Classes="util">
-									<Button Command="{Binding ClearCommand}" CommandParameter="jwt" Content="Clear" Classes="ghost"/>
-									<Button Command="{Binding CopyTextCommand}" CommandParameter="{Binding JwtOutput}" Content="Copy" Classes="ghost"/>
+									<Button Command="{Binding ClearCommand}" CommandParameter="jwt" Content="{DynamicResource Loc.83b12c2216efb4fd}" Classes="ghost"/>
+									<Button Command="{Binding CopyTextCommand}" CommandParameter="{Binding JwtOutput}" Content="{DynamicResource Loc.e21f935f11d7e966}" Classes="ghost"/>
 								</StackPanel>
 							</WrapPanel>
 							<DockPanel Grid.Row="3">
@@ -446,7 +446,7 @@
 										IsVisible="{Binding JwtVerify, Converter={x:Static StringConverters.IsNotNullOrEmpty}}">
 									<TextBlock Text="{Binding JwtVerify}" FontFamily="{StaticResource MonoFont}"/>
 								</Border>
-								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="Decoded"/>
+								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="{DynamicResource Loc.c6de80cacece69e7}"/>
 								<TextBox Text="{Binding JwtOutput, Mode=OneWay, Converter={x:Static helpers:DisplayCapConverter.Instance}}" IsReadOnly="True"
 										 PlaceholderText="Header, payload and claims"/>
 							</DockPanel>
@@ -454,40 +454,40 @@
 						</DataTemplate></ctl:Deferred>
 					</TabItem>
 
-					<TabItem Header="JWT sign">
+					<TabItem Header="{DynamicResource Loc.dec45bd3291bf44e}">
 						<ctl:Deferred><DataTemplate x:DataType="vm:StringLabViewModel">
 						<Grid RowDefinitions="Auto, *, Auto, Auto, *" RowSpacing="12">
 							<StackPanel Grid.Row="0">
-								<TextBlock Classes="fieldLabel" Text="Header"/>
+								<TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.ba5caa4285a84d88}"/>
 								<TextBox Classes="field multiline mono" Text="{Binding JwtSignHeader, Mode=TwoWay}" Height="56"
 										 PlaceholderText="{}{&quot;alg&quot;:&quot;HS256&quot;,&quot;typ&quot;:&quot;JWT&quot;}"/>
 							</StackPanel>
 							<DockPanel Grid.Row="1">
-								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="Payload"/>
+								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="{DynamicResource Loc.99733344956dde48}"/>
 								<TextBox Classes="field multiline mono" helpers:InputAssist.PasteButton="True" Text="{Binding JwtSignPayload, Mode=TwoWay}"
 										 PlaceholderText="{}{ &quot;sub&quot;: &quot;1234567890&quot;, &quot;name&quot;: &quot;John Doe&quot; }"/>
 							</DockPanel>
 							<StackPanel Grid.Row="2">
-								<TextBlock Classes="fieldLabel" Text="Secret"/>
+								<TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.7e32a729b1226ed1}"/>
 								<TextBox Classes="field mono" Text="{Binding JwtSignSecret, Mode=TwoWay}"
 										 PlaceholderText="HMAC secret"
-										 ToolTip.Tip="The HMAC secret used for HS256 / HS384 / HS512"/>
+										 ToolTip.Tip="{DynamicResource Loc.5b88355c44595bfc}"/>
 							</StackPanel>
 							<WrapPanel Grid.Row="3" Classes="actions">
-								<Button Command="{Binding SignJwtCommand}" Content="Sign" Classes="primary"/>
-								<Button Command="{Binding JwtSetAlgCommand}" CommandParameter="HS256" Content="HS256" Classes="secondary"/>
-								<Button Command="{Binding JwtSetAlgCommand}" CommandParameter="HS384" Content="HS384" Classes="secondary"/>
-								<Button Command="{Binding JwtSetAlgCommand}" CommandParameter="HS512" Content="HS512" Classes="secondary"/>
-								<Button Command="{Binding JwtAddTimesCommand}" Content="+ iat / exp" Classes="secondary"
-										ToolTip.Tip="Add iat (now) and exp (in 1 hour) to the payload"
-										AutomationProperties.Name="Add iat and exp claims"/>
+								<Button Command="{Binding SignJwtCommand}" Content="{DynamicResource Loc.0c9618e9849a62c6}" Classes="primary"/>
+								<Button Command="{Binding JwtSetAlgCommand}" CommandParameter="HS256" Content="{DynamicResource Loc.8cb9f3eef4f72946}" Classes="secondary"/>
+								<Button Command="{Binding JwtSetAlgCommand}" CommandParameter="HS384" Content="{DynamicResource Loc.b86148c4ba72a9be}" Classes="secondary"/>
+								<Button Command="{Binding JwtSetAlgCommand}" CommandParameter="HS512" Content="{DynamicResource Loc.f0c8e1c754dd5ecb}" Classes="secondary"/>
+								<Button Command="{Binding JwtAddTimesCommand}" Content="{DynamicResource Loc.6d998ab0da3662e0}" Classes="secondary"
+										ToolTip.Tip="{DynamicResource Loc.356316ef10935f2e}"
+										AutomationProperties.Name="{DynamicResource Loc.d5dcbbd9432e2012}"/>
 								<StackPanel Classes="util">
-									<Button Command="{Binding ClearCommand}" CommandParameter="jwtsign" Content="Clear" Classes="ghost"/>
-									<Button Command="{Binding CopyTextCommand}" CommandParameter="{Binding JwtSignOutput}" Content="Copy" Classes="ghost"/>
+									<Button Command="{Binding ClearCommand}" CommandParameter="jwtsign" Content="{DynamicResource Loc.83b12c2216efb4fd}" Classes="ghost"/>
+									<Button Command="{Binding CopyTextCommand}" CommandParameter="{Binding JwtSignOutput}" Content="{DynamicResource Loc.e21f935f11d7e966}" Classes="ghost"/>
 								</StackPanel>
 							</WrapPanel>
 							<DockPanel Grid.Row="4">
-								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="Signed token"/>
+								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="{DynamicResource Loc.21a1083d81c632b6}"/>
 								<!-- a token is one long line: wrap it so the whole thing is visible (no horizontal
 									 scrolling, or the text would be measured unbounded and never wrap) -->
 								<TextBox Text="{Binding JwtSignOutput, Mode=OneWay, Converter={x:Static helpers:DisplayCapConverter.Instance}}" IsReadOnly="True" TextWrapping="Wrap"
@@ -502,11 +502,11 @@
 			</TabItem>
 
 			<!-- ============ TEXT ============ -->
-			<TabItem Header="Text">
+			<TabItem Header="{DynamicResource Loc.71988c4d8e0803ba}">
 				<ctl:Deferred><DataTemplate x:DataType="vm:StringLabViewModel">
 				<TabControl Classes="tools" SelectedIndex="{Binding TextToolIndex}">
 
-					<TabItem Header="Regex">
+					<TabItem Header="{DynamicResource Loc.0f2712521d504431}">
 						<ctl:Deferred><DataTemplate x:DataType="vm:StringLabViewModel">
 						<Grid RowDefinitions="Auto, *, Auto, Auto, *" RowSpacing="12">
 							<!-- Wide: pattern | replacement side by side. Narrow (phone): stacked. -->
@@ -530,7 +530,7 @@
 									</Style>
 								</Grid.Styles>
 								<StackPanel x:Name="RegexPatternCol">
-									<TextBlock Classes="fieldLabel" Text="Pattern"/>
+									<TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.4288ade73ff9d328}"/>
 									<TextBox Classes="field mono" Text="{Binding RegexPattern, Mode=TwoWay}" PlaceholderText="e.g. \d+">
 										<TextBox.KeyBindings>
 											<KeyBinding Gesture="Enter" Command="{Binding RunRegexCommand}"/>
@@ -538,14 +538,14 @@
 									</TextBox>
 								</StackPanel>
 								<StackPanel x:Name="RegexReplaceCol">
-									<TextBlock Classes="fieldLabel" Text="Replacement"/>
+									<TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.cefd665229744cd9}"/>
 									<TextBox Classes="field mono" Text="{Binding RegexReplacement, Mode=TwoWay}"
 											 PlaceholderText="e.g. $1 or ${name}"
-											 ToolTip.Tip="Used by Replace: $1, $2 or ${name} insert the matched groups"/>
+											 ToolTip.Tip="{DynamicResource Loc.6c524965b1a7fc0b}"/>
 								</StackPanel>
 							</Grid>
 							<DockPanel Grid.Row="1">
-								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="Text"/>
+								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="{DynamicResource Loc.71988c4d8e0803ba}"/>
 								<TextBox Classes="field multiline" helpers:InputAssist.PasteButton="True" Text="{Binding RegexInput, Mode=TwoWay}" PlaceholderText="Text to search"/>
 							</DockPanel>
 							<WrapPanel Grid.Row="2" Classes="options">
@@ -558,25 +558,25 @@
 										</DataTemplate>
 									</ComboBox.ItemTemplate>
 								</ComboBox>
-								<CheckBox IsChecked="{Binding RegexIgnoreCase}" Content="Ignore case"/>
-								<CheckBox IsChecked="{Binding RegexMultiline}" Content="Multiline"
-										  ToolTip.Tip="^ and $ match at the start and end of every line"/>
-								<CheckBox IsChecked="{Binding RegexSingleline}" Content="Singleline"
-										  ToolTip.Tip=". matches every character, \n included"/>
-								<CheckBox IsChecked="{Binding RegexExplicitCapture}" Content="Explicit capture"
-										  ToolTip.Tip="Only named groups (?&lt;name&gt;…) capture"/>
+								<CheckBox IsChecked="{Binding RegexIgnoreCase}" Content="{DynamicResource Loc.f79dbb9267fd7142}"/>
+								<CheckBox IsChecked="{Binding RegexMultiline}" Content="{DynamicResource Loc.d3fd4f923c1b6e82}"
+										  ToolTip.Tip="{DynamicResource Loc.96639103888cc51f}"/>
+								<CheckBox IsChecked="{Binding RegexSingleline}" Content="{DynamicResource Loc.7c2475e4f442c622}"
+										  ToolTip.Tip="{DynamicResource Loc.464465b2764a590d}"/>
+								<CheckBox IsChecked="{Binding RegexExplicitCapture}" Content="{DynamicResource Loc.5793dd3f2c72b27b}"
+										  ToolTip.Tip="{DynamicResource Loc.94d592e35b492ae9}"/>
 							</WrapPanel>
 							<WrapPanel Grid.Row="3" Classes="actions">
-								<Button Command="{Binding RunRegexCommand}" Content="Match" Classes="primary"/>
-								<Button Command="{Binding ReplaceRegexCommand}" Content="Replace" Classes="secondary"/>
-								<Button Command="{Binding SplitRegexCommand}" Content="Split" Classes="secondary"/>
+								<Button Command="{Binding RunRegexCommand}" Content="{DynamicResource Loc.03c0e806becb1425}" Classes="primary"/>
+								<Button Command="{Binding ReplaceRegexCommand}" Content="{DynamicResource Loc.95e154398a4bc009}" Classes="secondary"/>
+								<Button Command="{Binding SplitRegexCommand}" Content="{DynamicResource Loc.32afaa7843336480}" Classes="secondary"/>
 								<StackPanel Classes="util">
-									<Button Command="{Binding ClearCommand}" CommandParameter="regex" Content="Clear" Classes="ghost"/>
-									<Button Command="{Binding CopyTextCommand}" CommandParameter="{Binding RegexOutput}" Content="Copy" Classes="ghost"/>
+									<Button Command="{Binding ClearCommand}" CommandParameter="regex" Content="{DynamicResource Loc.83b12c2216efb4fd}" Classes="ghost"/>
+									<Button Command="{Binding CopyTextCommand}" CommandParameter="{Binding RegexOutput}" Content="{DynamicResource Loc.e21f935f11d7e966}" Classes="ghost"/>
 								</StackPanel>
 							</WrapPanel>
 							<DockPanel Grid.Row="4">
-								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="Result"/>
+								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="{DynamicResource Loc.6e7d50e84f4731ef}"/>
 								<TextBox Text="{Binding RegexOutput, Mode=OneWay, Converter={x:Static helpers:DisplayCapConverter.Instance}}" IsReadOnly="True"
 										 PlaceholderText="Matches, replaced text or split parts"/>
 							</DockPanel>
@@ -584,49 +584,49 @@
 						</DataTemplate></ctl:Deferred>
 					</TabItem>
 
-					<TabItem Header="Text lab">
+					<TabItem Header="{DynamicResource Loc.fa4bc5ba9af19d3d}">
 						<ctl:Deferred><DataTemplate x:DataType="vm:StringLabViewModel">
 						<Grid RowDefinitions="*, Auto" RowSpacing="12">
 							<DockPanel Grid.Row="0">
 								<!-- live counters -->
 								<WrapPanel DockPanel.Dock="Top" ItemSpacing="18" LineSpacing="4" Margin="2,0,0,8">
-									<TextBlock Classes="stat"><Run Text="Chars "/><Run Text="{Binding CharCount, StringFormat='\{0:N0\}'}" Foreground="{DynamicResource Text.Primary}" FontWeight="SemiBold"/></TextBlock>
-									<TextBlock Classes="stat"><Run Text="No spaces "/><Run Text="{Binding CharNoSpaceCount, StringFormat='\{0:N0\}'}" Foreground="{DynamicResource Text.Primary}" FontWeight="SemiBold"/></TextBlock>
-									<TextBlock Classes="stat"><Run Text="Words "/><Run Text="{Binding WordCount, StringFormat='\{0:N0\}'}" Foreground="{DynamicResource Text.Primary}" FontWeight="SemiBold"/></TextBlock>
-									<TextBlock Classes="stat"><Run Text="Lines "/><Run Text="{Binding LineCount, StringFormat='\{0:N0\}'}" Foreground="{DynamicResource Text.Primary}" FontWeight="SemiBold"/></TextBlock>
-									<TextBlock Classes="stat"><Run Text="Unique lines "/><Run Text="{Binding UniqueLineCount, StringFormat='\{0:N0\}'}" Foreground="{DynamicResource Text.Primary}" FontWeight="SemiBold"/></TextBlock>
-									<TextBlock Classes="stat"><Run Text="UTF-8 bytes "/><Run Text="{Binding ByteCount, StringFormat='\{0:N0\}'}" Foreground="{DynamicResource Text.Primary}" FontWeight="SemiBold"/></TextBlock>
+									<TextBlock Classes="stat"><Run Text="{DynamicResource Loc.2deaf8fd5ef117b3}"/><Run Text="{Binding CharCount, StringFormat='\{0:N0\}'}" Foreground="{DynamicResource Text.Primary}" FontWeight="SemiBold"/></TextBlock>
+									<TextBlock Classes="stat"><Run Text="{DynamicResource Loc.ef981b99fa85c527}"/><Run Text="{Binding CharNoSpaceCount, StringFormat='\{0:N0\}'}" Foreground="{DynamicResource Text.Primary}" FontWeight="SemiBold"/></TextBlock>
+									<TextBlock Classes="stat"><Run Text="{DynamicResource Loc.acdaf4ed2646d608}"/><Run Text="{Binding WordCount, StringFormat='\{0:N0\}'}" Foreground="{DynamicResource Text.Primary}" FontWeight="SemiBold"/></TextBlock>
+									<TextBlock Classes="stat"><Run Text="{DynamicResource Loc.6d21abadb6967860}"/><Run Text="{Binding LineCount, StringFormat='\{0:N0\}'}" Foreground="{DynamicResource Text.Primary}" FontWeight="SemiBold"/></TextBlock>
+									<TextBlock Classes="stat"><Run Text="{DynamicResource Loc.630da97ed9288dde}"/><Run Text="{Binding UniqueLineCount, StringFormat='\{0:N0\}'}" Foreground="{DynamicResource Text.Primary}" FontWeight="SemiBold"/></TextBlock>
+									<TextBlock Classes="stat"><Run Text="{DynamicResource Loc.cc50cdf102412eaf}"/><Run Text="{Binding ByteCount, StringFormat='\{0:N0\}'}" Foreground="{DynamicResource Text.Primary}" FontWeight="SemiBold"/></TextBlock>
 								</WrapPanel>
 								<TextBlock DockPanel.Dock="Bottom" Classes="status" Margin="2,8,0,0" Text="{Binding EditStatus}"
 										   IsVisible="{Binding EditStatus, Converter={x:Static StringConverters.IsNotNullOrEmpty}}"/>
 								<TextBox Classes="field multiline mono" helpers:InputAssist.PasteButton="True" Text="{Binding EditInput, Mode=TwoWay}"
 										 PlaceholderText="Text to edit in place (Undo restores)"
-										 ToolTip.Tip="Every action below rewrites this text in place; Undo restores it"/>
+										 ToolTip.Tip="{DynamicResource Loc.4f7cfdb25adf6230}"/>
 							</DockPanel>
 							<ScrollViewer Grid.Row="1" Classes="ops">
 								<StackPanel Spacing="8">
 									<WrapPanel Classes="actions">
-										<Button Command="{Binding EditActionCommand}" CommandParameter="sort" Content="Sort A–Z" Classes="secondary"/>
-										<Button Command="{Binding EditActionCommand}" CommandParameter="sortdesc" Content="Sort Z–A" Classes="secondary"/>
-										<Button Command="{Binding EditActionCommand}" CommandParameter="natural" Content="Natural sort" Classes="secondary"
-												ToolTip.Tip="Numbers sort by value: file2 before file10"/>
-										<Button Command="{Binding EditActionCommand}" CommandParameter="shuffle" Content="Shuffle" Classes="secondary"/>
-										<Button Command="{Binding EditActionCommand}" CommandParameter="reverse" Content="Reverse lines" Classes="secondary"/>
-										<Button Command="{Binding EditActionCommand}" CommandParameter="reversetext" Content="Reverse text" Classes="secondary"/>
-										<Button Command="{Binding EditActionCommand}" CommandParameter="unique" Content="Distinct" Classes="secondary"/>
-										<Button Command="{Binding EditActionCommand}" CommandParameter="uniqueci" Content="Distinct (Aa)" Classes="secondary"
-												ToolTip.Tip="Remove duplicate lines, ignoring case (keeps the first)"/>
-										<Button Command="{Binding EditActionCommand}" CommandParameter="noempty" Content="No empty lines" Classes="secondary"/>
-										<Button Command="{Binding EditActionCommand}" CommandParameter="trimlines" Content="Trim lines" Classes="secondary"/>
-										<Button Command="{Binding EditActionCommand}" CommandParameter="trim" Content="Trim" Classes="secondary"/>
-										<Button Command="{Binding EditActionCommand}" CommandParameter="clean" Content="Clean up" Classes="secondary"
-												ToolTip.Tip="Trim every line and drop the empty ones"/>
-										<Button Command="{Binding EditActionCommand}" CommandParameter="collapse" Content="Collapse spaces" Classes="secondary"/>
-										<Button Command="{Binding EditActionCommand}" CommandParameter="oneline" Content="One line" Classes="secondary"
-												ToolTip.Tip="Remove all line breaks (joined with a space)"/>
-										<Button Command="{Binding EditActionCommand}" CommandParameter="number" Content="Number lines" Classes="secondary"/>
-										<Button Command="{Binding EditActionCommand}" CommandParameter="upper" Content="UPPER" Classes="secondary"/>
-										<Button Command="{Binding EditActionCommand}" CommandParameter="lower" Content="lower" Classes="secondary"/>
+										<Button Command="{Binding EditActionCommand}" CommandParameter="sort" Content="{DynamicResource Loc.442a1ae44ac5040a}" Classes="secondary"/>
+										<Button Command="{Binding EditActionCommand}" CommandParameter="sortdesc" Content="{DynamicResource Loc.e7aeb665918b0e62}" Classes="secondary"/>
+										<Button Command="{Binding EditActionCommand}" CommandParameter="natural" Content="{DynamicResource Loc.88b9ec750b175a6d}" Classes="secondary"
+												ToolTip.Tip="{DynamicResource Loc.19c8549006b68291}"/>
+										<Button Command="{Binding EditActionCommand}" CommandParameter="shuffle" Content="{DynamicResource Loc.317cb3a7efadd989}" Classes="secondary"/>
+										<Button Command="{Binding EditActionCommand}" CommandParameter="reverse" Content="{DynamicResource Loc.f6924418d3523750}" Classes="secondary"/>
+										<Button Command="{Binding EditActionCommand}" CommandParameter="reversetext" Content="{DynamicResource Loc.09513832e8369ee8}" Classes="secondary"/>
+										<Button Command="{Binding EditActionCommand}" CommandParameter="unique" Content="{DynamicResource Loc.b4bfe61839a60059}" Classes="secondary"/>
+										<Button Command="{Binding EditActionCommand}" CommandParameter="uniqueci" Content="{DynamicResource Loc.308a80406300bef4}" Classes="secondary"
+												ToolTip.Tip="{DynamicResource Loc.3b8745b0be51af07}"/>
+										<Button Command="{Binding EditActionCommand}" CommandParameter="noempty" Content="{DynamicResource Loc.9561f6ebafbbf7b4}" Classes="secondary"/>
+										<Button Command="{Binding EditActionCommand}" CommandParameter="trimlines" Content="{DynamicResource Loc.f1f8c4d6e5621600}" Classes="secondary"/>
+										<Button Command="{Binding EditActionCommand}" CommandParameter="trim" Content="{DynamicResource Loc.aaa5478b266f283f}" Classes="secondary"/>
+										<Button Command="{Binding EditActionCommand}" CommandParameter="clean" Content="{DynamicResource Loc.f938c3286fd72925}" Classes="secondary"
+												ToolTip.Tip="{DynamicResource Loc.40b7e7dcdb4032f5}"/>
+										<Button Command="{Binding EditActionCommand}" CommandParameter="collapse" Content="{DynamicResource Loc.9cf4aa0de4b74c81}" Classes="secondary"/>
+										<Button Command="{Binding EditActionCommand}" CommandParameter="oneline" Content="{DynamicResource Loc.0689589bfa4d4d55}" Classes="secondary"
+												ToolTip.Tip="{DynamicResource Loc.e2a4a03c9d459103}"/>
+										<Button Command="{Binding EditActionCommand}" CommandParameter="number" Content="{DynamicResource Loc.7fcbfb0ca946a05a}" Classes="secondary"/>
+										<Button Command="{Binding EditActionCommand}" CommandParameter="upper" Content="{DynamicResource Loc.9cba1c6593a62cf5}" Classes="secondary"/>
+										<Button Command="{Binding EditActionCommand}" CommandParameter="lower" Content="{DynamicResource Loc.8c6fb1e9e37a1aea}" Classes="secondary"/>
 									</WrapPanel>
 									<!-- fields + their action: one line when there is room; each group wraps on its own on a
 										 phone. Undo / Clear / Copy close the row as a group of their own. -->
@@ -634,25 +634,25 @@
 										<WrapPanel Classes="actions">
 											<TextBox Classes="field" Width="130" Text="{Binding EditPrefix}" PlaceholderText="Prefix"/>
 											<TextBox Classes="field" Width="130" Text="{Binding EditSuffix}" PlaceholderText="Suffix"/>
-											<Button Command="{Binding EditActionCommand}" CommandParameter="affix" Content="Add to lines" Classes="secondary"/>
+											<Button Command="{Binding EditActionCommand}" CommandParameter="affix" Content="{DynamicResource Loc.b0293c6f1b23d671}" Classes="secondary"/>
 										</WrapPanel>
 										<WrapPanel Classes="actions">
 											<TextBox Classes="field mono" Width="110" Text="{Binding EditSeparator}" PlaceholderText="Separator"
-													 ToolTip.Tip="Separator for Join lines / delimiter for Split → lines — \t and \n are understood"/>
-											<Button Command="{Binding EditActionCommand}" CommandParameter="join" Content="Join lines" Classes="secondary"/>
-											<Button Command="{Binding EditActionCommand}" CommandParameter="split" Content="Split → lines" Classes="secondary"/>
+													 ToolTip.Tip="{DynamicResource Loc.ea7586847fe9f4a0}"/>
+											<Button Command="{Binding EditActionCommand}" CommandParameter="join" Content="{DynamicResource Loc.567909a7e0e5f82b}" Classes="secondary"/>
+											<Button Command="{Binding EditActionCommand}" CommandParameter="split" Content="{DynamicResource Loc.c3e109c020d5ae46}" Classes="secondary"/>
 										</WrapPanel>
 										<WrapPanel Classes="actions">
 											<TextBox Classes="field" Width="130" Text="{Binding EditFind}" PlaceholderText="Find"/>
 											<TextBox Classes="field" Width="130" Text="{Binding EditReplace}" PlaceholderText="Replace with"/>
-											<CheckBox IsChecked="{Binding EditIgnoreCase}" Content="Ignore case"
-													  ToolTip.Tip="Ignore case when finding"/>
-											<Button Command="{Binding EditActionCommand}" CommandParameter="replace" Content="Replace all" Classes="secondary"/>
+											<CheckBox IsChecked="{Binding EditIgnoreCase}" Content="{DynamicResource Loc.f79dbb9267fd7142}"
+													  ToolTip.Tip="{DynamicResource Loc.d38f03ffe9ce10e1}"/>
+											<Button Command="{Binding EditActionCommand}" CommandParameter="replace" Content="{DynamicResource Loc.2ebcba96256246be}" Classes="secondary"/>
 										</WrapPanel>
 										<StackPanel Classes="util">
-											<Button Command="{Binding EditUndoCommand}" Content="Undo" Classes="ghost"/>
-											<Button Command="{Binding ClearCommand}" CommandParameter="edit" Content="Clear" Classes="ghost"/>
-											<Button Command="{Binding CopyTextCommand}" CommandParameter="{Binding EditInput}" Content="Copy" Classes="ghost"/>
+											<Button Command="{Binding EditUndoCommand}" Content="{DynamicResource Loc.a8283ade31856f71}" Classes="ghost"/>
+											<Button Command="{Binding ClearCommand}" CommandParameter="edit" Content="{DynamicResource Loc.83b12c2216efb4fd}" Classes="ghost"/>
+											<Button Command="{Binding CopyTextCommand}" CommandParameter="{Binding EditInput}" Content="{DynamicResource Loc.e21f935f11d7e966}" Classes="ghost"/>
 										</StackPanel>
 									</WrapPanel>
 								</StackPanel>
@@ -661,41 +661,41 @@
 						</DataTemplate></ctl:Deferred>
 					</TabItem>
 
-					<TabItem Header="Case">
+					<TabItem Header="{DynamicResource Loc.15f86e24ed25aed1}">
 						<ctl:Deferred><DataTemplate x:DataType="vm:StringLabViewModel">
 						<Grid RowDefinitions="*, Auto, *" RowSpacing="12">
 							<DockPanel Grid.Row="0">
-								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="Input"/>
+								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="{DynamicResource Loc.36ecb4f8669133ce}"/>
 								<TextBox Classes="field multiline" helpers:InputAssist.PasteButton="True" Text="{Binding CaseInput, Mode=TwoWay}" PlaceholderText="Text to convert"/>
 							</DockPanel>
 							<!-- the labels show each style -->
 							<ScrollViewer Grid.Row="1" Classes="ops">
 								<WrapPanel Classes="actions">
-									<Button Command="{Binding CaseActionCommand}" CommandParameter="upper" Content="UPPER" Classes="secondary"/>
-									<Button Command="{Binding CaseActionCommand}" CommandParameter="lower" Content="lower" Classes="secondary"/>
-									<Button Command="{Binding CaseActionCommand}" CommandParameter="title" Content="Title Case" Classes="secondary"/>
-									<Button Command="{Binding CaseActionCommand}" CommandParameter="sentence" Content="Sentence case" Classes="secondary"/>
-									<Button Command="{Binding CaseActionCommand}" CommandParameter="camel" Content="camelCase" Classes="secondary"/>
-									<Button Command="{Binding CaseActionCommand}" CommandParameter="pascal" Content="PascalCase" Classes="secondary"/>
+									<Button Command="{Binding CaseActionCommand}" CommandParameter="upper" Content="{DynamicResource Loc.9cba1c6593a62cf5}" Classes="secondary"/>
+									<Button Command="{Binding CaseActionCommand}" CommandParameter="lower" Content="{DynamicResource Loc.8c6fb1e9e37a1aea}" Classes="secondary"/>
+									<Button Command="{Binding CaseActionCommand}" CommandParameter="title" Content="{DynamicResource Loc.c897dd8675beb83d}" Classes="secondary"/>
+									<Button Command="{Binding CaseActionCommand}" CommandParameter="sentence" Content="{DynamicResource Loc.2f29e30025e720f8}" Classes="secondary"/>
+									<Button Command="{Binding CaseActionCommand}" CommandParameter="camel" Content="{DynamicResource Loc.987aa078ffa10015}" Classes="secondary"/>
+									<Button Command="{Binding CaseActionCommand}" CommandParameter="pascal" Content="{DynamicResource Loc.49efb87333ca91e9}" Classes="secondary"/>
 									<!-- "__" = a literal underscore (a single "_" marks an access key in button content) -->
-									<Button Command="{Binding CaseActionCommand}" CommandParameter="snake" Content="snake__case" Classes="secondary"/>
-									<Button Command="{Binding CaseActionCommand}" CommandParameter="kebab" Content="kebab-case" Classes="secondary"/>
-									<Button Command="{Binding CaseActionCommand}" CommandParameter="constant" Content="CONSTANT__CASE" Classes="secondary"/>
-									<Button Command="{Binding CaseActionCommand}" CommandParameter="dot" Content="dot.case" Classes="secondary"/>
-									<Button Command="{Binding CaseActionCommand}" CommandParameter="path" Content="path/case" Classes="secondary"/>
-									<Button Command="{Binding CaseActionCommand}" CommandParameter="train" Content="Train-Case" Classes="secondary"/>
-									<Button Command="{Binding CaseActionCommand}" CommandParameter="slug" Content="slugify" Classes="secondary"/>
-									<Button Command="{Binding CaseActionCommand}" CommandParameter="invert" Content="iNVERT cASE" Classes="secondary"/>
-									<Button Command="{Binding CaseActionCommand}" CommandParameter="alternating" Content="aLtErNaTiNg" Classes="secondary"/>
-									<Button Command="{Binding CaseActionCommand}" CommandParameter="reverse" Content="Reverse" Classes="secondary"/>
+									<Button Command="{Binding CaseActionCommand}" CommandParameter="snake" Content="{DynamicResource Loc.fa021f16eecaa222}" Classes="secondary"/>
+									<Button Command="{Binding CaseActionCommand}" CommandParameter="kebab" Content="{DynamicResource Loc.1960a3c5d2e79cca}" Classes="secondary"/>
+									<Button Command="{Binding CaseActionCommand}" CommandParameter="constant" Content="{DynamicResource Loc.04f37ab57f7588b6}" Classes="secondary"/>
+									<Button Command="{Binding CaseActionCommand}" CommandParameter="dot" Content="{DynamicResource Loc.360b0723902f17ea}" Classes="secondary"/>
+									<Button Command="{Binding CaseActionCommand}" CommandParameter="path" Content="{DynamicResource Loc.22f98c4c36db0bf2}" Classes="secondary"/>
+									<Button Command="{Binding CaseActionCommand}" CommandParameter="train" Content="{DynamicResource Loc.3bb91c1555bf7ab3}" Classes="secondary"/>
+									<Button Command="{Binding CaseActionCommand}" CommandParameter="slug" Content="{DynamicResource Loc.a82dcddba426288f}" Classes="secondary"/>
+									<Button Command="{Binding CaseActionCommand}" CommandParameter="invert" Content="{DynamicResource Loc.c8e9684bfcefe733}" Classes="secondary"/>
+									<Button Command="{Binding CaseActionCommand}" CommandParameter="alternating" Content="{DynamicResource Loc.506a3cebc9bdf4e3}" Classes="secondary"/>
+									<Button Command="{Binding CaseActionCommand}" CommandParameter="reverse" Content="{DynamicResource Loc.fae1c6f105d6fca1}" Classes="secondary"/>
 									<StackPanel Classes="util">
-										<Button Command="{Binding ClearCommand}" CommandParameter="case" Content="Clear" Classes="ghost"/>
-										<Button Command="{Binding CopyTextCommand}" CommandParameter="{Binding CaseOutput}" Content="Copy" Classes="ghost"/>
+										<Button Command="{Binding ClearCommand}" CommandParameter="case" Content="{DynamicResource Loc.83b12c2216efb4fd}" Classes="ghost"/>
+										<Button Command="{Binding CopyTextCommand}" CommandParameter="{Binding CaseOutput}" Content="{DynamicResource Loc.e21f935f11d7e966}" Classes="ghost"/>
 									</StackPanel>
 								</WrapPanel>
 							</ScrollViewer>
 							<DockPanel Grid.Row="2">
-								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="Result"/>
+								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="{DynamicResource Loc.6e7d50e84f4731ef}"/>
 								<TextBox Text="{Binding CaseOutput, Mode=OneWay, Converter={x:Static helpers:DisplayCapConverter.Instance}}" IsReadOnly="True"
 										 PlaceholderText="Converted text"/>
 							</DockPanel>
@@ -703,7 +703,7 @@
 						</DataTemplate></ctl:Deferred>
 					</TabItem>
 
-					<TabItem Header="Diff">
+					<TabItem Header="{DynamicResource Loc.7ecf46284588f3fa}">
 						<ctl:Deferred><DataTemplate x:DataType="vm:StringLabViewModel">
 						<Grid RowDefinitions="*, Auto, Auto, *" RowSpacing="12">
 							<!-- Wide: original | changed side by side. Narrow (phone): stacked, each full width. -->
@@ -727,28 +727,28 @@
 									</Style>
 								</Grid.Styles>
 								<DockPanel x:Name="DiffACol">
-									<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="Original"/>
+									<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="{DynamicResource Loc.88d759ea02cef4b8}"/>
 									<TextBox x:Name="DiffA" Classes="field multiline mono" helpers:InputAssist.PasteButton="True" Text="{Binding DiffLeft, Mode=TwoWay}" PlaceholderText="Original text"/>
 								</DockPanel>
 								<DockPanel x:Name="DiffBCol">
-									<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="Changed"/>
+									<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="{DynamicResource Loc.2a6141e43be0c212}"/>
 									<TextBox x:Name="DiffB" Classes="field multiline mono" helpers:InputAssist.PasteButton="True" Text="{Binding DiffRight, Mode=TwoWay}" PlaceholderText="Changed text"/>
 								</DockPanel>
 							</Grid>
 							<WrapPanel Grid.Row="1" Classes="options">
-								<CheckBox IsChecked="{Binding DiffIgnoreCase}" Content="Ignore case"/>
-								<CheckBox IsChecked="{Binding DiffIgnoreWhitespace}" Content="Ignore whitespace"/>
-								<CheckBox IsChecked="{Binding DiffIgnoreBlankLines}" Content="Ignore blank lines"/>
+								<CheckBox IsChecked="{Binding DiffIgnoreCase}" Content="{DynamicResource Loc.f79dbb9267fd7142}"/>
+								<CheckBox IsChecked="{Binding DiffIgnoreWhitespace}" Content="{DynamicResource Loc.d1c895a18c01f35c}"/>
+								<CheckBox IsChecked="{Binding DiffIgnoreBlankLines}" Content="{DynamicResource Loc.ddeab9c6f2f0a831}"/>
 							</WrapPanel>
 							<WrapPanel Grid.Row="2" Classes="actions">
-								<Button Command="{Binding RunDiffCommand}" Content="Compare" Classes="primary"/>
+								<Button Command="{Binding RunDiffCommand}" Content="{DynamicResource Loc.e888155d8c7d2e3c}" Classes="primary"/>
 								<StackPanel Classes="util">
-									<Button Command="{Binding ClearCommand}" CommandParameter="diff" Content="Clear" Classes="ghost"/>
-									<Button Command="{Binding CopyTextCommand}" CommandParameter="{Binding DiffOutput}" Content="Copy" Classes="ghost"/>
+									<Button Command="{Binding ClearCommand}" CommandParameter="diff" Content="{DynamicResource Loc.83b12c2216efb4fd}" Classes="ghost"/>
+									<Button Command="{Binding CopyTextCommand}" CommandParameter="{Binding DiffOutput}" Content="{DynamicResource Loc.e21f935f11d7e966}" Classes="ghost"/>
 								</StackPanel>
 							</WrapPanel>
 							<DockPanel Grid.Row="3">
-								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="Differences"/>
+								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="{DynamicResource Loc.2ee528b0b86f72ea}"/>
 								<TextBox Text="{Binding DiffOutput, Mode=OneWay, Converter={x:Static helpers:DisplayCapConverter.Instance}}" IsReadOnly="True"
 										 PlaceholderText="- removed, + added"/>
 							</DockPanel>
@@ -761,35 +761,35 @@
 			</TabItem>
 
 			<!-- ============ DATA ============ -->
-			<TabItem Header="Data">
+			<TabItem Header="{DynamicResource Loc.cec3a9b89b2e3913}">
 				<ctl:Deferred><DataTemplate x:DataType="vm:StringLabViewModel">
 				<TabControl Classes="tools" SelectedIndex="{Binding DataToolIndex}">
 
-					<TabItem Header="JSON">
+					<TabItem Header="{DynamicResource Loc.db1a21a0bc2ef8fb}">
 						<ctl:Deferred><DataTemplate x:DataType="vm:StringLabViewModel">
 						<Grid RowDefinitions="*, Auto, *" RowSpacing="12">
 							<DockPanel Grid.Row="0">
-								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="Input"/>
+								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="{DynamicResource Loc.36ecb4f8669133ce}"/>
 								<TextBox Classes="field multiline mono" helpers:InputAssist.PasteButton="True" Text="{Binding JsonInput, Mode=TwoWay}"
 										 PlaceholderText="Paste JSON"
-										 ToolTip.Tip="Beautify also accepts bare keys and 'single quotes'"/>
+										 ToolTip.Tip="{DynamicResource Loc.540a7a33fc994c88}"/>
 							</DockPanel>
 							<WrapPanel Grid.Row="1" Classes="actions">
-								<Button Command="{Binding JsonActionCommand}" CommandParameter="format" Content="Beautify" Classes="primary"/>
-								<Button Command="{Binding JsonActionCommand}" CommandParameter="minify" Content="Minify" Classes="secondary"/>
-								<Button Command="{Binding JsonActionCommand}" CommandParameter="validate" Content="Validate" Classes="secondary"/>
-								<Button Command="{Binding JsonActionCommand}" CommandParameter="sort" Content="Sort keys" Classes="secondary"/>
-								<Button Command="{Binding JsonActionCommand}" CommandParameter="escape" Content="To string" Classes="secondary"
-										ToolTip.Tip="Escape the whole input into one JSON string literal"/>
-								<Button Command="{Binding JsonActionCommand}" CommandParameter="unescape" Content="From string" Classes="secondary"
-										ToolTip.Tip="Unescape a JSON string literal (pretty-prints it when it holds JSON)"/>
+								<Button Command="{Binding JsonActionCommand}" CommandParameter="format" Content="{DynamicResource Loc.d2324f4ebb3ce9fd}" Classes="primary"/>
+								<Button Command="{Binding JsonActionCommand}" CommandParameter="minify" Content="{DynamicResource Loc.e490e32eab11936e}" Classes="secondary"/>
+								<Button Command="{Binding JsonActionCommand}" CommandParameter="validate" Content="{DynamicResource Loc.40611abbdda22526}" Classes="secondary"/>
+								<Button Command="{Binding JsonActionCommand}" CommandParameter="sort" Content="{DynamicResource Loc.4c73617e5fbf0606}" Classes="secondary"/>
+								<Button Command="{Binding JsonActionCommand}" CommandParameter="escape" Content="{DynamicResource Loc.d1387035fe69e5be}" Classes="secondary"
+										ToolTip.Tip="{DynamicResource Loc.fc81222afcef8dbb}"/>
+								<Button Command="{Binding JsonActionCommand}" CommandParameter="unescape" Content="{DynamicResource Loc.2c61661e89c0251c}" Classes="secondary"
+										ToolTip.Tip="{DynamicResource Loc.e0a53230bb1b2404}"/>
 								<StackPanel Classes="util">
-									<Button Command="{Binding ClearCommand}" CommandParameter="json" Content="Clear" Classes="ghost"/>
-									<Button Command="{Binding CopyTextCommand}" CommandParameter="{Binding JsonOutput}" Content="Copy" Classes="ghost"/>
+									<Button Command="{Binding ClearCommand}" CommandParameter="json" Content="{DynamicResource Loc.83b12c2216efb4fd}" Classes="ghost"/>
+									<Button Command="{Binding CopyTextCommand}" CommandParameter="{Binding JsonOutput}" Content="{DynamicResource Loc.e21f935f11d7e966}" Classes="ghost"/>
 								</StackPanel>
 							</WrapPanel>
 							<DockPanel Grid.Row="2">
-								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="Result"/>
+								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="{DynamicResource Loc.6e7d50e84f4731ef}"/>
 								<TextBox Text="{Binding JsonOutput, Mode=OneWay, Converter={x:Static helpers:DisplayCapConverter.Instance}}" IsReadOnly="True"
 										 PlaceholderText="Formatted JSON or the check result"/>
 							</DockPanel>
@@ -797,26 +797,26 @@
 						</DataTemplate></ctl:Deferred>
 					</TabItem>
 
-					<TabItem Header="XML">
+					<TabItem Header="{DynamicResource Loc.40658e9af8fd9222}">
 						<ctl:Deferred><DataTemplate x:DataType="vm:StringLabViewModel">
 						<Grid RowDefinitions="*, Auto, *" RowSpacing="12">
 							<DockPanel Grid.Row="0">
-								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="Input"/>
+								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="{DynamicResource Loc.36ecb4f8669133ce}"/>
 								<TextBox Classes="field multiline mono" helpers:InputAssist.PasteButton="True" Text="{Binding XmlInput, Mode=TwoWay}"
 										 PlaceholderText="Paste XML"
-										 ToolTip.Tip="DTDs are rejected (no XXE)"/>
+										 ToolTip.Tip="{DynamicResource Loc.a4363f0f93802edb}"/>
 							</DockPanel>
 							<WrapPanel Grid.Row="1" Classes="actions">
-								<Button Command="{Binding XmlActionCommand}" CommandParameter="format" Content="Format" Classes="primary"/>
-								<Button Command="{Binding XmlActionCommand}" CommandParameter="minify" Content="Minify" Classes="secondary"/>
-								<Button Command="{Binding XmlActionCommand}" CommandParameter="json" Content="XML → JSON" Classes="secondary"/>
+								<Button Command="{Binding XmlActionCommand}" CommandParameter="format" Content="{DynamicResource Loc.2f343666aaa88c44}" Classes="primary"/>
+								<Button Command="{Binding XmlActionCommand}" CommandParameter="minify" Content="{DynamicResource Loc.e490e32eab11936e}" Classes="secondary"/>
+								<Button Command="{Binding XmlActionCommand}" CommandParameter="json" Content="{DynamicResource Loc.441db9f9ee5c398a}" Classes="secondary"/>
 								<StackPanel Classes="util">
-									<Button Command="{Binding ClearCommand}" CommandParameter="xml" Content="Clear" Classes="ghost"/>
-									<Button Command="{Binding CopyTextCommand}" CommandParameter="{Binding XmlOutput}" Content="Copy" Classes="ghost"/>
+									<Button Command="{Binding ClearCommand}" CommandParameter="xml" Content="{DynamicResource Loc.83b12c2216efb4fd}" Classes="ghost"/>
+									<Button Command="{Binding CopyTextCommand}" CommandParameter="{Binding XmlOutput}" Content="{DynamicResource Loc.e21f935f11d7e966}" Classes="ghost"/>
 								</StackPanel>
 							</WrapPanel>
 							<DockPanel Grid.Row="2">
-								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="Result"/>
+								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="{DynamicResource Loc.6e7d50e84f4731ef}"/>
 								<TextBox Text="{Binding XmlOutput, Mode=OneWay, Converter={x:Static helpers:DisplayCapConverter.Instance}}" IsReadOnly="True"
 										 PlaceholderText="Formatted XML or JSON"/>
 							</DockPanel>
@@ -824,30 +824,30 @@
 						</DataTemplate></ctl:Deferred>
 					</TabItem>
 
-					<TabItem Header="Convert">
+					<TabItem Header="{DynamicResource Loc.5cd425f518c2e59a}">
 						<ctl:Deferred><DataTemplate x:DataType="vm:StringLabViewModel">
 						<Grid RowDefinitions="*, Auto, *" RowSpacing="12">
 							<DockPanel Grid.Row="0">
-								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="Input"/>
+								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="{DynamicResource Loc.36ecb4f8669133ce}"/>
 								<TextBox Classes="field multiline mono" helpers:InputAssist.PasteButton="True" Text="{Binding ConvertInput, Mode=TwoWay}"
 										 PlaceholderText="JSON, YAML, CSV, TSV or a=1&amp;b=2"/>
 							</DockPanel>
 							<WrapPanel Grid.Row="1" Classes="actions">
-								<Button Command="{Binding ConvertActionCommand}" CommandParameter="json2yaml" Content="JSON → YAML" Classes="secondary"/>
-								<Button Command="{Binding ConvertActionCommand}" CommandParameter="yaml2json" Content="YAML → JSON" Classes="secondary"/>
-								<Button Command="{Binding ConvertActionCommand}" CommandParameter="json2csv" Content="JSON → CSV" Classes="secondary"/>
-								<Button Command="{Binding ConvertActionCommand}" CommandParameter="csv2json" Content="CSV → JSON" Classes="secondary"/>
-								<Button Command="{Binding ConvertActionCommand}" CommandParameter="csv2md" Content="CSV → Markdown" Classes="secondary"
-										ToolTip.Tip="CSV or TSV → a Markdown table"/>
-								<Button Command="{Binding ConvertActionCommand}" CommandParameter="qs2json" Content="Query → JSON" Classes="secondary"/>
-								<Button Command="{Binding ConvertActionCommand}" CommandParameter="json2qs" Content="JSON → query" Classes="secondary"/>
+								<Button Command="{Binding ConvertActionCommand}" CommandParameter="json2yaml" Content="{DynamicResource Loc.e5288f049b44e5b8}" Classes="secondary"/>
+								<Button Command="{Binding ConvertActionCommand}" CommandParameter="yaml2json" Content="{DynamicResource Loc.94216e1a69428dee}" Classes="secondary"/>
+								<Button Command="{Binding ConvertActionCommand}" CommandParameter="json2csv" Content="{DynamicResource Loc.249e7cd81e10b9b6}" Classes="secondary"/>
+								<Button Command="{Binding ConvertActionCommand}" CommandParameter="csv2json" Content="{DynamicResource Loc.8915a950bf95adbe}" Classes="secondary"/>
+								<Button Command="{Binding ConvertActionCommand}" CommandParameter="csv2md" Content="{DynamicResource Loc.a97cede5ce78d72a}" Classes="secondary"
+										ToolTip.Tip="{DynamicResource Loc.565b9d847c999d85}"/>
+								<Button Command="{Binding ConvertActionCommand}" CommandParameter="qs2json" Content="{DynamicResource Loc.1197be06ca64e251}" Classes="secondary"/>
+								<Button Command="{Binding ConvertActionCommand}" CommandParameter="json2qs" Content="{DynamicResource Loc.36dadd90d5f610ce}" Classes="secondary"/>
 								<StackPanel Classes="util">
-									<Button Command="{Binding ClearCommand}" CommandParameter="convert" Content="Clear" Classes="ghost"/>
-									<Button Command="{Binding CopyTextCommand}" CommandParameter="{Binding ConvertOutput}" Content="Copy" Classes="ghost"/>
+									<Button Command="{Binding ClearCommand}" CommandParameter="convert" Content="{DynamicResource Loc.83b12c2216efb4fd}" Classes="ghost"/>
+									<Button Command="{Binding CopyTextCommand}" CommandParameter="{Binding ConvertOutput}" Content="{DynamicResource Loc.e21f935f11d7e966}" Classes="ghost"/>
 								</StackPanel>
 							</WrapPanel>
 							<DockPanel Grid.Row="2">
-								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="Result"/>
+								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="{DynamicResource Loc.6e7d50e84f4731ef}"/>
 								<TextBox Text="{Binding ConvertOutput, Mode=OneWay, Converter={x:Static helpers:DisplayCapConverter.Instance}}" IsReadOnly="True"
 										 PlaceholderText="Converted data"/>
 							</DockPanel>
@@ -860,15 +860,15 @@
 			</TabItem>
 
 			<!-- ============ DEV ============ -->
-			<TabItem Header="Dev">
+			<TabItem Header="{DynamicResource Loc.9c24f45a7ea9e466}">
 				<ctl:Deferred><DataTemplate x:DataType="vm:StringLabViewModel">
 				<TabControl Classes="tools" SelectedIndex="{Binding DevToolIndex}">
 
-					<TabItem Header="Subnet">
+					<TabItem Header="{DynamicResource Loc.bfea90e5ae1816a3}">
 						<ctl:Deferred><DataTemplate x:DataType="vm:StringLabViewModel">
 						<Grid RowDefinitions="Auto, Auto, *" RowSpacing="12">
 							<StackPanel Grid.Row="0">
-								<TextBlock Classes="fieldLabel" Text="Network (CIDR)"/>
+								<TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.642756d117e0df36}"/>
 								<TextBox Classes="field mono" helpers:InputAssist.SelectAllOnFocus="True" helpers:InputAssist.PasteButton="True"
 										 Text="{Binding SubnetInput, Mode=TwoWay}" PlaceholderText="192.168.1.0/24">
 									<TextBox.KeyBindings>
@@ -877,14 +877,14 @@
 								</TextBox>
 							</StackPanel>
 							<WrapPanel Grid.Row="1" Classes="actions">
-								<Button Command="{Binding RunSubnetCommand}" Content="Calculate" Classes="primary"/>
+								<Button Command="{Binding RunSubnetCommand}" Content="{DynamicResource Loc.2121cc15afb6ba53}" Classes="primary"/>
 								<StackPanel Classes="util">
-									<Button Command="{Binding ClearCommand}" CommandParameter="subnet" Content="Clear" Classes="ghost"/>
-									<Button Command="{Binding CopyTextCommand}" CommandParameter="{Binding SubnetOutput}" Content="Copy" Classes="ghost"/>
+									<Button Command="{Binding ClearCommand}" CommandParameter="subnet" Content="{DynamicResource Loc.83b12c2216efb4fd}" Classes="ghost"/>
+									<Button Command="{Binding CopyTextCommand}" CommandParameter="{Binding SubnetOutput}" Content="{DynamicResource Loc.e21f935f11d7e966}" Classes="ghost"/>
 								</StackPanel>
 							</WrapPanel>
 							<DockPanel Grid.Row="2">
-								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="Details"/>
+								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="{DynamicResource Loc.45989de49fb7f66d}"/>
 								<TextBox Text="{Binding SubnetOutput, Mode=OneWay, Converter={x:Static helpers:DisplayCapConverter.Instance}}" IsReadOnly="True"
 										 PlaceholderText="Network, mask, range and host count"/>
 							</DockPanel>
@@ -892,29 +892,29 @@
 						</DataTemplate></ctl:Deferred>
 					</TabItem>
 
-					<TabItem Header="IP conv">
+					<TabItem Header="{DynamicResource Loc.63fc5acce1d1bad7}">
 						<ctl:Deferred><DataTemplate x:DataType="vm:StringLabViewModel">
 						<Grid RowDefinitions="Auto, Auto, *" RowSpacing="12">
 							<StackPanel Grid.Row="0">
-								<TextBlock Classes="fieldLabel" Text="IP address"/>
+								<TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.0302a467885abfdd}"/>
 								<TextBox Classes="field mono" helpers:InputAssist.SelectAllOnFocus="True" helpers:InputAssist.PasteButton="True"
 										 Text="{Binding IpConvInput, Mode=TwoWay}"
 										 PlaceholderText="e.g. 192.168.1.10 or 2001:db8::1"
-										 ToolTip.Tip="Any form: 192.168.1.10 · 3232235786 · 0xC0A8010A · 11000000.10101000.… · 2001:db8::1">
+										 ToolTip.Tip="{DynamicResource Loc.df306fe470373cdd}">
 									<TextBox.KeyBindings>
 										<KeyBinding Gesture="Enter" Command="{Binding RunIpConvCommand}"/>
 									</TextBox.KeyBindings>
 								</TextBox>
 							</StackPanel>
 							<WrapPanel Grid.Row="1" Classes="actions">
-								<Button Command="{Binding RunIpConvCommand}" Content="Convert" Classes="primary"/>
+								<Button Command="{Binding RunIpConvCommand}" Content="{DynamicResource Loc.5cd425f518c2e59a}" Classes="primary"/>
 								<StackPanel Classes="util">
-									<Button Command="{Binding ClearCommand}" CommandParameter="ipconv" Content="Clear" Classes="ghost"/>
-									<Button Command="{Binding CopyTextCommand}" CommandParameter="{Binding IpConvOutput}" Content="Copy" Classes="ghost"/>
+									<Button Command="{Binding ClearCommand}" CommandParameter="ipconv" Content="{DynamicResource Loc.83b12c2216efb4fd}" Classes="ghost"/>
+									<Button Command="{Binding CopyTextCommand}" CommandParameter="{Binding IpConvOutput}" Content="{DynamicResource Loc.e21f935f11d7e966}" Classes="ghost"/>
 								</StackPanel>
 							</WrapPanel>
 							<DockPanel Grid.Row="2">
-								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="Result"/>
+								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="{DynamicResource Loc.6e7d50e84f4731ef}"/>
 								<TextBox Text="{Binding IpConvOutput, Mode=OneWay, Converter={x:Static helpers:DisplayCapConverter.Instance}}" IsReadOnly="True"
 										 PlaceholderText="Integer, hex, binary, IPv6 and PTR forms"/>
 							</DockPanel>
@@ -922,29 +922,29 @@
 						</DataTemplate></ctl:Deferred>
 					</TabItem>
 
-					<TabItem Header="Epoch">
+					<TabItem Header="{DynamicResource Loc.fff7a2d7d622340f}">
 						<ctl:Deferred><DataTemplate x:DataType="vm:StringLabViewModel">
 						<Grid RowDefinitions="Auto, Auto, *" RowSpacing="12">
 							<StackPanel Grid.Row="0">
-								<TextBlock Classes="fieldLabel" Text="Timestamp or date"/>
+								<TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.fdfb07e4806f7654}"/>
 								<TextBox Classes="field mono" helpers:InputAssist.PasteButton="True" Text="{Binding EpochInput, Mode=TwoWay}"
 										 PlaceholderText="e.g. 1700000000, now, +1h"
-										 ToolTip.Tip="A Unix timestamp (s / ms / µs / ns), a date, now, +1h / -3d, or an ISO week like 2026-W39-3">
+										 ToolTip.Tip="{DynamicResource Loc.2465d68b3bc32322}">
 									<TextBox.KeyBindings>
 										<KeyBinding Gesture="Enter" Command="{Binding RunEpochCommand}"/>
 									</TextBox.KeyBindings>
 								</TextBox>
 							</StackPanel>
 							<WrapPanel Grid.Row="1" Classes="actions">
-								<Button Command="{Binding RunEpochCommand}" Content="Convert" Classes="primary"/>
-								<Button Command="{Binding EpochNowCommand}" Content="Now" Classes="secondary"/>
+								<Button Command="{Binding RunEpochCommand}" Content="{DynamicResource Loc.5cd425f518c2e59a}" Classes="primary"/>
+								<Button Command="{Binding EpochNowCommand}" Content="{DynamicResource Loc.fe18013d93d22f4f}" Classes="secondary"/>
 								<StackPanel Classes="util">
-									<Button Command="{Binding ClearCommand}" CommandParameter="epoch" Content="Clear" Classes="ghost"/>
-									<Button Command="{Binding CopyTextCommand}" CommandParameter="{Binding EpochOutput}" Content="Copy" Classes="ghost"/>
+									<Button Command="{Binding ClearCommand}" CommandParameter="epoch" Content="{DynamicResource Loc.83b12c2216efb4fd}" Classes="ghost"/>
+									<Button Command="{Binding CopyTextCommand}" CommandParameter="{Binding EpochOutput}" Content="{DynamicResource Loc.e21f935f11d7e966}" Classes="ghost"/>
 								</StackPanel>
 							</WrapPanel>
 							<DockPanel Grid.Row="2">
-								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="Result"/>
+								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="{DynamicResource Loc.6e7d50e84f4731ef}"/>
 								<TextBox Text="{Binding EpochOutput, Mode=OneWay, Converter={x:Static helpers:DisplayCapConverter.Instance}}" IsReadOnly="True"
 										 PlaceholderText="Converted timestamps"/>
 							</DockPanel>
@@ -952,14 +952,14 @@
 						</DataTemplate></ctl:Deferred>
 					</TabItem>
 
-					<TabItem Header="Base conv">
+					<TabItem Header="{DynamicResource Loc.f3b30200ac36bd8b}">
 						<ctl:Deferred><DataTemplate x:DataType="vm:StringLabViewModel">
 						<Grid RowDefinitions="Auto, Auto, Auto, *" RowSpacing="12">
 							<StackPanel Grid.Row="0">
-								<TextBlock Classes="fieldLabel" Text="Number"/>
+								<TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.bd82cf16699be29e}"/>
 								<TextBox Classes="field mono" helpers:InputAssist.PasteButton="True" Text="{Binding BaseInput, Mode=TwoWay}"
 										 PlaceholderText="e.g. 255, 0xFF, 0b1010"
-										 ToolTip.Tip="Any size, negative too: 255 · -42 · 0xFF · 0b1010 · 0o17">
+										 ToolTip.Tip="{DynamicResource Loc.eac615c26663e403}">
 									<TextBox.KeyBindings>
 										<KeyBinding Gesture="Enter" Command="{Binding RunBaseConvCommand}"/>
 									</TextBox.KeyBindings>
@@ -967,23 +967,23 @@
 							</StackPanel>
 							<WrapPanel Grid.Row="1" Classes="options">
 								<StackPanel>
-									<TextBlock Classes="fieldLabel" Text="From base"/>
+									<TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.e24eef1ad1ffd37d}"/>
 									<TextBox Classes="field mono" Width="120" Text="{Binding BaseFrom}" PlaceholderText="Auto"/>
 								</StackPanel>
 								<StackPanel>
-									<TextBlock Classes="fieldLabel" Text="To base"/>
+									<TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.1c0bc44fb82ba5ea}"/>
 									<TextBox Classes="field mono" Width="120" Text="{Binding BaseTo}" PlaceholderText="2–36"/>
 								</StackPanel>
 							</WrapPanel>
 							<WrapPanel Grid.Row="2" Classes="actions">
-								<Button Command="{Binding RunBaseConvCommand}" Content="Convert" Classes="primary"/>
+								<Button Command="{Binding RunBaseConvCommand}" Content="{DynamicResource Loc.5cd425f518c2e59a}" Classes="primary"/>
 								<StackPanel Classes="util">
-									<Button Command="{Binding ClearCommand}" CommandParameter="baseconv" Content="Clear" Classes="ghost"/>
-									<Button Command="{Binding CopyTextCommand}" CommandParameter="{Binding BaseOutput}" Content="Copy" Classes="ghost"/>
+									<Button Command="{Binding ClearCommand}" CommandParameter="baseconv" Content="{DynamicResource Loc.83b12c2216efb4fd}" Classes="ghost"/>
+									<Button Command="{Binding CopyTextCommand}" CommandParameter="{Binding BaseOutput}" Content="{DynamicResource Loc.e21f935f11d7e966}" Classes="ghost"/>
 								</StackPanel>
 							</WrapPanel>
 							<DockPanel Grid.Row="3">
-								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="Result"/>
+								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="{DynamicResource Loc.6e7d50e84f4731ef}"/>
 								<TextBox Text="{Binding BaseOutput, Mode=OneWay, Converter={x:Static helpers:DisplayCapConverter.Instance}}" IsReadOnly="True"
 										 PlaceholderText="Decimal, hex, octal, binary and base N"/>
 							</DockPanel>
@@ -991,7 +991,7 @@
 						</DataTemplate></ctl:Deferred>
 					</TabItem>
 
-					<TabItem Header="Cron">
+					<TabItem Header="{DynamicResource Loc.dd9d24965dbedc02}">
 						<ctl:Deferred><DataTemplate x:DataType="vm:StringLabViewModel">
 						<Grid RowDefinitions="Auto, Auto, Auto, *" RowSpacing="12">
 							<!-- the assembled (editable) expression + copy, and the presets. Wide: one row.
@@ -1008,14 +1008,14 @@
 									</Style>
 								</Grid.Styles>
 								<StackPanel Grid.Column="0">
-									<TextBlock Classes="fieldLabel" Text="Expression"/>
+									<TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.c67415bcff328a59}"/>
 									<TextBox Classes="field mono" helpers:InputAssist.PasteButton="True" Text="{Binding CronExpression, Mode=TwoWay}"
 											 AcceptsReturn="False" TextWrapping="NoWrap" FontSize="14" FontWeight="SemiBold" PlaceholderText="* * * * *"/>
 								</StackPanel>
-								<Button Grid.Column="1" VerticalAlignment="Bottom" Command="{Binding CopyCronCommand}" Content="Copy" Classes="ghost" MinWidth="72"/>
+								<Button Grid.Column="1" VerticalAlignment="Bottom" Command="{Binding CopyCronCommand}" Content="{DynamicResource Loc.e21f935f11d7e966}" Classes="ghost" MinWidth="72"/>
 								<!-- MinWidth (not a fixed combo width): 220 wide beside the expression, full width once stacked -->
 								<StackPanel x:Name="CronPresetCol" MinWidth="220">
-									<TextBlock Classes="fieldLabel" Text="Preset"/>
+									<TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.7252e7ce008587e1}"/>
 									<ComboBox Classes="field" ItemsSource="{Binding CronPresets}" SelectedItem="{Binding SelectedCronPreset}" PlaceholderText="Choose a preset"/>
 								</StackPanel>
 							</Grid>
@@ -1034,11 +1034,11 @@
 										<Setter Property="HorizontalContentAlignment" Value="Center"/>
 									</Style>
 								</Grid.Styles>
-								<TextBlock Grid.Row="0" Grid.Column="0" Classes="fieldLabel" Text="Minute"/>
-								<TextBlock Grid.Row="0" Grid.Column="1" Classes="fieldLabel" Text="Hour"/>
-								<TextBlock Grid.Row="0" Grid.Column="2" Classes="fieldLabel" Text="Day"/>
-								<TextBlock Grid.Row="0" Grid.Column="3" Classes="fieldLabel" Text="Month"/>
-								<TextBlock Grid.Row="0" Grid.Column="4" Classes="fieldLabel" Text="Weekday"/>
+								<TextBlock Grid.Row="0" Grid.Column="0" Classes="fieldLabel" Text="{DynamicResource Loc.4b78665bec78390a}"/>
+								<TextBlock Grid.Row="0" Grid.Column="1" Classes="fieldLabel" Text="{DynamicResource Loc.f0063b808736318d}"/>
+								<TextBlock Grid.Row="0" Grid.Column="2" Classes="fieldLabel" Text="{DynamicResource Loc.8f2364e11b8be3ff}"/>
+								<TextBlock Grid.Row="0" Grid.Column="3" Classes="fieldLabel" Text="{DynamicResource Loc.310ca503ef36f177}"/>
+								<TextBlock Grid.Row="0" Grid.Column="4" Classes="fieldLabel" Text="{DynamicResource Loc.6ff81986ead18583}"/>
 								<TextBox Grid.Row="1" Grid.Column="0" Classes="field mono" Text="{Binding CronMinute}"/>
 								<TextBox Grid.Row="1" Grid.Column="1" Classes="field mono" Text="{Binding CronHour}"/>
 								<TextBox Grid.Row="1" Grid.Column="2" Classes="field mono" Text="{Binding CronDom}"/>
@@ -1047,8 +1047,8 @@
 								<TextBlock Grid.Row="2" Grid.Column="0" Classes="hint" Text="0–59"/>
 								<TextBlock Grid.Row="2" Grid.Column="1" Classes="hint" Text="0–23"/>
 								<TextBlock Grid.Row="2" Grid.Column="2" Classes="hint" Text="1–31"/>
-								<TextBlock Grid.Row="2" Grid.Column="3" Classes="hint" Text="1–12 / JAN"/>
-								<TextBlock Grid.Row="2" Grid.Column="4" Classes="hint" Text="0–7 / SUN" ToolTip.Tip="0 and 7 are both Sunday"/>
+								<TextBlock Grid.Row="2" Grid.Column="3" Classes="hint" Text="{DynamicResource Loc.aa2e157f0d92955a}"/>
+								<TextBlock Grid.Row="2" Grid.Column="4" Classes="hint" Text="{DynamicResource Loc.7df4d275cea424ed}" ToolTip.Tip="{DynamicResource Loc.279a9b66ebfa1d2d}"/>
 							</Grid>
 							<!-- the expression in words -->
 							<Border Grid.Row="2" Classes="callout accent">
@@ -1056,62 +1056,62 @@
 							</Border>
 							<!-- upcoming runs -->
 							<DockPanel Grid.Row="3">
-								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="Next runs"/>
+								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="{DynamicResource Loc.d8ba708056e95b83}"/>
 								<TextBox Text="{Binding CronNextRuns, Mode=OneWay, Converter={x:Static helpers:DisplayCapConverter.Instance}}" IsReadOnly="True" PlaceholderText="Upcoming run times"/>
 							</DockPanel>
 						</Grid>
 						</DataTemplate></ctl:Deferred>
 					</TabItem>
 
-					<TabItem Header="Generate">
+					<TabItem Header="{DynamicResource Loc.49e49bb4401e67bd}">
 						<ctl:Deferred><DataTemplate x:DataType="vm:StringLabViewModel">
 						<Grid RowDefinitions="Auto, Auto, *" RowSpacing="12">
 							<WrapPanel Grid.Row="0" Classes="options">
 								<StackPanel>
-									<TextBlock Classes="fieldLabel" Text="Length"/>
+									<TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.adc95605a1b30c73}"/>
 									<TextBox Classes="field mono" Width="120" Text="{Binding GenerateLength}" TextInputOptions.ContentType="Digits"
-										 ToolTip.Tip="1–4096: characters for passwords, PINs and text tokens; bytes for the hex and Base64 tokens"/>
+										 ToolTip.Tip="{DynamicResource Loc.6831dec64b608dcf}"/>
 								</StackPanel>
 								<StackPanel>
-									<TextBlock Classes="fieldLabel" Text="Count"/>
+									<TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.37bac4952becf21a}"/>
 									<TextBox Classes="field mono" Width="120" Text="{Binding GenerateCount}" TextInputOptions.ContentType="Digits"
-											 ToolTip.Tip="How many to generate (1–1000)"/>
+											 ToolTip.Tip="{DynamicResource Loc.a06b5d7160b9cd68}"/>
 								</StackPanel>
-								<CheckBox IsChecked="{Binding GenSymbols}" Content="Symbols"/>
-								<CheckBox IsChecked="{Binding GenExcludeAmbiguous}" Content="No look-alikes"
-										  ToolTip.Tip="Leave out characters that are easy to confuse: 0 O 1 l I"/>
+								<CheckBox IsChecked="{Binding GenSymbols}" Content="{DynamicResource Loc.9491fc41c3912686}"/>
+								<CheckBox IsChecked="{Binding GenExcludeAmbiguous}" Content="{DynamicResource Loc.6f7fcc7a6d4c026d}"
+										  ToolTip.Tip="{DynamicResource Loc.bb18a716941655d2}"/>
 							</WrapPanel>
 							<ScrollViewer Grid.Row="1" Classes="ops">
 								<WrapPanel Classes="actions">
-									<Button Command="{Binding GenerateCommand}" CommandParameter="password" Content="Password" Classes="primary"/>
-									<Button Command="{Binding GenerateCommand}" CommandParameter="uuid" Content="UUID v4" Classes="secondary"/>
-									<Button Command="{Binding GenerateCommand}" CommandParameter="uuidv7" Content="UUID v7" Classes="secondary"
-											ToolTip.Tip="Time-ordered UUID (RFC 9562) — sorts by creation time"/>
-									<Button Command="{Binding GenerateCommand}" CommandParameter="ulid" Content="ULID" Classes="secondary"/>
-									<Button Command="{Binding GenerateCommand}" CommandParameter="nanoid" Content="Nano ID" Classes="secondary"/>
-									<Button Command="{Binding GenerateCommand}" CommandParameter="alnum" Content="Alphanumeric" Classes="secondary"/>
-									<Button Command="{Binding GenerateCommand}" CommandParameter="pin" Content="PIN" Classes="secondary"/>
-									<Button Command="{Binding GenerateCommand}" CommandParameter="hex" Content="Hex token" Classes="secondary"/>
-									<Button Command="{Binding GenerateCommand}" CommandParameter="base64" Content="Base64 token" Classes="secondary"/>
-									<Button Command="{Binding GenerateCommand}" CommandParameter="b64url" Content="Base64URL token" Classes="secondary"/>
+									<Button Command="{Binding GenerateCommand}" CommandParameter="password" Content="{DynamicResource Loc.e7cf3ef4f17c3999}" Classes="primary"/>
+									<Button Command="{Binding GenerateCommand}" CommandParameter="uuid" Content="{DynamicResource Loc.2aa373295b0cdb3d}" Classes="secondary"/>
+									<Button Command="{Binding GenerateCommand}" CommandParameter="uuidv7" Content="{DynamicResource Loc.51ed1ac0cab85379}" Classes="secondary"
+											ToolTip.Tip="{DynamicResource Loc.bef4465c6f0dae2f}"/>
+									<Button Command="{Binding GenerateCommand}" CommandParameter="ulid" Content="{DynamicResource Loc.e8658e8ed1448fbe}" Classes="secondary"/>
+									<Button Command="{Binding GenerateCommand}" CommandParameter="nanoid" Content="{DynamicResource Loc.5cd751748356d7cd}" Classes="secondary"/>
+									<Button Command="{Binding GenerateCommand}" CommandParameter="alnum" Content="{DynamicResource Loc.11d23ccf7b047e4c}" Classes="secondary"/>
+									<Button Command="{Binding GenerateCommand}" CommandParameter="pin" Content="{DynamicResource Loc.709e58acb65ef4a5}" Classes="secondary"/>
+									<Button Command="{Binding GenerateCommand}" CommandParameter="hex" Content="{DynamicResource Loc.730a5116f9d42916}" Classes="secondary"/>
+									<Button Command="{Binding GenerateCommand}" CommandParameter="base64" Content="{DynamicResource Loc.0971d15426f3ad94}" Classes="secondary"/>
+									<Button Command="{Binding GenerateCommand}" CommandParameter="b64url" Content="{DynamicResource Loc.91f2510aceb3ffa0}" Classes="secondary"/>
 									<StackPanel Classes="util">
-										<Button Command="{Binding ClearCommand}" CommandParameter="gen" Content="Clear" Classes="ghost"/>
-										<Button Command="{Binding CopyTextCommand}" CommandParameter="{Binding GenerateOutput}" Content="Copy" Classes="ghost"/>
+										<Button Command="{Binding ClearCommand}" CommandParameter="gen" Content="{DynamicResource Loc.83b12c2216efb4fd}" Classes="ghost"/>
+										<Button Command="{Binding CopyTextCommand}" CommandParameter="{Binding GenerateOutput}" Content="{DynamicResource Loc.e21f935f11d7e966}" Classes="ghost"/>
 									</StackPanel>
 								</WrapPanel>
 							</ScrollViewer>
 							<DockPanel Grid.Row="2">
 								<TextBlock DockPanel.Dock="Top" Classes="status" Margin="0,0,0,10" Text="{Binding GenerateInfo}"
 										   IsVisible="{Binding GenerateInfo, Converter={x:Static StringConverters.IsNotNullOrEmpty}}"/>
-								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="Generated"/>
+								<TextBlock DockPanel.Dock="Top" Classes="fieldLabel" Text="{DynamicResource Loc.827ec8d9f99d0521}"/>
 								<!-- how long a secret like this lasts, in everyday situations (passwords, PINs, tokens; not UUIDs) -->
 								<Border DockPanel.Dock="Bottom" Classes="card" Margin="0,12,0,0" Padding="12,10"
 										IsVisible="{Binding HasCrackTime}">
 									<StackPanel Spacing="4">
 										<DockPanel>
 											<TextBlock DockPanel.Dock="Right" Classes="muted" Text="{Binding CrackBitsText}"/>
-											<TextBlock Classes="fieldLabel" Text="Time to crack" Margin="0"
-													   ToolTip.Tip="On average (half of all possibilities), by guessing at random. Attackers try common passwords first, so a password you made up yourself falls much faster than these times."/>
+											<TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.a5c64c654b4d63f4}" Margin="0"
+													   ToolTip.Tip="{DynamicResource Loc.8fb5feccfe2ebf92}"/>
 										</DockPanel>
 										<ItemsControl ItemsSource="{Binding CrackRows}">
 											<ItemsControl.ItemTemplate>
@@ -1141,7 +1141,7 @@
 
 		<!-- static "working" hint for slow runs (no looping animation, per the design system) -->
 		<Border Grid.Row="1" Classes="badge info" HorizontalAlignment="Left" Margin="0,12,0,0" IsVisible="{Binding IsBusy}">
-			<TextBlock Text="Working…"/>
+			<TextBlock Text="{DynamicResource Loc.5474eef8d0f179c7}"/>
 		</Border>
 
 		<Border Grid.Row="2" Classes="errorBanner" Margin="0,12,0,0" IsVisible="{Binding ErrorMessage, Converter={x:Static StringConverters.IsNotNullOrEmpty}}">

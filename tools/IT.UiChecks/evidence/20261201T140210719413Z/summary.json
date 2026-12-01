@@ -1,0 +1,66 @@
+{
+  "evidence": "/root/taliabudrive/\u667a\u80fd\u4f53\u5de5\u4f5c\u53f0/Hermes31/Workspaces/IT-Android/repo/tools/IT.UiChecks/evidence/20261201T140210719413Z",
+  "source_commit": "8bcbd6a009bc4fe8842ffabcfa7f041556362cb1",
+  "commands": [
+    {
+      "name": "build",
+      "argv": [
+        "/root/.hermes/cache/it-android-build/dotnet/dotnet",
+        "build",
+        "/root/taliabudrive/\u667a\u80fd\u4f53\u5de5\u4f5c\u53f0/Hermes31/Workspaces/IT-Android/repo/tools/IT.UiChecks/IT.UiChecks.csproj",
+        "-c",
+        "Release",
+        "--nologo"
+      ],
+      "exit_code": 0
+    },
+    {
+      "name": "fresh",
+      "argv": [
+        "unshare",
+        "-n",
+        "--",
+        "/root/.hermes/cache/it-android-build/dotnet/dotnet",
+        "/root/taliabudrive/\u667a\u80fd\u4f53\u5de5\u4f5c\u53f0/Hermes31/Workspaces/IT-Android/repo/tools/IT.UiChecks/bin/Release/net8.0/IT.UiChecks.dll",
+        "fresh",
+        "/root/taliabudrive/\u667a\u80fd\u4f53\u5de5\u4f5c\u53f0/Hermes31/Workspaces/IT-Android/repo/tools/IT.UiChecks/evidence/20261201T140210719413Z/isolated-profile",
+        "/root/taliabudrive/\u667a\u80fd\u4f53\u5de5\u4f5c\u53f0/Hermes31/Workspaces/IT-Android/repo/tools/IT.UiChecks/evidence/20261201T140210719413Z/fresh.json"
+      ],
+      "exit_code": 0
+    },
+    {
+      "name": "restore-en",
+      "argv": [
+        "unshare",
+        "-n",
+        "--",
+        "/root/.hermes/cache/it-android-build/dotnet/dotnet",
+        "/root/taliabudrive/\u667a\u80fd\u4f53\u5de5\u4f5c\u53f0/Hermes31/Workspaces/IT-Android/repo/tools/IT.UiChecks/bin/Release/net8.0/IT.UiChecks.dll",
+        "restore-en",
+        "/root/taliabudrive/\u667a\u80fd\u4f53\u5de5\u4f5c\u53f0/Hermes31/Workspaces/IT-Android/repo/tools/IT.UiChecks/evidence/20261201T140210719413Z/isolated-profile",
+        "/root/taliabudrive/\u667a\u80fd\u4f53\u5de5\u4f5c\u53f0/Hermes31/Workspaces/IT-Android/repo/tools/IT.UiChecks/evidence/20261201T140210719413Z/restore-en.json"
+      ],
+      "exit_code": 0
+    },
+    {
+      "name": "restore-zh",
+      "argv": [
+        "unshare",
+        "-n",
+        "--",
+        "/root/.hermes/cache/it-android-build/dotnet/dotnet",
+        "/root/taliabudrive/\u667a\u80fd\u4f53\u5de5\u4f5c\u53f0/Hermes31/Workspaces/IT-Android/repo/tools/IT.UiChecks/bin/Release/net8.0/IT.UiChecks.dll",
+        "restore-zh",
+        "/root/taliabudrive/\u667a\u80fd\u4f53\u5de5\u4f5c\u53f0/Hermes31/Workspaces/IT-Android/repo/tools/IT.UiChecks/evidence/20261201T140210719413Z/isolated-profile",
+        "/root/taliabudrive/\u667a\u80fd\u4f53\u5de5\u4f5c\u53f0/Hermes31/Workspaces/IT-Android/repo/tools/IT.UiChecks/evidence/20261201T140210719413Z/restore-zh.json"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "passed": 123,
+  "failed": 0,
+  "total": 123,
+  "processes": 3,
+  "exit_code": 0,
+  "source_unchanged": true
+}

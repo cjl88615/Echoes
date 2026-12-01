@@ -154,15 +154,15 @@
         <!-- ===== where to listen · what to show · Start ===== -->
         <Border Grid.Row="0" Classes="card" Padding="12">
             <Grid ColumnDefinitions="190, *, Auto, Auto" RowDefinitions="Auto, Auto, Auto" ColumnSpacing="10">
-                <TextBlock Classes="fieldLabel" Text="Interface"/>
-                <TextBlock Grid.Column="1" Classes="fieldLabel" Text="Filter"/>
+                <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.c26b3ed4ce70e202}"/>
+                <TextBlock Grid.Column="1" Classes="fieldLabel" Text="{DynamicResource Loc.638e249f4a15ebb8}"/>
 
                 <!-- taken at Start, so locked while a capture runs; the list is read again whenever it opens -->
                 <ComboBox Grid.Row="1" x:Name="IfaceBox" Classes="field" HorizontalAlignment="Stretch"
                           ItemsSource="{Binding Iface.Options}" SelectedItem="{Binding Iface.Selected}"
                           IsEnabled="{Binding CanChoose}" DropDownOpened="IfaceBox_DropDownOpened"
-                          AutomationProperties.Name="Interface"
-                          ToolTip.Tip="The network interface to capture on. Stop to change">
+                          AutomationProperties.Name="{DynamicResource Loc.c26b3ed4ce70e202}"
+                          ToolTip.Tip="{DynamicResource Loc.8eeb1084f44d8fbd}">
                     <ComboBox.ItemTemplate>
                         <DataTemplate x:DataType="vm:IfaceOption">
                             <TextBlock Text="{Binding Label}" TextTrimming="CharacterEllipsis" ToolTip.Tip="{Binding Tip}"/>
@@ -175,22 +175,22 @@
                                  Text="{Binding FilterText}" ItemsSource="{Binding FilterHistory}"
                                  FilterMode="ContainsOrdinal" MinimumPrefixLength="0"
                                  PlaceholderText="tcp · port 443 · host 1.1.1.1 · dns and not 8.8.8.8 · any text"
-                                 AutomationProperties.Name="Filter"
-                                 ToolTip.Tip="Which packets to show. A protocol (tcp, udp, dns, tls, arp …), host / net / port as in tcpdump (host 1.1.1.1, net 10.0.0.0/8, port 443), fields as in Wireshark (ip.addr == 1.1.1.1, tcp.port == 443, frame.len &gt; 1000, tcp.flags.syn), or any text; joined with and, or, not and brackets. Enter keeps it in the list">
+                                 AutomationProperties.Name="{DynamicResource Loc.638e249f4a15ebb8}"
+                                 ToolTip.Tip="{DynamicResource Loc.e251987596587d66}">
                     <AutoCompleteBox.KeyBindings>
                         <KeyBinding Gesture="Enter" Command="{Binding ApplyFilterCommand}"/>
                     </AutoCompleteBox.KeyBindings>
                 </AutoCompleteBox>
 
-                <CheckBox Grid.Row="1" Grid.Column="2" IsChecked="{Binding Promiscuous}" Content="Promiscuous" VerticalAlignment="Center"
+                <CheckBox Grid.Row="1" Grid.Column="2" IsChecked="{Binding Promiscuous}" Content="{DynamicResource Loc.b091537069187397}" VerticalAlignment="Center"
                           IsEnabled="{Binding CanChoose}"
-                          ToolTip.Tip="Also capture frames addressed to other devices, where the network card and the network let them through (on a switch or Wi-Fi that is little more than broadcasts). Off: this device's own traffic"/>
+                          ToolTip.Tip="{DynamicResource Loc.0c2eaaa74d0a74ca}"/>
 
                 <Button Grid.Row="1" Grid.Column="3" x:Name="StartBtn" Classes="toggle" MinWidth="96"
                         Command="{Binding ToggleCaptureCommand}" Classes.active="{Binding IsCapturing}" IsEnabled="{Binding CanCapture}">
                     <Panel>
-                        <TextBlock Text="Start" IsVisible="{Binding !IsCapturing}"/>
-                        <TextBlock Text="Stop" IsVisible="{Binding IsCapturing}"/>
+                        <TextBlock Text="{DynamicResource Loc.e4bb9f1ece9af926}" IsVisible="{Binding !IsCapturing}"/>
+                        <TextBlock Text="{DynamicResource Loc.cae7d57bc067a514}" IsVisible="{Binding IsCapturing}"/>
                     </Panel>
                 </Button>
 
@@ -203,49 +203,49 @@
         <Border Grid.Row="1" Classes="card output">
             <Grid RowDefinitions="Auto, Auto, Auto, Auto, *, Auto, Auto">
                 <Grid Grid.Row="0" ColumnDefinitions="Auto, *, Auto, Auto, Auto" Margin="16,8,8,8">
-                    <TextBlock Classes="cardHeader" Text="Packets" Margin="0" VerticalAlignment="Center"/>
+                    <TextBlock Classes="cardHeader" Text="{DynamicResource Loc.0d34e73475ec93f7}" Margin="0" VerticalAlignment="Center"/>
                     <TextBlock Grid.Column="1" Classes="count" Text="{Binding CountText}"/>
                     <Button Grid.Column="2" Classes="ghost tool" Click="Open_Click" IsEnabled="{Binding !IsLoading}" Margin="0,0,8,0"
-                            ToolTip.Tip="Open a capture file (pcap or pcapng, from Wireshark, tcpdump or Echoes)">
+                            ToolTip.Tip="{DynamicResource Loc.6fbb6418ac9a074e}">
                         <StackPanel Orientation="Horizontal" Spacing="7">
                             <Path Classes="btnIco" Data="{StaticResource CapGlyphOpen}"/>
-                            <TextBlock Text="Open" VerticalAlignment="Center"/>
+                            <TextBlock Text="{DynamicResource Loc.ed077f3d8125d60d}" VerticalAlignment="Center"/>
                         </StackPanel>
                     </Button>
                     <Button Grid.Column="3" x:Name="SaveBtn" Classes="ghost tool" Margin="0,0,8,0"
-                            ToolTip.Tip="Save the packets shown (with a filter: the ones it shows)">
+                            ToolTip.Tip="{DynamicResource Loc.d98ab2cc76f4cd71}">
                         <StackPanel Orientation="Horizontal" Spacing="7">
                             <Path Classes="btnIco" Data="{StaticResource CapGlyphSave}"/>
-                            <TextBlock Text="Save" VerticalAlignment="Center"/>
+                            <TextBlock Text="{DynamicResource Loc.1509f561f2416598}" VerticalAlignment="Center"/>
                         </StackPanel>
                         <Button.Flyout>
                             <MenuFlyout Placement="BottomEdgeAlignedRight">
-                                <MenuItem Header="Capture file (pcap, opens in Wireshark)…" Click="SavePcap_Click"/>
-                                <MenuItem Header="CSV (one line per packet)…" Click="SaveCsv_Click"/>
-                                <MenuItem Header="Text (the table)…" Click="SaveText_Click"/>
+                                <MenuItem Header="{DynamicResource Loc.4112c308146ea4b1}" Click="SavePcap_Click"/>
+                                <MenuItem Header="{DynamicResource Loc.0f5bcda73ab8e5b6}" Click="SaveCsv_Click"/>
+                                <MenuItem Header="{DynamicResource Loc.6550a21847e8d7a0}" Click="SaveText_Click"/>
                             </MenuFlyout>
                         </Button.Flyout>
                     </Button>
-                    <Button Grid.Column="4" Classes="ghost" Command="{Binding ClearCommand}" Content="Clear"
-                            ToolTip.Tip="Empty the table (a running capture goes on)"/>
+                    <Button Grid.Column="4" Classes="ghost" Command="{Binding ClearCommand}" Content="{DynamicResource Loc.83b12c2216efb4fd}"
+                            ToolTip.Tip="{DynamicResource Loc.9697133c7682f706}"/>
                 </Grid>
                 <Border Grid.Row="1" Classes="divider"/>
 
                 <!-- column captions -->
                 <Grid Grid.Row="2" Classes="pkt" Margin="16,6,16,6" ColumnDefinitions="52, 84, 128, 128, 72, 52, *">
-                    <TextBlock Classes="head num" Text="No."/>
-                    <TextBlock Grid.Column="1" Classes="head" Text="Time" ToolTip.Tip="Seconds since the first packet"/>
-                    <TextBlock Grid.Column="2" Classes="head" Text="Source"/>
-                    <TextBlock Grid.Column="3" Classes="head" Text="Destination"/>
-                    <TextBlock Grid.Column="4" Classes="head" Text="Protocol"/>
-                    <TextBlock Grid.Column="5" Classes="head num" Text="Length" ToolTip.Tip="Bytes on the wire"/>
-                    <TextBlock Grid.Column="6" Classes="head" Text="Info"/>
+                    <TextBlock Classes="head num" Text="{DynamicResource Loc.38178a20b470cfd1}"/>
+                    <TextBlock Grid.Column="1" Classes="head" Text="{DynamicResource Loc.33b93476cf597a33}" ToolTip.Tip="{DynamicResource Loc.6bb17c70b9f400cd}"/>
+                    <TextBlock Grid.Column="2" Classes="head" Text="{DynamicResource Loc.0e570ca6fabe24f9}"/>
+                    <TextBlock Grid.Column="3" Classes="head" Text="{DynamicResource Loc.293d404a500f5f9a}"/>
+                    <TextBlock Grid.Column="4" Classes="head" Text="{DynamicResource Loc.cf0883343f4abef7}"/>
+                    <TextBlock Grid.Column="5" Classes="head num" Text="{DynamicResource Loc.adc95605a1b30c73}" ToolTip.Tip="{DynamicResource Loc.b53568a39a410eaf}"/>
+                    <TextBlock Grid.Column="6" Classes="head" Text="{DynamicResource Loc.170322a32f3c35b2}"/>
                 </Grid>
                 <Border Grid.Row="3" Classes="divider"/>
 
                 <Panel Grid.Row="4">
                     <ListBox x:Name="PacketList" ItemsSource="{Binding Rows}" SelectedItem="{Binding Selected}"
-                             AutomationProperties.Name="Packets">
+                             AutomationProperties.Name="{DynamicResource Loc.0d34e73475ec93f7}">
                         <ListBox.ItemsPanel>
                             <ItemsPanelTemplate>
                                 <VirtualizingStackPanel/>
@@ -300,9 +300,9 @@
                         <Border Grid.Column="1" Width="1" Background="{DynamicResource Border.Subtle}"/>
                         <Grid Grid.Column="2" RowDefinitions="Auto, *">
                             <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Spacing="2" Margin="0,4,6,0">
-                                <Button Classes="ghost" Command="{Binding CopyPacketCommand}" Content="Copy"
-                                        ToolTip.Tip="Copy this packet: its line, its layers and a hex dump"/>
-                                <Button Classes="icon" Click="CloseDetail_Click" ToolTip.Tip="Close the details" AutomationProperties.Name="Close the details">
+                                <Button Classes="ghost" Command="{Binding CopyPacketCommand}" Content="{DynamicResource Loc.e21f935f11d7e966}"
+                                        ToolTip.Tip="{DynamicResource Loc.46b3aa712fca11db}"/>
+                                <Button Classes="icon" Click="CloseDetail_Click" ToolTip.Tip="{DynamicResource Loc.eb17685f36c2daa3}" AutomationProperties.Name="{DynamicResource Loc.eb17685f36c2daa3}">
                                     <Path Classes="btnIco" Data="{StaticResource CapGlyphClose}"/>
                                 </Button>
                             </StackPanel>

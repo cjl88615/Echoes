@@ -9,7 +9,7 @@ namespace Echoes.Android;
 // App type + AppBuilder customization live in the Android Application subclass below
 // (see MainApplication / Application.cs).
 [Activity(
-    Label = "Echoes",
+    Label = "IT",
     Theme = "@style/MyTheme.NoActionBar",
     MainLauncher = true,
     ConfigurationChanges = ConfigChanges.Orientation | ConfigChanges.ScreenSize | ConfigChanges.UiMode)]

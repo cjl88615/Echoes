@@ -73,18 +73,18 @@
                 <TextBlock Classes="devStatus" Text="{Binding Status}"/>
             </StackPanel>
             <StackPanel x:Name="DevActions" Orientation="Horizontal" Spacing="8" VerticalAlignment="Center">
-                <Button Classes="ghost" Command="{Binding CopyAllCommand}" Content="Copy all"
-                        ToolTip.Tip="Every card as text, for a report or a support request"/>
+                <Button Classes="ghost" Command="{Binding CopyAllCommand}" Content="{DynamicResource Loc.96e3f09a5f167628}"
+                        ToolTip.Tip="{DynamicResource Loc.d55239d4e1f65f6b}"/>
                 <Button Classes="secondary" Command="{Binding RefreshCommand}" Padding="12,0">
                     <StackPanel Orientation="Horizontal" Spacing="8">
                         <Path Classes="devIco" Data="{StaticResource DevGlyphRefresh}"/>
-                        <TextBlock Text="Refresh" VerticalAlignment="Center"/>
+                        <TextBlock Text="{DynamicResource Loc.0e91610117029a62}" VerticalAlignment="Center"/>
                     </StackPanel>
                 </Button>
             </StackPanel>
         </Grid>
 
-        <TextBlock Grid.Row="1" Classes="devStatus" Text="Reading this device…" HorizontalAlignment="Center"
+        <TextBlock Grid.Row="1" Classes="devStatus" Text="{DynamicResource Loc.ae8386f0d316004a}" HorizontalAlignment="Center"
                    VerticalAlignment="Center" IsVisible="{Binding ShowReading}"/>
 
         <!-- virtualized by card: the sensors card of a phone alone has dozens of rows -->
@@ -101,7 +101,7 @@
                         <StackPanel Spacing="6">
                             <Grid ColumnDefinitions="*, Auto">
                                 <TextBlock Classes="sectionTitle" Text="{Binding Title}" VerticalAlignment="Center"/>
-                                <Button Grid.Column="1" Classes="icon" ToolTip.Tip="Copy this card"
+                                <Button Grid.Column="1" Classes="icon" ToolTip.Tip="{DynamicResource Loc.78354e659dc82485}"
                                         Command="{Binding ((vm:DeviceViewModel)DataContext).CopySectionCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
                                         CommandParameter="{Binding}">
                                     <Path Classes="devIco" Data="{StaticResource DevGlyphCopy}"/>

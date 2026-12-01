@@ -730,16 +730,16 @@
                 <StackPanel Spacing="10">
                     <Grid ColumnDefinitions="*, Auto">
                         <TabControl Grid.Column="0" Classes="seg wsmode" Padding="0" SelectedIndex="{Binding ModeIndex}" VerticalAlignment="Center"
-                                    ToolTip.Tip="Chat and swap files with browsers on your network, or catch the requests a webhook / app sends">
-                            <TabItem Header="Share &amp; chat"/>
-                            <TabItem Header="Catch requests"/>
+                                    ToolTip.Tip="{DynamicResource Loc.ca6f46e27bcc0596}">
+                            <TabItem Header="{DynamicResource Loc.896b0d9c916d5077}"/>
+                            <TabItem Header="{DynamicResource Loc.f5eaa054d0174183}"/>
                         </TabControl>
                         <Border Grid.Column="1" Classes="badge" Classes.success="{Binding IsRunning}">
                             <StackPanel Orientation="Horizontal" Spacing="6">
                                 <Ellipse Classes="dot" IsVisible="{Binding IsRunning}"/>
-                                <TextBlock Text="Running" IsVisible="{Binding IsRunning}"/>
-                                <TextBlock Text="Starting" IsVisible="{Binding IsStarting}"/>
-                                <TextBlock Text="Stopped" IsVisible="{Binding IsIdle}"/>
+                                <TextBlock Text="{DynamicResource Loc.f4ccae29e1bb0c20}" IsVisible="{Binding IsRunning}"/>
+                                <TextBlock Text="{DynamicResource Loc.aeed4d26bb5f0c31}" IsVisible="{Binding IsStarting}"/>
+                                <TextBlock Text="{DynamicResource Loc.1a4f630ac1b69fd0}" IsVisible="{Binding IsIdle}"/>
                             </StackPanel>
                         </Border>
                     </Grid>
@@ -747,10 +747,10 @@
                     <!-- Listen settings are locked while running: the hub captures them at start. -->
                     <Grid x:Name="ShFields" helpers:Responsive.BreakWidth="560" ColumnDefinitions="*, Auto" RowDefinitions="Auto, Auto">
                         <StackPanel x:Name="ShBind">
-                            <TextBlock Classes="fieldLabel" Text="Listen on"/>
+                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.456c76e629ec5369}"/>
                             <ComboBox x:Name="ShBindBox" Classes="field" ItemsSource="{Binding BindOptions}" SelectedItem="{Binding SelectedBind}"
                                       HorizontalAlignment="Stretch" IsEnabled="{Binding IsIdle}"
-                                      ToolTip.Tip="All interfaces = this device and others on your network; this device only = 127.0.0.1; or one interface's address">
+                                      ToolTip.Tip="{DynamicResource Loc.c02ac164cf303470}">
                                 <ComboBox.ItemTemplate>
                                     <DataTemplate x:DataType="vm:BindOption">
                                         <TextBlock Text="{Binding Label}" TextTrimming="CharacterEllipsis"/>
@@ -760,20 +760,20 @@
                         </StackPanel>
                         <Grid x:Name="ShRest" ColumnDefinitions="Auto, Auto, Auto, *" RowDefinitions="Auto, Auto">
                             <StackPanel x:Name="ShPortBox" Grid.Column="0" Width="76">
-                                <TextBlock Classes="fieldLabel" Text="Port"/>
+                                <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.72e9a59f5a1d6289}"/>
                                 <NumericUpDown Classes="field" Value="{Binding Port}" Minimum="1" Maximum="65535" ShowButtonSpinner="False"
                                                FormatString="0" IsEnabled="{Binding IsIdle}"/>
                             </StackPanel>
-                            <CheckBox x:Name="ShHttps" Grid.Column="1" Content="HTTPS" IsChecked="{Binding HttpsOn}" IsEnabled="{Binding IsIdle}"
-                                      ToolTip.Tip="Encrypt everything with this device's own certificate (browsers warn once). Off = plain HTTP."/>
-                            <CheckBox x:Name="ShPin" Grid.Column="2" Content="PIN" IsChecked="{Binding PinOn}" IsEnabled="{Binding IsIdle}"
-                                      ToolTip.Tip="Browsers need the 8-digit PIN (the link and QR carry it). Off = anyone who can reach the port joins."/>
+                            <CheckBox x:Name="ShHttps" Grid.Column="1" Content="{DynamicResource Loc.205ecf3f81bf7ebb}" IsChecked="{Binding HttpsOn}" IsEnabled="{Binding IsIdle}"
+                                      ToolTip.Tip="{DynamicResource Loc.973fda66847b2db4}"/>
+                            <CheckBox x:Name="ShPin" Grid.Column="2" Content="{DynamicResource Loc.709e58acb65ef4a5}" IsChecked="{Binding PinOn}" IsEnabled="{Binding IsIdle}"
+                                      ToolTip.Tip="{DynamicResource Loc.fabde4bc95745c34}"/>
                             <Button x:Name="ShToggle" Classes="toggle" MinWidth="120" VerticalAlignment="Bottom"
                                     Command="{Binding ToggleServerCommand}" Classes.active="{Binding IsRunning}" IsEnabled="{Binding !IsStarting}">
                                 <Panel>
-                                    <TextBlock Text="Start sharing" IsVisible="{Binding IsIdle}" HorizontalAlignment="Center"/>
-                                    <TextBlock Text="Starting…" IsVisible="{Binding IsStarting}" HorizontalAlignment="Center"/>
-                                    <TextBlock Text="Stop" IsVisible="{Binding IsRunning}" HorizontalAlignment="Center"/>
+                                    <TextBlock Text="{DynamicResource Loc.c6cfcaba979dd090}" IsVisible="{Binding IsIdle}" HorizontalAlignment="Center"/>
+                                    <TextBlock Text="{DynamicResource Loc.bbe5fc3b9ef39f99}" IsVisible="{Binding IsStarting}" HorizontalAlignment="Center"/>
+                                    <TextBlock Text="{DynamicResource Loc.cae7d57bc067a514}" IsVisible="{Binding IsRunning}" HorizontalAlignment="Center"/>
                                 </Panel>
                             </Button>
                         </Grid>
@@ -783,24 +783,24 @@
                     <Grid x:Name="ShLive" helpers:Responsive.BreakWidth="500" ColumnDefinitions="*, Auto" ColumnSpacing="12" IsVisible="{Binding IsRunning}">
                         <StackPanel Spacing="6" VerticalAlignment="Center">
                             <Grid ColumnDefinitions="Auto, *, Auto, Auto, Auto" ColumnSpacing="6">
-                                <TextBlock Classes="liveLabel" Text="Link"/>
+                                <TextBlock Classes="liveLabel" Text="{DynamicResource Loc.a6a32dbc5618ea39}"/>
                                 <ComboBox x:Name="ShUrlBox" Grid.Column="1" Classes="field" ItemsSource="{Binding Addresses}" SelectedItem="{Binding SelectedShareUrl}"
                                           HorizontalAlignment="Stretch"
-                                          ToolTip.Tip="Open it on the other device (same Wi-Fi / network). Copy, Open and the QR include the PIN, so they log in directly.">
+                                          ToolTip.Tip="{DynamicResource Loc.963df256c6e209ac}">
                                     <ComboBox.ItemTemplate>
                                         <DataTemplate x:DataType="sys:String">
                                             <TextBlock Classes="url" Text="{Binding}"/>
                                         </DataTemplate>
                                     </ComboBox.ItemTemplate>
                                 </ComboBox>
-                                <Button Grid.Column="2" Classes="icon" ToolTip.Tip="Copy the link (with the PIN)" Command="{Binding CopyLinkCommand}">
+                                <Button Grid.Column="2" Classes="icon" ToolTip.Tip="{DynamicResource Loc.f22b3d7c2227a730}" Command="{Binding CopyLinkCommand}">
                                     <Path Classes="glyph" Data="{StaticResource WsIcoCopy}"/>
                                 </Button>
-                                <Button Grid.Column="3" Classes="icon" ToolTip.Tip="Open in this device's browser" Command="{Binding OpenLinkCommand}"
+                                <Button Grid.Column="3" Classes="icon" ToolTip.Tip="{DynamicResource Loc.f67c015bfb8d1898}" Command="{Binding OpenLinkCommand}"
                                         IsVisible="{x:Static helpers:AppPlatform.IsDesktop}">
                                     <Path Classes="glyph" Data="{StaticResource WsIcoOpen}"/>
                                 </Button>
-                                <Button x:Name="ShQrBtn" Grid.Column="4" Classes="icon" ToolTip.Tip="Show the QR code">
+                                <Button x:Name="ShQrBtn" Grid.Column="4" Classes="icon" ToolTip.Tip="{DynamicResource Loc.9c2248dbbafa0d8e}">
                                     <Path Classes="glyph" Data="{StaticResource WsIcoQr}"/>
                                     <Button.Flyout>
                                         <Flyout Placement="BottomEdgeAlignedRight">
@@ -808,7 +808,7 @@
                                                 <Border CornerRadius="{StaticResource Radius.Md}" ClipToBounds="True" HorizontalAlignment="Center">
                                                     <Image Source="{Binding QrImage}" Width="180" Height="180" RenderOptions.BitmapInterpolationMode="None"/>
                                                 </Border>
-                                                <TextBlock Text="Scan with the other device's camera" HorizontalAlignment="Center"
+                                                <TextBlock Text="{DynamicResource Loc.6610fdda4a823f16}" HorizontalAlignment="Center"
                                                            FontSize="{StaticResource Font.Small}" Foreground="{DynamicResource Text.Secondary}"/>
                                             </StackPanel>
                                         </Flyout>
@@ -816,23 +816,23 @@
                                 </Button>
                             </Grid>
                             <Grid ColumnDefinitions="Auto, Auto, Auto, Auto, *" ColumnSpacing="6" IsVisible="{Binding ShowRunningPin}">
-                                <TextBlock Classes="liveLabel" Text="PIN"/>
+                                <TextBlock Classes="liveLabel" Text="{DynamicResource Loc.709e58acb65ef4a5}"/>
                                 <SelectableTextBlock Grid.Column="1" Classes="pin" Text="{Binding PinText}" FontFamily="{StaticResource MonoFont}"
                                                      FontSize="17" FontWeight="Bold" Foreground="{DynamicResource Accent.Text}" VerticalAlignment="Center"
-                                                     ToolTip.Tip="The page asks for it once (the link and QR carry it). Scripts: the PIN is the Basic-auth password, e.g. curl -k -u :PIN -OJ followed by a download link from the page."/>
-                                <Button Grid.Column="2" Classes="icon small" ToolTip.Tip="Copy the PIN" Command="{Binding CopyPinCommand}" Margin="4,0,0,0">
+                                                     ToolTip.Tip="{DynamicResource Loc.7c417dacf59695e0}"/>
+                                <Button Grid.Column="2" Classes="icon small" ToolTip.Tip="{DynamicResource Loc.1a404a35a49123ed}" Command="{Binding CopyPinCommand}" Margin="4,0,0,0">
                                     <Path Classes="glyph" Data="{StaticResource WsIcoCopy}"/>
                                 </Button>
-                                <Button Grid.Column="3" Classes="ghost" Content="New PIN" Command="{Binding NewPinCommand}" Padding="10,0"
-                                        ToolTip.Tip="A new random PIN: every browser has to enter it again"/>
+                                <Button Grid.Column="3" Classes="ghost" Content="{DynamicResource Loc.6d8849e8828eff1a}" Command="{Binding NewPinCommand}" Padding="10,0"
+                                        ToolTip.Tip="{DynamicResource Loc.778ae739e341b3c9}"/>
                             </Grid>
                             <Grid x:Name="ShTls" ColumnDefinitions="Auto, Auto, Auto, *" RowDefinitions="Auto, Auto" ColumnSpacing="6">
-                                <TextBlock Classes="liveLabel" Text="TLS"/>
+                                <TextBlock Classes="liveLabel" Text="{DynamicResource Loc.d1c18ec0b1092683}"/>
                                 <Path Grid.Column="1" Classes="lock" Classes.plain="{Binding !IsHttpsActive}" Data="{StaticResource WsIcoLock}"/>
                                 <TextBlock Grid.Column="2" Classes="cert" Text="{Binding CertText}" ToolTip.Tip="{Binding CertTip}" IsVisible="{Binding IsHttpsActive}"/>
-                                <TextBlock Grid.Column="2" Classes="cert" Text="Plain HTTP — not encrypted" IsVisible="{Binding !IsHttpsActive}"
-                                           ToolTip.Tip="Turn HTTPS on (when stopped) to encrypt the chat and the files"/>
-                                <TextBlock x:Name="ShTlsHint" Classes="hint" Text="· browsers warn once (own certificate)"
+                                <TextBlock Grid.Column="2" Classes="cert" Text="{DynamicResource Loc.7b783d9e0b4fcc83}" IsVisible="{Binding !IsHttpsActive}"
+                                           ToolTip.Tip="{DynamicResource Loc.a06b9616d1cd80aa}"/>
+                                <TextBlock x:Name="ShTlsHint" Classes="hint" Text="{DynamicResource Loc.5fee89c97ea70087}"
                                            TextWrapping="NoWrap" TextTrimming="CharacterEllipsis" VerticalAlignment="Center"
                                            IsVisible="{Binding IsHttpsActive}" ToolTip.Tip="{Binding CertTip}"/>
                             </Grid>
@@ -840,7 +840,7 @@
                         <!-- QR of the link (the bitmap carries its own white quiet zone); a phone shows it behind the QR button -->
                         <Border x:Name="ShQr" Grid.Column="1" CornerRadius="{StaticResource Radius.Md}" ClipToBounds="True" VerticalAlignment="Center"
                                 BorderBrush="{DynamicResource Border.Subtle}" BorderThickness="1"
-                                ToolTip.Tip="Scan with the other device's camera: it opens the page logged in">
+                                ToolTip.Tip="{DynamicResource Loc.c5d58ddd27a61fd9}">
                             <Image Source="{Binding QrImage}" Width="104" Height="104" RenderOptions.BitmapInterpolationMode="None"
                                    IsVisible="{Binding QrImage, Converter={x:Static ObjectConverters.IsNotNull}}"/>
                         </Border>
@@ -860,21 +860,21 @@
                             <TabItem>
                                 <TabItem.Header>
                                     <StackPanel Orientation="Horizontal" Spacing="6">
-                                        <TextBlock Text="Chat" VerticalAlignment="Center"/>
+                                        <TextBlock Text="{DynamicResource Loc.460b3a7da007b7af}" VerticalAlignment="Center"/>
                                         <Border Classes="badge unread" IsVisible="{Binding HasUnread}">
                                             <TextBlock Text="{Binding UnreadText}"/>
                                         </Border>
                                     </StackPanel>
                                 </TabItem.Header>
                             </TabItem>
-                            <TabItem Header="Files"/>
-                            <TabItem Header="Log"/>
+                            <TabItem Header="{DynamicResource Loc.abc7e9892806b047}"/>
+                            <TabItem Header="{DynamicResource Loc.21e49eb2b299c9f7}"/>
                         </TabControl>
-                        <Button Grid.Column="1" Classes="icon small" Command="{Binding ClearChatCommand}" ToolTip.Tip="Clear the chat (here and on every page)"
+                        <Button Grid.Column="1" Classes="icon small" Command="{Binding ClearChatCommand}" ToolTip.Tip="{DynamicResource Loc.4dc481d8c0d14a09}"
                                 IsVisible="{Binding IsChatTab}" IsEnabled="{Binding HasChat}">
                             <Path Classes="glyph" Data="{StaticResource WsIcoClear}"/>
                         </Button>
-                        <Button Grid.Column="1" Classes="icon small" Command="{Binding ClearLogCommand}" ToolTip.Tip="Clear the log"
+                        <Button Grid.Column="1" Classes="icon small" Command="{Binding ClearLogCommand}" ToolTip.Tip="{DynamicResource Loc.eba123dd0e53c741}"
                                 IsVisible="{Binding IsLogTab}">
                             <Path Classes="glyph" Data="{StaticResource WsIcoClear}"/>
                         </Button>
@@ -891,12 +891,12 @@
                                                 <Grid ColumnDefinitions="Auto, Auto, *, Auto, Auto" ColumnSpacing="6" Margin="2,0,0,0">
                                                     <TextBlock Classes="chatWho" Text="{Binding Header}" MaxWidth="220"/>
                                                     <TextBlock Grid.Column="1" Classes="chatTime" Text="{Binding TimeText}"/>
-                                                    <Button Grid.Column="3" Classes="tiny" IsVisible="{Binding HasUrl}" ToolTip.Tip="Open the link"
+                                                    <Button Grid.Column="3" Classes="tiny" IsVisible="{Binding HasUrl}" ToolTip.Tip="{DynamicResource Loc.f902d8995ddfc703}"
                                                             Command="{Binding $parent[ItemsControl].((vm:WebServerViewModel)DataContext).OpenChatLinkCommand}"
                                                             CommandParameter="{Binding}">
                                                         <Path Classes="glyph" Data="{StaticResource WsIcoOpen}"/>
                                                     </Button>
-                                                    <Button Grid.Column="4" Classes="tiny" IsVisible="{Binding CanCopy}" ToolTip.Tip="Copy the message"
+                                                    <Button Grid.Column="4" Classes="tiny" IsVisible="{Binding CanCopy}" ToolTip.Tip="{DynamicResource Loc.507fb98f4c5d5b7f}"
                                                             Command="{Binding $parent[ItemsControl].((vm:WebServerViewModel)DataContext).CopyChatCommand}"
                                                             CommandParameter="{Binding}">
                                                         <Path Classes="glyph" Data="{StaticResource WsIcoCopy}"/>
@@ -918,23 +918,23 @@
                                 <StackPanel Spacing="6" Margin="20" HorizontalAlignment="Center" VerticalAlignment="Center"
                                             IsHitTestVisible="False" IsVisible="{Binding !HasChat}">
                                     <Path Classes="emptyIcon" Data="{StaticResource WsIcoChat}"/>
-                                    <TextBlock Text="No messages yet" HorizontalAlignment="Center" FontWeight="SemiBold"
+                                    <TextBlock Text="{DynamicResource Loc.f42e0f66017d9937}" HorizontalAlignment="Center" FontWeight="SemiBold"
                                                FontSize="{StaticResource Font.Body}" Foreground="{DynamicResource Text.Secondary}"/>
                                     <TextBlock Classes="hint" HorizontalAlignment="Center" TextAlignment="Center" MaxWidth="260"
-                                               Text="Messages from every browser show up here."/>
+                                               Text="{DynamicResource Loc.6e31fd0196aa7541}"/>
                                 </StackPanel>
                             </Panel>
                             <Border Grid.Row="1" BorderBrush="{DynamicResource Border.Subtle}" BorderThickness="0,1,0,0" Padding="10,8">
                                 <StackPanel Spacing="4">
                                     <Grid ColumnDefinitions="Auto, *, Auto" ColumnSpacing="8">
                                         <Button Classes="icon" Click="Attach_Click" IsEnabled="{Binding CanAttach}" VerticalAlignment="Bottom"
-                                                ToolTip.Tip="Share files: each shows as a download link on every page">
+                                                ToolTip.Tip="{DynamicResource Loc.1db391bb8c7c1ddb}">
                                             <Path Classes="glyph" Data="{StaticResource WsIcoPlus}"/>
                                         </Button>
                                         <TextBox x:Name="ChatBox" Grid.Column="1" Classes="field chatInput" Text="{Binding ChatDraft}"
                                                  AcceptsReturn="True" TextWrapping="Wrap" PlaceholderText="Message" IsEnabled="{Binding IsRunning}"
-                                                 ToolTip.Tip="Enter sends · Shift+Enter adds a line"/>
-                                        <Button Grid.Column="2" Classes="primary" MinWidth="64" Content="Send" VerticalAlignment="Bottom"
+                                                 ToolTip.Tip="{DynamicResource Loc.f64858a95618fa53}"/>
+                                        <Button Grid.Column="2" Classes="primary" MinWidth="64" Content="{DynamicResource Loc.f6f4688ff23d50c6}" VerticalAlignment="Bottom"
                                                 Command="{Binding SendChatCommand}" IsEnabled="{Binding CanSendChat}"/>
                                     </Grid>
                                     <TextBlock Classes="hint error" Text="{Binding ChatError}" Margin="2,0,0,0"
@@ -948,23 +948,23 @@
                         <Grid RowDefinitions="Auto, Auto, Auto, *, Auto" Margin="10,0,10,8">
                             <Grid ColumnDefinitions="*, Auto, Auto" ColumnSpacing="6" Margin="0,0,0,6">
                                 <StackPanel Orientation="Horizontal" Spacing="8" VerticalAlignment="Center">
-                                    <TextBlock Classes="panelTitle" Text="SHARED"/>
+                                    <TextBlock Classes="panelTitle" Text="{DynamicResource Loc.0e1d1edc14ed3bf8}"/>
                                     <TextBlock Classes="counts" Text="{Binding Files.Count}" IsVisible="{Binding HasFiles}"/>
                                 </StackPanel>
-                                <Button Grid.Column="1" Classes="rowBtn" Click="AddFiles_Click" ToolTip.Tip="Files every browser can download">
+                                <Button Grid.Column="1" Classes="rowBtn" Click="AddFiles_Click" ToolTip.Tip="{DynamicResource Loc.d2506dd2b10b9d85}">
                                     <StackPanel Orientation="Horizontal" Spacing="6">
                                         <Path Classes="glyph" Data="{StaticResource WsIcoPlus}" Stroke="{DynamicResource Text.Primary}" Width="11" Height="11"/>
-                                        <TextBlock Text="Add files" VerticalAlignment="Center"/>
+                                        <TextBlock Text="{DynamicResource Loc.01792a33c228a70e}" VerticalAlignment="Center"/>
                                     </StackPanel>
                                 </Button>
                                 <Button Grid.Column="2" Classes="icon small" Command="{Binding ClearFilesCommand}" IsEnabled="{Binding HasFiles}"
-                                        ToolTip.Tip="Stop sharing all of them">
+                                        ToolTip.Tip="{DynamicResource Loc.6fdb9f20626e1edb}">
                                     <Path Classes="glyph" Data="{StaticResource WsIcoClear}"/>
                                 </Button>
                             </Grid>
                             <Panel Grid.Row="1">
                                 <Border Classes="emptyLine" IsVisible="{Binding !HasFiles}">
-                                    <TextBlock Classes="hint" Text="Nothing shared yet. Added files appear as downloads on the page."/>
+                                    <TextBlock Classes="hint" Text="{DynamicResource Loc.a8d7c7d9d6529755}"/>
                                 </Border>
                                 <!-- virtualized (Classes="received"): hundreds of shared files built every row -->
                                 <ItemsControl Classes="received" ItemsSource="{Binding Files}" MaxHeight="104" IsVisible="{Binding HasFiles}">
@@ -976,12 +976,12 @@
                                                     <TextBlock Grid.Column="1" Classes="fileName" Text="{Binding Name}" ToolTip.Tip="{Binding Name}"/>
                                                     <TextBlock Grid.Column="2" Text="{Binding Downloads, StringFormat='↓ {0}'}" IsVisible="{Binding HasDownloads}"
                                                                FontSize="{StaticResource Font.Small}" FontWeight="SemiBold" Foreground="{DynamicResource Success}"
-                                                               VerticalAlignment="Center" ToolTip.Tip="Complete downloads of this file"/>
+                                                               VerticalAlignment="Center" ToolTip.Tip="{DynamicResource Loc.f35be89315e10352}"/>
                                                     <TextBlock Grid.Column="3" Text="{Binding SizeText}" FontSize="{StaticResource Font.Small}"
                                                                Foreground="{DynamicResource Text.Muted}" FontFamily="{StaticResource MonoFont}" VerticalAlignment="Center"/>
                                                     <!-- while sharing: the file's own direct link (no PIN needed) and its QR code -->
                                                     <Button Grid.Column="4" Classes="rowAction" IsVisible="{Binding HasLink}"
-                                                            ToolTip.Tip="Direct link and QR code: downloads this file, no PIN needed">
+                                                            ToolTip.Tip="{DynamicResource Loc.78d0274902f77d3d}">
                                                         <Path Classes="glyph" Data="{StaticResource WsIcoQr}"/>
                                                         <Button.Flyout>
                                                             <Flyout Placement="BottomEdgeAlignedRight">
@@ -989,24 +989,24 @@
                                                                     <Border CornerRadius="{StaticResource Radius.Md}" ClipToBounds="True" HorizontalAlignment="Center">
                                                                         <Image Source="{Binding Qr}" Width="200" Height="200" RenderOptions.BitmapInterpolationMode="None"/>
                                                                     </Border>
-                                                                    <TextBlock Text="Scan to download this file" HorizontalAlignment="Center"
+                                                                    <TextBlock Text="{DynamicResource Loc.548c01cc76fca91d}" HorizontalAlignment="Center"
                                                                                FontSize="{StaticResource Font.Small}" Foreground="{DynamicResource Text.Secondary}"/>
                                                                     <SelectableTextBlock Text="{Binding LinkUrl}" TextWrapping="Wrap" FontFamily="{StaticResource MonoFont}"
                                                                                          FontSize="{StaticResource Font.Small}" Foreground="{DynamicResource Text.Muted}"/>
                                                                     <Button Classes="secondary" HorizontalAlignment="Stretch" HorizontalContentAlignment="Center"
                                                                             Command="{Binding CopyLinkCommand}">
                                                                         <Panel>
-                                                                            <TextBlock Text="Copy link" IsVisible="{Binding !LinkCopied}"/>
-                                                                            <TextBlock Text="Copied" IsVisible="{Binding LinkCopied}"/>
+                                                                            <TextBlock Text="{DynamicResource Loc.dbf362d4f210c780}" IsVisible="{Binding !LinkCopied}"/>
+                                                                            <TextBlock Text="{DynamicResource Loc.8d525e5f158b9afe}" IsVisible="{Binding LinkCopied}"/>
                                                                         </Panel>
                                                                     </Button>
                                                                     <TextBlock Classes="hint" TextWrapping="Wrap"
-                                                                               Text="Anyone with this link can download the file, without the PIN."/>
+                                                                               Text="{DynamicResource Loc.4a4892e103b060b2}"/>
                                                                 </StackPanel>
                                                             </Flyout>
                                                         </Button.Flyout>
                                                     </Button>
-                                                    <Button Grid.Column="5" Classes="rowAction" ToolTip.Tip="Stop sharing it"
+                                                    <Button Grid.Column="5" Classes="rowAction" ToolTip.Tip="{DynamicResource Loc.31d1074d03eae200}"
                                                             Command="{Binding $parent[ItemsControl].((vm:WebServerViewModel)DataContext).RemoveFileCommand}"
                                                             CommandParameter="{Binding}">
                                                         <Path Classes="glyph" Data="{StaticResource WsIcoClose}"/>
@@ -1022,12 +1022,12 @@
                             <StackPanel x:Name="ShInboxRow" Grid.Row="2" Spacing="5" Margin="0,8,0,6">
                                 <Grid ColumnDefinitions="Auto, *, Auto">
                                     <StackPanel Orientation="Horizontal" Spacing="8" VerticalAlignment="Center">
-                                        <TextBlock Classes="panelTitle" Text="RECEIVED"/>
+                                        <TextBlock Classes="panelTitle" Text="{DynamicResource Loc.a65d0f154febc9da}"/>
                                         <TextBlock Classes="counts" Text="{Binding ReceivedFiles.Count}" IsVisible="{Binding HasReceived}"/>
                                     </StackPanel>
                                     <StackPanel Grid.Column="2" Orientation="Horizontal" Spacing="6"
-                                                ToolTip.Tip="The largest file a browser may send (MB). Free space is checked too.">
-                                        <TextBlock Classes="inlineLabel" Text="Max MB"/>
+                                                ToolTip.Tip="{DynamicResource Loc.4b9ead68f46bc3ca}">
+                                        <TextBlock Classes="inlineLabel" Text="{DynamicResource Loc.327feb3267c4ebbc}"/>
                                         <NumericUpDown Classes="field" Width="72" Value="{Binding MaxUploadMb}" Minimum="1" Maximum="1048576"
                                                        ShowButtonSpinner="False" FormatString="0"/>
                                     </StackPanel>
@@ -1037,36 +1037,36 @@
                                     <Grid ColumnDefinitions="Auto, *" ColumnSpacing="8">
                                         <Path Classes="fileIcon" Data="{StaticResource WsIcoFolder}" Width="14" Height="14" VerticalAlignment="Top" Margin="0,1,0,0"/>
                                         <SelectableTextBlock Grid.Column="1" Classes="folderFull" Text="{Binding InboxDisplay}"
-                                                             ToolTip.Tip="Where files sent from a browser are saved"/>
+                                                             ToolTip.Tip="{DynamicResource Loc.754365d81abb5019}"/>
                                     </Grid>
                                 </Border>
                                 <!-- what is stored + Open / Change / Clean up; Clean up asks first -->
                                 <Grid x:Name="ShStoreRow" helpers:Responsive.BreakWidth="440" ColumnDefinitions="*, Auto" RowDefinitions="Auto, Auto"
                                       IsVisible="{Binding IsNotConfirmingCleanup}">
                                     <TextBlock x:Name="ShStored" Classes="stored" Text="{Binding StoredText}"
-                                               ToolTip.Tip="What Echoes received and still keeps: what Clean up would free"/>
+                                               ToolTip.Tip="{DynamicResource Loc.ccf283e52331c291}"/>
                                     <StackPanel x:Name="ShStoreBtns" Orientation="Horizontal" Spacing="6">
-                                        <Button Classes="rowBtn" Content="Open" Command="{Binding OpenInboxCommand}" IsVisible="{Binding CanOpenInbox}"
-                                                ToolTip.Tip="Open the folder"/>
-                                        <Button Classes="rowBtn" Content="Change" Click="ChangeInbox_Click" IsVisible="{Binding CanChangeInbox}"
-                                                ToolTip.Tip="Pick the folder received files go to"/>
-                                        <Button Classes="rowBtn cleanup" Content="Clean up" Command="{Binding AskCleanUpCommand}" IsEnabled="{Binding CanCleanUp}"
-                                                ToolTip.Tip="Delete the files Echoes received to free the space (only those: nothing else in the folder)"/>
+                                        <Button Classes="rowBtn" Content="{DynamicResource Loc.ed077f3d8125d60d}" Command="{Binding OpenInboxCommand}" IsVisible="{Binding CanOpenInbox}"
+                                                ToolTip.Tip="{DynamicResource Loc.e241ab00707c8dfa}"/>
+                                        <Button Classes="rowBtn" Content="{DynamicResource Loc.c0bf75bd78bf9572}" Click="ChangeInbox_Click" IsVisible="{Binding CanChangeInbox}"
+                                                ToolTip.Tip="{DynamicResource Loc.40675f7b7ad65708}"/>
+                                        <Button Classes="rowBtn cleanup" Content="{DynamicResource Loc.f938c3286fd72925}" Command="{Binding AskCleanUpCommand}" IsEnabled="{Binding CanCleanUp}"
+                                                ToolTip.Tip="{DynamicResource Loc.79a3e45ee1dab2a7}"/>
                                     </StackPanel>
                                 </Grid>
                                 <Border Classes="confirmLine" IsVisible="{Binding IsConfirmingCleanup}">
                                     <Grid ColumnDefinitions="*, Auto" ColumnSpacing="8">
                                         <TextBlock Classes="confirmText" Text="{Binding CleanupPrompt}"/>
                                         <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="6" VerticalAlignment="Center">
-                                            <Button Classes="rowBtn danger" Content="Delete" Command="{Binding ConfirmCleanUpCommand}"/>
-                                            <Button Classes="rowBtn" Content="Cancel" Command="{Binding CancelCleanUpCommand}"/>
+                                            <Button Classes="rowBtn danger" Content="{DynamicResource Loc.e2d0a54968ead24e}" Command="{Binding ConfirmCleanUpCommand}"/>
+                                            <Button Classes="rowBtn" Content="{DynamicResource Loc.19766ed6ccb2f4a3}" Command="{Binding CancelCleanUpCommand}"/>
                                         </StackPanel>
                                     </Grid>
                                 </Border>
                             </StackPanel>
                             <Panel Grid.Row="3">
                                 <Border Classes="emptyLine" VerticalAlignment="Top" IsVisible="{Binding !HasReceived}">
-                                    <TextBlock Classes="hint" Text="Files sent from a browser land in the folder above."/>
+                                    <TextBlock Classes="hint" Text="{DynamicResource Loc.f3a781f098ef2886}"/>
                                 </Border>
                                 <ItemsControl Classes="received" ItemsSource="{Binding ReceivedFiles}" IsVisible="{Binding HasReceived}">
                                         <ItemsControl.ItemTemplate>
@@ -1079,13 +1079,13 @@
                                                             <TextBlock Classes="fileMeta" Classes.error="{Binding IsFailed}" Text="{Binding Detail}"/>
                                                             <ProgressBar Classes="upload" Value="{Binding Percent}" IsVisible="{Binding IsPending}"/>
                                                         </StackPanel>
-                                                        <Button Grid.Column="2" Classes="rowBtn" Content="Open" IsVisible="{Binding CanOpen}" Click="OpenReceived_Click"
-                                                                ToolTip.Tip="Open it with its app"/>
-                                                        <Button Grid.Column="3" Classes="rowBtn" Content="Show" IsVisible="{Binding CanShow}"
+                                                        <Button Grid.Column="2" Classes="rowBtn" Content="{DynamicResource Loc.ed077f3d8125d60d}" IsVisible="{Binding CanOpen}" Click="OpenReceived_Click"
+                                                                ToolTip.Tip="{DynamicResource Loc.c8f3ae33942d2365}"/>
+                                                        <Button Grid.Column="3" Classes="rowBtn" Content="{DynamicResource Loc.0df6f1cad36c49da}" IsVisible="{Binding CanShow}"
                                                                 Command="{Binding $parent[ItemsControl].((vm:WebServerViewModel)DataContext).ShowReceivedCommand}"
-                                                                CommandParameter="{Binding}" ToolTip.Tip="Show it in its folder"/>
-                                                        <Button Grid.Column="4" Classes="rowBtn" Content="Save" IsVisible="{Binding CanSave}" Click="SaveReceived_Click"
-                                                                ToolTip.Tip="Save it somewhere on this device"/>
+                                                                CommandParameter="{Binding}" ToolTip.Tip="{DynamicResource Loc.9db2113cc5ed1325}"/>
+                                                        <Button Grid.Column="4" Classes="rowBtn" Content="{DynamicResource Loc.1509f561f2416598}" IsVisible="{Binding CanSave}" Click="SaveReceived_Click"
+                                                                ToolTip.Tip="{DynamicResource Loc.4f4b0b7f17d3f6e6}"/>
                                                     </Grid>
                                                 </Border>
                                             </DataTemplate>
@@ -1103,13 +1103,13 @@
                             <Grid x:Name="ShLogHead" helpers:Responsive.BreakWidth="460" ColumnDefinitions="*, Auto, Auto" RowDefinitions="Auto, Auto"
                                   ColumnSpacing="6" Margin="0,0,0,6">
                                 <TextBlock x:Name="ShStats" Classes="counts" VerticalAlignment="Center">
-                                    <Run Text="{Binding ClientCount}"/><Run Text=" online · "/><Run Text="{Binding TotalConnections}"/><Run Text=" connections · ↑ "/><Run Text="{Binding BytesSentText}"/><Run Text=" · ↓ "/><Run Text="{Binding BytesReceivedText}"/>
+                                    <Run Text="{Binding ClientCount}"/><Run Text="{DynamicResource Loc.78395d61e2305ff2}"/><Run Text="{Binding TotalConnections}"/><Run Text="{DynamicResource Loc.a886d6781f1bb7a2}"/><Run Text="{Binding BytesSentText}"/><Run Text=" · ↓ "/><Run Text="{Binding BytesReceivedText}"/>
                                 </TextBlock>
-                                <TextBlock Grid.Column="1" Classes="inlineLabel" Text="Max connections"
-                                           ToolTip.Tip="Most connections at once (a browser uses up to 6, plus its live connection)"/>
+                                <TextBlock Grid.Column="1" Classes="inlineLabel" Text="{DynamicResource Loc.604fe5e2118accaa}"
+                                           ToolTip.Tip="{DynamicResource Loc.bbbab4c29fa1c291}"/>
                                 <NumericUpDown Grid.Column="2" Classes="field" Width="64" Value="{Binding MaxConnections}"
                                                Minimum="4" Maximum="512" ShowButtonSpinner="False" FormatString="0" IsEnabled="{Binding IsIdle}"
-                                               ToolTip.Tip="Most connections at once (a browser uses up to 6, plus its live connection)"/>
+                                               ToolTip.Tip="{DynamicResource Loc.bbbab4c29fa1c291}"/>
                             </Grid>
                             <TextBox Grid.Row="1" Classes="log" Text="{Binding Log}" IsReadOnly="True" AcceptsReturn="True"
                                      TextWrapping="NoWrap" MinHeight="64"
@@ -1136,14 +1136,14 @@
                 <StackPanel Spacing="10">
                     <Grid ColumnDefinitions="*, Auto">
                         <TabControl Grid.Column="0" Classes="seg wsmode" Padding="0" SelectedIndex="{Binding ModeIndex}" VerticalAlignment="Center">
-                            <TabItem Header="Share &amp; chat"/>
-                            <TabItem Header="Catch requests"/>
+                            <TabItem Header="{DynamicResource Loc.896b0d9c916d5077}"/>
+                            <TabItem Header="{DynamicResource Loc.f5eaa054d0174183}"/>
                         </TabControl>
                         <Border Grid.Column="1" Classes="badge" Classes.success="{Binding IsCatching}">
                             <StackPanel Orientation="Horizontal" Spacing="6">
                                 <Ellipse Classes="dot" IsVisible="{Binding IsCatching}"/>
-                                <TextBlock Text="Listening" IsVisible="{Binding IsCatching}"/>
-                                <TextBlock Text="Stopped" IsVisible="{Binding !IsCatching}"/>
+                                <TextBlock Text="{DynamicResource Loc.49c4605816cfbf30}" IsVisible="{Binding IsCatching}"/>
+                                <TextBlock Text="{DynamicResource Loc.1a4f630ac1b69fd0}" IsVisible="{Binding !IsCatching}"/>
                             </StackPanel>
                         </Border>
                     </Grid>
@@ -1151,10 +1151,10 @@
                     <!-- [listen on][port][start] — the URL(s) to send to once it runs -->
                     <Grid x:Name="CtFields" helpers:Responsive.BreakWidth="520" ColumnDefinitions="*, Auto" RowDefinitions="Auto, Auto">
                         <StackPanel x:Name="CtBind">
-                            <TextBlock Classes="fieldLabel" Text="Listen on"/>
+                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.456c76e629ec5369}"/>
                             <ComboBox x:Name="CtBindBox" DropDownOpened="CtBindBox_DropDownOpened" Classes="field" ItemsSource="{Binding CatchBindOptions}" SelectedItem="{Binding SelectedCatchBind}"
                                       IsEnabled="{Binding !IsCatching}"
-                                      ToolTip.Tip="All interfaces = this device and other devices on your network; this device only = 127.0.0.1">
+                                      ToolTip.Tip="{DynamicResource Loc.fa795c3f5b25a58c}">
                                 <ComboBox.ItemTemplate>
                                     <DataTemplate x:DataType="vm:BindOption">
                                         <TextBlock Text="{Binding Label}" TextTrimming="CharacterEllipsis"/>
@@ -1164,35 +1164,35 @@
                         </StackPanel>
                         <Grid x:Name="CtRest" ColumnDefinitions="Auto, *">
                             <StackPanel x:Name="CtPortBox" Grid.Column="0" Width="88" Margin="0,0,8,0">
-                                <TextBlock Classes="fieldLabel" Text="Port"/>
+                                <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.72e9a59f5a1d6289}"/>
                                 <NumericUpDown Classes="field" Value="{Binding CatchPort}" Minimum="1" Maximum="65535" ShowButtonSpinner="False"
                                                FormatString="0" IsEnabled="{Binding !IsCatching}"/>
                             </StackPanel>
                             <Button x:Name="CtToggle" Grid.Column="1" Classes="toggle" MinWidth="132" VerticalAlignment="Bottom"
                                     Command="{Binding ToggleCatcherCommand}" Classes.active="{Binding IsCatching}">
                                 <Panel>
-                                    <TextBlock Text="Start catching" IsVisible="{Binding !IsCatching}" HorizontalAlignment="Center"/>
-                                    <TextBlock Text="Stop" IsVisible="{Binding IsCatching}" HorizontalAlignment="Center"/>
+                                    <TextBlock Text="{DynamicResource Loc.489f09ac8611cb8f}" IsVisible="{Binding !IsCatching}" HorizontalAlignment="Center"/>
+                                    <TextBlock Text="{DynamicResource Loc.cae7d57bc067a514}" IsVisible="{Binding IsCatching}" HorizontalAlignment="Center"/>
                                 </Panel>
                             </Button>
                         </Grid>
                     </Grid>
 
                     <Grid ColumnDefinitions="*, Auto, Auto" RowDefinitions="Auto, Auto" ColumnSpacing="8" IsVisible="{Binding IsCatching}">
-                        <TextBlock Grid.ColumnSpan="3" Classes="fieldLabel" Text="Send to"/>
+                        <TextBlock Grid.ColumnSpan="3" Classes="fieldLabel" Text="{DynamicResource Loc.9bcbb3bc11e28c33}"/>
                         <!-- a narrow phone cuts the URL at the front ("…0.0.1:8090/"), so the port stays readable -->
                         <ComboBox x:Name="CtUrlBox" Grid.Row="1" Grid.Column="0" Classes="field" ItemsSource="{Binding CatchUrls}" SelectedItem="{Binding SelectedCatchUrl}"
-                                  ToolTip.Tip="Where to send requests — 127.0.0.1 from this device, a LAN address from others">
+                                  ToolTip.Tip="{DynamicResource Loc.c357a760d5724afa}">
                             <ComboBox.ItemTemplate>
                                 <DataTemplate x:DataType="sys:String">
                                     <TextBlock Text="{Binding}" FontFamily="{StaticResource MonoFont}" TextTrimming="LeadingCharacterEllipsis"/>
                                 </DataTemplate>
                             </ComboBox.ItemTemplate>
                         </ComboBox>
-                        <Button Grid.Row="1" Grid.Column="1" Classes="icon" ToolTip.Tip="Copy the URL" Command="{Binding CopyCatchUrlCommand}">
+                        <Button Grid.Row="1" Grid.Column="1" Classes="icon" ToolTip.Tip="{DynamicResource Loc.58967efcd0090b4c}" Command="{Binding CopyCatchUrlCommand}">
                             <Path Classes="glyph" Data="{StaticResource WsIcoCopy}"/>
                         </Button>
-                        <Button Grid.Row="1" Grid.Column="2" Classes="icon" ToolTip.Tip="Show a QR code of the URL">
+                        <Button Grid.Row="1" Grid.Column="2" Classes="icon" ToolTip.Tip="{DynamicResource Loc.87d09064ef775a80}">
                             <Path Classes="glyph" Data="{StaticResource WsIcoQr}"/>
                             <Button.Flyout>
                                 <Flyout Placement="BottomEdgeAlignedRight">
@@ -1216,31 +1216,31 @@
                         <TextBlock Classes="hint" Text="{Binding ReplySummary}" VerticalAlignment="Center" TextWrapping="NoWrap"
                                    TextTrimming="CharacterEllipsis" ToolTip.Tip="{Binding ReplySummary}"/>
                         <Button Grid.Column="1" Classes="ghost" Command="{Binding ToggleReplyCommand}"
-                                ToolTip.Tip="Status, content type, body and delay of the answer every request gets (changes apply at once)">
+                                ToolTip.Tip="{DynamicResource Loc.01d1b1144a41bfe1}">
                             <Panel>
-                                <TextBlock Text="Edit reply" IsVisible="{Binding !IsReplyOpen}"/>
-                                <TextBlock Text="Done" IsVisible="{Binding IsReplyOpen}"/>
+                                <TextBlock Text="{DynamicResource Loc.cecc822675a0c011}" IsVisible="{Binding !IsReplyOpen}"/>
+                                <TextBlock Text="{DynamicResource Loc.11a6767d5674c7e4}" IsVisible="{Binding IsReplyOpen}"/>
                             </Panel>
                         </Button>
                     </Grid>
                     <Grid x:Name="CtReply" helpers:Responsive.BreakWidth="480" IsVisible="{Binding IsReplyOpen}"
                           ColumnDefinitions="Auto, *, Auto" RowDefinitions="Auto, Auto, Auto, Auto">
                         <StackPanel x:Name="CtReplyStatus" Width="80" Margin="0,0,8,0">
-                            <TextBlock Classes="fieldLabel" Text="Status"/>
+                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.920e413c7d411b61}"/>
                             <NumericUpDown Classes="field" Value="{Binding ReplyStatus}" Minimum="200" Maximum="599" ShowButtonSpinner="False" FormatString="0"/>
                         </StackPanel>
                         <StackPanel x:Name="CtReplyType">
-                            <TextBlock Classes="fieldLabel" Text="Content type"/>
+                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.6f51cb0403204b19}"/>
                             <AutoCompleteBox Classes="field" Text="{Binding ReplyContentType}" ItemsSource="{Binding ContentTypes}"
                                              FilterMode="None" MinimumPrefixLength="0" FontFamily="{StaticResource MonoFont}"/>
                         </StackPanel>
                         <StackPanel x:Name="CtReplyDelay" Width="92">
-                            <TextBlock Classes="fieldLabel" Text="Delay (ms)"/>
+                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.199702c3a0b38e34}"/>
                             <NumericUpDown Classes="field" Value="{Binding ReplyDelayMs}" Minimum="0" Maximum="60000" Increment="100"
                                            ShowButtonSpinner="False" FormatString="0"/>
                         </StackPanel>
                         <StackPanel x:Name="CtReplyBody" Grid.Row="2" Grid.Column="0" Grid.ColumnSpan="3" Margin="0,10,0,0">
-                            <TextBlock Classes="fieldLabel" Text="Body"/>
+                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.6ccaa6415b5ee449}"/>
                             <TextBox Classes="field multiline mono replyBody" Text="{Binding ReplyBody}" AcceptsReturn="True" TextWrapping="Wrap"
                                      PlaceholderText="Empty, or e.g. {&quot;ok&quot;:true}"/>
                         </StackPanel>
@@ -1258,10 +1258,10 @@
                     <Grid x:Name="CtListPane" RowDefinitions="Auto, *">
                         <Grid Margin="12,8,8,6" ColumnDefinitions="*, Auto">
                             <StackPanel Orientation="Horizontal" Spacing="8" VerticalAlignment="Center">
-                                <TextBlock Classes="panelTitle" Text="REQUESTS"/>
+                                <TextBlock Classes="panelTitle" Text="{DynamicResource Loc.a948d67b585d2742}"/>
                                 <TextBlock Classes="counts" Text="{Binding CatchCounts}"/>
                             </StackPanel>
-                            <Button Grid.Column="1" Classes="icon small" Command="{Binding ClearRequestsCommand}" ToolTip.Tip="Clear the list"
+                            <Button Grid.Column="1" Classes="icon small" Command="{Binding ClearRequestsCommand}" ToolTip.Tip="{DynamicResource Loc.50da1a01b20cdde8}"
                                     IsEnabled="{Binding HasRequests}">
                                 <Path Classes="glyph" Data="{StaticResource WsIcoClear}"/>
                             </Button>
@@ -1290,22 +1290,22 @@
                         <StackPanel Grid.Row="1" Spacing="6" Margin="20" HorizontalAlignment="Center" VerticalAlignment="Center"
                                     IsHitTestVisible="False" IsVisible="{Binding !HasRequests}">
                             <Path Classes="emptyIcon" Data="{StaticResource WsIcoInbox}"/>
-                            <TextBlock Text="No requests yet" HorizontalAlignment="Center" FontWeight="SemiBold"
+                            <TextBlock Text="{DynamicResource Loc.beeb1f954807e8a8}" HorizontalAlignment="Center" FontWeight="SemiBold"
                                        FontSize="{StaticResource Font.Body}" Foreground="{DynamicResource Text.Secondary}"/>
                             <TextBlock Classes="hint" HorizontalAlignment="Center" TextAlignment="Center" MaxWidth="230"
-                                       Text="Point a webhook, an app or curl at the URL."/>
+                                       Text="{DynamicResource Loc.235b660a210f977a}"/>
                         </StackPanel>
                     </Grid>
 
                     <!-- the details of the selected one -->
                     <Border x:Name="CtDetailPane" BorderBrush="{DynamicResource Border.Subtle}">
                         <Panel>
-                            <TextBlock Classes="hint" Text="Select a request to see its details." HorizontalAlignment="Center"
+                            <TextBlock Classes="hint" Text="{DynamicResource Loc.d25e3f96e14062de}" HorizontalAlignment="Center"
                                        VerticalAlignment="Center" Margin="20" TextAlignment="Center" IsVisible="{Binding !HasDetail}"/>
                             <Grid RowDefinitions="Auto, Auto, *" IsVisible="{Binding HasDetail}" Margin="12,10,12,0">
                                 <!-- request line + meta + note -->
                                 <Grid Grid.Row="0" ColumnDefinitions="Auto, *">
-                                    <Button x:Name="CtBack" Classes="icon" Margin="0,0,10,0" Command="{Binding CloseDetailCommand}" ToolTip.Tip="Back to the list"
+                                    <Button x:Name="CtBack" Classes="icon" Margin="0,0,10,0" Command="{Binding CloseDetailCommand}" ToolTip.Tip="{DynamicResource Loc.79b6c5ff87cfea33}"
                                             VerticalAlignment="Top">
                                         <Path Classes="glyph" Data="{StaticResource WsIcoBack}"/>
                                     </Button>
@@ -1320,15 +1320,15 @@
                                 <!-- the tabs and the copy actions share a line when there's room, else the actions wrap under -->
                                 <WrapPanel x:Name="CtTabsRow" Grid.Row="1" Margin="0,10,0,2" Orientation="Horizontal">
                                     <TabControl x:Name="CtTabs" Classes="seg detailTabs" Padding="0" Margin="0,0,10,8" SelectedIndex="{Binding DetailTabIndex}">
-                                        <TabItem Header="Body"/>
+                                        <TabItem Header="{DynamicResource Loc.6ccaa6415b5ee449}"/>
                                         <TabItem Header="{Binding Detail.HeadersTitle, FallbackValue='Headers'}"/>
                                         <TabItem Header="{Binding Detail.QueryTitle, FallbackValue='Query'}"/>
                                     </TabControl>
                                     <StackPanel x:Name="CtActions" Orientation="Horizontal" Spacing="6" Margin="0,0,0,8">
-                                        <Button Classes="secondary" Content="Copy as curl" Command="{Binding CopyCurlCommand}"
+                                        <Button Classes="secondary" Content="{DynamicResource Loc.966759cd69cea693}" Command="{Binding CopyCurlCommand}"
                                                 IsEnabled="{Binding Detail.CanCopyCurl, FallbackValue=False}"
-                                                ToolTip.Tip="A curl command for bash / zsh (not cmd.exe) that sends this request again"/>
-                                        <Button Classes="icon" Command="{Binding CopyBodyCommand}" ToolTip.Tip="Copy the body"
+                                                ToolTip.Tip="{DynamicResource Loc.1a0b450d116a2d95}"/>
+                                        <Button Classes="icon" Command="{Binding CopyBodyCommand}" ToolTip.Tip="{DynamicResource Loc.7f69f7cd5731173f}"
                                                 IsEnabled="{Binding Detail.CanCopyBody, FallbackValue=False}">
                                             <Path Classes="glyph" Data="{StaticResource WsIcoCopy}"/>
                                         </Button>
@@ -1353,12 +1353,12 @@
                                         <!-- headers -->
                                         <Panel IsVisible="{Binding IsHeadersTab}">
                                             <ItemsControl ItemsSource="{Binding Detail.Headers, FallbackValue={x:Null}}" ItemTemplate="{StaticResource CtFieldTemplate}"/>
-                                            <TextBlock Classes="hint" Text="No headers." IsVisible="{Binding !Detail.HasHeaders, FallbackValue=False}"/>
+                                            <TextBlock Classes="hint" Text="{DynamicResource Loc.334ea3319d1dc1b9}" IsVisible="{Binding !Detail.HasHeaders, FallbackValue=False}"/>
                                         </Panel>
                                         <!-- query -->
                                         <Panel IsVisible="{Binding IsQueryTab}">
                                             <ItemsControl ItemsSource="{Binding Detail.Query, FallbackValue={x:Null}}" ItemTemplate="{StaticResource CtFieldTemplate}"/>
-                                            <TextBlock Classes="hint" Text="No query parameters." IsVisible="{Binding !Detail.HasQuery, FallbackValue=False}"/>
+                                            <TextBlock Classes="hint" Text="{DynamicResource Loc.5b31d752ced1dd0b}" IsVisible="{Binding !Detail.HasQuery, FallbackValue=False}"/>
                                         </Panel>
                                     </Panel>
                                 </ScrollViewer>

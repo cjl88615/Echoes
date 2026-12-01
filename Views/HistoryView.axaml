@@ -105,20 +105,20 @@
              buttons up with the cards, which leave a gutter for the scroll bar) -->
         <Grid Grid.Row="0" ColumnDefinitions="*, Auto" RowDefinitions="Auto, Auto" ColumnSpacing="12" Margin="0,12,12,0">
             <StackPanel Grid.Row="0" Grid.Column="0" VerticalAlignment="Center" Spacing="2">
-                <TextBlock Text="Recent inputs" FontSize="{StaticResource Font.Body}" FontWeight="SemiBold"
+                <TextBlock Text="{DynamicResource Loc.1892e9075fa7345d}" FontSize="{StaticResource Font.Body}" FontWeight="SemiBold"
                            Foreground="{DynamicResource Text.Primary}"/>
                 <TextBlock FontSize="{StaticResource Font.Small}" Foreground="{DynamicResource Text.Muted}" TextWrapping="Wrap">
-                    <Run Text="Grouped by tool · "/><Run Text="{Binding TotalCount}"/><Run Text=" total"/>
+                    <Run Text="{DynamicResource Loc.7cc4e0c8912023bd}"/><Run Text="{Binding TotalCount}"/><Run Text="{DynamicResource Loc.88c4fa9611792c99}"/>
                 </TextBlock>
             </StackPanel>
             <StackPanel x:Name="HistoryActions" Orientation="Horizontal" Spacing="8" VerticalAlignment="Center">
                 <Button Classes="secondary" Command="{Binding ReloadCommand}">
                     <StackPanel Orientation="Horizontal" Spacing="8">
                         <Path Classes="glyph" Data="{StaticResource HistGlyphRefresh}"/>
-                        <TextBlock Text="Refresh" VerticalAlignment="Center"/>
+                        <TextBlock Text="{DynamicResource Loc.0e91610117029a62}" VerticalAlignment="Center"/>
                     </StackPanel>
                 </Button>
-                <Button Classes="danger" Command="{Binding ClearAllCommand}" Content="Clear all"/>
+                <Button Classes="danger" Command="{Binding ClearAllCommand}" Content="{DynamicResource Loc.29a390f9237e3c84}"/>
             </StackPanel>
         </Grid>
 
@@ -131,8 +131,8 @@
                 <Path Classes="ico" Data="{StaticResource IcoHistory}" Stroke="{DynamicResource Text.Secondary}"
                       HorizontalAlignment="Center"/>
             </Border>
-            <TextBlock Classes="sectionTitle" Text="No history yet" HorizontalAlignment="Center" Margin="0,12,0,0"/>
-            <TextBlock Text="Hosts and URLs you use in the tools show up here."
+            <TextBlock Classes="sectionTitle" Text="{DynamicResource Loc.94fe92a1ed510a17}" HorizontalAlignment="Center" Margin="0,12,0,0"/>
+            <TextBlock Text="{DynamicResource Loc.656b2add92192a1b}"
                        FontSize="{StaticResource Font.Body}" Foreground="{DynamicResource Text.Muted}" LineHeight="19"
                        HorizontalAlignment="Center" TextAlignment="Center" TextWrapping="Wrap" Margin="0,6,0,0"/>
         </StackPanel>
@@ -160,7 +160,7 @@
                             <Grid ColumnDefinitions="*, Auto" ColumnSpacing="12">
                                 <SelectableTextBlock Grid.Column="0" Classes="val" Text="{Binding Display}"/>
                                 <Button Grid.Column="1" Classes="icon copy" Command="{Binding Copy}"
-                                        CommandParameter="{Binding Value}" ToolTip.Tip="Copy" AutomationProperties.Name="Copy">
+                                        CommandParameter="{Binding Value}" ToolTip.Tip="{DynamicResource Loc.e21f935f11d7e966}" AutomationProperties.Name="{DynamicResource Loc.e21f935f11d7e966}">
                                     <Path Classes="glyph" Data="{StaticResource HistGlyphCopy}"/>
                                 </Button>
                             </Grid>

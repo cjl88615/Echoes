@@ -107,7 +107,7 @@ public partial class MainViewModel : ObservableObject
     [ObservableProperty] private string _currentVersion;
     [ObservableProperty] private string _latestVersion;
     [ObservableProperty] private bool _isUpdateAvailable;
-    [ObservableProperty] private string _latestReleaseUrl = "https://github.com/SinaXhpm/Echoes/releases";
+    [ObservableProperty] private string _latestReleaseUrl = "https://github.com/cjl88615/Echoes/releases";
     public static bool IsMac => RuntimeInformation.IsOSPlatform(OSPlatform.OSX);
     public MainViewModel()
     {
@@ -128,11 +128,11 @@ public partial class MainViewModel : ObservableObject
     private const int MaxReleaseJsonBytes = 1024 * 1024;
 
     /// <summary>The release API; a test harness points it at a stand-in server.</summary>
-    internal static string LatestReleaseApi { get; set; } = "https://api.github.com/repos/SinaXhpm/Echoes/releases/latest";
+    internal static string LatestReleaseApi { get; set; } = "https://api.github.com/repos/cjl88615/Echoes/releases/latest";
 
     /// <summary>github.com's own page for the latest release, which redirects to that release's tag: the second source. A
     /// test harness points it at a stand-in server too.</summary>
-    internal static string LatestReleasePage { get; set; } = "https://github.com/SinaXhpm/Echoes/releases/latest";
+    internal static string LatestReleasePage { get; set; } = "https://github.com/cjl88615/Echoes/releases/latest";
 
     // GitHub's latest release (the one marked Latest, never a pre-release: each release starts as one, see release.yml) is
     // the single source of truth — no hand-maintained version.json to keep in sync. It comes from the Releases API, or
@@ -282,17 +282,19 @@ public partial class MainViewModel : ObservableObject
     private static string? ReleasePage(string? url)
         => Uri.TryCreate(url, UriKind.Absolute, out var link) && link.Scheme == Uri.UriSchemeHttps
            && link.Host.Equals("github.com", StringComparison.OrdinalIgnoreCase)
+           && string.IsNullOrEmpty(link.UserInfo) && link.IsDefaultPort
+           && link.AbsolutePath.StartsWith("/cjl88615/Echoes/releases/", StringComparison.OrdinalIgnoreCase)
             ? link.AbsoluteUri : null;
 
     [RelayCommand]
-    private void OpenGitHub() => OpenUrl("https://github.com/SinaXhpm/Echoes");
+    private void OpenGitHub() => OpenUrl("https://github.com/cjl88615/Echoes");
 
     // Light / dark, live (the top bar on desktop, the drawer on phones).
     [RelayCommand]
     private void ToggleTheme() => Helpers.ThemeService.Toggle();
 
     [RelayCommand]
-    private void OpenReleases() => OpenUrl(LatestReleaseUrl);
+    private void OpenReleases() => OpenUrl(ReleasePage(LatestReleaseUrl) ?? "https://github.com/cjl88615/Echoes/releases");
 
     private static void OpenUrl(string url) => Helpers.LinkHelper.Open(url);
 }

@@ -369,14 +369,14 @@
 				Classes.single="{Binding !ShowTabStrip}">
 
 		<!-- ============================ INTERFACES ============================ -->
-		<TabItem Header="Interfaces">
+		<TabItem Header="{DynamicResource Loc.e5ac2c2b24825157}">
 			<ctl:Deferred><DataTemplate x:DataType="vm:NetworkInfoViewModel">
 			<Grid x:Name="IfaceRoot" h:Responsive.BreakWidth="620" RowDefinitions="Auto, *" Margin="0,12,0,0">
 				<Grid Grid.Row="0" ColumnDefinitions="*, Auto" RowDefinitions="Auto, Auto" ColumnSpacing="12" Margin="0,0,0,12">
 					<StackPanel Grid.Column="0" VerticalAlignment="Center" Spacing="2" Background="Transparent"
-								ToolTip.Tip="Select any value to copy it, or copy a whole adapter with its copy button">
+								ToolTip.Tip="{DynamicResource Loc.1b9ea934551911b4}">
 						<StackPanel Orientation="Horizontal" Spacing="8">
-							<TextBlock Classes="sectionTitle" Text="Adapters" VerticalAlignment="Center"/>
+							<TextBlock Classes="sectionTitle" Text="{DynamicResource Loc.d20547a8145f719f}" VerticalAlignment="Center"/>
 							<Border Classes="badge" Padding="7,1">
 								<TextBlock Text="{Binding Adapters.Count}" FontFamily="{StaticResource MonoFont}"/>
 							</Border>
@@ -385,7 +385,7 @@
 					<Button Grid.Column="1" Classes="secondary" Command="{Binding RefreshCommand}" VerticalAlignment="Center" Padding="12,0">
 						<StackPanel Orientation="Horizontal" Spacing="8">
 							<Path Classes="btnIco" Data="{StaticResource GlyphRefresh}"/>
-							<TextBlock Text="Refresh" VerticalAlignment="Center"/>
+							<TextBlock Text="{DynamicResource Loc.0e91610117029a62}" VerticalAlignment="Center"/>
 						</StackPanel>
 					</Button>
 					<!-- Android / iOS: why some fields read "—" on every card -->
@@ -414,10 +414,10 @@
 														<TextBlock Text="{Binding Type}"/>
 													</Border>
 													<Border Classes="badge success" IsVisible="{Binding IsUp}" Margin="0,0,6,4">
-														<TextBlock Text="Up"/>
+														<TextBlock Text="{DynamicResource Loc.55490a4bf3a8e8cb}"/>
 													</Border>
 													<Border Classes="badge danger" IsVisible="{Binding !IsUp}" Margin="0,0,6,4">
-														<TextBlock Text="Down"/>
+														<TextBlock Text="{DynamicResource Loc.b86d11af79188e58}"/>
 													</Border>
 													<TextBlock Classes="speed" Text="{Binding Speed}" Margin="4,0,0,4"/>
 												</WrapPanel>
@@ -425,34 +425,34 @@
 											</StackPanel>
 											<Button Grid.Column="1" Classes="icon" VerticalAlignment="Top"
 													Command="{Binding ((vm:NetworkInfoViewModel)DataContext).CopyToClipboardCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
-													CommandParameter="{Binding Summary}" ToolTip.Tip="Copy all fields">
+													CommandParameter="{Binding Summary}" ToolTip.Tip="{DynamicResource Loc.94969510e0501e5d}">
 												<Path Classes="glyph" Data="{StaticResource GlyphCopy}"/>
 											</Button>
 										</Grid>
 										<Border Classes="divider"/>
 										<Grid ColumnDefinitions="*,*,*,*" RowDefinitions="Auto,Auto,Auto,Auto" ColumnSpacing="12">
 											<StackPanel Classes="f1">
-												<TextBlock Classes="fieldLabel" Text="IPv4"/>
+												<TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.b12b510bd0933587}"/>
 												<SelectableTextBlock Classes="val key" Text="{Binding IPv4}"/>
 											</StackPanel>
 											<StackPanel Classes="f2">
-												<TextBlock Classes="fieldLabel" Text="Subnet"/>
+												<TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.bfea90e5ae1816a3}"/>
 												<SelectableTextBlock Classes="val" Text="{Binding Subnet}"/>
 											</StackPanel>
 											<StackPanel Classes="f3">
-												<TextBlock Classes="fieldLabel" Text="Gateway"/>
+												<TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.41ed52921661c7f0}"/>
 												<SelectableTextBlock Classes="val" Text="{Binding Gateway}"/>
 											</StackPanel>
 											<StackPanel Classes="f4">
-												<TextBlock Classes="fieldLabel" Text="MAC"/>
+												<TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.1f6368e6ecc0aa62}"/>
 												<SelectableTextBlock Classes="val" Text="{Binding MacAddress}"/>
 											</StackPanel>
 											<StackPanel Classes="f5">
-												<TextBlock Classes="fieldLabel" Text="DNS servers"/>
+												<TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.a384b75cca9848e2}"/>
 												<SelectableTextBlock Classes="val" Text="{Binding Dns}"/>
 											</StackPanel>
 											<StackPanel Classes="f6">
-												<TextBlock Classes="fieldLabel" Text="IPv6"/>
+												<TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.0b0f0a267e77991b}"/>
 												<SelectableTextBlock Classes="val" Text="{Binding IPv6}"/>
 											</StackPanel>
 										</Grid>
@@ -467,25 +467,25 @@
 
 		<!-- ============================ WI-FI ============================ -->
 		<!-- Reads only while this tab is on screen (code-behind tells the view-model): on show, every 10 s, on Refresh. -->
-		<TabItem Header="Wi-Fi" IsVisible="{Binding ShowWifiTab}">
+		<TabItem Header="{DynamicResource Loc.337253f2e8d4d14a}" IsVisible="{Binding ShowWifiTab}">
 			<ctl:Deferred><DataTemplate x:DataType="vm:NetworkInfoViewModel">
 			<Grid x:Name="WifiRoot" AttachedToVisualTree="WifiRoot_Attached" DetachedFromVisualTree="WifiRoot_Detached" h:Responsive.BreakWidth="560" RowDefinitions="Auto, Auto, Auto, *" Margin="0,12,0,0">
 				<Grid Grid.Row="0" ColumnDefinitions="*, Auto" ColumnSpacing="12" Margin="0,0,0,10">
 					<StackPanel Grid.Column="0" VerticalAlignment="Center" Spacing="2">
 						<StackPanel Orientation="Horizontal" Spacing="8">
-							<TextBlock Classes="sectionTitle" Text="Wi-Fi" VerticalAlignment="Center"
-									   ToolTip.Tip="Your connection, the networks nearby and how busy each channel is"/>
-							<Border Classes="badge" Padding="7,1" IsVisible="{Binding WifiHasRows}" ToolTip.Tip="Access points seen by the last scan">
+							<TextBlock Classes="sectionTitle" Text="{DynamicResource Loc.337253f2e8d4d14a}" VerticalAlignment="Center"
+									   ToolTip.Tip="{DynamicResource Loc.f4cfeb8a08e4b2d1}"/>
+							<Border Classes="badge" Padding="7,1" IsVisible="{Binding WifiHasRows}" ToolTip.Tip="{DynamicResource Loc.f27daab36b7bc6c4}">
 								<TextBlock Text="{Binding WifiNetworks.Count}" FontFamily="{StaticResource MonoFont}"/>
 							</Border>
 							<TextBlock Classes="sectionDesc" Text="{Binding WifiUpdated}" VerticalAlignment="Center" IsVisible="{Binding WifiLoaded}"/>
 						</StackPanel>
 					</StackPanel>
 					<Button Grid.Column="1" Classes="secondary" Command="{Binding RefreshWifiCommand}" VerticalAlignment="Center" Padding="12,0"
-							IsEnabled="{Binding !WifiBusy}" ToolTip.Tip="Scan again (it also refreshes by itself every 10 seconds)">
+							IsEnabled="{Binding !WifiBusy}" ToolTip.Tip="{DynamicResource Loc.8da24a225c1bdb2a}">
 						<StackPanel Orientation="Horizontal" Spacing="8">
 							<Path Classes="btnIco" Data="{StaticResource GlyphRefresh}"/>
-							<TextBlock Text="Refresh" VerticalAlignment="Center"/>
+							<TextBlock Text="{DynamicResource Loc.0e91610117029a62}" VerticalAlignment="Center"/>
 						</StackPanel>
 					</Button>
 				</Grid>
@@ -503,13 +503,13 @@
 								<Border Classes="badge" Margin="0,0,6,4" IsVisible="{Binding WifiHasStandard}"><TextBlock Text="{Binding WifiStandardText}"/></Border>
 							</WrapPanel>
 							<Button Grid.Column="1" Classes="icon" VerticalAlignment="Top" Command="{Binding CopyWifiCommand}"
-									IsVisible="{Binding WifiConnected}" ToolTip.Tip="Copy the connection details">
+									IsVisible="{Binding WifiConnected}" ToolTip.Tip="{DynamicResource Loc.9f861195e5ead9cc}">
 								<Path Classes="glyph" Data="{StaticResource GlyphCopy}"/>
 							</Button>
 						</Grid>
 						<Grid ColumnDefinitions="1.3*,*,*,1.3*" RowDefinitions="Auto,Auto" ColumnSpacing="12">
 							<StackPanel Classes="w1">
-								<TextBlock Classes="fieldLabel" Text="Signal"/>
+								<TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.1e9806e4227ba3b9}"/>
 								<StackPanel Orientation="Horizontal" Spacing="8" Margin="2,0,0,0">
 									<Panel Width="44" VerticalAlignment="Center">
 										<Border Classes="track"/>
@@ -519,16 +519,16 @@
 									<SelectableTextBlock Classes="val key" Text="{Binding WifiSignalText}" Margin="0"/>
 								</StackPanel>
 							</StackPanel>
-							<StackPanel Classes="w2" ToolTip.Tip="The rate the adapter negotiated with the access point (receive / send)">
-								<TextBlock Classes="fieldLabel" Text="Link rate"/>
+							<StackPanel Classes="w2" ToolTip.Tip="{DynamicResource Loc.8fce5888c4dfafb6}">
+								<TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.993c05de12755288}"/>
 								<SelectableTextBlock Classes="val key" Text="{Binding WifiRateText}"/>
 							</StackPanel>
 							<StackPanel Classes="w3">
-								<TextBlock Classes="fieldLabel" Text="BSSID"/>
+								<TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.61e55a43ed27f5e4}"/>
 								<SelectableTextBlock Classes="val" Text="{Binding WifiBssidText}"/>
 							</StackPanel>
 							<StackPanel Classes="w4">
-								<TextBlock Classes="fieldLabel" Text="Adapter"/>
+								<TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.0252b84901033771}"/>
 								<SelectableTextBlock Classes="val" Text="{Binding WifiAdapterText}"/>
 							</StackPanel>
 						</Grid>
@@ -539,7 +539,7 @@
 				<Border Grid.Row="2" Classes="note" Margin="0,0,0,10" IsVisible="{Binding WifiNoteIsLocation}">
 					<Grid ColumnDefinitions="*, Auto" RowDefinitions="Auto, Auto" ColumnSpacing="12">
 						<TextBlock Text="{Binding WifiNote}"/>
-						<Button x:Name="LocationBtn" Classes="secondary" Content="Open location settings" VerticalAlignment="Center"
+						<Button x:Name="LocationBtn" Classes="secondary" Content="{DynamicResource Loc.7486f505996937a1}" VerticalAlignment="Center"
 								Command="{Binding OpenLocationSettingsCommand}" IsVisible="{Binding CanOpenLocationSettings}"/>
 					</Grid>
 				</Border>
@@ -549,7 +549,7 @@
 					<Border Grid.Row="0" Classes="card" Padding="12,8,12,6" Margin="0,0,0,10">
 						<StackPanel Spacing="4">
 							<Grid ColumnDefinitions="Auto, *" RowDefinitions="Auto, Auto" ColumnSpacing="12">
-								<TabControl Classes="seg bands" SelectedIndex="{Binding WifiBandIndex}" AutomationProperties.Name="Band">
+								<TabControl Classes="seg bands" SelectedIndex="{Binding WifiBandIndex}" AutomationProperties.Name="{DynamicResource Loc.0bd9cec57e506e1c}">
 									<TabItem Header="{Binding WifiBand24Header}"/>
 									<TabItem Header="{Binding WifiBand5Header}"/>
 									<TabItem Header="{Binding WifiBand6Header}"/>
@@ -557,7 +557,7 @@
 								<TextBlock Classes="reco" Text="{Binding WifiRecommendation}" ToolTip.Tip="{Binding WifiRecommendation}"/>
 							</Grid>
 							<ScrollViewer HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Disabled"
-										  ToolTip.Tip="Networks per channel, weighted by signal: a strong neighbor counts more than a faint one">
+										  ToolTip.Tip="{DynamicResource Loc.ab1d5b94a04129d5}">
 								<ItemsControl ItemsSource="{Binding WifiBars}" MinWidth="{Binding WifiChartMinWidth}"
 											  Width="{Binding $parent[ScrollViewer].Viewport.Width}">
 									<ItemsControl.ItemsPanel>
@@ -594,7 +594,7 @@
 										<TextBlock Classes="colhead" Text="{Binding SortMarkSignal, StringFormat='Signal{0}'}"/>
 									</Button>
 									<Button Grid.Column="2" Classes="colBtn" Command="{Binding SortWifiCommand}" CommandParameter="channel"
-											ToolTip.Tip="Primary channel · width in MHz">
+											ToolTip.Tip="{DynamicResource Loc.70288da3088e716c}">
 										<TextBlock Classes="colhead" Text="{Binding SortMarkChannel, StringFormat='Channel{0}'}"/>
 									</Button>
 									<Button Grid.Column="3" Classes="colBtn" Command="{Binding SortWifiCommand}" CommandParameter="band">
@@ -651,7 +651,7 @@
 		<!-- ============================ DEVICES ============================ -->
 		<!-- The system's ARP cache (as before), and a search of one interface's network: an ARP sweep plus mDNS / SSDP,
 			 with names by reverse DNS, NetBIOS and LLMNR (Helpers/LanDiscovery). -->
-		<TabItem Header="Devices" IsVisible="{Binding ShowNeighborsTab}">
+		<TabItem Header="{DynamicResource Loc.4ba5121d4d1be174}" IsVisible="{Binding ShowNeighborsTab}">
 			<ctl:Deferred><DataTemplate x:DataType="vm:NetworkInfoViewModel">
 			<Grid RowDefinitions="Auto, Auto, *" Margin="0,12,0,0">
 				<!-- the title, then the tools in what is left of the line (wrapping when that is short); narrow (a phone), the
@@ -659,8 +659,8 @@
 				<Grid Grid.Row="0" x:Name="DevBar" h:Responsive.BreakWidth="520" ColumnDefinitions="Auto, *" RowDefinitions="Auto, Auto"
 					  ColumnSpacing="12" RowSpacing="8" Margin="0,0,0,12">
 					<StackPanel Grid.Column="0" VerticalAlignment="Center" Orientation="Horizontal" Spacing="8" Background="Transparent"
-								ToolTip.Tip="The devices on your network: the ones this computer has talked to (its ARP cache, IP ↔ MAC), and the ones a search finds">
-						<TextBlock Classes="sectionTitle" Text="Devices" VerticalAlignment="Center"/>
+								ToolTip.Tip="{DynamicResource Loc.bcb305f6303bd52f}">
+						<TextBlock Classes="sectionTitle" Text="{DynamicResource Loc.4ba5121d4d1be174}" VerticalAlignment="Center"/>
 						<Border Classes="badge" Padding="7,1" IsVisible="{Binding NeighborsHasRows}">
 							<TextBlock Text="{Binding Devices.Count}" FontFamily="{StaticResource MonoFont}"/>
 						</Border>
@@ -670,8 +670,8 @@
 						<ComboBox x:Name="DeviceIfaceBox" Classes="field" Width="196"
 								  ItemsSource="{Binding DeviceIface.Options}" SelectedItem="{Binding DeviceIface.Selected}"
 								  IsEnabled="{Binding !IsFindingDevices}" DropDownOpened="DeviceIfaceBox_DropDownOpened"
-								  AutomationProperties.Name="Interface"
-								  ToolTip.Tip="The interface whose devices are listed and whose network Find devices searches">
+								  AutomationProperties.Name="{DynamicResource Loc.c26b3ed4ce70e202}"
+								  ToolTip.Tip="{DynamicResource Loc.bf645a1d04364a4e}">
 							<ComboBox.ItemTemplate>
 								<DataTemplate x:DataType="vm:IfaceOption">
 									<TextBlock Text="{Binding Label}" TextTrimming="CharacterEllipsis" ToolTip.Tip="{Binding Tip}"/>
@@ -680,16 +680,16 @@
 						</ComboBox>
 						<Button Classes="toggle" Classes.active="{Binding IsFindingDevices}" Command="{Binding FindDevicesCommand}"
 								Content="{Binding FindDevicesText}" MinWidth="112" IsVisible="{Binding CanFindDevices}"
-								ToolTip.Tip="Search the interface's network for devices: every address is asked by ARP (which a firewall doesn't stop), and mDNS, SSDP, NetBIOS and the router's DNS give their names. A few seconds"/>
+								ToolTip.Tip="{DynamicResource Loc.857cb81ed3b201fe}"/>
 						<Button Classes="secondary" Command="{Binding RefreshNeighborsCommand}" VerticalAlignment="Center" Padding="12,0"
-								IsEnabled="{Binding !IsFindingDevices}" ToolTip.Tip="Show the ARP cache again (what this computer knows without searching)">
+								IsEnabled="{Binding !IsFindingDevices}" ToolTip.Tip="{DynamicResource Loc.a5ec4592b40fb127}">
 							<StackPanel Orientation="Horizontal" Spacing="8">
 								<Path Classes="btnIco" Data="{StaticResource GlyphRefresh}"/>
-								<TextBlock Text="Cache" VerticalAlignment="Center"/>
+								<TextBlock Text="{DynamicResource Loc.a76ce82a974999d8}" VerticalAlignment="Center"/>
 							</StackPanel>
 						</Button>
 						<Button Classes="icon" Command="{Binding CopyDevicesCommand}" IsEnabled="{Binding NeighborsHasRows}"
-								ToolTip.Tip="Copy the table" AutomationProperties.Name="Copy the table">
+								ToolTip.Tip="{DynamicResource Loc.fe38fdd9d48dc28b}" AutomationProperties.Name="{DynamicResource Loc.fe38fdd9d48dc28b}">
 							<Path Classes="glyph" Data="{StaticResource GlyphCopy}"/>
 						</Button>
 					</WrapPanel>
@@ -704,11 +704,11 @@
 					<ScrollViewer HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Disabled">
 						<Grid MinWidth="700" Width="{Binding $parent[ScrollViewer].Viewport.Width}" RowDefinitions="Auto, Auto, *">
 							<Grid Grid.Row="0" ColumnDefinitions="184,150,1*,1.5*,1*" MinHeight="36" Margin="14,0">
-								<TextBlock Grid.Column="0" Classes="colhead" Text="IP address"/>
-								<TextBlock Grid.Column="1" Classes="colhead" Text="MAC"/>
-								<TextBlock Grid.Column="2" Classes="colhead" Text="Maker" ToolTip.Tip="Who made its network adapter, from the MAC address"/>
-								<TextBlock Grid.Column="3" Classes="colhead" Text="Name" ToolTip.Tip="Its name by the router's DNS, mDNS, NetBIOS, LLMNR or UPnP; with none, what it says about itself"/>
-								<TextBlock Grid.Column="4" Classes="colhead" Text="Found by"/>
+								<TextBlock Grid.Column="0" Classes="colhead" Text="{DynamicResource Loc.0302a467885abfdd}"/>
+								<TextBlock Grid.Column="1" Classes="colhead" Text="{DynamicResource Loc.1f6368e6ecc0aa62}"/>
+								<TextBlock Grid.Column="2" Classes="colhead" Text="{DynamicResource Loc.287f49559f868ebc}" ToolTip.Tip="{DynamicResource Loc.8eedd4e0df7e3e38}"/>
+								<TextBlock Grid.Column="3" Classes="colhead" Text="{DynamicResource Loc.dcd1d5223f73b3a9}" ToolTip.Tip="{DynamicResource Loc.40332d5f49cec29b}"/>
+								<TextBlock Grid.Column="4" Classes="colhead" Text="{DynamicResource Loc.945bbc9260dcf2fa}"/>
 							</Grid>
 							<Border Grid.Row="1" Classes="divider"/>
 							<ItemsControl Grid.Row="2" Classes="table" ItemsSource="{Binding Devices}">
@@ -744,14 +744,14 @@
 		</TabItem>
 
 		<!-- ============================ PORTS ============================ -->
-		<TabItem Header="Ports" IsVisible="{Binding ShowPortsTab}">
+		<TabItem Header="{DynamicResource Loc.de5648dd8c8ea01b}" IsVisible="{Binding ShowPortsTab}">
 			<ctl:Deferred><DataTemplate x:DataType="vm:NetworkInfoViewModel">
 			<Grid RowDefinitions="Auto, *" Margin="0,12,0,0">
 				<Grid Grid.Row="0" ColumnDefinitions="*, Auto" ColumnSpacing="12" Margin="0,0,0,12">
 					<StackPanel Grid.Column="0" VerticalAlignment="Center" Spacing="2" Background="Transparent"
-								ToolTip.Tip="TCP and UDP endpoints open on this machine: listening and active">
+								ToolTip.Tip="{DynamicResource Loc.664a87f6a5488c1a}">
 						<StackPanel Orientation="Horizontal" Spacing="8">
-							<TextBlock Classes="sectionTitle" Text="Local ports" VerticalAlignment="Center"/>
+							<TextBlock Classes="sectionTitle" Text="{DynamicResource Loc.84acfa71a09bf435}" VerticalAlignment="Center"/>
 							<Border Classes="badge" Padding="7,1" IsVisible="{Binding PortsHasRows}">
 								<TextBlock Text="{Binding Ports.Count}" FontFamily="{StaticResource MonoFont}"/>
 							</Border>
@@ -760,7 +760,7 @@
 					<Button Grid.Column="1" Classes="secondary" Command="{Binding RefreshPortsCommand}" VerticalAlignment="Center" Padding="12,0">
 						<StackPanel Orientation="Horizontal" Spacing="8">
 							<Path Classes="btnIco" Data="{StaticResource GlyphRefresh}"/>
-							<TextBlock Text="Refresh" VerticalAlignment="Center"/>
+							<TextBlock Text="{DynamicResource Loc.0e91610117029a62}" VerticalAlignment="Center"/>
 						</StackPanel>
 					</Button>
 				</Grid>
@@ -769,11 +769,11 @@
 					<ScrollViewer HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Disabled">
 						<Grid MinWidth="680" Width="{Binding $parent[ScrollViewer].Viewport.Width}" RowDefinitions="Auto, Auto, *">
 							<Grid Grid.Row="0" ColumnDefinitions="56,*,*,112,160" MinHeight="36" Margin="14,0">
-								<TextBlock Grid.Column="0" Classes="colhead" Text="Proto"/>
-								<TextBlock Grid.Column="1" Classes="colhead" Text="Local"/>
-								<TextBlock Classes="colhead c-remote" Text="Remote"/>
-								<TextBlock Grid.Column="3" Classes="colhead" Text="State"/>
-								<TextBlock Classes="colhead c-process" Text="Process"/>
+								<TextBlock Grid.Column="0" Classes="colhead" Text="{DynamicResource Loc.4096274c5918aad2}"/>
+								<TextBlock Grid.Column="1" Classes="colhead" Text="{DynamicResource Loc.8c31e6e7223097e2}"/>
+								<TextBlock Classes="colhead c-remote" Text="{DynamicResource Loc.ffa98e02f7ce33fc}"/>
+								<TextBlock Grid.Column="3" Classes="colhead" Text="{DynamicResource Loc.a3b50c476732c740}"/>
+								<TextBlock Classes="colhead c-process" Text="{DynamicResource Loc.e083bd83e9d3e97e}"/>
 							</Grid>
 							<Border Grid.Row="1" Classes="divider"/>
 							<ItemsControl Grid.Row="2" Classes="table" ItemsSource="{Binding Ports}" IsVisible="{Binding PortsHasRows}">
@@ -805,14 +805,14 @@
 		</TabItem>
 
 		<!-- ============================ ROUTING ============================ -->
-		<TabItem Header="Routing" IsVisible="{Binding ShowRoutesTab}">
+		<TabItem Header="{DynamicResource Loc.bcba696f3eb10053}" IsVisible="{Binding ShowRoutesTab}">
 			<ctl:Deferred><DataTemplate x:DataType="vm:NetworkInfoViewModel">
 			<Grid RowDefinitions="Auto, *" Margin="0,12,0,0">
 				<Grid Grid.Row="0" ColumnDefinitions="*, Auto" ColumnSpacing="12" Margin="0,0,0,12">
 					<StackPanel Grid.Column="0" VerticalAlignment="Center" Spacing="2" Background="Transparent"
-								ToolTip.Tip="This machine's IPv4 routing table (read-only)">
+								ToolTip.Tip="{DynamicResource Loc.fedf794ac79a469d}">
 						<StackPanel Orientation="Horizontal" Spacing="8">
-							<TextBlock Classes="sectionTitle" Text="IPv4 routes" VerticalAlignment="Center"/>
+							<TextBlock Classes="sectionTitle" Text="{DynamicResource Loc.f5432e22cf9105af}" VerticalAlignment="Center"/>
 							<Border Classes="badge" Padding="7,1" IsVisible="{Binding RoutesHasRows}">
 								<TextBlock Text="{Binding Routes.Count}" FontFamily="{StaticResource MonoFont}"/>
 							</Border>
@@ -821,7 +821,7 @@
 					<Button Grid.Column="1" Classes="secondary" Command="{Binding RefreshRoutesCommand}" VerticalAlignment="Center" Padding="12,0">
 						<StackPanel Orientation="Horizontal" Spacing="8">
 							<Path Classes="btnIco" Data="{StaticResource GlyphRefresh}"/>
-							<TextBlock Text="Refresh" VerticalAlignment="Center"/>
+							<TextBlock Text="{DynamicResource Loc.0e91610117029a62}" VerticalAlignment="Center"/>
 						</StackPanel>
 					</Button>
 				</Grid>
@@ -830,10 +830,10 @@
 					<ScrollViewer HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Disabled">
 						<Grid MinWidth="560" Width="{Binding $parent[ScrollViewer].Viewport.Width}" RowDefinitions="Auto, Auto, *">
 							<Grid Grid.Row="0" ColumnDefinitions="*,*,1.2*,64" MinHeight="36" Margin="14,0">
-								<TextBlock Grid.Column="0" Classes="colhead" Text="Destination"/>
-								<TextBlock Grid.Column="1" Classes="colhead" Text="Gateway"/>
-								<TextBlock Grid.Column="2" Classes="colhead" Text="Interface"/>
-								<TextBlock Grid.Column="3" Classes="colhead" Text="Metric"/>
+								<TextBlock Grid.Column="0" Classes="colhead" Text="{DynamicResource Loc.293d404a500f5f9a}"/>
+								<TextBlock Grid.Column="1" Classes="colhead" Text="{DynamicResource Loc.41ed52921661c7f0}"/>
+								<TextBlock Grid.Column="2" Classes="colhead" Text="{DynamicResource Loc.c26b3ed4ce70e202}"/>
+								<TextBlock Grid.Column="3" Classes="colhead" Text="{DynamicResource Loc.2d275a74912cca2e}"/>
 							</Grid>
 							<Border Grid.Row="1" Classes="divider"/>
 							<ItemsControl Grid.Row="2" Classes="table" ItemsSource="{Binding Routes}" IsVisible="{Binding RoutesHasRows}">

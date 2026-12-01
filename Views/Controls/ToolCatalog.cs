@@ -72,7 +72,7 @@ public static class ToolCatalog
                 "Alerts from your own Telegram bot, and alert sounds",
                 "Warns before certificates and domains expire",
                 "Optional checks: DNS answers that change, page text",
-                "Can start with Echoes",
+                "Can start with IT",
             }, "Uptime Kuma, UptimeRobot"),
         new("NETWORK", Diagnose, "Network", "Network", "Adapters, Wi-Fi and routes", "IcoNetwork", false, null,
             new[]
@@ -106,7 +106,7 @@ public static class ToolCatalog
             {
                 "Download, upload, latency and jitter",
                 "Bufferbloat grade: your latency while the line is busy",
-                "Pick the server, or let Echoes choose",
+                "Pick the server, or let IT choose",
                 "Moves on by itself when a server can't be reached",
             }, "Speedtest, fast.com"),
 

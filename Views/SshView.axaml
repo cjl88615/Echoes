@@ -538,7 +538,7 @@
                         <ComboBox x:Name="SshPicker" Classes="field" Grid.Column="0"
                                   ItemsSource="{Binding SavedServers}" SelectedItem="{Binding SelectedServer}"
                                   PlaceholderText="{Binding PickerPlaceholder}" IsEnabled="{Binding CanEditConnection}"
-                                  ToolTip.Tip="Saved servers: picking one fills the connection">
+                                  ToolTip.Tip="{DynamicResource Loc.517b41dfc6ad4e71}">
                             <ComboBox.ItemTemplate>
                                 <DataTemplate x:DataType="helpers:SshServerEntry">
                                     <Grid ColumnDefinitions="Auto, *" ColumnSpacing="8">
@@ -550,15 +550,15 @@
                         </ComboBox>
                         <StackPanel x:Name="SshPickerTools" Orientation="Horizontal" Spacing="6" Margin="6,0,0,0">
                             <Button Classes="icon" Command="{Binding NewServerCommand}" IsEnabled="{Binding CanEditConnection}"
-                                    ToolTip.Tip="New connection (clears the form)" AutomationProperties.Name="New connection">
+                                    ToolTip.Tip="{DynamicResource Loc.8b2bccfa79b5ccf3}" AutomationProperties.Name="{DynamicResource Loc.729bceeec8165d77}">
                                 <Path Classes="glyph" Data="{StaticResource SshIcoPlus}"/>
                             </Button>
                             <Button x:Name="SshSaveServer" Classes="icon" Command="{Binding SaveServerCommand}"
-                                    ToolTip.Tip="{Binding SaveServerTip}" AutomationProperties.Name="Save server">
+                                    ToolTip.Tip="{Binding SaveServerTip}" AutomationProperties.Name="{DynamicResource Loc.726b9af9cb2f0ea8}">
                                 <Path Classes="glyph" Data="{StaticResource SshIcoSave}"/>
                             </Button>
                             <Button Classes="icon dangerIcon" Command="{Binding RequestDeleteServerCommand}"
-                                    ToolTip.Tip="Delete the saved server" AutomationProperties.Name="Delete saved server">
+                                    ToolTip.Tip="{DynamicResource Loc.8c42e448b939a8f0}" AutomationProperties.Name="{DynamicResource Loc.18af7d4e8278034c}">
                                 <Path Classes="glyph" Data="{StaticResource SshIcoTrash}"/>
                             </Button>
                         </StackPanel>
@@ -578,8 +578,8 @@
                     <Border Classes="note danger" IsVisible="{Binding DeleteServerConfirm}">
                         <Grid ColumnDefinitions="*, Auto, Auto" ColumnSpacing="8">
                             <TextBlock Classes="noteText" Text="{Binding DeleteServerPrompt}"/>
-                            <Button Grid.Column="1" Classes="danger" Content="Delete" Command="{Binding ConfirmDeleteServerCommand}"/>
-                            <Button Grid.Column="2" Classes="ghost" Content="Cancel" Command="{Binding CancelDeleteServerCommand}"/>
+                            <Button Grid.Column="1" Classes="danger" Content="{DynamicResource Loc.e2d0a54968ead24e}" Command="{Binding ConfirmDeleteServerCommand}"/>
+                            <Button Grid.Column="2" Classes="ghost" Content="{DynamicResource Loc.19766ed6ccb2f4a3}" Command="{Binding CancelDeleteServerCommand}"/>
                         </Grid>
                     </Border>
                     <TextBlock Classes="note" Text="{Binding ServerNote}" IsVisible="{Binding HasServerNote}"/>
@@ -594,7 +594,7 @@
 
                         <Grid x:Name="SshFHost" ColumnDefinitions="*, 72" ColumnSpacing="10">
                             <StackPanel>
-                                <TextBlock Classes="fieldLabel" Text="Host"/>
+                                <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.4a823118b9ba8baa}"/>
                                 <AutoCompleteBox x:Name="SshHostBox" Classes="field" helpers:InputAssist.SelectAllOnFocus="True" helpers:InputAssist.PasteMode="Host"
                                                  helpers:InputAssist.PasteButton="True" helpers:InputAssist.UserTarget="SshUserBox" helpers:InputAssist.PortTarget="SshPortBox"
                                                  Text="{Binding Host}" ItemsSource="{Binding HostHistory}" FilterMode="ContainsOrdinal" MinimumPrefixLength="0"
@@ -605,7 +605,7 @@
                                 </AutoCompleteBox>
                             </StackPanel>
                             <StackPanel Grid.Column="1">
-                                <TextBlock Classes="fieldLabel" Text="Port"/>
+                                <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.72e9a59f5a1d6289}"/>
                                 <TextBox x:Name="SshPortBox" Classes="field" Text="{Binding Port}" TextInputOptions.ContentType="Digits" PlaceholderText="22">
                                     <TextBox.KeyBindings>
                                         <KeyBinding Gesture="Enter" Command="{Binding ToggleConnectCommand}"/>
@@ -615,7 +615,7 @@
                         </Grid>
 
                         <StackPanel x:Name="SshFUser">
-                            <TextBlock Classes="fieldLabel" Text="User"/>
+                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.b512d97e7cbf97c2}"/>
                             <AutoCompleteBox x:Name="SshUserBox" Classes="field" Text="{Binding Username}" ItemsSource="{Binding UserHistory}"
                                              FilterMode="ContainsOrdinal" MinimumPrefixLength="0" PlaceholderText="User name">
                                 <AutoCompleteBox.KeyBindings>
@@ -625,7 +625,7 @@
                         </StackPanel>
 
                         <StackPanel x:Name="SshFPass">
-                            <TextBlock Classes="fieldLabel" Text="Password"/>
+                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.e7cf3ef4f17c3999}"/>
                             <TextBox Classes="field" Text="{Binding Password}" IsUndoEnabled="False" PasswordChar="*" PlaceholderText="Password">
                                 <TextBox.KeyBindings>
                                     <KeyBinding Gesture="Enter" Command="{Binding ToggleConnectCommand}"/>
@@ -634,25 +634,25 @@
                         </StackPanel>
 
                         <StackPanel x:Name="SshFKey">
-                            <TextBlock Classes="fieldLabel" Text="Private key"/>
+                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.477bf990a2b3a489}"/>
                             <Grid ColumnDefinitions="*, Auto" ColumnSpacing="6">
                                 <TextBox x:Name="SshKeyBox" Classes="field mono" Text="{Binding KeyPath}" PlaceholderText="Optional"
-                                         ToolTip.Tip="OpenSSH, PEM or PuTTY (.ppk) private key, tried before the password. Leave it empty to sign in with the password only.">
+                                         ToolTip.Tip="{DynamicResource Loc.9b8c2635adcbb21d}">
                                     <TextBox.KeyBindings>
                                         <KeyBinding Gesture="Enter" Command="{Binding ToggleConnectCommand}"/>
                                     </TextBox.KeyBindings>
                                 </TextBox>
-                                <Button Grid.Column="1" Classes="icon" Click="OnBrowseKey" ToolTip.Tip="Pick a private key file" AutomationProperties.Name="Pick a private key file">
+                                <Button Grid.Column="1" Classes="icon" Click="OnBrowseKey" ToolTip.Tip="{DynamicResource Loc.f540092ef77422f8}" AutomationProperties.Name="{DynamicResource Loc.f540092ef77422f8}">
                                     <Path Classes="glyph" Data="{StaticResource SshIcoFolder}"/>
                                 </Button>
                             </Grid>
                         </StackPanel>
 
                         <StackPanel x:Name="SshFPhrase">
-                            <TextBlock Classes="fieldLabel" Text="Passphrase"/>
+                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.e7611f0537df5fc5}"/>
                             <TextBox x:Name="SshPhraseBox" Classes="field" Text="{Binding KeyPassphrase}" IsUndoEnabled="False" PasswordChar="*"
                                      PlaceholderText="If the key has one" helpers:InputAssist.PhonePlaceholder="If it has one" IsEnabled="{Binding HasKeyPath}"
-                                     ToolTip.Tip="The private key's passphrase, if it has one">
+                                     ToolTip.Tip="{DynamicResource Loc.714a327f528a8529}">
                                 <TextBox.KeyBindings>
                                     <KeyBinding Gesture="Enter" Command="{Binding ToggleConnectCommand}"/>
                                 </TextBox.KeyBindings>
@@ -660,14 +660,14 @@
                         </StackPanel>
 
                         <StackPanel x:Name="SshFName">
-                            <TextBlock Classes="fieldLabel" Text="Save as"/>
+                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.60af8a30e5e6433d}"/>
                             <TextBox Classes="field" Text="{Binding ServerName}" PlaceholderText="Name" MaxLength="80"
-                                     ToolTip.Tip="A name for the saved server (optional)"/>
+                                     ToolTip.Tip="{DynamicResource Loc.85b78fb764703040}"/>
                         </StackPanel>
 
                         <Grid x:Name="SshFProxy" helpers:Responsive.BreakWidth="420" ColumnDefinitions="Auto, *" RowDefinitions="Auto, Auto">
-                            <CheckBox VerticalAlignment="Center" IsChecked="{Binding ConnectViaProxy}" Content="Via SOCKS5 proxy"
-                                      ToolTip.Tip="Reach the server through a SOCKS5 proxy"/>
+                            <CheckBox VerticalAlignment="Center" IsChecked="{Binding ConnectViaProxy}" Content="{DynamicResource Loc.93bf7eeab3a8a367}"
+                                      ToolTip.Tip="{DynamicResource Loc.7e481247388c9166}"/>
                             <Grid x:Name="SshFProxyFields" ColumnDefinitions="*, 72" ColumnSpacing="10" IsVisible="{Binding ConnectViaProxy}">
                                 <TextBox Classes="field mono" helpers:InputAssist.SelectAllOnFocus="True" Text="{Binding ProxyInHost}" TextInputOptions.ContentType="Url" PlaceholderText="Proxy host"/>
                                 <TextBox Grid.Column="1" Classes="field mono" Text="{Binding ProxyInPort}" TextInputOptions.ContentType="Digits" PlaceholderText="Port"/>
@@ -686,7 +686,7 @@
             <TabControl x:Name="SshTabs" Grid.Row="1" Classes="seg" Padding="0" SelectedIndex="{Binding SelectedTab}">
 
                 <!-- ============ terminal ============ -->
-                <TabItem Header="Terminal">
+                <TabItem Header="{DynamicResource Loc.e0926fdac700b094}">
                     <Border x:Name="SshTerm" Classes="card output" Margin="0,10,0,0" MinHeight="120">
                         <Grid RowDefinitions="*, Auto">
                             <Panel Grid.Row="0">
@@ -699,17 +699,17 @@
                                     <StackPanel Spacing="6" Margin="24" HorizontalAlignment="Center" VerticalAlignment="Center"
                                                 IsVisible="{Binding TerminalOutput, Converter={x:Static StringConverters.IsNullOrEmpty}}">
                                         <Path Classes="emptyIcon" Data="{StaticResource SshIcoTerminal}"/>
-                                        <TextBlock Classes="emptyTitle" Text="Not connected"/>
-                                        <TextBlock Classes="emptyText" Text="Enter a host or pick a saved server, then connect."/>
+                                        <TextBlock Classes="emptyTitle" Text="{DynamicResource Loc.0303e18246708180}"/>
+                                        <TextBlock Classes="emptyText" Text="{DynamicResource Loc.50144a14d23da8f8}"/>
                                     </StackPanel>
                                 </Panel>
                             </Panel>
                             <Border Grid.Row="1" BorderBrush="{DynamicResource Border.Subtle}" BorderThickness="0,1,0,0" Padding="12,10">
                                 <Grid ColumnDefinitions="Auto, *, Auto">
-                                    <TextBlock Grid.Column="0" Classes="prompt" Classes.live="{Binding IsConnected}" Text="&gt;_" Margin="2,0,10,0"/>
+                                    <TextBlock Grid.Column="0" Classes="prompt" Classes.live="{Binding IsConnected}" Text="{DynamicResource Loc.503c7b3151d04796}" Margin="2,0,10,0"/>
                                     <!-- Only usable while a shell is open. -->
                                     <TextBox x:Name="SshCommandBox" Grid.Column="1" Classes="field mono" Text="{Binding CommandInput}" PlaceholderText="Type a command" helpers:InputAssist.PhonePlaceholder="Command"
-                                             IsEnabled="{Binding IsConnected}" ToolTip.Tip="Enter sends it; Up / Down recall earlier commands">
+                                             IsEnabled="{Binding IsConnected}" ToolTip.Tip="{DynamicResource Loc.339ebe2e0c337f42}">
                                         <TextBox.KeyBindings>
                                             <KeyBinding Gesture="Enter" Command="{Binding SendCommandCommand}"/>
                                             <!-- command history, as in a shell: Up = the previous command, Down = the next -->
@@ -721,15 +721,15 @@
                                     <StackPanel x:Name="SshTermKeys" Grid.Column="2" Orientation="Horizontal" Spacing="6" Margin="8,0,0,0"
                                                 IsEnabled="{Binding IsConnected}">
                                         <Button Classes="icon" Focusable="False" Command="{Binding SendInterruptCommand}"
-                                                ToolTip.Tip="Send Ctrl+C (stops the running command)" AutomationProperties.Name="Send Ctrl+C">
-                                            <TextBlock Classes="keyCap" Text="^C"/>
+                                                ToolTip.Tip="{DynamicResource Loc.7ef415f743135721}" AutomationProperties.Name="{DynamicResource Loc.a976ab921ddfb3c2}">
+                                            <TextBlock Classes="keyCap" Text="{DynamicResource Loc.8c14fdf5c613f56e}"/>
                                         </Button>
                                         <Button Classes="icon" Focusable="False" Click="OnHistoryPrevious"
-                                                ToolTip.Tip="Previous command" AutomationProperties.Name="Previous command">
+                                                ToolTip.Tip="{DynamicResource Loc.5ec929b04d9b6dd1}" AutomationProperties.Name="{DynamicResource Loc.5ec929b04d9b6dd1}">
                                             <Path Classes="glyph" Data="{StaticResource SshIcoUp}"/>
                                         </Button>
                                         <Button Classes="icon" Focusable="False" Click="OnHistoryNext"
-                                                ToolTip.Tip="Next command" AutomationProperties.Name="Next command">
+                                                ToolTip.Tip="{DynamicResource Loc.f635dfd3e8fce117}" AutomationProperties.Name="{DynamicResource Loc.f635dfd3e8fce117}">
                                             <Path Classes="glyph" Data="{StaticResource SshIcoDown}"/>
                                         </Button>
                                     </StackPanel>
@@ -740,12 +740,12 @@
                 </TabItem>
 
                 <!-- ============ files (SFTP) ============ -->
-                <TabItem Header="Files">
+                <TabItem Header="{DynamicResource Loc.abc7e9892806b047}">
                     <ctl:Deferred><DataTemplate x:DataType="vm:SshViewModel">
                     <Grid x:Name="SshFilesPane" AttachedToVisualTree="FilesPane_Attached" DetachedFromVisualTree="FilesPane_Detached" helpers:Responsive.BreakWidth="560" RowDefinitions="Auto, Auto, *, Auto" Margin="0,10,0,0">
                         <Grid x:Name="SshFilesBar" helpers:Responsive.BreakWidth="560" ColumnDefinitions="Auto, *, Auto, Auto" RowDefinitions="Auto, Auto">
                             <Button Classes="icon" Command="{Binding FilesUpCommand}" IsEnabled="{Binding IsConnected}"
-                                    ToolTip.Tip="Up one folder" AutomationProperties.Name="Up one folder">
+                                    ToolTip.Tip="{DynamicResource Loc.ef9a7ae0b5bec50e}" AutomationProperties.Name="{DynamicResource Loc.ef9a7ae0b5bec50e}">
                                 <Path Classes="glyph" Data="{StaticResource SshIcoUp}"/>
                             </Button>
                             <TextBox x:Name="SshPathBox" Grid.Column="1" Classes="field mono" Margin="6,0" Text="{Binding FilesPath}"
@@ -755,28 +755,28 @@
                                 </TextBox.KeyBindings>
                             </TextBox>
                             <Button Grid.Column="2" Classes="icon" Command="{Binding FilesRefreshCommand}" IsEnabled="{Binding IsConnected}"
-                                    ToolTip.Tip="Refresh" AutomationProperties.Name="Refresh">
+                                    ToolTip.Tip="{DynamicResource Loc.0e91610117029a62}" AutomationProperties.Name="{DynamicResource Loc.0e91610117029a62}">
                                 <Path Classes="glyph" Data="{StaticResource SshIcoRefresh}"/>
                             </Button>
                             <StackPanel x:Name="SshFActions" Orientation="Horizontal" Spacing="6" IsEnabled="{Binding IsConnected}">
                                 <Button Classes="icon" Command="{Binding StartNewFolderCommand}" IsEnabled="{Binding CanTransfer}"
-                                        ToolTip.Tip="New folder" AutomationProperties.Name="New folder">
+                                        ToolTip.Tip="{DynamicResource Loc.cf28f49ec597a6ed}" AutomationProperties.Name="{DynamicResource Loc.cf28f49ec597a6ed}">
                                     <Path Classes="glyph" Data="{StaticResource SshIcoNewFolder}"/>
                                 </Button>
                                 <Button Classes="icon" Click="OnUpload" IsEnabled="{Binding CanTransfer}"
-                                        ToolTip.Tip="Upload files here" AutomationProperties.Name="Upload">
+                                        ToolTip.Tip="{DynamicResource Loc.deda3a32d8b12f50}" AutomationProperties.Name="{DynamicResource Loc.865e89de78d94c74}">
                                     <Path Classes="glyph" Data="{StaticResource SshIcoUpload}"/>
                                 </Button>
                                 <Button Classes="icon" Click="OnDownload" IsEnabled="{Binding CanDownload}"
-                                        ToolTip.Tip="Download the selected file" AutomationProperties.Name="Download">
+                                        ToolTip.Tip="{DynamicResource Loc.a4541605786ae949}" AutomationProperties.Name="{DynamicResource Loc.d6eafe8235910042}">
                                     <Path Classes="glyph" Data="{StaticResource SshIcoDownload}"/>
                                 </Button>
                                 <Button Classes="icon" Command="{Binding StartRenameCommand}" IsEnabled="{Binding HasSelectedFile}"
-                                        ToolTip.Tip="Rename" AutomationProperties.Name="Rename">
+                                        ToolTip.Tip="{DynamicResource Loc.3064d79a295cefe4}" AutomationProperties.Name="{DynamicResource Loc.3064d79a295cefe4}">
                                     <Path Classes="glyph" Data="{StaticResource SshIcoRename}"/>
                                 </Button>
                                 <Button Classes="icon dangerIcon" Command="{Binding RequestDeleteFileCommand}" IsEnabled="{Binding HasSelectedFile}"
-                                        ToolTip.Tip="Delete" AutomationProperties.Name="Delete">
+                                        ToolTip.Tip="{DynamicResource Loc.e2d0a54968ead24e}" AutomationProperties.Name="{DynamicResource Loc.e2d0a54968ead24e}">
                                     <Path Classes="glyph" Data="{StaticResource SshIcoTrash}"/>
                                 </Button>
                             </StackPanel>
@@ -794,21 +794,21 @@
                                         </TextBox.KeyBindings>
                                     </TextBox>
                                     <Button Grid.Column="2" Classes="primary" Content="{Binding FilesNameAction}" Command="{Binding ConfirmNameCommand}"/>
-                                    <Button Grid.Column="3" Classes="ghost" Content="Cancel" Command="{Binding CancelNameCommand}"/>
+                                    <Button Grid.Column="3" Classes="ghost" Content="{DynamicResource Loc.19766ed6ccb2f4a3}" Command="{Binding CancelNameCommand}"/>
                                 </Grid>
                             </Border>
                             <Border Classes="note danger" Margin="0,8,0,0" IsVisible="{Binding FilesDeleteConfirm}">
                                 <Grid ColumnDefinitions="*, Auto, Auto" ColumnSpacing="8">
                                     <TextBlock Classes="noteText" Text="{Binding FilesDeletePrompt}"/>
-                                    <Button Grid.Column="1" Classes="danger" Content="Delete" Command="{Binding ConfirmDeleteFileCommand}"/>
-                                    <Button Grid.Column="2" Classes="ghost" Content="Cancel" Command="{Binding CancelDeleteFileCommand}"/>
+                                    <Button Grid.Column="1" Classes="danger" Content="{DynamicResource Loc.e2d0a54968ead24e}" Command="{Binding ConfirmDeleteFileCommand}"/>
+                                    <Button Grid.Column="2" Classes="ghost" Content="{DynamicResource Loc.19766ed6ccb2f4a3}" Command="{Binding CancelDeleteFileCommand}"/>
                                 </Grid>
                             </Border>
                             <Border Classes="note warning" Margin="0,8,0,0" IsVisible="{Binding UploadReplaceConfirm}">
                                 <Grid ColumnDefinitions="*, Auto, Auto" ColumnSpacing="8">
                                     <TextBlock Classes="noteText" Text="{Binding UploadReplacePrompt}"/>
-                                    <Button Grid.Column="1" Classes="secondary" Content="Replace" Command="{Binding ConfirmReplaceCommand}"/>
-                                    <Button Grid.Column="2" Classes="ghost" Content="Cancel" Command="{Binding CancelReplaceCommand}"/>
+                                    <Button Grid.Column="1" Classes="secondary" Content="{DynamicResource Loc.95e154398a4bc009}" Command="{Binding ConfirmReplaceCommand}"/>
+                                    <Button Grid.Column="2" Classes="ghost" Content="{DynamicResource Loc.19766ed6ccb2f4a3}" Command="{Binding CancelReplaceCommand}"/>
                                 </Grid>
                             </Border>
                             <Border Classes="note danger" Margin="0,8,0,0" IsVisible="{Binding HasFilesError}">
@@ -822,10 +822,10 @@
                                 <Border BorderBrush="{DynamicResource Border.Subtle}" BorderThickness="0,0,0,1" Padding="12,6">
                                     <Grid ColumnDefinitions="Auto, *, Auto, Auto, Auto" ColumnSpacing="10">
                                         <Border Width="15"/>
-                                        <TextBlock Grid.Column="1" Classes="colHead" Text="Name"/>
-                                        <TextBlock Grid.Column="2" Classes="colHead fCell fSize" Text="Size" FontFamily="{x:Static FontFamily.Default}"/>
-                                        <TextBlock Grid.Column="3" Classes="colHead fCell fMod" Text="Modified" FontFamily="{x:Static FontFamily.Default}"/>
-                                        <TextBlock Grid.Column="4" Classes="colHead fCell fPerm" Text="Permissions" FontFamily="{x:Static FontFamily.Default}"/>
+                                        <TextBlock Grid.Column="1" Classes="colHead" Text="{DynamicResource Loc.dcd1d5223f73b3a9}"/>
+                                        <TextBlock Grid.Column="2" Classes="colHead fCell fSize" Text="{DynamicResource Loc.1af851907331c0ed}" FontFamily="{x:Static FontFamily.Default}"/>
+                                        <TextBlock Grid.Column="3" Classes="colHead fCell fMod" Text="{DynamicResource Loc.e8ce5dcaf408935f}" FontFamily="{x:Static FontFamily.Default}"/>
+                                        <TextBlock Grid.Column="4" Classes="colHead fCell fPerm" Text="{DynamicResource Loc.abccc78cc93c0793}" FontFamily="{x:Static FontFamily.Default}"/>
                                     </Grid>
                                 </Border>
                                 <ListBox x:Name="SshFileList" KeyDown="OnFileListKeyDown" Grid.Row="1" ItemsSource="{Binding FileRows}" SelectedItem="{Binding SelectedFile}"
@@ -855,10 +855,10 @@
                                 <StackPanel Grid.Row="1" Spacing="6" Margin="24" HorizontalAlignment="Center" VerticalAlignment="Center"
                                             IsHitTestVisible="False" IsVisible="{Binding !IsConnected}">
                                     <Path Classes="emptyIcon" Data="{StaticResource SshIcoFolder}"/>
-                                    <TextBlock Classes="emptyTitle" Text="Not connected"/>
-                                    <TextBlock Classes="emptyText" Text="Connect to browse its files over SFTP."/>
+                                    <TextBlock Classes="emptyTitle" Text="{DynamicResource Loc.0303e18246708180}"/>
+                                    <TextBlock Classes="emptyText" Text="{DynamicResource Loc.6f32914e00ed86a3}"/>
                                 </StackPanel>
-                                <TextBlock Grid.Row="1" Classes="emptyText" Margin="24" VerticalAlignment="Center" Text="Loading…"
+                                <TextBlock Grid.Row="1" Classes="emptyText" Margin="24" VerticalAlignment="Center" Text="{DynamicResource Loc.ba3bbbe10d8bef66}"
                                            IsHitTestVisible="False">
                                     <TextBlock.IsVisible>
                                         <MultiBinding Converter="{x:Static BoolConverters.And}">
@@ -867,7 +867,7 @@
                                         </MultiBinding>
                                     </TextBlock.IsVisible>
                                 </TextBlock>
-                                <TextBlock Grid.Row="1" Classes="emptyText" Margin="24" VerticalAlignment="Center" Text="This folder is empty."
+                                <TextBlock Grid.Row="1" Classes="emptyText" Margin="24" VerticalAlignment="Center" Text="{DynamicResource Loc.bd88d713ecd33916}"
                                            IsHitTestVisible="False" IsVisible="{Binding ShowFilesEmpty}"/>
                             </Grid>
                         </Border>
@@ -879,7 +879,7 @@
                                     <TextBlock Classes="status" Text="{Binding TransferText}" Foreground="{DynamicResource Text.Secondary}"/>
                                     <ProgressBar Classes="bar" Value="{Binding TransferPercent}" IsVisible="{Binding !TransferIndeterminate}"/>
                                 </StackPanel>
-                                <Button Grid.Column="1" Classes="ghost" Content="Cancel" Command="{Binding CancelTransferCommand}" VerticalAlignment="Center"/>
+                                <Button Grid.Column="1" Classes="ghost" Content="{DynamicResource Loc.19766ed6ccb2f4a3}" Command="{Binding CancelTransferCommand}" VerticalAlignment="Center"/>
                             </Grid>
                             <TextBlock Classes="status" Text="{Binding FilesInfo}" IsVisible="{Binding !TransferActive}"/>
                         </Panel>
@@ -888,7 +888,7 @@
                 </TabItem>
 
                 <!-- ============ forwarding ============ -->
-                <TabItem Header="Forwarding">
+                <TabItem Header="{DynamicResource Loc.70a938eee307320e}">
                     <ctl:Deferred><DataTemplate x:DataType="vm:SshViewModel">
                     <ScrollViewer x:Name="SshFwdScroll" helpers:Responsive.BreakWidth="560" HorizontalScrollBarVisibility="Disabled" Margin="0,10,0,0">
                     <Grid x:Name="SshFwdGrid" RowDefinitions="Auto, Auto, *" RowSpacing="10">
@@ -898,16 +898,16 @@
                             <StackPanel Spacing="8">
                                 <Grid x:Name="SshDyn" helpers:Responsive.BreakWidth="560" ColumnDefinitions="*, Auto" RowDefinitions="Auto, Auto">
                                     <StackPanel VerticalAlignment="Center">
-                                        <CheckBox Classes="strong" IsChecked="{Binding EnableSocksTunnel}" Content="SOCKS5 tunnel (-D)"
-                                                  ToolTip.Tip="A local SOCKS5 proxy that relays through the server (ssh -D)"/>
+                                        <CheckBox Classes="strong" IsChecked="{Binding EnableSocksTunnel}" Content="{DynamicResource Loc.b4e66af4f5abb9fa}"
+                                                  ToolTip.Tip="{DynamicResource Loc.ca2a3b8b66f322ae}"/>
                                     </StackPanel>
                                     <Grid x:Name="SshDynFields" ColumnDefinitions="*, 72" ColumnSpacing="10" IsEnabled="{Binding CanEditTunnel}">
                                         <StackPanel>
-                                            <TextBlock Classes="fieldLabel" Text="Listen on"/>
+                                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.456c76e629ec5369}"/>
                                             <TextBox Classes="field mono" helpers:InputAssist.SelectAllOnFocus="True" Text="{Binding TunnelHost}" TextInputOptions.ContentType="Url" PlaceholderText="127.0.0.1"/>
                                         </StackPanel>
                                         <StackPanel Grid.Column="1">
-                                            <TextBlock Classes="fieldLabel" Text="Port"/>
+                                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.72e9a59f5a1d6289}"/>
                                             <TextBox Classes="field mono" Text="{Binding TunnelPort}" TextInputOptions.ContentType="Digits" PlaceholderText="Port"/>
                                         </StackPanel>
                                     </Grid>
@@ -925,10 +925,10 @@
                             <StackPanel Spacing="8">
                                 <Grid x:Name="SshFwdAdd" helpers:Responsive.BreakWidth="560" ColumnDefinitions="Auto, *, Auto, *, Auto" RowDefinitions="Auto, Auto, Auto" ColumnSpacing="8">
                                     <StackPanel x:Name="SshFwdKind">
-                                        <TextBlock Classes="fieldLabel" Text="Forward"/>
+                                        <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.f1c65e14817efef2}"/>
                                         <ComboBox Classes="field" SelectedIndex="{Binding NewForwardKind}">
-                                            <ComboBoxItem Content="Local (-L)"/>
-                                            <ComboBoxItem Content="Remote (-R)"/>
+                                            <ComboBoxItem Content="{DynamicResource Loc.3734d9a65361db4a}"/>
+                                            <ComboBoxItem Content="{DynamicResource Loc.57d383669961424d}"/>
                                         </ComboBox>
                                     </StackPanel>
                                     <StackPanel x:Name="SshFwdBind">
@@ -955,7 +955,7 @@
                                     <Button x:Name="SshFwdAddBtn" Classes="secondary" VerticalAlignment="Bottom" Command="{Binding AddForwardCommand}">
                                         <StackPanel Orientation="Horizontal" Spacing="6">
                                             <Path Classes="btnGlyph" Data="{StaticResource SshIcoPlus}"/>
-                                            <TextBlock Text="Add" VerticalAlignment="Center"/>
+                                            <TextBlock Text="{DynamicResource Loc.9fd728c66c9a256b}" VerticalAlignment="Center"/>
                                         </StackPanel>
                                     </Button>
                                 </Grid>
@@ -986,7 +986,7 @@
                                                         </StackPanel>
                                                         <Button Grid.Column="2" Classes="rowBtn" VerticalAlignment="Top"
                                                                 Command="{Binding $parent[UserControl].((vm:SshViewModel)DataContext).RemoveForwardCommand}"
-                                                                CommandParameter="{Binding}" ToolTip.Tip="Remove this forward" AutomationProperties.Name="Remove forward">
+                                                                CommandParameter="{Binding}" ToolTip.Tip="{DynamicResource Loc.a68092d675dc8b5d}" AutomationProperties.Name="{DynamicResource Loc.54436e3289186ea7}">
                                                             <Path Data="{StaticResource SshIcoClose}"/>
                                                         </Button>
                                                     </Grid>
@@ -998,8 +998,8 @@
                                 <StackPanel Spacing="6" Margin="24" HorizontalAlignment="Center" VerticalAlignment="Center"
                                             IsHitTestVisible="False" IsVisible="{Binding !HasForwards}">
                                     <Path Classes="emptyIcon" Data="{StaticResource SshIcoForward}"/>
-                                    <TextBlock Classes="emptyTitle" Text="No port forwards"/>
-                                    <TextBlock Classes="emptyText" Text="Add one above. Forwards run while connected."/>
+                                    <TextBlock Classes="emptyTitle" Text="{DynamicResource Loc.45f3ad8f51aef00b}"/>
+                                    <TextBlock Classes="emptyText" Text="{DynamicResource Loc.82fc7b3565028efe}"/>
                                 </StackPanel>
                             </Panel>
                         </Border>
@@ -1009,7 +1009,7 @@
                 </TabItem>
 
                 <!-- ============ server health ============ -->
-                <TabItem Header="Server">
+                <TabItem Header="{DynamicResource Loc.aef7de28d52977f1}">
                     <ctl:Deferred><DataTemplate x:DataType="vm:SshViewModel">
                     <Grid x:Name="SshServerPane" AttachedToVisualTree="ServerPane_Attached" DetachedFromVisualTree="ServerPane_Detached" helpers:Responsive.BreakWidth="560" Margin="0,10,0,0">
                         <ScrollViewer HorizontalScrollBarVisibility="Disabled" IsVisible="{Binding HasHealth}">
@@ -1024,7 +1024,7 @@
                                             <TextBlock Classes="tileDetail" HorizontalAlignment="Right" Text="{Binding HealthUptime}" Foreground="{DynamicResource Text.Secondary}"/>
                                             <TextBlock Classes="tileDetail" HorizontalAlignment="Right" Text="{Binding HealthUpdated}"/>
                                         </StackPanel>
-                                        <Button Classes="icon" Command="{Binding RefreshHealthCommand}" ToolTip.Tip="Refresh now" AutomationProperties.Name="Refresh">
+                                        <Button Classes="icon" Command="{Binding RefreshHealthCommand}" ToolTip.Tip="{DynamicResource Loc.1486770684670d95}" AutomationProperties.Name="{DynamicResource Loc.0e91610117029a62}">
                                             <Path Classes="glyph" Data="{StaticResource SshIcoRefresh}"/>
                                         </Button>
                                     </StackPanel>
@@ -1033,7 +1033,7 @@
                                 <UniformGrid x:Name="SshTiles" Margin="0,0,-8,-8">
                                     <Border Classes="card tile">
                                         <StackPanel Spacing="3">
-                                            <TextBlock Classes="tileLabel" Text="CPU"/>
+                                            <TextBlock Classes="tileLabel" Text="{DynamicResource Loc.db9a4c7d4c195ebf}"/>
                                             <TextBlock Classes="tileValue" Text="{Binding CpuText}"/>
                                             <ProgressBar Classes="bar" Classes.high="{Binding CpuHigh}" Value="{Binding CpuPercent}"/>
                                             <TextBlock Classes="tileDetail" Text="{Binding CpuDetail}"/>
@@ -1041,14 +1041,14 @@
                                     </Border>
                                     <Border Classes="card tile">
                                         <StackPanel Spacing="3">
-                                            <TextBlock Classes="tileLabel" Text="Load"/>
+                                            <TextBlock Classes="tileLabel" Text="{DynamicResource Loc.8a6bdb6b18da586f}"/>
                                             <TextBlock Classes="tileValue mono" FontFamily="{StaticResource MonoFont}" Text="{Binding LoadText}"/>
                                             <TextBlock Classes="tileDetail" Text="{Binding LoadDetail}"/>
                                         </StackPanel>
                                     </Border>
                                     <Border Classes="card tile">
                                         <StackPanel Spacing="3">
-                                            <TextBlock Classes="tileLabel" Text="Memory"/>
+                                            <TextBlock Classes="tileLabel" Text="{DynamicResource Loc.c3963aedaac6c83c}"/>
                                             <TextBlock Classes="tileValue" Text="{Binding MemText}"/>
                                             <ProgressBar Classes="bar" Classes.high="{Binding MemHigh}" Value="{Binding MemPercent}"/>
                                             <TextBlock Classes="tileDetail" Text="{Binding MemDetail}"/>
@@ -1056,7 +1056,7 @@
                                     </Border>
                                     <Border Classes="card tile">
                                         <StackPanel Spacing="3">
-                                            <TextBlock Classes="tileLabel" Text="Swap"/>
+                                            <TextBlock Classes="tileLabel" Text="{DynamicResource Loc.6ec282d40a8a71fe}"/>
                                             <TextBlock Classes="tileValue" Text="{Binding SwapText}"/>
                                             <ProgressBar Classes="bar" Classes.warn="{Binding SwapHigh}" Value="{Binding SwapPercent}"/>
                                             <TextBlock Classes="tileDetail" Text="{Binding SwapDetail}"/>
@@ -1069,7 +1069,7 @@
                                 <Grid x:Name="SshLists" helpers:Responsive.BreakWidth="560" ColumnDefinitions="*, *" RowDefinitions="Auto, Auto">
                                     <Border x:Name="SshDiskCard" Classes="card" Padding="12,10">
                                         <StackPanel Spacing="8">
-                                            <TextBlock Classes="cardHeader" Margin="0" Text="Disks"/>
+                                            <TextBlock Classes="cardHeader" Margin="0" Text="{DynamicResource Loc.7d48657c36cd174f}"/>
                                             <ItemsControl ItemsSource="{Binding Disks}">
                                                 <ItemsControl.ItemTemplate>
                                                     <DataTemplate x:DataType="vm:SshDiskRow">
@@ -1088,13 +1088,13 @@
                                     </Border>
                                     <Border x:Name="SshProcCard" Classes="card" Padding="12,10">
                                         <StackPanel Spacing="6">
-                                            <TextBlock Classes="cardHeader" Margin="0" Text="Top processes (CPU)"/>
+                                            <TextBlock Classes="cardHeader" Margin="0" Text="{DynamicResource Loc.667b1d2439d45d25}"/>
                                             <Grid ColumnDefinitions="48, 64, 40, 40, *" ColumnSpacing="6">
-                                                <TextBlock Classes="colHead" Text="PID"/>
-                                                <TextBlock Grid.Column="1" Classes="colHead" Text="User"/>
-                                                <TextBlock Grid.Column="2" Classes="colHead" Text="CPU%" TextAlignment="Right"/>
-                                                <TextBlock Grid.Column="3" Classes="colHead" Text="MEM%" TextAlignment="Right"/>
-                                                <TextBlock Grid.Column="4" Classes="colHead" Text="Command"/>
+                                                <TextBlock Classes="colHead" Text="{DynamicResource Loc.3f302a2a7158a024}"/>
+                                                <TextBlock Grid.Column="1" Classes="colHead" Text="{DynamicResource Loc.b512d97e7cbf97c2}"/>
+                                                <TextBlock Grid.Column="2" Classes="colHead" Text="{DynamicResource Loc.15f303d8c29e16b0}" TextAlignment="Right"/>
+                                                <TextBlock Grid.Column="3" Classes="colHead" Text="{DynamicResource Loc.24c2d793d71b0ab3}" TextAlignment="Right"/>
+                                                <TextBlock Grid.Column="4" Classes="colHead" Text="{DynamicResource Loc.713166971d730f81}"/>
                                             </Grid>
                                             <ItemsControl ItemsSource="{Binding Processes}">
                                                 <ItemsControl.ItemTemplate>
@@ -1119,10 +1119,10 @@
                         <Border Classes="card output" IsVisible="{Binding !HasHealth}">
                             <StackPanel Spacing="6" Margin="24" HorizontalAlignment="Center" VerticalAlignment="Center">
                                 <Path Classes="emptyIcon" Data="{StaticResource SshIcoServer}"/>
-                                <TextBlock Classes="emptyTitle" Text="Not connected" IsVisible="{Binding !IsConnected}"/>
+                                <TextBlock Classes="emptyTitle" Text="{DynamicResource Loc.0303e18246708180}" IsVisible="{Binding !IsConnected}"/>
                                 <TextBlock Classes="emptyText" IsVisible="{Binding !IsConnected}"
-                                           Text="Connect to see CPU, memory, disks and top processes. Nothing is installed."/>
-                                <TextBlock Classes="emptyText" Text="Reading the server's status…">
+                                           Text="{DynamicResource Loc.45c7f7be78833f38}"/>
+                                <TextBlock Classes="emptyText" Text="{DynamicResource Loc.4601d742e4a6db53}">
                                     <TextBlock.IsVisible>
                                         <MultiBinding Converter="{x:Static BoolConverters.And}">
                                             <Binding Path="IsConnected"/>

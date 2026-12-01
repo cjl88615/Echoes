@@ -1,0 +1,45 @@
+{
+  "phase": "restore-en",
+  "pid": 1819682,
+  "passed": 7,
+  "failed": 0,
+  "total": 7,
+  "results": [
+    {
+      "name": "embedded-catalog-nonempty",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "all-embedded-resources-en",
+      "status": "PASS",
+      "detail": 1707
+    },
+    {
+      "name": "saved-language-restore-en",
+      "status": "PASS",
+      "detail": "en"
+    },
+    {
+      "name": "profile-isolation",
+      "status": "PASS",
+      "detail": "/root/taliabudrive/\u667A\u80FD\u4F53\u5DE5\u4F5C\u53F0/Hermes31/Workspaces/IT-Android/ui-checks/tools/IT.UiChecks/evidence/20261201T135624685617Z/isolated-profile"
+    },
+    {
+      "name": "real-shell-and-about",
+      "status": "PASS",
+      "detail": 22
+    },
+    {
+      "name": "restored-control-label",
+      "status": "PASS",
+      "detail": "Ping"
+    },
+    {
+      "name": "profile-language-durable",
+      "status": "PASS",
+      "detail": "zh-CN"
+    }
+  ],
+  "limits": "Headless Linux: not Android device/font/touch acceptance; network namespace isolated; App startup services skipped; updater state held Checking."
+}

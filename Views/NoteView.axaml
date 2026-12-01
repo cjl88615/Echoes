@@ -196,13 +196,13 @@
                     <Border Classes="hero accent">
                         <Path Classes="ico" Data="{StaticResource NoteHeroLock}"/>
                     </Border>
-                    <TextBlock Classes="sectionTitle" Text="Your notes are locked"
+                    <TextBlock Classes="sectionTitle" Text="{DynamicResource Loc.df0058f5a2adbef0}"
                                HorizontalAlignment="Center" TextAlignment="Center" TextWrapping="Wrap" Margin="0,12,0,0"/>
-                    <TextBlock Text="Enter your master key to open them."
+                    <TextBlock Text="{DynamicResource Loc.47bc5441af3fce30}"
                                FontSize="{StaticResource Font.Body}" Foreground="{DynamicResource Text.Secondary}"
                                HorizontalAlignment="Center" TextAlignment="Center" TextWrapping="Wrap" Margin="0,6,0,0"/>
 
-                    <TextBlock Classes="fieldLabel" Text="Master key" Margin="2,22,0,6"/>
+                    <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.5a42a98288604412}" Margin="2,22,0,6"/>
                     <TextBox Classes="field" Text="{Binding MasterKey}" IsUndoEnabled="False" PasswordChar="●" PlaceholderText="Master key">
                         <TextBox.KeyBindings>
                             <KeyBinding Command="{Binding UnlockCommand}" Gesture="Enter"/>
@@ -223,7 +223,7 @@
 
                     <Border Classes="divider" Margin="0,22,0,14"/>
                     <TextBlock Classes="muted" FontSize="{StaticResource Font.Small}" TextWrapping="Wrap" LineHeight="18"
-                               Text="Encrypted on this device (AES-256-GCM). First time? The key you enter becomes your master key and can't be recovered."/>
+                               Text="{DynamicResource Loc.4d09fb359c1a67c2}"/>
                 </StackPanel>
             </Border>
         </ScrollViewer>
@@ -314,7 +314,7 @@
                             <Path Classes="glyph" Data="{StaticResource NoteGlyphSearch}" Margin="12,0,0,0"/>
                         </TextBox.InnerLeftContent>
                         <TextBox.InnerRightContent>
-                            <TextBlock Text="{Binding FilteredNotes.Count}" ToolTip.Tip="Notes shown"
+                            <TextBlock Text="{Binding FilteredNotes.Count}" ToolTip.Tip="{DynamicResource Loc.bc9b9eab6cb2ca2b}"
                                        FontSize="{StaticResource Font.Small}" Foreground="{DynamicResource Text.Muted}"
                                        VerticalAlignment="Center" Margin="0,0,12,0"/>
                         </TextBox.InnerRightContent>
@@ -324,16 +324,16 @@
                 <!-- actions -->
                 <Grid x:Name="ActionsCell" ColumnDefinitions="*, Auto, Auto" ColumnSpacing="8">
                     <Button Grid.Column="1" Classes="secondary" Command="{Binding LockAppCommand}"
-                            ToolTip.Tip="Lock notes (also locks the Cloudflare vault)">
+                            ToolTip.Tip="{DynamicResource Loc.fdb4d3857e938dd6}">
                         <StackPanel Orientation="Horizontal" Spacing="8">
                             <Path Classes="glyph" Data="{StaticResource NoteGlyphLock}"/>
-                            <TextBlock Text="Lock" VerticalAlignment="Center"/>
+                            <TextBlock Text="{DynamicResource Loc.db44b8db4f05d720}" VerticalAlignment="Center"/>
                         </StackPanel>
                     </Button>
                     <Button Grid.Column="2" Classes="primary" Command="{Binding AddNoteCommand}">
                         <StackPanel Orientation="Horizontal" Spacing="6">
                             <Path Classes="glyph" Data="{StaticResource NoteGlyphPlus}"/>
-                            <TextBlock Text="New note" VerticalAlignment="Center"/>
+                            <TextBlock Text="{DynamicResource Loc.76ea482f843e76e4}" VerticalAlignment="Center"/>
                         </StackPanel>
                     </Button>
                 </Grid>
@@ -354,7 +354,7 @@
                                                 <TextBlock Classes="noteTitle" Text="{Binding Title}"/>
                                                 <TextBlock Classes="notePreview" Text="{Binding Preview}"
                                                            IsVisible="{Binding Content, Converter={x:Static StringConverters.IsNotNullOrEmpty}}"/>
-                                                <TextBlock Classes="noteEmpty" Text="Empty note"
+                                                <TextBlock Classes="noteEmpty" Text="{DynamicResource Loc.9cd41f71ef9bbb82}"
                                                            IsVisible="{Binding Content, Converter={x:Static StringConverters.IsNullOrEmpty}}"/>
                                             </StackPanel>
                                         </Border>
@@ -363,21 +363,21 @@
                                             Command="{Binding $parent[UserControl].((vm:NoteViewModel)DataContext).RequestDeleteNoteCommand}"
                                             CommandParameter="{Binding}"
                                             IsVisible="{Binding !PendingDelete}"
-                                            ToolTip.Tip="Delete note" AutomationProperties.Name="Delete note">
+                                            ToolTip.Tip="{DynamicResource Loc.b80e4f44233ee2d0}" AutomationProperties.Name="{DynamicResource Loc.b80e4f44233ee2d0}">
                                         <Path Classes="glyph" Data="{StaticResource NoteGlyphTrash}"/>
                                     </Button>
 
                                     <!-- Inline delete confirmation -->
                                     <Border Classes="confirm" IsVisible="{Binding PendingDelete}">
                                         <Grid ColumnDefinitions="*, Auto" ColumnSpacing="8">
-                                            <TextBlock Text="Delete this note?" VerticalAlignment="Center" TextWrapping="Wrap"
+                                            <TextBlock Text="{DynamicResource Loc.f8069d7e032f9f29}" VerticalAlignment="Center" TextWrapping="Wrap"
                                                        FontSize="{StaticResource Font.Body}" FontWeight="SemiBold"
                                                        Foreground="{DynamicResource Text.Primary}"/>
                                             <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="6" VerticalAlignment="Center">
-                                                <Button Classes="secondary" Content="Cancel"
+                                                <Button Classes="secondary" Content="{DynamicResource Loc.19766ed6ccb2f4a3}"
                                                         Command="{Binding $parent[UserControl].((vm:NoteViewModel)DataContext).CancelDeleteNoteCommand}"
                                                         CommandParameter="{Binding}"/>
-                                                <Button Classes="danger" Content="Delete"
+                                                <Button Classes="danger" Content="{DynamicResource Loc.e2d0a54968ead24e}"
                                                         Command="{Binding $parent[UserControl].((vm:NoteViewModel)DataContext).DeleteNoteCommand}"
                                                         CommandParameter="{Binding}"/>
                                             </StackPanel>
@@ -393,16 +393,16 @@
                             CornerRadius="10" BorderThickness="1" BorderBrush="{DynamicResource Border.Default}">
                         <Panel>
                             <StackPanel IsVisible="{Binding !Notes.Count}" Spacing="4">
-                                <TextBlock Text="No notes yet" HorizontalAlignment="Center" FontSize="{StaticResource Font.Body}"
+                                <TextBlock Text="{DynamicResource Loc.a092ad6b8be0202c}" HorizontalAlignment="Center" FontSize="{StaticResource Font.Body}"
                                            FontWeight="SemiBold" Foreground="{DynamicResource Text.Secondary}"/>
-                                <TextBlock Text="Press New note to write one." HorizontalAlignment="Center"
+                                <TextBlock Text="{DynamicResource Loc.09051a9765dd3f45}" HorizontalAlignment="Center"
                                            TextAlignment="Center" TextWrapping="Wrap"
                                            FontSize="{StaticResource Font.Small}" Foreground="{DynamicResource Text.Muted}"/>
                             </StackPanel>
                             <StackPanel IsVisible="{Binding !!Notes.Count}" Spacing="4">
-                                <TextBlock Text="No matching notes" HorizontalAlignment="Center" FontSize="{StaticResource Font.Body}"
+                                <TextBlock Text="{DynamicResource Loc.5a859d101f66c227}" HorizontalAlignment="Center" FontSize="{StaticResource Font.Body}"
                                            FontWeight="SemiBold" Foreground="{DynamicResource Text.Secondary}"/>
-                                <TextBlock Text="Try a different search." HorizontalAlignment="Center"
+                                <TextBlock Text="{DynamicResource Loc.2e6d79de50dc4cdb}" HorizontalAlignment="Center"
                                            TextAlignment="Center" TextWrapping="Wrap"
                                            FontSize="{StaticResource Font.Small}" Foreground="{DynamicResource Text.Muted}"/>
                             </StackPanel>
@@ -418,16 +418,16 @@
                                 <TextBox Grid.Column="0" Classes="field" Text="{Binding SelectedNote.Title, FallbackValue=''}"
                                          FontSize="{StaticResource Font.Title}" FontWeight="SemiBold" PlaceholderText="Title"/>
                                 <Button Grid.Column="1" Classes="secondary" Command="{Binding BackToListCommand}"
-                                        ToolTip.Tip="Save and close this note">
+                                        ToolTip.Tip="{DynamicResource Loc.a44a5f94e388a967}">
                                     <StackPanel Orientation="Horizontal" Spacing="6">
                                         <Path Classes="glyph" Data="{StaticResource NoteGlyphCheck}"/>
-                                        <TextBlock Text="Done" VerticalAlignment="Center"/>
+                                        <TextBlock Text="{DynamicResource Loc.11a6767d5674c7e4}" VerticalAlignment="Center"/>
                                     </StackPanel>
                                 </Button>
                             </Grid>
                             <TextBlock DockPanel.Dock="Bottom" Classes="muted" FontSize="{StaticResource Font.Small}"
                                        TextWrapping="Wrap" Margin="2,10,0,0"
-                                       Text="Saved and encrypted automatically."/>
+                                       Text="{DynamicResource Loc.0c674a9ec73f497e}"/>
                             <TextBox Classes="field multiline" Text="{Binding SelectedNote.Content, FallbackValue=''}"
                                      AcceptsReturn="True" TextWrapping="Wrap"
                                      FontFamily="{StaticResource MonoFont}" FontSize="{StaticResource Font.Body}"
@@ -440,8 +440,8 @@
                             <Border Classes="hero">
                                 <Path Classes="ico" Data="{StaticResource IcoNotes}"/>
                             </Border>
-                            <TextBlock Classes="sectionTitle" Text="No note open" HorizontalAlignment="Center" Margin="0,14,0,0"/>
-                            <TextBlock Text="Pick a note or create a new one."
+                            <TextBlock Classes="sectionTitle" Text="{DynamicResource Loc.39f64f2a9cc76e40}" HorizontalAlignment="Center" Margin="0,14,0,0"/>
+                            <TextBlock Text="{DynamicResource Loc.76d8a2e3a813a704}"
                                        FontSize="{StaticResource Font.Body}" Foreground="{DynamicResource Text.Muted}"
                                        HorizontalAlignment="Center" TextAlignment="Center" TextWrapping="Wrap" Margin="0,6,0,0"/>
                         </StackPanel>

@@ -498,11 +498,11 @@
                         <Panel x:Name="SkModesWrap" helpers:Responsive.BreakWidth="440">
                             <TabControl x:Name="SkModes" Classes="seg modes" Padding="0"
                                         SelectedIndex="{Binding ModeIndex}" IsEnabled="{Binding IsIdle}">
-                                <TabItem Header="TCP client"/>
-                                <TabItem Header="TCP server"/>
-                                <TabItem Header="UDP client"/>
-                                <TabItem Header="UDP server"/>
-                                <TabItem Header="WebSocket"/>
+                                <TabItem Header="{DynamicResource Loc.df06c9d9008f6eff}"/>
+                                <TabItem Header="{DynamicResource Loc.a3a323081189783a}"/>
+                                <TabItem Header="{DynamicResource Loc.c9dc2fd33df95286}"/>
+                                <TabItem Header="{DynamicResource Loc.b81362a37f63efc3}"/>
+                                <TabItem Header="{DynamicResource Loc.2adc1280d346d502}"/>
                             </TabControl>
                         </Panel>
                     </Panel>
@@ -511,7 +511,7 @@
                     <Grid x:Name="SkWs" helpers:Responsive.BreakWidth="560" IsVisible="{Binding IsWsMode}"
                           ColumnDefinitions="*, Auto" RowDefinitions="Auto, Auto">
                         <StackPanel x:Name="SkWsUrl">
-                            <TextBlock Classes="fieldLabel" Text="URL"/>
+                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.e7a241debad56609}"/>
                             <AutoCompleteBox x:Name="WsUrlBox" Classes="field"
                                              helpers:InputAssist.SelectAllOnFocus="True" helpers:InputAssist.PasteMode="Text"
                                              helpers:InputAssist.PasteButton="True"
@@ -519,7 +519,7 @@
                                              FilterMode="ContainsOrdinal" MinimumPrefixLength="0"
                                              FontFamily="{StaticResource MonoFont}" IsEnabled="{Binding IsIdle}"
                                              PlaceholderText="wss://example.com/socket"
-                                             ToolTip.Tip="A ws:// or wss:// URL (http:// and https:// work too)">
+                                             ToolTip.Tip="{DynamicResource Loc.cb0150a1d930e9b5}">
                                 <AutoCompleteBox.KeyBindings>
                                     <KeyBinding Gesture="Enter" Command="{Binding ToggleSessionCommand}"/>
                                 </AutoCompleteBox.KeyBindings>
@@ -528,10 +528,10 @@
                         <Grid x:Name="SkWsRest" ColumnDefinitions="Auto, Auto, *">
                             <Button Grid.Column="0" Classes="secondary hideRunning" Content="{Binding WsOptionsLabel}"
                                     Command="{Binding ToggleWsOptionsCommand}"
-                                    ToolTip.Tip="Subprotocols, request headers and a proxy"/>
-                            <Button Grid.Column="1" Classes="secondary" Content="Ping" IsVisible="{Binding IsActive}"
+                                    ToolTip.Tip="{DynamicResource Loc.5f28a5e35a1da075}"/>
+                            <Button Grid.Column="1" Classes="secondary" Content="{DynamicResource Loc.6a4c3a4483b04488}" IsVisible="{Binding IsActive}"
                                     IsEnabled="{Binding CanPing}" Command="{Binding PingCommand}"
-                                    ToolTip.Tip="Send a ping frame — the pong shows the round trip"/>
+                                    ToolTip.Tip="{DynamicResource Loc.6effbf6731c1ce1c}"/>
                             <Button Grid.Column="2" Classes="toggle go" Classes.active="{Binding IsRunning}"
                                     Command="{Binding ToggleSessionCommand}">
                                 <TextBlock Text="{Binding ActionText}" HorizontalAlignment="Center"/>
@@ -547,20 +547,20 @@
                             </MultiBinding>
                         </Grid.IsVisible>
                         <StackPanel x:Name="SkWsProto" Grid.Row="0" Grid.Column="0">
-                            <TextBlock Classes="fieldLabel" Text="Subprotocols"/>
+                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.28502371580918f3}"/>
                             <TextBox Classes="field mono" Text="{Binding WsSubprotocols}" PlaceholderText="e.g. graphql-ws, chat"
-                                     ToolTip.Tip="Optional, comma-separated (Sec-WebSocket-Protocol)"/>
+                                     ToolTip.Tip="{DynamicResource Loc.d3f412abaa26f69e}"/>
                         </StackPanel>
                         <StackPanel x:Name="SkWsProxy">
-                            <TextBlock Classes="fieldLabel" Text="Proxy"/>
+                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.a68ee4167406a050}"/>
                             <TextBox Classes="field mono" Text="{Binding WsProxy}" TextInputOptions.ContentType="Url" PlaceholderText="e.g. 127.0.0.1:8080"
-                                     ToolTip.Tip="Optional HTTP (CONNECT) or SOCKS5 proxy. user:password@ in front of the host signs in."/>
+                                     ToolTip.Tip="{DynamicResource Loc.89871f79a22d5653}"/>
                         </StackPanel>
                         <StackPanel Grid.Row="2" Grid.Column="0" Grid.ColumnSpan="2" Margin="0,10,0,0">
-                            <TextBlock Classes="fieldLabel" Text="Headers"/>
+                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.194e9fe656a1bcab}"/>
                             <TextBox Classes="field multiline headers" Text="{Binding WsHeaders}" AcceptsReturn="True" TextWrapping="NoWrap"
                                      PlaceholderText="Origin: https://example.com&#10;Authorization: Bearer …"
-                                     ToolTip.Tip="Request headers, one per line"/>
+                                     ToolTip.Tip="{DynamicResource Loc.e6c1df1b06a07556}"/>
                         </StackPanel>
                     </Grid>
 
@@ -568,7 +568,7 @@
                     <Grid x:Name="SkClient" helpers:Responsive.BreakWidth="560" IsVisible="{Binding IsClientMode}"
                           ColumnDefinitions="*, Auto" RowDefinitions="Auto, Auto">
                         <StackPanel x:Name="SkHost">
-                            <TextBlock Classes="fieldLabel" Text="Host"/>
+                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.4a823118b9ba8baa}"/>
                             <AutoCompleteBox x:Name="HostBox" Classes="field"
                                              helpers:InputAssist.SelectAllOnFocus="True" helpers:InputAssist.PasteMode="Host"
                                              helpers:InputAssist.PasteButton="True" helpers:InputAssist.PortTarget="PortBox"
@@ -584,7 +584,7 @@
                         </StackPanel>
                         <Grid x:Name="SkClientRest" ColumnDefinitions="Auto, Auto, *">
                             <StackPanel Grid.Column="0" Classes="hideRunning" Width="88" Margin="0,0,8,0">
-                                <TextBlock Classes="fieldLabel" Text="Port"/>
+                                <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.72e9a59f5a1d6289}"/>
                                 <TextBox x:Name="PortBox" Classes="field mono" Text="{Binding Port}" TextInputOptions.ContentType="Digits" PlaceholderText="Port"
                                          helpers:InputAssist.SelectAllOnFocus="True" IsEnabled="{Binding IsIdle}">
                                     <TextBox.KeyBindings>
@@ -593,9 +593,9 @@
                                 </TextBox>
                             </StackPanel>
                             <Panel Grid.Column="1" Classes="hideRunning">
-                                <CheckBox Classes="tls" Content="TLS" IsChecked="{Binding UseTls}"
+                                <CheckBox Classes="tls" Content="{DynamicResource Loc.d1c18ec0b1092683}" IsChecked="{Binding UseTls}"
                                           IsVisible="{Binding IsTcpClientMode}" IsEnabled="{Binding IsIdle}"
-                                          ToolTip.Tip="Wrap the connection in TLS (like openssl s_client). Certificate problems are shown, never silently accepted."/>
+                                          ToolTip.Tip="{DynamicResource Loc.35b2ad1efd216023}"/>
                             </Panel>
                             <Button Grid.Column="2" Classes="toggle go" Classes.active="{Binding IsRunning}"
                                     Command="{Binding ToggleSessionCommand}">
@@ -608,10 +608,10 @@
                     <Grid x:Name="SkServer" helpers:Responsive.BreakWidth="560" IsVisible="{Binding IsServerMode}"
                           ColumnDefinitions="*, Auto" RowDefinitions="Auto, Auto">
                         <StackPanel x:Name="SkBind">
-                            <TextBlock Classes="fieldLabel" Text="Listen on"/>
+                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.456c76e629ec5369}"/>
                             <ComboBox x:Name="BindBox" Classes="field" ItemsSource="{Binding BindOptions}" SelectedItem="{Binding SelectedBind}"
                                       IsEnabled="{Binding IsIdle}"
-                                      ToolTip.Tip="All interfaces = reachable from other devices on your network; this device only = 127.0.0.1">
+                                      ToolTip.Tip="{DynamicResource Loc.2a87c5b9e1b1ef72}">
                                 <ComboBox.ItemTemplate>
                                     <DataTemplate x:DataType="vm:BindOption">
                                         <TextBlock Text="{Binding Label}" TextTrimming="CharacterEllipsis"/>
@@ -621,7 +621,7 @@
                         </StackPanel>
                         <Grid x:Name="SkServerRest" ColumnDefinitions="Auto, *">
                             <StackPanel Grid.Column="0" Classes="hideRunning" Width="88" Margin="0,0,8,0">
-                                <TextBlock Classes="fieldLabel" Text="Port"/>
+                                <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.72e9a59f5a1d6289}"/>
                                 <TextBox Classes="field mono" Text="{Binding ListenPort}" TextInputOptions.ContentType="Digits" PlaceholderText="Port"
                                          helpers:InputAssist.SelectAllOnFocus="True" IsEnabled="{Binding IsIdle}">
                                     <TextBox.KeyBindings>
@@ -653,18 +653,18 @@
                         </Grid>
                         <StackPanel x:Name="SkTools" Orientation="Horizontal" Spacing="6" VerticalAlignment="Center">
                             <TabControl Classes="seg view" Padding="0" SelectedIndex="{Binding ViewIndex}" VerticalAlignment="Center"
-                                        ToolTip.Tip="Show data as text (binary data as hex), as a hex dump, or both">
-                                <TabItem Header="Text"/>
-                                <TabItem Header="Hex"/>
-                                <TabItem Header="Both"/>
+                                        ToolTip.Tip="{DynamicResource Loc.63c785c5d90e4b0c}">
+                                <TabItem Header="{DynamicResource Loc.71988c4d8e0803ba}"/>
+                                <TabItem Header="{DynamicResource Loc.69493e6f1a6957ca}"/>
+                                <TabItem Header="{DynamicResource Loc.b6c1d862f9f75ec3}"/>
                             </TabControl>
-                            <Button Classes="icon" Command="{Binding CopyTranscriptCommand}" ToolTip.Tip="Copy the transcript">
+                            <Button Classes="icon" Command="{Binding CopyTranscriptCommand}" ToolTip.Tip="{DynamicResource Loc.08d93e54ea788c36}">
                                 <Path Classes="glyph" Data="{StaticResource SkIcoCopy}"/>
                             </Button>
-                            <Button Classes="icon" Click="OnSaveClick" ToolTip.Tip="Save the transcript to a file">
+                            <Button Classes="icon" Click="OnSaveClick" ToolTip.Tip="{DynamicResource Loc.64cc055d865580c5}">
                                 <Path Classes="glyph" Data="{StaticResource SkIcoSave}"/>
                             </Button>
-                            <Button Classes="icon" Command="{Binding ClearCommand}" ToolTip.Tip="Clear the transcript and counters">
+                            <Button Classes="icon" Command="{Binding ClearCommand}" ToolTip.Tip="{DynamicResource Loc.25f75519894056ac}">
                                 <Path Classes="glyph" Data="{StaticResource SkIcoClear}"/>
                             </Button>
                         </StackPanel>
@@ -695,14 +695,14 @@
                                                 </StackPanel>
                                                 <StackPanel Classes="note" Spacing="6" IsVisible="{Binding IsNote}">
                                                     <SelectableTextBlock Classes="msg" Text="{Binding Message}"/>
-                                                    <Button Classes="secondary" Content="Connect anyway" HorizontalAlignment="Left"
+                                                    <Button Classes="secondary" Content="{DynamicResource Loc.3e3d60462a07742b}" HorizontalAlignment="Left"
                                                             IsVisible="{Binding HasAction}"
                                                             Command="{Binding $parent[ItemsControl].((vm:SocketViewModel)DataContext).ConnectAnywayCommand}"
                                                             CommandParameter="{Binding}"
-                                                            ToolTip.Tip="Connect again, trusting exactly this certificate — for this connection only"/>
-                                                    <Button x:Name="ShowAnswerBtn" Classes="secondary" Content="Show the answer" HorizontalAlignment="Left"
+                                                            ToolTip.Tip="{DynamicResource Loc.e4de10471386feb2}"/>
+                                                    <Button x:Name="ShowAnswerBtn" Classes="secondary" Content="{DynamicResource Loc.06e3709a9e8abaa3}" HorizontalAlignment="Left"
                                                             IsVisible="{Binding HasResponse}" Click="OnShowResponse"
-                                                            ToolTip.Tip="What the server sent back instead of switching to WebSocket: its status, headers and body"/>
+                                                            ToolTip.Tip="{DynamicResource Loc.9c02edd144f39146}"/>
                                                 </StackPanel>
                                             </Grid>
                                         </Border>
@@ -744,7 +744,7 @@
                                                     </StackPanel>
                                                     <Button Grid.Column="1" Classes="rowBtn" IsVisible="{Binding CanDisconnect}"
                                                             Command="{Binding $parent[ListBox].((vm:SocketViewModel)DataContext).DisconnectPeerCommand}"
-                                                            CommandParameter="{Binding}" ToolTip.Tip="Disconnect this client">
+                                                            CommandParameter="{Binding}" ToolTip.Tip="{DynamicResource Loc.02ede025e92d8592}">
                                                         <Path Data="{StaticResource SkIcoClose}"/>
                                                     </Button>
                                                 </Grid>
@@ -764,7 +764,7 @@
                             <!-- phone, server modes: who the message goes to -->
                             <Panel x:Name="SkTargetWrap" Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="4">
                                 <Grid IsVisible="{Binding IsServerMode}" ColumnDefinitions="Auto, *, Auto" ColumnSpacing="8" Margin="0,0,0,8">
-                                    <TextBlock Classes="fieldLabel" Text="To" VerticalAlignment="Center" Margin="2,0,0,0"/>
+                                    <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.f4b06ef6d3c81436}" VerticalAlignment="Center" Margin="2,0,0,0"/>
                                     <ComboBox Grid.Column="1" Classes="field" ItemsSource="{Binding Peers}" SelectedItem="{Binding SelectedPeer}">
                                         <ComboBox.ItemTemplate>
                                             <DataTemplate x:DataType="vm:SocketPeerRow">
@@ -776,29 +776,29 @@
                                     </ComboBox>
                                     <Button Grid.Column="2" Classes="icon" IsVisible="{Binding IsTcpServerMode}"
                                             Command="{Binding DisconnectPeerCommand}" CommandParameter="{Binding SelectedPeer}"
-                                            ToolTip.Tip="Disconnect the selected client">
+                                            ToolTip.Tip="{DynamicResource Loc.958104d7beaa21f7}">
                                         <Path Classes="glyph" Data="{StaticResource SkIcoClose}"/>
                                     </Button>
                                 </Grid>
                             </Panel>
 
                             <TabControl x:Name="SkInMode" Classes="seg inmode" Classes.json="{Binding IsWsMode}" Padding="0" SelectedIndex="{Binding InputModeIndex}"
-                                        ToolTip.Tip="Send text, raw bytes typed as hex (a binary message on a WebSocket), or JSON checked before it goes">
-                                <TabItem Header="Text"/>
-                                <TabItem Header="Hex"/>
-                                <TabItem Header="JSON" IsVisible="{Binding IsWsMode}"/>
+                                        ToolTip.Tip="{DynamicResource Loc.bf4b4c64d929bd3d}">
+                                <TabItem Header="{DynamicResource Loc.71988c4d8e0803ba}"/>
+                                <TabItem Header="{DynamicResource Loc.69493e6f1a6957ca}"/>
+                                <TabItem Header="{DynamicResource Loc.db1a21a0bc2ef8fb}" IsVisible="{Binding IsWsMode}"/>
                             </TabControl>
                             <TextBox x:Name="InputBox" Classes="field mono input" Text="{Binding Input}"
                                      AcceptsReturn="True" TextWrapping="Wrap" PlaceholderText="{Binding InputPlaceholder}"
-                                     ToolTip.Tip="Enter sends · Shift+Enter adds a line · Up / Down recall earlier messages"/>
+                                     ToolTip.Tip="{DynamicResource Loc.ba055a3940bc4ae0}"/>
                             <Panel x:Name="SkEolWrap">
                                 <ComboBox x:Name="SkEol" Classes="field" Width="84" ItemsSource="{Binding LineEndings}"
                                           SelectedIndex="{Binding LineEndingIndex}" IsEnabled="{Binding !InputIsHex}" IsVisible="{Binding ShowLineEnding}"
-                                          ToolTip.Tip="Line ending added to text you send (also used between the lines of a multi-line message)"/>
-                                <Button Classes="ghost" Content="Format" IsVisible="{Binding ShowJsonFormat}"
-                                        Command="{Binding FormatJsonCommand}" ToolTip.Tip="Indent the JSON (or show where it's broken)"/>
+                                          ToolTip.Tip="{DynamicResource Loc.5c1c4578ce2b4eb0}"/>
+                                <Button Classes="ghost" Content="{DynamicResource Loc.2f343666aaa88c44}" IsVisible="{Binding ShowJsonFormat}"
+                                        Command="{Binding FormatJsonCommand}" ToolTip.Tip="{DynamicResource Loc.19227cff652573a6}"/>
                             </Panel>
-                            <Button x:Name="SkSendBtn" Classes="primary" MinWidth="72" Content="Send"
+                            <Button x:Name="SkSendBtn" Classes="primary" MinWidth="72" Content="{DynamicResource Loc.f6f4688ff23d50c6}"
                                     Command="{Binding SendCommand}" IsEnabled="{Binding CanSend}"/>
                             <TextBlock Classes="inputError" Text="{Binding InputError}"
                                        IsVisible="{Binding InputError, Converter={x:Static StringConverters.IsNotNullOrEmpty}}"/>

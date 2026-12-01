@@ -1,0 +1,1101 @@
+{
+  "baseline": "263abf1662b16986d148f1910f132b0c60a02609",
+  "scope": [
+    "Assets/Localization/ui.json",
+    "scripts/translation-audit.json"
+  ],
+  "resource_keys": 1707,
+  "changed_zh_CN_entries": 646,
+  "changed_keys": [
+    "Loc.8fed3bf6542d3b90",
+    "Loc.8a02c42a233e6596",
+    "Loc.da0ae81d3ca5c20b",
+    "Loc.6c07c056b032ef04",
+    "Loc.584c8a31669efaf9",
+    "Loc.5ddc8d16b0cc88f2",
+    "Loc.671a68ba15a5934c",
+    "Loc.2085e13643b89fba",
+    "Loc.3fd14b76c7727000",
+    "Loc.c9f27f3fb0aa06ce",
+    "Loc.1d49fbfde245685d",
+    "Loc.ff7f65ac07c08cde",
+    "Loc.1c32f09cd8f5b661",
+    "Loc.428a35fd9a5faf37",
+    "Loc.8af52949cbdf8d82",
+    "Loc.8eeb1084f44d8fbd",
+    "Loc.e251987596587d66",
+    "Loc.0c2eaaa74d0a74ca",
+    "Loc.6fbb6418ac9a074e",
+    "Loc.d98ab2cc76f4cd71",
+    "Loc.4112c308146ea4b1",
+    "Loc.0f5bcda73ab8e5b6",
+    "Loc.6550a21847e8d7a0",
+    "Loc.9697133c7682f706",
+    "Loc.6bb17c70b9f400cd",
+    "Loc.b53568a39a410eaf",
+    "Loc.46b3aa712fca11db",
+    "Loc.b9aba1f7de772fe1",
+    "Loc.78d55c78f09fe323",
+    "Loc.2ae8770366b5764a",
+    "Loc.39e198f917c84143",
+    "Loc.77286387f6e1cf43",
+    "Loc.a2050590789e8891",
+    "Loc.5c49b3addc757fc1",
+    "Loc.7c1dfdb910e1f13c",
+    "Loc.16e5eaa9c659a0ed",
+    "Loc.ccdc299726745235",
+    "Loc.5ec94f4b73a74fa0",
+    "Loc.df14bfcccb46eb2d",
+    "Loc.bc8b54de94fe9e60",
+    "Loc.5930d68c80bbd633",
+    "Loc.16efc78717add8ab",
+    "Loc.df12acfa51b8c953",
+    "Loc.1df22b279004b9d3",
+    "Loc.c622aa59de5e0898",
+    "Loc.e0c18e2b4e823c4c",
+    "Loc.7518ebbf107138b8",
+    "Loc.01db7d9d5c96cd9e",
+    "Loc.28a0ff04ca430c50",
+    "Loc.3bdd5b9417ffa7b7",
+    "Loc.f875f07217598b9b",
+    "Loc.8b5d945ad09592de",
+    "Loc.45172b7880d14635",
+    "Loc.09b7194f1b467333",
+    "Loc.16d1abc503d3f5b7",
+    "Loc.a4dfae90eaa1350f",
+    "Loc.cc85ea40f3c4cbb4",
+    "Loc.b913a814f305ba6a",
+    "Loc.c9af5012c52e793c",
+    "Loc.7828717476dc1c47",
+    "Loc.0ca701aa6875d89d",
+    "Loc.ec569bab39c8c691",
+    "Loc.c8bb24fb89758985",
+    "Loc.f4569b1d6c41fb02",
+    "Loc.1ff4df4db34717d8",
+    "Loc.2818944377586211",
+    "Loc.b1013d13a299bc30",
+    "Loc.38406a02b350b572",
+    "Loc.803d5a2fdf488871",
+    "Loc.7e01190d19a95671",
+    "Loc.6bf7047f0f5e2697",
+    "Loc.8afeaeac2e15dbbf",
+    "Loc.d49e002b93de1790",
+    "Loc.de0fedabaf65b6a7",
+    "Loc.ae6b0c3fcf8a05b7",
+    "Loc.ea7866f923f396d7",
+    "Loc.d11376d950ba5917",
+    "Loc.8bbd1495e182bbfa",
+    "Loc.b0db912a3bc74b04",
+    "Loc.26da5e8a3fc54ce0",
+    "Loc.a18997fa255ce234",
+    "Loc.b9d8a573667dbef6",
+    "Loc.5c535def549afc9e",
+    "Loc.03b21cc1d3d33b9d",
+    "Loc.91762923f8109f9b",
+    "Loc.0175db5c0a25b992",
+    "Loc.58e92bf1848929af",
+    "Loc.3b0ead9601136b1e",
+    "Loc.53f9af041b660a5b",
+    "Loc.1c0306f778641f9b",
+    "Loc.6e3fd9fe0358179b",
+    "Loc.4189e6a7cf5b61ef",
+    "Loc.9d3d7ab12e227e8c",
+    "Loc.a9dc4e9d33195583",
+    "Loc.206f45155d67c4aa",
+    "Loc.29ac7b3c9530b1c6",
+    "Loc.b9a2c797382ad7a9",
+    "Loc.a7afd77f350a951b",
+    "Loc.58815ff30d406b3c",
+    "Loc.935afe79d0d05cf0",
+    "Loc.7df2ab617415c59e",
+    "Loc.8e74b55b3072936a",
+    "Loc.1da2f661aa26c4b8",
+    "Loc.07d2ab4b07c14582",
+    "Loc.4828ce1864ce7b1c",
+    "Loc.b2856ec7ddcd4101",
+    "Loc.5d50c9ac1f053be5",
+    "Loc.031e32f717513e76",
+    "Loc.5f51b711a738f15f",
+    "Loc.8127f811eb4ac19e",
+    "Loc.5c16cceb4e716094",
+    "Loc.1f91bd9d74b9ccac",
+    "Loc.d4e43d693b153bb4",
+    "Loc.d3e9b33e5d0bf074",
+    "Loc.6677e86c391c6e2f",
+    "Loc.8fa8af5f11632710",
+    "Loc.7e002091a5a89fdf",
+    "Loc.f86ec5472d9dbb34",
+    "Loc.b1e3122ff7cba3aa",
+    "Loc.8ad7171880a9c817",
+    "Loc.2bcdfdc6de59a2cd",
+    "Loc.025f540221ddba0a",
+    "Loc.9c1159231eb8dbbd",
+    "Loc.69fb62f463b4ae98",
+    "Loc.e89b1b640b9b862b",
+    "Loc.9be5bd76d08ccd21",
+    "Loc.7fbb104127ef298b",
+    "Loc.13e7b4cd94c8f9df",
+    "Loc.ec0d055578a1ab36",
+    "Loc.1f38f54e31028775",
+    "Loc.7360476c5147ca9c",
+    "Loc.316caba3c4e0f873",
+    "Loc.4017a39354c4ff61",
+    "Loc.c962ef21fb076562",
+    "Loc.f52736f60af8e8c8",
+    "Loc.01515cc1223f5c20",
+    "Loc.517a078437e2f0ae",
+    "Loc.72c1a3d540972151",
+    "Loc.5a6230c0c1a3813c",
+    "Loc.79333f60bab2c818",
+    "Loc.efc5d0f7343b0bd6",
+    "Loc.d62da4e205c6ab80",
+    "Loc.4a5b634db3d728f0",
+    "Loc.6398e0a3bebfc913",
+    "Loc.a13e9fc1fa3c84b9",
+    "Loc.5bd8eff258524c6f",
+    "Loc.4a526c2df6a8b649",
+    "Loc.408c97858015a494",
+    "Loc.96171357781d48f4",
+    "Loc.e1acd921d494450f",
+    "Loc.0b7849609769e543",
+    "Loc.9067bae5690179ec",
+    "Loc.1d2dfbda64b67e19",
+    "Loc.8d5e44470e474a03",
+    "Loc.d794ad63e2c1fd5c",
+    "Loc.7d088d474bb0dda3",
+    "Loc.2161ae5bb9dbefe7",
+    "Loc.75bb895861b84806",
+    "Loc.b22ac30e61f624d5",
+    "Loc.c5e8883db50366a3",
+    "Loc.9d0e46147e0a48a5",
+    "Loc.1dd1e25c7f8dad62",
+    "Loc.a612e0c7c5692eaa",
+    "Loc.b427c69514fb68b4",
+    "Loc.a9f5017885ddc754",
+    "Loc.41b4c8ffac7215c0",
+    "Loc.9243e4687005fd39",
+    "Loc.6e6805009f6c7ebc",
+    "Loc.9320b3efc063d03c",
+    "Loc.bad23cb74a9c56db",
+    "Loc.521bd87c3adca638",
+    "Loc.ff7ca6a9f6f9d0a8",
+    "Loc.35a74abfdd23ec00",
+    "Loc.e9d8e2f96d03fd21",
+    "Loc.70cd5ac8237e19de",
+    "Loc.18d33604beddbb73",
+    "Loc.5807d27ef03b6cf2",
+    "Loc.66426fdfded07318",
+    "Loc.32d6b217851728b1",
+    "Loc.1aa8e163d9920932",
+    "Loc.c63a5548faa9fed9",
+    "Loc.d55239d4e1f65f6b",
+    "Loc.ab37114c0db06bd0",
+    "Loc.9551002064758715",
+    "Loc.b6c4f9c63da28324",
+    "Loc.b76ea4849f565378",
+    "Loc.2a8344d3af380928",
+    "Loc.c6e87c3e20edfd11",
+    "Loc.c682c5874a5a25e4",
+    "Loc.03891446d5f3b455",
+    "Loc.16f8069f79bb2c82",
+    "Loc.2346f9c02bb6113e",
+    "Loc.10a5ebd02458dcb3",
+    "Loc.a2a0e5ccab695f8a",
+    "Loc.8d7427dbe337efd0",
+    "Loc.98b2c959216a210a",
+    "Loc.dc124ed0e08e4594",
+    "Loc.279ad3c4b59eefdd",
+    "Loc.78d78df2d235d597",
+    "Loc.42818c8b9f2e596c",
+    "Loc.fd2944f1c20c413b",
+    "Loc.2fbe339ea84da17f",
+    "Loc.22b95aa0e00c538d",
+    "Loc.057d7da54211b68b",
+    "Loc.9df1d553a9fb84a2",
+    "Loc.bc4dbe03f237e44a",
+    "Loc.bfa047d3ecb967ac",
+    "Loc.44bed6fad00262dc",
+    "Loc.e83ee2a39391b959",
+    "Loc.7cce60704fa992e5",
+    "Loc.bff375da0ea6a3a0",
+    "Loc.1944b8f350e14640",
+    "Loc.f4fb6668bed6cdfb",
+    "Loc.a4c6da061f2b2a75",
+    "Loc.e11106d864299453",
+    "Loc.cd6ad744d6bc7421",
+    "Loc.edf51bf518fe815e",
+    "Loc.06afc2fa31762cb1",
+    "Loc.933a854caa6fb60a",
+    "Loc.b7c1f4e2095df7b2",
+    "Loc.4dd079bb14cb494a",
+    "Loc.42d9e6aaf0652977",
+    "Loc.c3a008dec63347b0",
+    "Loc.7c911267edf75f07",
+    "Loc.1af8a41522beb846",
+    "Loc.d6206bf413ded2b8",
+    "Loc.d421ff028f905a55",
+    "Loc.847f054057ef175b",
+    "Loc.69bd0f3b79c72658",
+    "Loc.5c9c5ab74ec83006",
+    "Loc.4f820139c734c425",
+    "Loc.9bf79079581489bc",
+    "Loc.4eb2ff18a54f9d65",
+    "Loc.d079e7c3e25f595d",
+    "Loc.76ffd4081b9ef04a",
+    "Loc.e281aa3dd7103c1a",
+    "Loc.b2f369102a977695",
+    "Loc.c9bf475772f28c2a",
+    "Loc.612e61bbe1db465a",
+    "Loc.08d819ba57829061",
+    "Loc.d21a595def5736ab",
+    "Loc.d449a4b87bd4324b",
+    "Loc.0b8a3fbf4f76e0b2",
+    "Loc.ce2dafcc8a584147",
+    "Loc.04c79ef7f028729a",
+    "Loc.024028e3fd940377",
+    "Loc.43b71cd180d269fc",
+    "Loc.4430e81d60b67d0b",
+    "Loc.89271284609885d7",
+    "Loc.e721c990d4c87dbc",
+    "Loc.03cf1964b2fc0f10",
+    "Loc.e668fb44827b69d7",
+    "Loc.55fbab82d9a26463",
+    "Loc.3a049e87eae086cf",
+    "Loc.1190b8f8c4c8aee4",
+    "Loc.0a8421088a9f5452",
+    "Loc.faddc723a1160f61",
+    "Loc.84bdc26d038ea5ef",
+    "Loc.57ba20601f9a19c9",
+    "Loc.89344b39396f63d7",
+    "Loc.7cc4e0c8912023bd",
+    "Loc.88c4fa9611792c99",
+    "Loc.656b2add92192a1b",
+    "Loc.ff01aee1c3bd4fec",
+    "Loc.0d3767071a155dbc",
+    "Loc.050f1d5d834e0cfd",
+    "Loc.ee6907cafb9af9e9",
+    "Loc.e07add16788fcd10",
+    "Loc.2f11977b09099c42",
+    "Loc.f4adfae464db43fb",
+    "Loc.ae5bca9a00ffcb39",
+    "Loc.b276bdf027e24af4",
+    "Loc.44e9b99ef9cfe68d",
+    "Loc.24a828f08761eb58",
+    "Loc.31d571c303e10416",
+    "Loc.b926520809e76dc2",
+    "Loc.25714fdf22b43be1",
+    "Loc.3838aba10ba20244",
+    "Loc.5da2b62a3b39d33b",
+    "Loc.e4f33cc9850afe1a",
+    "Loc.5d720920ef0d7c3f",
+    "Loc.b18474368cf6be52",
+    "Loc.3328f39459e918f2",
+    "Loc.ff2282b0f83a728a",
+    "Loc.4fc78f34d11457ae",
+    "Loc.3b6b7d1856861c17",
+    "Loc.dc704bfb044018ad",
+    "Loc.200a8d9b6ee3884c",
+    "Loc.ba258842ba70f0c5",
+    "Loc.261e7f8e4d14035d",
+    "Loc.b1fed5e2cedcc4b9",
+    "Loc.63cdbbab2c40289f",
+    "Loc.287e2a48209ebb63",
+    "Loc.2f835f7e0ad66d68",
+    "Loc.a0a273f9201d4b4e",
+    "Loc.d6f835e4bdd76e3c",
+    "Loc.7a5bbc7951f4a448",
+    "Loc.3bc040f29bdc1fba",
+    "Loc.d73401de31d22a1a",
+    "Loc.07bc64a1ad472abc",
+    "Loc.8ed62844ca0baa0c",
+    "Loc.9cd011dff6504a50",
+    "Loc.7a5f8fa86e1b9861",
+    "Loc.56ace77ab64745a3",
+    "Loc.361ab0825b62316f",
+    "Loc.303b22265d5a411e",
+    "Loc.fe6352e8ff0fdcba",
+    "Loc.bfc6ed002d23ebdc",
+    "Loc.e842e9d4e37e90f3",
+    "Loc.8a0d74e5b79c6d9d",
+    "Loc.22a18e65c3a1b4c7",
+    "Loc.eb1d43fd6b8e7129",
+    "Loc.930dcf1ac99603e9",
+    "Loc.c7050d6ba5de35f7",
+    "Loc.ac04a453b78dadf2",
+    "Loc.0c0b95c5b35b1413",
+    "Loc.6ec2d4a2079ee4e7",
+    "Loc.d9fbc962a1ceba20",
+    "Loc.c221c00f5d734497",
+    "Loc.e39a983254dd7c58",
+    "Loc.f85ab35e469d8468",
+    "Loc.a9720664db1ef84e",
+    "Loc.10a5a035149fffab",
+    "Loc.c9b9fcf1b0562989",
+    "Loc.31c25617d0d3ea26",
+    "Loc.b1694e597e1b094f",
+    "Loc.b7e8077aa5778cdd",
+    "Loc.0c5b28e19af7efa2",
+    "Loc.3a5ee7dd4b699f9d",
+    "Loc.d74240bb5ecae9ba",
+    "Loc.8ab844328d3bce60",
+    "Loc.1274784d4092c0ed",
+    "Loc.c629844e8dc1d7fb",
+    "Loc.f421d3e493836bc9",
+    "Loc.8d36e050a6ba9f9d",
+    "Loc.cf8f0129dc73740c",
+    "Loc.5bfb0b2bebe92f28",
+    "Loc.dcb2a0fe9a3da243",
+    "Loc.30b5b93b80565835",
+    "Loc.38e93093385de359",
+    "Loc.b881ccc401ab79fb",
+    "Loc.fa25bbbd13a0f211",
+    "Loc.f0a0f4fd02987ac8",
+    "Loc.9bf65a866aa5dd77",
+    "Loc.c14baa1657f8c816",
+    "Loc.c8d15d74d3cded0d",
+    "Loc.1b9ea934551911b4",
+    "Loc.f4cfeb8a08e4b2d1",
+    "Loc.f27daab36b7bc6c4",
+    "Loc.8da24a225c1bdb2a",
+    "Loc.8fce5888c4dfafb6",
+    "Loc.ab1d5b94a04129d5",
+    "Loc.70288da3088e716c",
+    "Loc.bcb305f6303bd52f",
+    "Loc.bf645a1d04364a4e",
+    "Loc.857cb81ed3b201fe",
+    "Loc.a5ec4592b40fb127",
+    "Loc.8eedd4e0df7e3e38",
+    "Loc.40332d5f49cec29b",
+    "Loc.664a87f6a5488c1a",
+    "Loc.fedf794ac79a469d",
+    "Loc.4d09fb359c1a67c2",
+    "Loc.fdb4d3857e938dd6",
+    "Loc.0a96ae706180b095",
+    "Loc.8dd04fd815ad26e6",
+    "Loc.de41545900a7449f",
+    "Loc.620b25260837c270",
+    "Loc.82288201f5bfa13f",
+    "Loc.e8b226b07faec341",
+    "Loc.3ba4686b05b258f5",
+    "Loc.6525557cba0a0546",
+    "Loc.9bacdce054a487af",
+    "Loc.5a0c8f05dc58a48e",
+    "Loc.0b1252edec7c2a76",
+    "Loc.cdd24faa000c9280",
+    "Loc.79b14c3708f173e2",
+    "Loc.9e3467da29c9b3eb",
+    "Loc.950797ce4aa08c61",
+    "Loc.26e30433e20f40b8",
+    "Loc.72844262840f7aa8",
+    "Loc.4ca728f0b1f2658c",
+    "Loc.e643784b272282f9",
+    "Loc.3bd40df389a32f04",
+    "Loc.3e1fa14a02a0f4f8",
+    "Loc.bbcbffff7dc55a5c",
+    "Loc.250b7898c8b2bd82",
+    "Loc.7fa5d5f4d5796915",
+    "Loc.8e00a810cdf2f0d4",
+    "Loc.d3c8a4fc163b4990",
+    "Loc.a115b40695766be9",
+    "Loc.205281d7a2a7d5e8",
+    "Loc.efebae15640e0b6e",
+    "Loc.36dcdd2a27831646",
+    "Loc.1cd2424aa226f561",
+    "Loc.3a9cf5e8642dd958",
+    "Loc.9894183c62e63ab4",
+    "Loc.adf0455682eb11fc",
+    "Loc.3a6c1c90d5c222e0",
+    "Loc.87e01fdad518f595",
+    "Loc.d80e170d502aa75e",
+    "Loc.e1912f6b585dab3c",
+    "Loc.dee82cf50f327f84",
+    "Loc.89240c8a43d88ce4",
+    "Loc.1f70e02f561084a4",
+    "Loc.5db9fab8775518b8",
+    "Loc.e31c9575db79ac9f",
+    "Loc.c020b3bd7e104b60",
+    "Loc.fff2b1bb58f08c1a",
+    "Loc.1c128ccdb7804283",
+    "Loc.49a883d49ccc5017",
+    "Loc.53bd3fc8342dd100",
+    "Loc.7fed8a7280529245",
+    "Loc.655ecb05cfa74b9a",
+    "Loc.e261581b4ca91d68",
+    "Loc.c88045a08439ef82",
+    "Loc.fb4f71c222445bf8",
+    "Loc.64a12a4a966b63bd",
+    "Loc.617e98b98c2f85f1",
+    "Loc.fb908f89ab1345bd",
+    "Loc.c977159f5d689a0b",
+    "Loc.cf3de80b0efdc7c9",
+    "Loc.af715ff3616ba8d0",
+    "Loc.e2a41d2d39614a38",
+    "Loc.9c646bc1aa3282d9",
+    "Loc.f4b6dbf63ebe8f01",
+    "Loc.5dcf96a25cbc7787",
+    "Loc.90967a0721baaa24",
+    "Loc.698771ab10b8c27b",
+    "Loc.dbb4d61907e01b9c",
+    "Loc.58b2ccace9e6a795",
+    "Loc.d4eac12b4d698e38",
+    "Loc.c5075aa4ec226bcf",
+    "Loc.587675d0fb5e559d",
+    "Loc.71ffee7f7a6b7170",
+    "Loc.91a3162c00e00c18",
+    "Loc.40b18cd33556f0f4",
+    "Loc.43c5f7c5947de722",
+    "Loc.558e58942ca4372c",
+    "Loc.2cb65c7ed12fdb6d",
+    "Loc.32822d6e657830da",
+    "Loc.829af1335010c381",
+    "Loc.d9842f024a2c4b04",
+    "Loc.bd5b1f508a4e4841",
+    "Loc.f27077c671e522dd",
+    "Loc.3e70eaa834f2d9b6",
+    "Loc.0bfd1f37d580ae06",
+    "Loc.bbe7e070efc8d988",
+    "Loc.8623a765530821aa",
+    "Loc.f90b9f5bdaa84c09",
+    "Loc.8201069c2983ee5e",
+    "Loc.e866b07078e39b6b",
+    "Loc.cb0150a1d930e9b5",
+    "Loc.5f28a5e35a1da075",
+    "Loc.6effbf6731c1ce1c",
+    "Loc.d3f412abaa26f69e",
+    "Loc.89871f79a22d5653",
+    "Loc.e6c1df1b06a07556",
+    "Loc.35b2ad1efd216023",
+    "Loc.2a87c5b9e1b1ef72",
+    "Loc.63c785c5d90e4b0c",
+    "Loc.e4de10471386feb2",
+    "Loc.9c02edd144f39146",
+    "Loc.bf4b4c64d929bd3d",
+    "Loc.ba055a3940bc4ae0",
+    "Loc.5c1c4578ce2b4eb0",
+    "Loc.19227cff652573a6",
+    "Loc.0fa857941a3b7d87",
+    "Loc.9457f70d9b7e2212",
+    "Loc.cc4de1c41464f650",
+    "Loc.0bc20aad89a8abeb",
+    "Loc.004c775ff3250ad3",
+    "Loc.0bd35dc6262f9d97",
+    "Loc.72515ce35b50b546",
+    "Loc.5501a6eb20e4920d",
+    "Loc.a683c5c5349f6f7f",
+    "Loc.187c691079967d6a",
+    "Loc.1a70140188a7237f",
+    "Loc.34d194589f803bc1",
+    "Loc.1b942731dfde74e5",
+    "Loc.bedff982d328a9dd",
+    "Loc.0af9b39d9865fc38",
+    "Loc.a837a6ced56a6173",
+    "Loc.8b9c3eb9c2bbe65b",
+    "Loc.6a7507a61f7787e1",
+    "Loc.bb06e550deea94bc",
+    "Loc.9d74c841dc1cc95e",
+    "Loc.517b41dfc6ad4e71",
+    "Loc.8b2bccfa79b5ccf3",
+    "Loc.9b8c2635adcbb21d",
+    "Loc.714a327f528a8529",
+    "Loc.85b78fb764703040",
+    "Loc.7e481247388c9166",
+    "Loc.50144a14d23da8f8",
+    "Loc.339ebe2e0c337f42",
+    "Loc.7ef415f743135721",
+    "Loc.6f32914e00ed86a3",
+    "Loc.ca2a3b8b66f322ae",
+    "Loc.82fc7b3565028efe",
+    "Loc.45c7f7be78833f38",
+    "Loc.f7291e385143e4fb",
+    "Loc.2bad047b9d6355af",
+    "Loc.cbc81358c7ccd109",
+    "Loc.10194fb5d79294ad",
+    "Loc.5ac9423a0cf66fdf",
+    "Loc.a5b0d3c503a96024",
+    "Loc.8bafced8160888be",
+    "Loc.8730f453ffb65ed9",
+    "Loc.08f5627223cb6fe2",
+    "Loc.ff218fbe3fbbebea",
+    "Loc.c3c4dfb8cf045a0d",
+    "Loc.014c4c31f804ab96",
+    "Loc.729b310527bb6212",
+    "Loc.4540696051ed8b09",
+    "Loc.59a53b5a8b8c3ada",
+    "Loc.ff6e301ae9e1d40f",
+    "Loc.b6aabc6e86d31887",
+    "Loc.09c0661a2e9497d5",
+    "Loc.181bf39116326ad4",
+    "Loc.3282027f12eefe3e",
+    "Loc.03fb9e44ee15ff59",
+    "Loc.78694227fe0e533d",
+    "Loc.b1e3c3ed80cb0a62",
+    "Loc.a0876aa6f10fad2c",
+    "Loc.f7e58cfb83ea88de",
+    "Loc.5b88355c44595bfc",
+    "Loc.356316ef10935f2e",
+    "Loc.d5dcbbd9432e2012",
+    "Loc.6c524965b1a7fc0b",
+    "Loc.96639103888cc51f",
+    "Loc.464465b2764a590d",
+    "Loc.94d592e35b492ae9",
+    "Loc.2deaf8fd5ef117b3",
+    "Loc.ef981b99fa85c527",
+    "Loc.acdaf4ed2646d608",
+    "Loc.6d21abadb6967860",
+    "Loc.630da97ed9288dde",
+    "Loc.cc50cdf102412eaf",
+    "Loc.4f7cfdb25adf6230",
+    "Loc.19c8549006b68291",
+    "Loc.3b8745b0be51af07",
+    "Loc.40b7e7dcdb4032f5",
+    "Loc.e2a4a03c9d459103",
+    "Loc.9cba1c6593a62cf5",
+    "Loc.8c6fb1e9e37a1aea",
+    "Loc.ea7586847fe9f4a0",
+    "Loc.d38f03ffe9ce10e1",
+    "Loc.c897dd8675beb83d",
+    "Loc.2f29e30025e720f8",
+    "Loc.a82dcddba426288f",
+    "Loc.c8e9684bfcefe733",
+    "Loc.506a3cebc9bdf4e3",
+    "Loc.540a7a33fc994c88",
+    "Loc.fc81222afcef8dbb",
+    "Loc.e0a53230bb1b2404",
+    "Loc.a4363f0f93802edb",
+    "Loc.565b9d847c999d85",
+    "Loc.1197be06ca64e251",
+    "Loc.36dadd90d5f610ce",
+    "Loc.df306fe470373cdd",
+    "Loc.2465d68b3bc32322",
+    "Loc.eac615c26663e403",
+    "Loc.279a9b66ebfa1d2d",
+    "Loc.6831dec64b608dcf",
+    "Loc.a06b5d7160b9cd68",
+    "Loc.bb18a716941655d2",
+    "Loc.bef4465c6f0dae2f",
+    "Loc.8fb5feccfe2ebf92",
+    "Loc.9f4c25fff56f00d0",
+    "Loc.6dc0a41827554126",
+    "Loc.17ebd3c615e0a1d6",
+    "Loc.a31c6fa80a2a10e6",
+    "Loc.2ea82c87af22c358",
+    "Loc.03224835366ebec7",
+    "Loc.7989e93b6f1447e0",
+    "Loc.e118bf13b8630765",
+    "Loc.dfaed82e00ff540c",
+    "Loc.5740fee75129b8d0",
+    "Loc.175b9fdaa0aee4d3",
+    "Loc.a0c59d11e10e15d0",
+    "Loc.c0e02f96552a4e90",
+    "Loc.cfb679285b38ef4c",
+    "Loc.3be563c64ac25fa6",
+    "Loc.470fd0115d4cf1da",
+    "Loc.2e9471365ee859d5",
+    "Loc.a07d4f59ed9eb142",
+    "Loc.a703d45413d35ea7",
+    "Loc.e74e1cc26826e010",
+    "Loc.d3f6003b34c510e2",
+    "Loc.fbab171f3d272e6d",
+    "Loc.30247c219c428501",
+    "Loc.ad9fccb4e22b394f",
+    "Loc.fb2cf2f35a515524",
+    "Loc.720419f5989a531d",
+    "Loc.b529e73014c6ec1e",
+    "Loc.7a657d62f6b73e41",
+    "Loc.b79294d449512874",
+    "Loc.14e2a2401e88c80e",
+    "Loc.f9abe9a58728b378",
+    "Loc.2d5be251c89aa918",
+    "Loc.7bbd1d9921e9a807",
+    "Loc.48dc1d0756d4ba57",
+    "Loc.3e9ba78fab17df1f",
+    "Loc.55b80254b08e4390",
+    "Loc.471bfb6aadcf3b96",
+    "Loc.6d8b8807e2eed487",
+    "Loc.e90e2a188f7cf26b",
+    "Loc.ca6f46e27bcc0596",
+    "Loc.c02ac164cf303470",
+    "Loc.973fda66847b2db4",
+    "Loc.fabde4bc95745c34",
+    "Loc.963df256c6e209ac",
+    "Loc.6610fdda4a823f16",
+    "Loc.7c417dacf59695e0",
+    "Loc.778ae739e341b3c9",
+    "Loc.a06b9616d1cd80aa",
+    "Loc.5fee89c97ea70087",
+    "Loc.c5d58ddd27a61fd9",
+    "Loc.4dc481d8c0d14a09",
+    "Loc.6e31fd0196aa7541",
+    "Loc.1db391bb8c7c1ddb",
+    "Loc.f64858a95618fa53",
+    "Loc.d2506dd2b10b9d85",
+    "Loc.6fdb9f20626e1edb",
+    "Loc.a8d7c7d9d6529755",
+    "Loc.f35be89315e10352",
+    "Loc.78d0274902f77d3d",
+    "Loc.548c01cc76fca91d",
+    "Loc.4a4892e103b060b2",
+    "Loc.4b9ead68f46bc3ca",
+    "Loc.754365d81abb5019",
+    "Loc.ccf283e52331c291",
+    "Loc.40675f7b7ad65708",
+    "Loc.79a3e45ee1dab2a7",
+    "Loc.f3a781f098ef2886",
+    "Loc.c8f3ae33942d2365",
+    "Loc.9db2113cc5ed1325",
+    "Loc.4f4b0b7f17d3f6e6",
+    "Loc.78395d61e2305ff2",
+    "Loc.a886d6781f1bb7a2",
+    "Loc.bbbab4c29fa1c291",
+    "Loc.fa795c3f5b25a58c",
+    "Loc.c357a760d5724afa",
+    "Loc.87d09064ef775a80",
+    "Loc.01d1b1144a41bfe1",
+    "Loc.235b660a210f977a",
+    "Loc.1a0b450d116a2d95"
+  ],
+  "keys_and_English_preserved": true,
+  "numeric_placeholders_preserved": true,
+  "remaining_natural_language_English_entries": 0,
+  "remaining_unchanged_entries": 105,
+  "remaining_unchanged_with_Latin": 104,
+  "remaining_classification": "Reviewed: protocol names, brands, units, record types, coding-style examples, format conversions, keyboard tokens, punctuation and numeric/example values. Permission identifiers and code snippets intentionally retained within Chinese sentences.",
+  "remaining": [
+    {
+      "key": "Loc.f415bf7b07a9b2c0",
+      "text": "IT"
+    },
+    {
+      "key": "Loc.7c32699ff595e13b",
+      "text": "UI"
+    },
+    {
+      "key": "Loc.f911e414cf6bdfc5",
+      "text": "GitHub"
+    },
+    {
+      "key": "Loc.73eb90305adeab81",
+      "text": "HSTS"
+    },
+    {
+      "key": "Loc.020965a2f08f4028",
+      "text": "DNS"
+    },
+    {
+      "key": "Loc.b7694afffa009718",
+      "text": "DNSSEC…"
+    },
+    {
+      "key": "Loc.76f6014fb662c0ae",
+      "text": "TTL"
+    },
+    {
+      "key": "Loc.0fb512e0efc5f0b1",
+      "text": "SSL/TLS"
+    },
+    {
+      "key": "Loc.37eafaf79eac3e5c",
+      "text": "DNSSEC"
+    },
+    {
+      "key": "Loc.e7a241debad56609",
+      "text": "URL"
+    },
+    {
+      "key": "Loc.70f1a50a42c5c345",
+      "text": "application/x-www-form-urlencoded"
+    },
+    {
+      "key": "Loc.81acaafba961bb83",
+      "text": "Aa"
+    },
+    {
+      "key": "Loc.0e35f6e9742e074d",
+      "text": "Basic"
+    },
+    {
+      "key": "Loc.710e0dbdd4229985",
+      "text": "Bearer"
+    },
+    {
+      "key": "Loc.141395eb35564fe5",
+      "text": "Cookies"
+    },
+    {
+      "key": "Loc.427e4b79b1f0fc90",
+      "text": "curl"
+    },
+    {
+      "key": "Loc.357e7188a643a3f1",
+      "text": ".NET"
+    },
+    {
+      "key": "Loc.56d6f32151ad8474",
+      "text": "HTTP"
+    },
+    {
+      "key": "Loc.043a718774c572bd",
+      "text": "s"
+    },
+    {
+      "key": "Loc.d1c18ec0b1092683",
+      "text": "TLS"
+    },
+    {
+      "key": "Loc.559aead08264d579",
+      "text": "A"
+    },
+    {
+      "key": "Loc.63c1dd951ffedf6f",
+      "text": "AAAA"
+    },
+    {
+      "key": "Loc.76b26edb75578663",
+      "text": "CNAME"
+    },
+    {
+      "key": "Loc.910e94a9ef93f719",
+      "text": "MX"
+    },
+    {
+      "key": "Loc.d3dc6ac9490999b5",
+      "text": "TXT"
+    },
+    {
+      "key": "Loc.4b8f6e7e7d992196",
+      "text": "NS"
+    },
+    {
+      "key": "Loc.4f38d81e4ecf174b",
+      "text": "SOA"
+    },
+    {
+      "key": "Loc.9375a1ca0e98ad71",
+      "text": "SRV"
+    },
+    {
+      "key": "Loc.084696b5b2f035fe",
+      "text": "CAA"
+    },
+    {
+      "key": "Loc.5bec9f52928af0c6",
+      "text": "PTR"
+    },
+    {
+      "key": "Loc.ceff4c73b708ba64",
+      "text": "WHOIS"
+    },
+    {
+      "key": "Loc.88f5e787280820e8",
+      "text": "WHOIS / RDAP"
+    },
+    {
+      "key": "Loc.bf5505174a73b283",
+      "text": "IP"
+    },
+    {
+      "key": "Loc.6a4c3a4483b04488",
+      "text": "Ping"
+    },
+    {
+      "key": "Loc.01c4d3c21642b217",
+      "text": "SSH"
+    },
+    {
+      "key": "Loc.23b08ce69b568d23",
+      "text": "ASN"
+    },
+    {
+      "key": "Loc.4c94485e0c21ae6c",
+      "text": "v"
+    },
+    {
+      "key": "Loc.addc90cfd45b0f45",
+      "text": "cURL"
+    },
+    {
+      "key": "Loc.f9191531404c4016",
+      "text": "Cloudflare"
+    },
+    {
+      "key": "Loc.f4b707e6d01f7b42",
+      "text": "Hetzner Cloud"
+    },
+    {
+      "key": "Loc.2e9430507b92dee1",
+      "text": "TCP"
+    },
+    {
+      "key": "Loc.f785c3ce1d580c8f",
+      "text": "ms"
+    },
+    {
+      "key": "Loc.f771f4d32eee4ed2",
+      "text": "p95"
+    },
+    {
+      "key": "Loc.b12b510bd0933587",
+      "text": "IPv4"
+    },
+    {
+      "key": "Loc.1f6368e6ecc0aa62",
+      "text": "MAC"
+    },
+    {
+      "key": "Loc.0b0f0a267e77991b",
+      "text": "IPv6"
+    },
+    {
+      "key": "Loc.337253f2e8d4d14a",
+      "text": "Wi-Fi"
+    },
+    {
+      "key": "Loc.61e55a43ed27f5e4",
+      "text": "BSSID"
+    },
+    {
+      "key": "Loc.df7e70e5021544f4",
+      "text": "B"
+    },
+    {
+      "key": "Loc.59de4c2d798dc151",
+      "text": "Mdev"
+    },
+    {
+      "key": "Loc.dc4030f9688d6e67",
+      "text": "UDP"
+    },
+    {
+      "key": "Loc.a71f282f6e571c08",
+      "text": "SOCKS5"
+    },
+    {
+      "key": "Loc.c2d8a24d4cab7a4b",
+      "text": "SOCKS4 / 4a"
+    },
+    {
+      "key": "Loc.223fa52fd5895d6b",
+      "text": "UDP (SOCKS5)"
+    },
+    {
+      "key": "Loc.2adc1280d346d502",
+      "text": "WebSocket"
+    },
+    {
+      "key": "Loc.db1a21a0bc2ef8fb",
+      "text": "JSON"
+    },
+    {
+      "key": "Loc.ecf1d7c868ee46fc",
+      "text": "Mbps"
+    },
+    {
+      "key": "Loc.1c856d576577236a",
+      "text": " ms · "
+    },
+    {
+      "key": "Loc.503c7b3151d04796",
+      "text": ">_"
+    },
+    {
+      "key": "Loc.8c14fdf5c613f56e",
+      "text": "^C"
+    },
+    {
+      "key": "Loc.db9a4c7d4c195ebf",
+      "text": "CPU"
+    },
+    {
+      "key": "Loc.3f302a2a7158a024",
+      "text": "PID"
+    },
+    {
+      "key": "Loc.15f303d8c29e16b0",
+      "text": "CPU%"
+    },
+    {
+      "key": "Loc.24c2d793d71b0ab3",
+      "text": "MEM%"
+    },
+    {
+      "key": "Loc.f03d8fe5a6319b92",
+      "text": "Base64"
+    },
+    {
+      "key": "Loc.254164553b03cd15",
+      "text": "Base64URL"
+    },
+    {
+      "key": "Loc.642710e2ddb5779e",
+      "text": "MD5"
+    },
+    {
+      "key": "Loc.4690219b0143db1f",
+      "text": "SHA-1"
+    },
+    {
+      "key": "Loc.bbd07c4fc02c99b9",
+      "text": "SHA-256"
+    },
+    {
+      "key": "Loc.6326b325b4a8ba4b",
+      "text": "SHA-384"
+    },
+    {
+      "key": "Loc.c0a7d000ea534bb0",
+      "text": "SHA-512"
+    },
+    {
+      "key": "Loc.a968776358c7cade",
+      "text": "SHA3-256"
+    },
+    {
+      "key": "Loc.db4d2fbff65b3dcb",
+      "text": "SHA3-512"
+    },
+    {
+      "key": "Loc.18ca10f18413e2f8",
+      "text": "CRC32"
+    },
+    {
+      "key": "Loc.1e089e14b7251c58",
+      "text": "JWT"
+    },
+    {
+      "key": "Loc.8cb9f3eef4f72946",
+      "text": "HS256"
+    },
+    {
+      "key": "Loc.b86148c4ba72a9be",
+      "text": "HS384"
+    },
+    {
+      "key": "Loc.f0c8e1c754dd5ecb",
+      "text": "HS512"
+    },
+    {
+      "key": "Loc.6d998ab0da3662e0",
+      "text": "+ iat / exp"
+    },
+    {
+      "key": "Loc.987aa078ffa10015",
+      "text": "camelCase"
+    },
+    {
+      "key": "Loc.49efb87333ca91e9",
+      "text": "PascalCase"
+    },
+    {
+      "key": "Loc.fa021f16eecaa222",
+      "text": "snake__case"
+    },
+    {
+      "key": "Loc.1960a3c5d2e79cca",
+      "text": "kebab-case"
+    },
+    {
+      "key": "Loc.04f37ab57f7588b6",
+      "text": "CONSTANT__CASE"
+    },
+    {
+      "key": "Loc.360b0723902f17ea",
+      "text": "dot.case"
+    },
+    {
+      "key": "Loc.22f98c4c36db0bf2",
+      "text": "path/case"
+    },
+    {
+      "key": "Loc.3bb91c1555bf7ab3",
+      "text": "Train-Case"
+    },
+    {
+      "key": "Loc.40658e9af8fd9222",
+      "text": "XML"
+    },
+    {
+      "key": "Loc.441db9f9ee5c398a",
+      "text": "XML → JSON"
+    },
+    {
+      "key": "Loc.e5288f049b44e5b8",
+      "text": "JSON → YAML"
+    },
+    {
+      "key": "Loc.94216e1a69428dee",
+      "text": "YAML → JSON"
+    },
+    {
+      "key": "Loc.249e7cd81e10b9b6",
+      "text": "JSON → CSV"
+    },
+    {
+      "key": "Loc.8915a950bf95adbe",
+      "text": "CSV → JSON"
+    },
+    {
+      "key": "Loc.a97cede5ce78d72a",
+      "text": "CSV → Markdown"
+    },
+    {
+      "key": "Loc.dd9d24965dbedc02",
+      "text": "Cron"
+    },
+    {
+      "key": "Loc.aa2e157f0d92955a",
+      "text": "1–12 / JAN"
+    },
+    {
+      "key": "Loc.7df4d275cea424ed",
+      "text": "0–7 / SUN"
+    },
+    {
+      "key": "Loc.2aa373295b0cdb3d",
+      "text": "UUID v4"
+    },
+    {
+      "key": "Loc.51ed1ac0cab85379",
+      "text": "UUID v7"
+    },
+    {
+      "key": "Loc.e8658e8ed1448fbe",
+      "text": "ULID"
+    },
+    {
+      "key": "Loc.5cd751748356d7cd",
+      "text": "Nano ID"
+    },
+    {
+      "key": "Loc.db544c564b28ece6",
+      "text": "SNI"
+    },
+    {
+      "key": "Loc.8487724bc34b8bc3",
+      "text": "STARTTLS"
+    },
+    {
+      "key": "Loc.384fb9a44fabe158",
+      "text": "PEM"
+    },
+    {
+      "key": "Loc.205ecf3f81bf7ebb",
+      "text": "HTTPS"
+    }
+  ],
+  "tests": {
+    "command": "python3 scripts/test_localization.py",
+    "result": "PASS",
+    "xml_files": 29,
+    "resource_references": 2410,
+    "chinese_translated_occurrences": 2254,
+    "unchanged_technical_or_symbol_occurrences": 156,
+    "navigation_items": 22,
+    "license_sha256": "b831c393162245ddff41c2ccd389a6a47cf60cdcaf40600a7ba2a1d9124d2bf4",
+    "diff_check": "PASS",
+    "runtime": "Not executed: no APK build or Android runtime acceptance"
+  },
+  "limitations": [
+    "Static resource review only; no Android rendering, tooltip layout or device behavior verified.",
+    "Existing scripts/localization-coverage.json is a baseline report and was intentionally not rewritten."
+  ]
+}

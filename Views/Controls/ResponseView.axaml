@@ -100,14 +100,14 @@
         <!-- [Body | Headers] [Pretty | Raw] what it is · wrap, copy, save (the switches wrap under each other when narrow) -->
         <Grid Grid.Row="2" ColumnDefinitions="*, Auto" ColumnSpacing="6">
             <WrapPanel ItemSpacing="6" LineSpacing="6" VerticalAlignment="Center">
-                <ListBox Classes="modeSwitch" SelectedIndex="{Binding SectionIndex}" AutomationProperties.Name="Show">
-                    <ListBoxItem ToolTip.Tip="What came back after the headers">Body</ListBoxItem>
-                    <ListBoxItem ToolTip.Tip="The status line and every header, as they came">Headers</ListBoxItem>
+                <ListBox Classes="modeSwitch" SelectedIndex="{Binding SectionIndex}" AutomationProperties.Name="{DynamicResource Loc.0df6f1cad36c49da}">
+                    <ListBoxItem ToolTip.Tip="{DynamicResource Loc.316caba3c4e0f873}">Body</ListBoxItem>
+                    <ListBoxItem ToolTip.Tip="{DynamicResource Loc.4017a39354c4ff61}">Headers</ListBoxItem>
                 </ListBox>
                 <ListBox Classes="modeSwitch" SelectedIndex="{Binding BodyViewIndex}" IsVisible="{Binding ShowPrettySwitch}"
-                         AutomationProperties.Name="Body view">
-                    <ListBoxItem ToolTip.Tip="Formatted (JSON / XML)">Pretty</ListBoxItem>
-                    <ListBoxItem ToolTip.Tip="As it came">Raw</ListBoxItem>
+                         AutomationProperties.Name="{DynamicResource Loc.d897c3d01b309990}">
+                    <ListBoxItem ToolTip.Tip="{DynamicResource Loc.16131ca290dde0c0}">Pretty</ListBoxItem>
+                    <ListBoxItem ToolTip.Tip="{DynamicResource Loc.8c211e734cf0f401}">Raw</ListBoxItem>
                 </ListBox>
                 <TextBlock Classes="rvHint" Text="{Binding KindText}" IsVisible="{Binding !HasFlash}" VerticalAlignment="Center"
                            TextWrapping="NoWrap" TextTrimming="CharacterEllipsis"/>
@@ -115,15 +115,15 @@
                            TextWrapping="NoWrap" Foreground="{DynamicResource Success}"/>
             </WrapPanel>
             <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="2" VerticalAlignment="Top">
-                <ToggleButton Classes="rvTool" IsChecked="{Binding Wrap}" ToolTip.Tip="Wrap long lines" AutomationProperties.Name="Wrap lines">
+                <ToggleButton Classes="rvTool" IsChecked="{Binding Wrap}" ToolTip.Tip="{DynamicResource Loc.59f3fdfea75e1912}" AutomationProperties.Name="{DynamicResource Loc.6727132ac799a256}">
                     <Path Classes="rvGlyph" Data="{StaticResource RvGlyphWrap}"/>
                 </ToggleButton>
-                <Button Classes="rvTool" Command="{Binding CopyCommand}" ToolTip.Tip="Copy what is shown (the body, or the headers)"
-                        AutomationProperties.Name="Copy">
+                <Button Classes="rvTool" Command="{Binding CopyCommand}" ToolTip.Tip="{DynamicResource Loc.c962ef21fb076562}"
+                        AutomationProperties.Name="{DynamicResource Loc.e21f935f11d7e966}">
                     <Path Classes="rvGlyph" Data="{StaticResource RvGlyphCopy}"/>
                 </Button>
-                <Button Classes="rvTool" Click="OnSave" IsEnabled="{Binding CanSave}" ToolTip.Tip="Save the body to a file"
-                        AutomationProperties.Name="Save the body">
+                <Button Classes="rvTool" Click="OnSave" IsEnabled="{Binding CanSave}" ToolTip.Tip="{DynamicResource Loc.322a5ee46cc7126f}"
+                        AutomationProperties.Name="{DynamicResource Loc.fde2200667b6c5f9}">
                     <Path Classes="rvGlyph" Data="{StaticResource RvGlyphSave}"/>
                 </Button>
             </StackPanel>
@@ -141,9 +141,9 @@
                     <Image Source="{Binding Image}" Stretch="Uniform" StretchDirection="DownOnly"
                            RenderOptions.BitmapInterpolationMode="HighQuality"/>
                 </Border>
-                <TextBlock Classes="rvHint" IsVisible="{Binding ShowEmpty}" Text="The response has no body: see its headers."
+                <TextBlock Classes="rvHint" IsVisible="{Binding ShowEmpty}" Text="{DynamicResource Loc.f52736f60af8e8c8}"
                            HorizontalAlignment="Center" VerticalAlignment="Center" TextAlignment="Center"/>
-                <TextBlock Classes="rvHint" IsVisible="{Binding IsLoading}" Text="Reading the body…"
+                <TextBlock Classes="rvHint" IsVisible="{Binding IsLoading}" Text="{DynamicResource Loc.91e7f8b967320246}"
                            HorizontalAlignment="Center" VerticalAlignment="Center"/>
             </Panel>
         </Grid>

@@ -59,7 +59,7 @@ public static class AppInfo
 
     /// <summary>The block "Copy info" puts on the clipboard.</summary>
     public static string Summary(string appVersion)
-        => $"Echoes v{appVersion}\nPlatform: {Platform}\nRuntime: {Runtime}\nUI: {Ui}";
+        => $"IT v{appVersion}\nPlatform: {Platform}\nRuntime: {Runtime}\nUI: {Ui}";
 
     private static string DescribeOs()
     {

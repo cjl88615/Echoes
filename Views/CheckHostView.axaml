@@ -35,8 +35,8 @@
                 </ItemsControl>
                 <!-- the answer this node got (Globalping's HTTP check), in the shared response viewer -->
                 <Button Classes="link" HorizontalAlignment="Left" Margin="-4,0,0,6" IsVisible="{Binding HasResponse}"
-                        Content="Show the response" Click="ShowNodeResponse_Click"
-                        ToolTip.Tip="What this node got back: the status, the headers and the first 10 KB of the body"/>
+                        Content="{DynamicResource Loc.0c29e83625624056}" Click="ShowNodeResponse_Click"
+                        ToolTip.Tip="{DynamicResource Loc.b9aba1f7de772fe1}"/>
                 </StackPanel>
             </Border>
         </DataTemplate>
@@ -545,7 +545,7 @@
                     <Grid x:Name="ChForm" helpers:Responsive.BreakWidth="600"
                           ColumnDefinitions="*, Auto" RowDefinitions="Auto, Auto" ColumnSpacing="8">
                         <StackPanel x:Name="ChTarget">
-                            <TextBlock Classes="fieldLabel" Text="Target"/>
+                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.978354db0c00fc78}"/>
                             <AutoCompleteBox Classes="field" helpers:InputAssist.SelectAllOnFocus="True" helpers:InputAssist.PasteMode="Endpoint"
                                              helpers:InputAssist.PasteButton="True" Text="{Binding Host}"
                                              PlaceholderText="{Binding TargetPlaceholder}"
@@ -559,23 +559,23 @@
 
                         <Grid x:Name="ChOptions" ColumnDefinitions="*, 88, Auto" ColumnSpacing="8">
                             <StackPanel x:Name="ChType">
-                                <TextBlock Classes="fieldLabel" Text="Check"/>
+                                <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.9d60841e0a7891df}"/>
                                 <ComboBox Classes="field" ItemsSource="{Binding CheckTypes}" SelectedIndex="{Binding SelectedTypeIndex}"
-                                          ToolTip.Tip="What each node tests: ping, an HTTP request, a TCP connect, a UDP probe or a DNS lookup"/>
+                                          ToolTip.Tip="{DynamicResource Loc.78d55c78f09fe323}"/>
                             </StackPanel>
 
                             <StackPanel x:Name="ChMax" Grid.Column="1">
-                                <TextBlock Classes="fieldLabel" Text="Max nodes" ToolTip.Tip="How many nodes run the check"/>
+                                <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.40f3f85baee12fc7}" ToolTip.Tip="{DynamicResource Loc.2ae8770366b5764a}"/>
                                 <NumericUpDown Classes="field" Value="{Binding MaxNodes}" Minimum="1" Maximum="100" ShowButtonSpinner="False"
                                                HorizontalContentAlignment="Center" FormatString="0"
-                                               ToolTip.Tip="How many nodes run the check (1 – 100)"/>
+                                               ToolTip.Tip="{DynamicResource Loc.39e198f917c84143}"/>
                             </StackPanel>
 
                             <Button x:Name="ChRun" Grid.Column="2" Classes="toggle" MinWidth="88" VerticalAlignment="Bottom"
                                     Command="{Binding ToggleRunCommand}" Classes.active="{Binding IsWorking}">
                                 <Panel>
-                                    <TextBlock Text="Run" IsVisible="{Binding !IsWorking}"/>
-                                    <TextBlock Text="Stop" IsVisible="{Binding IsWorking}"/>
+                                    <TextBlock Text="{DynamicResource Loc.00d60e31a4e6b834}" IsVisible="{Binding !IsWorking}"/>
+                                    <TextBlock Text="{DynamicResource Loc.cae7d57bc067a514}" IsVisible="{Binding IsWorking}"/>
                                 </Panel>
                             </Button>
                         </Grid>
@@ -584,10 +584,10 @@
                     <!-- where the check runs from, the proxy switch, and how the run went -->
                     <Grid x:Name="ChMore" helpers:Responsive.BreakWidth="600" ColumnDefinitions="Auto, Auto, *" RowDefinitions="Auto, Auto">
                         <Button x:Name="ChNodesBtn" Grid.Column="0" Classes="ghost nodes"
-                                ToolTip.Tip="Which check-host.net nodes run the check: picked automatically, by region, or one by one (Globalping probes in the same places when check-host.net can't be reached)">
+                                ToolTip.Tip="{DynamicResource Loc.77286387f6e1cf43}">
                             <StackPanel Orientation="Horizontal" Spacing="7">
                                 <Path Classes="btnIco" Data="{StaticResource IcoDns}"/>
-                                <TextBlock x:Name="ChNodesLabel" Text="Nodes" VerticalAlignment="Center" Foreground="{DynamicResource Text.Muted}" FontWeight="Normal"/>
+                                <TextBlock x:Name="ChNodesLabel" Text="{DynamicResource Loc.7ac362063b9f2046}" VerticalAlignment="Center" Foreground="{DynamicResource Text.Muted}" FontWeight="Normal"/>
                                 <TextBlock x:Name="ChNodesValue" Text="{Binding NodeChoiceText}" VerticalAlignment="Center" TextTrimming="CharacterEllipsis"
                                            Foreground="{DynamicResource Text.Primary}"/>
                                 <Path Classes="chev" Data="{StaticResource ChIcoDown}"/>
@@ -595,11 +595,11 @@
                             <Button.Flyout>
                                 <Flyout Placement="BottomEdgeAlignedLeft" Opened="NodesFlyout_Opened">
                                     <Grid Width="316" RowDefinitions="Auto, Auto, Auto, Auto, Auto, Auto">
-                                        <TextBlock Grid.Row="0" Classes="pickTitle" Text="Run the check from"/>
+                                        <TextBlock Grid.Row="0" Classes="pickTitle" Text="{DynamicResource Loc.34be0bb2a73a199a}"/>
                                         <!-- presets: Automatic, or whole regions -->
                                         <WrapPanel Grid.Row="1" Margin="0,8,0,0" ItemSpacing="6" LineSpacing="6">
-                                            <Button Classes="chip" Classes.on="{Binding PickIsAuto}" Command="{Binding PickAutomaticCommand}" Content="Automatic"
-                                                    ToolTip.Tip="check-host.net picks the nodes (up to Max nodes)"/>
+                                            <Button Classes="chip" Classes.on="{Binding PickIsAuto}" Command="{Binding PickAutomaticCommand}" Content="{DynamicResource Loc.d461a493a3753877}"
+                                                    ToolTip.Tip="{DynamicResource Loc.a2050590789e8891}"/>
                                             <ItemsControl ItemsSource="{Binding PickRegions}">
                                                 <ItemsControl.ItemsPanel>
                                                     <ItemsPanelTemplate><WrapPanel ItemSpacing="6" LineSpacing="6"/></ItemsPanelTemplate>
@@ -621,18 +621,18 @@
                                                     <Path Classes="inIco" Data="{StaticResource ChIcoSearch}"/>
                                                 </TextBox.InnerLeftContent>
                                                 <TextBox.InnerRightContent>
-                                                    <Button Classes="clear" Command="{Binding ClearPickFilterCommand}" ToolTip.Tip="Clear"
+                                                    <Button Classes="clear" Command="{Binding ClearPickFilterCommand}" ToolTip.Tip="{DynamicResource Loc.83b12c2216efb4fd}"
                                                             IsVisible="{Binding PickFilter, Converter={x:Static StringConverters.IsNotNullOrEmpty}}">
                                                         <Path Data="{StaticResource ChIcoClear}"/>
                                                     </Button>
                                                 </TextBox.InnerRightContent>
                                             </TextBox>
-                                            <Button Grid.Column="1" Classes="secondary" Content="Tick shown" Command="{Binding PickShownCommand}"
+                                            <Button Grid.Column="1" Classes="secondary" Content="{DynamicResource Loc.7265807de109a0fb}" Command="{Binding PickShownCommand}"
                                                     IsVisible="{Binding PickFilter, Converter={x:Static StringConverters.IsNotNullOrEmpty}}"
-                                                    ToolTip.Tip="Tick every node the search shows"/>
+                                                    ToolTip.Tip="{DynamicResource Loc.5c49b3addc757fc1}"/>
                                         </Grid>
                                         <StackPanel Grid.Row="3" Margin="2,10,0,0" Spacing="4">
-                                            <TextBlock Classes="hint" Text="Loading check-host.net's node list…" IsVisible="{Binding PickLoading}"/>
+                                            <TextBlock Classes="hint" Text="{DynamicResource Loc.7c1dfdb910e1f13c}" IsVisible="{Binding PickLoading}"/>
                                             <TextBlock Classes="hint" Text="{Binding PickNote}" IsVisible="{Binding HasPickNote}"/>
                                         </StackPanel>
                                         <ScrollViewer Grid.Row="4" Height="236" Margin="0,2,0,0" IsVisible="{Binding PickReady}"
@@ -666,8 +666,8 @@
                             </Button.Flyout>
                         </Button>
 
-                        <CheckBox Grid.Column="1" IsChecked="{Binding UseProxy}" Name="ProxyToggle" Content="Use a proxy" Margin="16,0,0,0"
-                                  ToolTip.Tip="Tunnel the API calls (check-host.net, and Globalping when it stands in) through a proxy, useful where they're filtered"/>
+                        <CheckBox Grid.Column="1" IsChecked="{Binding UseProxy}" Name="ProxyToggle" Content="{DynamicResource Loc.712f2dd05d9747e0}" Margin="16,0,0,0"
+                                  ToolTip.Tip="{DynamicResource Loc.16e5eaa9c659a0ed}"/>
 
                         <!-- (a DockPanel, so the text trims on a desktop and wraps on a phone; the report link stays whole) -->
                         <Panel x:Name="ChStatus">
@@ -675,7 +675,7 @@
                                 <Button DockPanel.Dock="Right" Classes="link" Margin="6,0,0,0" Command="{Binding OpenPermalinkCommand}"
                                         IsVisible="{Binding HasPermalink}" ToolTip.Tip="{Binding Permalink}">
                                     <StackPanel Orientation="Horizontal" Spacing="4">
-                                        <TextBlock Text="Report" VerticalAlignment="Center"/>
+                                        <TextBlock Text="{DynamicResource Loc.b6ce788d9786917c}" VerticalAlignment="Center"/>
                                         <Path Data="{StaticResource ChIcoLink}"/>
                                     </StackPanel>
                                 </Button>
@@ -688,18 +688,18 @@
                     <Grid x:Name="ChProxy" helpers:Responsive.BreakWidth="520" IsVisible="{Binding UseProxy}"
                           ColumnDefinitions="2*, *, *" RowDefinitions="Auto, Auto" ColumnSpacing="8">
                         <StackPanel x:Name="ChProxyAddr" Grid.Column="0">
-                            <TextBlock Classes="fieldLabel" Text="Proxy"/>
+                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.a68ee4167406a050}"/>
                             <AutoCompleteBox Classes="field" helpers:InputAssist.SelectAllOnFocus="True" Text="{Binding ProxyAddress}" TextInputOptions.ContentType="Url" PlaceholderText="host:port"
-                                             ToolTip.Tip="The proxy's host:port, e.g. 127.0.0.1:8080" AutomationProperties.Name="Proxy address"
+                                             ToolTip.Tip="{DynamicResource Loc.ccdc299726745235}" AutomationProperties.Name="{DynamicResource Loc.dba97df7f8090783}"
                                              FontFamily="{StaticResource MonoFont}"
                                              ItemsSource="{Binding ProxyHistory}" FilterMode="ContainsOrdinal" MinimumPrefixLength="0"/>
                         </StackPanel>
                         <StackPanel x:Name="ChProxyUser">
-                            <TextBlock Classes="fieldLabel" Text="User"/>
-                            <TextBox Classes="field" Text="{Binding ProxyUser}" PlaceholderText="Optional" AutomationProperties.Name="Proxy user"/>
+                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.b512d97e7cbf97c2}"/>
+                            <TextBox Classes="field" Text="{Binding ProxyUser}" PlaceholderText="Optional" AutomationProperties.Name="{DynamicResource Loc.2c9a85981c4575fb}"/>
                         </StackPanel>
                         <StackPanel x:Name="ChProxyPass">
-                            <TextBlock Classes="fieldLabel" Text="Password"/>
+                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.e7cf3ef4f17c3999}"/>
                             <TextBox Classes="field" Text="{Binding ProxyPass}" PlaceholderText="Optional" IsUndoEnabled="False" PasswordChar="*"/>
                         </StackPanel>
                     </Grid>
@@ -760,7 +760,7 @@
                     </Border>
                     <Border Classes="tile t5" ToolTip.Tip="{Binding CountriesTip}">
                         <StackPanel Spacing="2">
-                            <TextBlock Classes="tileCap" Text="Countries"/>
+                            <TextBlock Classes="tileCap" Text="{DynamicResource Loc.8faf7ec7ab20ca1c}"/>
                             <StackPanel Orientation="Horizontal" Spacing="6">
                                 <TextBlock Classes="tileVal" Text="{Binding CountriesValue}"/>
                                 <TextBlock Classes="tileSub" Text="{Binding RegionsText}"/>
@@ -780,7 +780,7 @@
                         <Path Classes="inIco" Data="{StaticResource ChIcoSearch}"/>
                     </TextBox.InnerLeftContent>
                     <TextBox.InnerRightContent>
-                        <Button Classes="clear" Command="{Binding ClearFilterCommand}" ToolTip.Tip="Clear the filter"
+                        <Button Classes="clear" Command="{Binding ClearFilterCommand}" ToolTip.Tip="{DynamicResource Loc.398128fa7a5fc138}"
                                 IsVisible="{Binding FilterText, Converter={x:Static StringConverters.IsNotNullOrEmpty}}">
                             <Path Data="{StaticResource ChIcoClear}"/>
                         </Button>
@@ -789,81 +789,81 @@
 
                 <WrapPanel x:Name="ChChips" ItemSpacing="6" LineSpacing="6" VerticalAlignment="Center">
                     <Button Classes="chip" Classes.on="{Binding ViewAll}" Command="{Binding SetViewCommand}" CommandParameter="all">
-                        <TextBlock><Run Text="All "/><Run Classes="n" Text="{Binding TotalCount}"/></TextBlock>
+                        <TextBlock><Run Text="{DynamicResource Loc.6b2fd69ca13afe82}"/><Run Classes="n" Text="{Binding TotalCount}"/></TextBlock>
                     </Button>
                     <Button Classes="chip" Classes.on="{Binding ViewOk}" Command="{Binding SetViewCommand}" CommandParameter="ok">
-                        <TextBlock><Run Text="OK "/><Run Classes="n" Text="{Binding OkCount}"/></TextBlock>
+                        <TextBlock><Run Text="{DynamicResource Loc.359fdc744d5976d7}"/><Run Classes="n" Text="{Binding OkCount}"/></TextBlock>
                     </Button>
                     <Button Classes="chip" Classes.on="{Binding ViewWarning}" Command="{Binding SetViewCommand}" CommandParameter="warning"
                             IsVisible="{Binding HasWarnings}">
-                        <TextBlock><Run Text="Warning "/><Run Classes="n" Text="{Binding WarningCount}"/></TextBlock>
+                        <TextBlock><Run Text="{DynamicResource Loc.4cb164fcc881a922}"/><Run Classes="n" Text="{Binding WarningCount}"/></TextBlock>
                     </Button>
                     <Button Classes="chip" Classes.on="{Binding ViewFailed}" Command="{Binding SetViewCommand}" CommandParameter="failed">
-                        <TextBlock><Run Text="Failed "/><Run Classes="n" Text="{Binding FailedCount}"/></TextBlock>
+                        <TextBlock><Run Text="{DynamicResource Loc.355d09929cc6866f}"/><Run Classes="n" Text="{Binding FailedCount}"/></TextBlock>
                     </Button>
                 </WrapPanel>
 
                 <ComboBox x:Name="ChSort" Classes="field" Width="146" ItemsSource="{Binding SortOptions}" SelectedIndex="{Binding SortIndex}"
-                          ToolTip.Tip="Order of the nodes (Region groups them under their region)"/>
-                <Button x:Name="ChSortNarrow" Classes="icon" ToolTip.Tip="Sort the nodes">
+                          ToolTip.Tip="{DynamicResource Loc.5ec94f4b73a74fa0}"/>
+                <Button x:Name="ChSortNarrow" Classes="icon" ToolTip.Tip="{DynamicResource Loc.40bfd806658ebf7a}">
                     <Path Classes="btnIco" Data="{StaticResource ChIcoSort}"/>
                     <Button.Flyout>
                         <MenuFlyout Placement="BottomEdgeAlignedRight">
-                            <MenuItem Header="Group by region" Command="{Binding SetSortCommand}" CommandParameter="region">
+                            <MenuItem Header="{DynamicResource Loc.a94ac2e86b2914f5}" Command="{Binding SetSortCommand}" CommandParameter="region">
                                 <MenuItem.Icon><Path Classes="mark" Data="{StaticResource ChIcoCheck}" IsVisible="{Binding SortIsRegion}"/></MenuItem.Icon>
                             </MenuItem>
-                            <MenuItem Header="Sort by country" Command="{Binding SetSortCommand}" CommandParameter="country">
+                            <MenuItem Header="{DynamicResource Loc.3e382cdab6559b8f}" Command="{Binding SetSortCommand}" CommandParameter="country">
                                 <MenuItem.Icon><Path Classes="mark" Data="{StaticResource ChIcoCheck}" IsVisible="{Binding SortIsCountry}"/></MenuItem.Icon>
                             </MenuItem>
-                            <MenuItem Header="Fastest first" Command="{Binding SetSortCommand}" CommandParameter="fastest">
+                            <MenuItem Header="{DynamicResource Loc.8a2b58ab3907230a}" Command="{Binding SetSortCommand}" CommandParameter="fastest">
                                 <MenuItem.Icon><Path Classes="mark" Data="{StaticResource ChIcoCheck}" IsVisible="{Binding SortIsFastest}"/></MenuItem.Icon>
                             </MenuItem>
-                            <MenuItem Header="Slowest first" Command="{Binding SetSortCommand}" CommandParameter="slowest">
+                            <MenuItem Header="{DynamicResource Loc.4d2196b8e4810b6e}" Command="{Binding SetSortCommand}" CommandParameter="slowest">
                                 <MenuItem.Icon><Path Classes="mark" Data="{StaticResource ChIcoCheck}" IsVisible="{Binding SortIsSlowest}"/></MenuItem.Icon>
                             </MenuItem>
-                            <MenuItem Header="Failures first" Command="{Binding SetSortCommand}" CommandParameter="status">
+                            <MenuItem Header="{DynamicResource Loc.8749dd2265186df6}" Command="{Binding SetSortCommand}" CommandParameter="status">
                                 <MenuItem.Icon><Path Classes="mark" Data="{StaticResource ChIcoCheck}" IsVisible="{Binding SortIsStatus}"/></MenuItem.Icon>
                             </MenuItem>
-                            <MenuItem Header="Sort by node" Command="{Binding SetSortCommand}" CommandParameter="node">
+                            <MenuItem Header="{DynamicResource Loc.6fbaf1d26539f303}" Command="{Binding SetSortCommand}" CommandParameter="node">
                                 <MenuItem.Icon><Path Classes="mark" Data="{StaticResource ChIcoCheck}" IsVisible="{Binding SortIsNode}"/></MenuItem.Icon>
                             </MenuItem>
                         </MenuFlyout>
                     </Button.Flyout>
                 </Button>
 
-                <Button x:Name="ChCopy" Classes="secondary" Padding="12,0" ToolTip.Tip="Copy or save the result">
+                <Button x:Name="ChCopy" Classes="secondary" Padding="12,0" ToolTip.Tip="{DynamicResource Loc.df14bfcccb46eb2d}">
                     <StackPanel Orientation="Horizontal" Spacing="8">
                         <Path Classes="btnIco" Data="{StaticResource ChIcoCopy}"/>
-                        <TextBlock Text="Copy" VerticalAlignment="Center"/>
+                        <TextBlock Text="{DynamicResource Loc.e21f935f11d7e966}" VerticalAlignment="Center"/>
                         <Path Classes="chev" Data="{StaticResource ChIcoDown}"/>
                     </StackPanel>
                     <Button.Flyout>
                         <MenuFlyout Placement="BottomEdgeAlignedRight">
-                            <MenuItem Header="Copy report — aligned text" Command="{Binding CopyReportCommand}"/>
-                            <MenuItem Header="Copy as CSV" Command="{Binding CopyCsvCommand}"/>
-                            <MenuItem Header="Copy as JSON" Command="{Binding CopyJsonCommand}"/>
+                            <MenuItem Header="{DynamicResource Loc.32a0c3ca8f3f00d4}" Command="{Binding CopyReportCommand}"/>
+                            <MenuItem Header="{DynamicResource Loc.ac030299960c4d5c}" Command="{Binding CopyCsvCommand}"/>
+                            <MenuItem Header="{DynamicResource Loc.fd4aee4cb3fa5d59}" Command="{Binding CopyJsonCommand}"/>
                             <MenuItem Header="{Binding PermalinkCopyText}" Command="{Binding CopyPermalinkCommand}" IsEnabled="{Binding HasPermalink}"/>
                             <Separator/>
-                            <MenuItem Header="Save report…" Click="SaveText_Click"/>
-                            <MenuItem Header="Save CSV…" Click="SaveCsv_Click"/>
-                            <MenuItem Header="Save JSON…" Click="SaveJson_Click"/>
+                            <MenuItem Header="{DynamicResource Loc.013a130627d5b339}" Click="SaveText_Click"/>
+                            <MenuItem Header="{DynamicResource Loc.0120088ef392e1e7}" Click="SaveCsv_Click"/>
+                            <MenuItem Header="{DynamicResource Loc.1dcae14dd381125b}" Click="SaveJson_Click"/>
                             <Separator/>
                             <MenuItem Header="{Binding PermalinkOpenText}" Command="{Binding OpenPermalinkCommand}" IsEnabled="{Binding HasPermalink}"/>
                         </MenuFlyout>
                     </Button.Flyout>
                 </Button>
-                <Button x:Name="ChCopyNarrow" Classes="icon" ToolTip.Tip="Copy or save the result">
+                <Button x:Name="ChCopyNarrow" Classes="icon" ToolTip.Tip="{DynamicResource Loc.df14bfcccb46eb2d}">
                     <Path Classes="btnIco" Data="{StaticResource ChIcoCopy}"/>
                     <Button.Flyout>
                         <MenuFlyout Placement="BottomEdgeAlignedRight">
-                            <MenuItem Header="Copy report — aligned text" Command="{Binding CopyReportCommand}"/>
-                            <MenuItem Header="Copy as CSV" Command="{Binding CopyCsvCommand}"/>
-                            <MenuItem Header="Copy as JSON" Command="{Binding CopyJsonCommand}"/>
+                            <MenuItem Header="{DynamicResource Loc.32a0c3ca8f3f00d4}" Command="{Binding CopyReportCommand}"/>
+                            <MenuItem Header="{DynamicResource Loc.ac030299960c4d5c}" Command="{Binding CopyCsvCommand}"/>
+                            <MenuItem Header="{DynamicResource Loc.fd4aee4cb3fa5d59}" Command="{Binding CopyJsonCommand}"/>
                             <MenuItem Header="{Binding PermalinkCopyText}" Command="{Binding CopyPermalinkCommand}" IsEnabled="{Binding HasPermalink}"/>
                             <Separator/>
-                            <MenuItem Header="Save report…" Click="SaveText_Click"/>
-                            <MenuItem Header="Save CSV…" Click="SaveCsv_Click"/>
-                            <MenuItem Header="Save JSON…" Click="SaveJson_Click"/>
+                            <MenuItem Header="{DynamicResource Loc.013a130627d5b339}" Click="SaveText_Click"/>
+                            <MenuItem Header="{DynamicResource Loc.0120088ef392e1e7}" Click="SaveCsv_Click"/>
+                            <MenuItem Header="{DynamicResource Loc.1dcae14dd381125b}" Click="SaveJson_Click"/>
                             <Separator/>
                             <MenuItem Header="{Binding PermalinkOpenText}" Command="{Binding OpenPermalinkCommand}" IsEnabled="{Binding HasPermalink}"/>
                         </MenuFlyout>
@@ -880,14 +880,14 @@
                     <StackPanel x:Name="ColHead" Orientation="Horizontal" MinHeight="30"
                                 Margin="{x:Static ctl:ChLine.HeadMargin}">
                         <Button Classes="colhead cLoc" Content="{Binding LocationHead}" Command="{Binding SortByCommand}" CommandParameter="location"
-                                ToolTip.Tip="Group by region, or sort by country"/>
+                                ToolTip.Tip="{DynamicResource Loc.bc8b54de94fe9e60}"/>
                         <Button Classes="colhead cNode" Content="{Binding NodeHead}" Command="{Binding SortByCommand}" CommandParameter="node"
-                                ToolTip.Tip="Sort by node name"/>
+                                ToolTip.Tip="{DynamicResource Loc.5930d68c80bbd633}"/>
                         <Button Classes="colhead cRes" Content="{Binding ResultHead}" Command="{Binding SortByCommand}" CommandParameter="result"
-                                ToolTip.Tip="Failures first"/>
+                                ToolTip.Tip="{DynamicResource Loc.8749dd2265186df6}"/>
                         <Button Classes="colhead cLat" Content="{Binding LatencyHead}" Command="{Binding SortByCommand}" CommandParameter="latency"
-                                ToolTip.Tip="Fastest first, or slowest first"/>
-                        <TextBlock x:Name="ColDetails" Classes="colhead" Text="Details"/>
+                                ToolTip.Tip="{DynamicResource Loc.16efc78717add8ab}"/>
+                        <TextBlock x:Name="ColDetails" Classes="colhead" Text="{DynamicResource Loc.45989de49fb7f66d}"/>
                     </StackPanel>
                     </Panel>
                     <Panel Grid.Row="1" IsVisible="{Binding HasRun}">
@@ -912,7 +912,7 @@
                         <Path Classes="emptyIco" Data="{StaticResource IcoCheckHost}"/>
                         <TextBlock Classes="emptyTitle" Text="{Binding EmptyTitle}"/>
                         <TextBlock Classes="emptyText" Text="{Binding EmptyText}"/>
-                        <Button Classes="ghost" HorizontalAlignment="Center" Content="Clear the filter" Command="{Binding ClearFilterCommand}"
+                        <Button Classes="ghost" HorizontalAlignment="Center" Content="{DynamicResource Loc.398128fa7a5fc138}" Command="{Binding ClearFilterCommand}"
                                 IsVisible="{Binding FilterText, Converter={x:Static StringConverters.IsNotNullOrEmpty}}"/>
                     </StackPanel>
                 </Grid>

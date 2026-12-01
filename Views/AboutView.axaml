@@ -28,14 +28,13 @@
 			<StackPanel Spacing="12">
 				<!-- name + version -->
 				<Grid ColumnDefinitions="Auto,*,Auto">
-					<Image Source="avares://Echoes/Assets/logo-256.png" Width="40" Height="40" VerticalAlignment="Center"
-						   RenderOptions.BitmapInterpolationMode="HighQuality"/>
+					<Border Width="40" Height="40" CornerRadius="10" Background="{DynamicResource Accent}"><TextBlock Text="{DynamicResource Loc.f415bf7b07a9b2c0}" FontSize="20" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center"/></Border>
 					<StackPanel Grid.Column="1" Margin="12,0,8,0" VerticalAlignment="Center" Spacing="1">
-						<TextBlock Text="Echoes" FontSize="16" FontWeight="SemiBold" Foreground="{DynamicResource Text.Primary}"/>
+						<TextBlock Text="{DynamicResource Loc.f415bf7b07a9b2c0}" FontSize="16" FontWeight="SemiBold" Foreground="{DynamicResource Text.Primary}"/>
 						<TextBlock Classes="muted" Text="{Binding CurrentVersion, StringFormat='Network toolkit · v{0}'}"/>
 					</StackPanel>
 					<Button Grid.Column="2" Name="CloseButton" Classes="icon" VerticalAlignment="Top"
-							Command="{Binding CloseAboutCommand}" ToolTip.Tip="Close (Esc)" AutomationProperties.Name="Close">
+							Command="{Binding CloseAboutCommand}" ToolTip.Tip="{DynamicResource Loc.961b2a04403ed07f}" AutomationProperties.Name="{DynamicResource Loc.7d9eb7acb13e2462}">
 						<Path Data="M7 7 L17 17 M17 7 L7 17" StrokeThickness="1.8" StrokeLineCap="Round"
 							  Width="24" Height="24" Stretch="None"/>
 					</Button>
@@ -46,64 +45,74 @@
 				<!-- updates (left out of an app store's build: the store updates the app) -->
 				<StackPanel Spacing="8" IsVisible="{Binding ShowUpdates}">
 					<Grid ColumnDefinitions="Auto,Auto,*,Auto">
-						<TextBlock Text="Updates" FontWeight="SemiBold" VerticalAlignment="Center" Foreground="{DynamicResource Text.Primary}"/>
+						<TextBlock Text="{DynamicResource Loc.22e2bada8f1c65cd}" FontWeight="SemiBold" VerticalAlignment="Center" Foreground="{DynamicResource Text.Primary}"/>
 						<Border Grid.Column="1" Classes="badge" Margin="8,0,0,0"
 								Classes.success="{Binding IsUpToDate}" Classes.accent="{Binding IsUpdateBadgeAccent}"
 								Classes.danger="{Binding IsUpdateCheckFailed}">
 							<TextBlock Text="{Binding UpdateBadge}"/>
 						</Border>
-						<Button Grid.Column="3" Classes="secondary" Content="Check now"
+						<Button Grid.Column="3" Classes="secondary" Content="{DynamicResource Loc.2937cffb37abce97}"
 								Command="{Binding CheckUpdatesNowCommand}" IsEnabled="{Binding !IsCheckingUpdate}"
-								ToolTip.Tip="Ask GitHub for the latest release"/>
+								ToolTip.Tip="{DynamicResource Loc.8fed3bf6542d3b90}"/>
 					</Grid>
 					<TextBlock Classes="muted" Text="{Binding UpdateDetail}" TextWrapping="Wrap"
 							   ToolTip.Tip="{Binding UpdateDetailTip}"/>
 					<Button Classes="primary" HorizontalAlignment="Stretch" IsVisible="{Binding IsUpdateAvailable}"
-							Command="{Binding OpenReleasesCommand}" ToolTip.Tip="Opens the release page on GitHub"
+							Command="{Binding OpenReleasesCommand}" ToolTip.Tip="{DynamicResource Loc.8a02c42a233e6596}"
 							Content="{Binding LatestVersion, StringFormat='Download v{0}'}"/>
 				</StackPanel>
 
 				<Border Classes="divider" IsVisible="{Binding ShowUpdates}"/>
 
-				<!-- details -->
+				<StackPanel Spacing="8">
+                    <TextBlock Text="语言 / Language" FontWeight="SemiBold"/>
+                    <UniformGrid Columns="2" ColumnSpacing="8">
+                        <Button Content="简体中文" Command="{Binding SelectChineseCommand}"/>
+                        <Button Content="English" Command="{Binding SelectEnglishCommand}"/>
+                    </UniformGrid>
+                    <TextBlock Text="{Binding SelectedLanguageLabel}"/>
+                </StackPanel>
+                <Border Classes="divider"/>
+                <!-- details -->
 				<Grid ColumnDefinitions="Auto,*" RowDefinitions="Auto,Auto,Auto,Auto" RowSpacing="6">
-					<TextBlock Grid.Row="0" Classes="aboutKey" Text="Platform"/>
+					<TextBlock Grid.Row="0" Classes="aboutKey" Text="{DynamicResource Loc.c78ffe19571018fb}"/>
 					<SelectableTextBlock Grid.Row="0" Grid.Column="1" Classes="aboutValue" Text="{Binding PlatformText}"/>
-					<TextBlock Grid.Row="1" Classes="aboutKey" Text="Runtime"/>
+					<TextBlock Grid.Row="1" Classes="aboutKey" Text="{DynamicResource Loc.1093115897879aa3}"/>
 					<SelectableTextBlock Grid.Row="1" Grid.Column="1" Classes="aboutValue" Text="{Binding RuntimeText}"/>
-					<TextBlock Grid.Row="2" Classes="aboutKey" Text="UI"/>
+					<TextBlock Grid.Row="2" Classes="aboutKey" Text="{DynamicResource Loc.7c32699ff595e13b}"/>
 					<SelectableTextBlock Grid.Row="2" Grid.Column="1" Classes="aboutValue" Text="{Binding UiText}"/>
-					<TextBlock Grid.Row="3" Classes="aboutKey" Text="Data" IsVisible="{Binding CanOpenDataFolder}"/>
+					<TextBlock Grid.Row="3" Classes="aboutKey" Text="{DynamicResource Loc.cec3a9b89b2e3913}" IsVisible="{Binding CanOpenDataFolder}"/>
 					<Grid Grid.Row="3" Grid.Column="1" ColumnDefinitions="*,Auto" IsVisible="{Binding CanOpenDataFolder}">
 						<SelectableTextBlock Classes="aboutValue" Text="{Binding DataFolder}" ToolTip.Tip="{Binding DataFolder}"/>
-						<Button Grid.Column="1" Classes="ghost" Content="Open" Margin="8,0,0,0"
-								Command="{Binding OpenDataFolderInShellCommand}" ToolTip.Tip="Show the settings and history folder"/>
+						<Button Grid.Column="1" Classes="ghost" Content="{DynamicResource Loc.ed077f3d8125d60d}" Margin="8,0,0,0"
+								Command="{Binding OpenDataFolderInShellCommand}" ToolTip.Tip="{DynamicResource Loc.da0ae81d3ca5c20b}"/>
 					</Grid>
 				</Grid>
 
 				<Border Classes="divider"/>
 
-				<!-- links -->
+				<SelectableTextBlock Text="{Binding LicenseText}" IsVisible="{Binding IsLicenseOpen}" TextWrapping="Wrap"/>
+                <!-- links -->
 				<UniformGrid Columns="2" ColumnSpacing="8" RowSpacing="8">
-					<Button Classes="secondary" HorizontalAlignment="Stretch" Content="GitHub"
-							Command="{Binding OpenGitHubCommand}" ToolTip.Tip="Source code and README"/>
-					<Button Classes="secondary" HorizontalAlignment="Stretch" Content="Releases" IsVisible="{Binding ShowUpdates}"
-							Command="{Binding OpenReleasesCommand}" ToolTip.Tip="Downloads and changelog"/>
-					<Button Classes="secondary" HorizontalAlignment="Stretch" Content="Report a bug"
-							Command="{Binding OpenIssuesCommand}" ToolTip.Tip="Open a GitHub issue (Copy info first)"/>
+					<Button Classes="secondary" HorizontalAlignment="Stretch" Content="{DynamicResource Loc.f911e414cf6bdfc5}"
+							Command="{Binding OpenGitHubCommand}" ToolTip.Tip="{DynamicResource Loc.6c07c056b032ef04}"/>
+					<Button Classes="secondary" HorizontalAlignment="Stretch" Content="{DynamicResource Loc.1a6f7cae06cc1fc9}" IsVisible="{Binding ShowUpdates}"
+							Command="{Binding OpenReleasesCommand}" ToolTip.Tip="{DynamicResource Loc.5526742e86baaf74}"/>
+					<Button Classes="secondary" HorizontalAlignment="Stretch" Content="{DynamicResource Loc.f75e0bd8ff236925}"
+							Command="{Binding OpenIssuesCommand}" ToolTip.Tip="{DynamicResource Loc.584c8a31669efaf9}"/>
 					<Button Classes="secondary" HorizontalAlignment="Stretch" Content="{Binding CopyInfoLabel}"
-							Command="{Binding CopyInfoCommand}" ToolTip.Tip="Version, platform and runtime, for a bug report"/>
+							Command="{Binding CopyInfoCommand}" ToolTip.Tip="{DynamicResource Loc.5ddc8d16b0cc88f2}"/>
 					<Button Classes="secondary" HorizontalAlignment="Stretch" Content="{Binding CopyLogLabel}" IsVisible="{Binding CanCopyLog}"
-							Command="{Binding CopyLogCommand}" ToolTip.Tip="The errors Echoes recorded, for a bug report"/>
+							Command="{Binding CopyLogCommand}" ToolTip.Tip="{DynamicResource Loc.671a68ba15a5934c}"/>
 				</UniformGrid>
 
 				<Button Classes="ghost" HorizontalAlignment="Center" BorderThickness="0" Command="{Binding OpenLicenseCommand}"
-						ToolTip.Tip="Free and open source (opens the license)">
-					<TextBlock Classes="muted" Text="MIT License · © 2026 Echoes contributors"/>
+						ToolTip.Tip="{DynamicResource Loc.2085e13643b89fba}">
+					<TextBlock Classes="muted" Text="开源许可 / Open-source licenses"/>
 				</Button>
 				<Button Classes="ghost" HorizontalAlignment="Center" BorderThickness="0" Margin="0,-6,0,0" Command="{Binding OpenPrivacyCommand}"
-						ToolTip.Tip="No account, no telemetry: what Echoes does with your data">
-					<TextBlock Classes="muted" Text="Privacy policy"/>
+						ToolTip.Tip="{DynamicResource Loc.3fd14b76c7727000}">
+					<TextBlock Classes="muted" Text="{DynamicResource Loc.ba445cff3898a3f2}"/>
 				</Button>
 			</StackPanel>
 		</ScrollViewer>

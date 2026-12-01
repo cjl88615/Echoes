@@ -27,7 +27,7 @@ public partial class TgView : UserControl
             TokenBox.PlaceholderText = "Bot token";
             // A phone has no Ctrl+Enter, and is tapped rather than clicked.
             SendStepText.Text = "Fill in the fields and press Send.";
-            HistoryEmptyText.Text = "Sent calls show up here until you close Echoes. Tap one to reopen it.";
+            HistoryEmptyText.Text = "Sent calls show up here until you close IT. Tap one to reopen it.";
         }
     }
 

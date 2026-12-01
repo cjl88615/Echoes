@@ -47,6 +47,7 @@ public partial class App : Avalonia.Application
 
         // The saved light / dark choice, before any window or view exists (nothing opens dark and then flips).
         Helpers.ThemeService.ApplySaved();
+        Helpers.LocalizationService.ApplySaved();
 
         // Typed digits and masked boxes are handled for every field, including the first view's.
         Helpers.InputAssist.Install();
@@ -102,7 +103,7 @@ public partial class App : Avalonia.Application
             if (OperatingSystem.IsMacOS())
             {
                 // The macOS app menu: without an app-level menu Avalonia shows its own "About Avalonia" item there.
-                var about = new NativeMenuItem("About Echoes");
+                var about = new NativeMenuItem("About IT");
                 about.Click += (_, _) =>
                 {
                     mainWindow.Show();

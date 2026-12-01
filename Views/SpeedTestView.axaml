@@ -442,9 +442,9 @@
 
         <!-- ===== where to test, over how many connections ===== -->
         <Grid Grid.Row="0" x:Name="SetupRow" ColumnDefinitions="*, Auto, Auto" RowDefinitions="Auto, Auto, Auto, Auto, Auto" ColumnSpacing="10">
-            <TextBlock Classes="fieldLabel" Text="Server"/>
+            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.aef7de28d52977f1}"/>
             <Button Grid.Row="1" x:Name="DestBtn" Classes="destPick" IsEnabled="{Binding CanEditSetup}"
-                    ToolTip.Tip="{Binding DestTip}" AutomationProperties.Name="Server">
+                    ToolTip.Tip="{Binding DestTip}" AutomationProperties.Name="{DynamicResource Loc.aef7de28d52977f1}">
                 <Grid ColumnDefinitions="Auto, *, Auto">
                     <Panel Width="18" Margin="0,0,9,0" VerticalAlignment="Center">
                         <Image Classes="flag" IsVisible="{Binding DestHasFlag}"
@@ -462,12 +462,12 @@
                             <!-- the list: search, the groups, add your own -->
                             <Grid IsVisible="{Binding IsListing}" RowDefinitions="Auto, Auto, Auto">
                                 <TextBox x:Name="PickSearch" Classes="field" Text="{Binding PickFilter}" Padding="6,0,4,0"
-                                         PlaceholderText="Search: city, country or provider" AutomationProperties.Name="Search servers">
+                                         PlaceholderText="Search: city, country or provider" AutomationProperties.Name="{DynamicResource Loc.3d7d709f953e7adf}">
                                     <TextBox.InnerLeftContent>
                                         <Path Classes="inIco" Data="{StaticResource StIcoSearch}"/>
                                     </TextBox.InnerLeftContent>
                                     <TextBox.InnerRightContent>
-                                        <Button Classes="clear" Command="{Binding ClearPickFilterCommand}" ToolTip.Tip="Clear"
+                                        <Button Classes="clear" Command="{Binding ClearPickFilterCommand}" ToolTip.Tip="{DynamicResource Loc.83b12c2216efb4fd}"
                                                 IsVisible="{Binding PickFilter, Converter={x:Static StringConverters.IsNotNullOrEmpty}}">
                                             <Path Data="{StaticResource StIcoClear}"/>
                                         </Button>
@@ -501,7 +501,7 @@
                                                         </Grid>
                                                     </Button>
                                                     <Button Grid.Column="1" Classes="icon rowX" IsVisible="{Binding CanRemove}"
-                                                            Command="{Binding RemoveCommand}" ToolTip.Tip="Remove from the saved destinations">
+                                                            Command="{Binding RemoveCommand}" ToolTip.Tip="{DynamicResource Loc.0fa857941a3b7d87}">
                                                         <Path Data="{StaticResource StIcoClear}"/>
                                                     </Button>
                                                 </Grid>
@@ -510,14 +510,14 @@
                                     </ItemsControl>
                                 </ScrollViewer>
                                 <Grid Grid.Row="2" ColumnDefinitions="*, Auto" ColumnSpacing="10" Margin="0,8,0,0">
-                                    <TextBlock Classes="hint" VerticalAlignment="Center" Text="File hosts: download only."
+                                    <TextBlock Classes="hint" VerticalAlignment="Center" Text="{DynamicResource Loc.9457f70d9b7e2212}"
                                                TextTrimming="CharacterEllipsis"
-                                               ToolTip.Tip="A plain test file can't take uploads: Cloudflare and Tele2 measure upload too"/>
+                                               ToolTip.Tip="{DynamicResource Loc.cc4de1c41464f650}"/>
                                     <Button Grid.Column="1" Classes="secondary" Command="{Binding AddDestinationCommand}" VerticalAlignment="Center"
-                                            ToolTip.Tip="Test against your own server: a big file, or a LibreSpeed, Speedtest or Cloudflare-style server">
+                                            ToolTip.Tip="{DynamicResource Loc.0bc20aad89a8abeb}">
                                         <StackPanel Orientation="Horizontal" Spacing="6">
                                             <Path Classes="btnIco" Data="{StaticResource StIcoPlus}"/>
-                                            <TextBlock Text="Add your own" VerticalAlignment="Center"/>
+                                            <TextBlock Text="{DynamicResource Loc.b1f2e087a654c799}" VerticalAlignment="Center"/>
                                         </StackPanel>
                                     </Button>
                                 </Grid>
@@ -527,32 +527,32 @@
                                  it, above the fields: the keyboard covers the bottom of the screen (code-behind) -->
                             <StackPanel x:Name="EditPanel" IsVisible="{Binding IsEditing}" Spacing="10">
                                 <Grid x:Name="EditHead" ColumnDefinitions="*, Auto" ColumnSpacing="8">
-                                    <TextBlock Classes="pickTitle" Text="Add a destination" VerticalAlignment="Center"
+                                    <TextBlock Classes="pickTitle" Text="{DynamicResource Loc.88954d5311306f33}" VerticalAlignment="Center"
                                                TextTrimming="CharacterEllipsis"/>
                                 </Grid>
                                 <StackPanel>
-                                    <TextBlock Classes="fieldLabel" Text="Address"/>
-                                    <TextBox x:Name="EditAddressBox" Classes="field mono" Text="{Binding EditAddress}" AutomationProperties.Name="Address"
+                                    <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.56ef8f20955f2564}"/>
+                                    <TextBox x:Name="EditAddressBox" Classes="field mono" Text="{Binding EditAddress}" AutomationProperties.Name="{DynamicResource Loc.56ef8f20955f2564}"
                                              PlaceholderText="A big file or a server"
-                                             ToolTip.Tip="The URL of a big file (like https://example.com/1GB.bin), or of a LibreSpeed, Speedtest or Cloudflare-style server">
+                                             ToolTip.Tip="{DynamicResource Loc.004c775ff3250ad3}">
                                         <TextBox.KeyBindings>
                                             <KeyBinding Gesture="Enter" Command="{Binding SaveDestinationCommand}"/>
                                         </TextBox.KeyBindings>
                                     </TextBox>
                                 </StackPanel>
                                 <StackPanel>
-                                    <TextBlock Classes="fieldLabel" Text="Upload URL"/>
-                                    <TextBox Classes="field mono" Text="{Binding EditUpload}" AutomationProperties.Name="Upload URL"
+                                    <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.3c83a582c5f843bd}"/>
+                                    <TextBox Classes="field mono" Text="{Binding EditUpload}" AutomationProperties.Name="{DynamicResource Loc.3c83a582c5f843bd}"
                                              PlaceholderText="Optional: where uploads go (POST)"
-                                             ToolTip.Tip="For a file: the URL that takes uploads (an HTTP POST). Servers bring their own.">
+                                             ToolTip.Tip="{DynamicResource Loc.0bd35dc6262f9d97}">
                                         <TextBox.KeyBindings>
                                             <KeyBinding Gesture="Enter" Command="{Binding SaveDestinationCommand}"/>
                                         </TextBox.KeyBindings>
                                     </TextBox>
                                 </StackPanel>
                                 <StackPanel>
-                                    <TextBlock Classes="fieldLabel" Text="Name"/>
-                                    <TextBox Classes="field" Text="{Binding EditName}" MaxLength="60" AutomationProperties.Name="Name"
+                                    <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.dcd1d5223f73b3a9}"/>
+                                    <TextBox Classes="field" Text="{Binding EditName}" MaxLength="60" AutomationProperties.Name="{DynamicResource Loc.dcd1d5223f73b3a9}"
                                              PlaceholderText="Optional">
                                         <TextBox.KeyBindings>
                                             <KeyBinding Gesture="Enter" Command="{Binding SaveDestinationCommand}"/>
@@ -564,8 +564,8 @@
                                     <TextBlock Text="{Binding EditError}"/>
                                 </Border>
                                 <StackPanel x:Name="EditButtons" Orientation="Horizontal" HorizontalAlignment="Right" Spacing="8">
-                                    <Button Classes="ghost" Content="Cancel" Command="{Binding CancelEditCommand}"/>
-                                    <Button Classes="primary" Content="Add" MinWidth="72" Command="{Binding SaveDestinationCommand}"/>
+                                    <Button Classes="ghost" Content="{DynamicResource Loc.19766ed6ccb2f4a3}" Command="{Binding CancelEditCommand}"/>
+                                    <Button Classes="primary" Content="{DynamicResource Loc.9fd728c66c9a256b}" MinWidth="72" Command="{Binding SaveDestinationCommand}"/>
                                 </StackPanel>
                             </StackPanel>
                         </Panel>
@@ -573,22 +573,22 @@
                 </Button.Flyout>
             </Button>
 
-            <TextBlock Grid.Column="1" Classes="fieldLabel" Text="Connections"/>
+            <TextBlock Grid.Column="1" Classes="fieldLabel" Text="{DynamicResource Loc.dc273117482b4429}"/>
             <NumericUpDown Grid.Row="1" Grid.Column="1" x:Name="ConnBox" Classes="field" Value="{Binding Connections}"
                            Minimum="1" Maximum="16" Increment="1" FormatString="0" ShowButtonSpinner="False"
                            HorizontalContentAlignment="Center" IsEnabled="{Binding CanEditSetup}"
-                           AutomationProperties.Name="Parallel connections"
+                           AutomationProperties.Name="{DynamicResource Loc.108c08b273e85daa}"
                            ToolTip.Tip="{Binding ConnectionsTip}"/>
             <TextBlock Grid.Row="2" Grid.ColumnSpan="2" x:Name="ConnHint" Classes="hint" Margin="2,4,0,0" Text="{Binding ConnectionsHint}"
                        ToolTip.Tip="{Binding ConnectionsTip}"/>
 
             <!-- the interface the test runs over: beside Connections on a desktop, on a line of its own on a phone (placed
                  by style only, see IfaceLabel / IfaceBox above). The list is read again whenever it opens. -->
-            <TextBlock x:Name="IfaceLabel" Classes="fieldLabel" Text="Interface"/>
+            <TextBlock x:Name="IfaceLabel" Classes="fieldLabel" Text="{DynamicResource Loc.c26b3ed4ce70e202}"/>
             <ComboBox x:Name="IfaceBox" Classes="field" ItemsSource="{Binding Iface.Options}" SelectedItem="{Binding Iface.Selected}"
                       IsEnabled="{Binding CanEditSetup}" DropDownOpened="IfaceBox_DropDownOpened"
-                      AutomationProperties.Name="Interface"
-                      ToolTip.Tip="The network interface the test runs over (Wi-Fi, Ethernet, a VPN): which of your connections is measured. Default route: the system chooses">
+                      AutomationProperties.Name="{DynamicResource Loc.c26b3ed4ce70e202}"
+                      ToolTip.Tip="{DynamicResource Loc.72515ce35b50b546}">
                 <ComboBox.ItemTemplate>
                     <DataTemplate x:DataType="vm:IfaceOption">
                         <TextBlock Text="{Binding Label}" TextTrimming="CharacterEllipsis" ToolTip.Tip="{Binding Tip}"/>
@@ -604,7 +604,7 @@
                 <StackPanel x:Name="GaugeCol" Spacing="10" VerticalAlignment="Center">
                     <Panel x:Name="GaugeBox" HorizontalAlignment="Center">
                         <ctl:SpeedGauge Value="{Binding GaugeValue}" Maximum="{Binding GaugeMax}" Classes.upload="{Binding GaugeIsUpload}"
-                                        AutomationProperties.Name="Speed"/>
+                                        AutomationProperties.Name="{DynamicResource Loc.c372fee9b4566b85}"/>
                         <StackPanel x:Name="GaugeNumber" VerticalAlignment="Top" HorizontalAlignment="Center" Spacing="0">
                             <TextBlock Classes="bigNum" Text="{Binding BigNumber}"/>
                             <TextBlock Classes="bigUnit" Text="{Binding BigUnit}"/>
@@ -615,14 +615,14 @@
                     <!-- Start / Stop; on a phone "Copy result" sits beside it (saves the status row's height) -->
                     <Grid ColumnDefinitions="*, Auto" ColumnSpacing="8">
                         <Button x:Name="StartBtn" Classes="toggle" Classes.active="{Binding IsRunning}" Command="{Binding ToggleCommand}"
-                                MinWidth="148" ToolTip.Tip="Measure latency, then download and upload (about 25 seconds)">
+                                MinWidth="148" ToolTip.Tip="{DynamicResource Loc.5501a6eb20e4920d}">
                             <Panel>
-                                <TextBlock Text="Start" IsVisible="{Binding !IsRunning}"/>
-                                <TextBlock Text="Stop" IsVisible="{Binding IsRunning}"/>
+                                <TextBlock Text="{DynamicResource Loc.e4bb9f1ece9af926}" IsVisible="{Binding !IsRunning}"/>
+                                <TextBlock Text="{DynamicResource Loc.cae7d57bc067a514}" IsVisible="{Binding IsRunning}"/>
                             </Panel>
                         </Button>
-                        <Button x:Name="CopyNarrow" Grid.Column="1" Classes="secondary" Content="Copy result" Command="{Binding CopyResultCommand}"
-                                IsEnabled="{Binding HasResult}" ToolTip.Tip="Copy the result as text"/>
+                        <Button x:Name="CopyNarrow" Grid.Column="1" Classes="secondary" Content="{DynamicResource Loc.c467973d015e9cb7}" Command="{Binding CopyResultCommand}"
+                                IsEnabled="{Binding HasResult}" ToolTip.Tip="{DynamicResource Loc.bcd3c0193921e20f}"/>
                     </Grid>
                 </StackPanel>
 
@@ -630,11 +630,11 @@
                     <!-- where the run is: latency → download → upload -->
                     <Grid ColumnDefinitions="*, *, *" ColumnSpacing="12">
                         <StackPanel Grid.Column="0">
-                            <TextBlock Classes="stepCap" Classes.on="{Binding LatencyStepOn}" Text="Latency"/>
+                            <TextBlock Classes="stepCap" Classes.on="{Binding LatencyStepOn}" Text="{DynamicResource Loc.e0e7d293043c8cf6}"/>
                             <ProgressBar Classes="step" Value="{Binding PingProgress}"/>
                         </StackPanel>
                         <StackPanel Grid.Column="1">
-                            <TextBlock Classes="stepCap" Classes.on="{Binding DownloadStepOn}" Text="Download"/>
+                            <TextBlock Classes="stepCap" Classes.on="{Binding DownloadStepOn}" Text="{DynamicResource Loc.d6eafe8235910042}"/>
                             <ProgressBar Classes="step" Value="{Binding DownloadProgress}"/>
                         </StackPanel>
                         <StackPanel Grid.Column="2" ToolTip.Tip="{Binding UploadTip}">
@@ -647,74 +647,74 @@
                     <Grid ColumnDefinitions="*, *, *, *" RowDefinitions="Auto, Auto" ColumnSpacing="8">
                         <Border Classes="tile t1">
                             <StackPanel Spacing="1">
-                                <TextBlock Classes="tileCap" Text="Download"/>
+                                <TextBlock Classes="tileCap" Text="{DynamicResource Loc.d6eafe8235910042}"/>
                                 <StackPanel Orientation="Horizontal" Spacing="4">
                                     <TextBlock Classes="tileVal down" Text="{Binding DownloadText}"/>
-                                    <TextBlock Classes="tileUnit" Text="Mbps"/>
+                                    <TextBlock Classes="tileUnit" Text="{DynamicResource Loc.ecf1d7c868ee46fc}"/>
                                 </StackPanel>
                             </StackPanel>
                         </Border>
                         <Border Classes="tile t2" ToolTip.Tip="{Binding UploadTip}">
                             <StackPanel Spacing="1">
-                                <TextBlock Classes="tileCap" Text="Upload"/>
+                                <TextBlock Classes="tileCap" Text="{DynamicResource Loc.865e89de78d94c74}"/>
                                 <StackPanel Orientation="Horizontal" Spacing="4" IsVisible="{Binding UploadHasValue}">
                                     <TextBlock Classes="tileVal up" Text="{Binding UploadText}"/>
-                                    <TextBlock Classes="tileUnit" Text="Mbps"/>
+                                    <TextBlock Classes="tileUnit" Text="{DynamicResource Loc.ecf1d7c868ee46fc}"/>
                                 </StackPanel>
-                                <TextBlock Classes="tileVal na naBig" Classes.on="{Binding UploadNa}" Text="n/a"/>
-                                <TextBlock Classes="naText" Classes.on="{Binding UploadNa}" Text="Not supported by this server"/>
+                                <TextBlock Classes="tileVal na naBig" Classes.on="{Binding UploadNa}" Text="{DynamicResource Loc.a683c5c5349f6f7f}"/>
+                                <TextBlock Classes="naText" Classes.on="{Binding UploadNa}" Text="{DynamicResource Loc.2eeb28891f481000}"/>
                             </StackPanel>
                         </Border>
-                        <Border Classes="tile t3" ToolTip.Tip="Idle latency: the median round trip to the test server">
+                        <Border Classes="tile t3" ToolTip.Tip="{DynamicResource Loc.187c691079967d6a}">
                             <StackPanel Spacing="1">
-                                <TextBlock Classes="tileCap" Text="Ping"/>
+                                <TextBlock Classes="tileCap" Text="{DynamicResource Loc.6a4c3a4483b04488}"/>
                                 <StackPanel Orientation="Horizontal" Spacing="4">
                                     <TextBlock Classes="tileVal" Text="{Binding PingText}"/>
-                                    <TextBlock Classes="tileUnit" Text="ms"/>
+                                    <TextBlock Classes="tileUnit" Text="{DynamicResource Loc.f785c3ce1d580c8f}"/>
                                 </StackPanel>
                             </StackPanel>
                         </Border>
-                        <Border Classes="tile t4" ToolTip.Tip="How much the round trips vary from one to the next">
+                        <Border Classes="tile t4" ToolTip.Tip="{DynamicResource Loc.1a70140188a7237f}">
                             <StackPanel Spacing="1">
-                                <TextBlock Classes="tileCap" Text="Jitter"/>
+                                <TextBlock Classes="tileCap" Text="{DynamicResource Loc.91fbe4c855fbe075}"/>
                                 <StackPanel Orientation="Horizontal" Spacing="4">
                                     <TextBlock Classes="tileVal" Text="{Binding JitterText}"/>
-                                    <TextBlock Classes="tileUnit" Text="ms"/>
+                                    <TextBlock Classes="tileUnit" Text="{DynamicResource Loc.f785c3ce1d580c8f}"/>
                                 </StackPanel>
                             </StackPanel>
                         </Border>
                     </Grid>
                     <TextBlock x:Name="UploadNaNote" Classes="hint" Classes.on="{Binding UploadNa}" Margin="2,-4,0,0"
-                               Text="Upload: not supported by this server."/>
+                               Text="{DynamicResource Loc.34d194589f803bc1}"/>
 
                     <!-- latency under load, server, client -->
                     <Grid ColumnDefinitions="Auto, *" RowDefinitions="Auto, Auto, Auto" ColumnSpacing="14" RowSpacing="5">
-                        <TextBlock Grid.Row="0" Classes="k" Text="Loaded latency"/>
+                        <TextBlock Grid.Row="0" Classes="k" Text="{DynamicResource Loc.9de16053fcc6fc1f}"/>
                         <WrapPanel Grid.Row="0" Grid.Column="1" VerticalAlignment="Center" LineSpacing="4"
-                                   ToolTip.Tip="Latency while the download / upload runs: how much a busy link slows everything else (bufferbloat)">
+                                   ToolTip.Tip="{DynamicResource Loc.1b942731dfde74e5}">
                             <TextBlock Classes="v">
-                                <Run Text="download "/><Run Text="{Binding LoadedDownText}"/><Run Text=" · upload "/><Run Text="{Binding LoadedUpText}"/>
+                                <Run Text="{DynamicResource Loc.bedff982d328a9dd}"/><Run Text="{Binding LoadedDownText}"/><Run Text="{DynamicResource Loc.0af9b39d9865fc38}"/><Run Text="{Binding LoadedUpText}"/>
                             </TextBlock>
                             <Border Classes="badge grade" Classes.success="{Binding GradeGood}" Classes.warning="{Binding GradeFair}"
                                     Classes.danger="{Binding GradePoor}"
                                     IsVisible="{Binding HasGrade}" ToolTip.Tip="{Binding GradeTip}">
                                 <TextBlock>
-                                    <Run Text="Bufferbloat "/><Run Text="{Binding Grade}"/>
+                                    <Run Text="{DynamicResource Loc.a837a6ced56a6173}"/><Run Text="{Binding Grade}"/>
                                 </TextBlock>
                             </Border>
                         </WrapPanel>
-                        <TextBlock Grid.Row="1" Classes="k" Text="Server"/>
+                        <TextBlock Grid.Row="1" Classes="k" Text="{DynamicResource Loc.aef7de28d52977f1}"/>
                         <TextBlock Grid.Row="1" Grid.Column="1" Classes="v" Text="{Binding ServerText}" ToolTip.Tip="{Binding ServerText}"/>
-                        <TextBlock Grid.Row="2" Classes="k" Text="Client"/>
+                        <TextBlock Grid.Row="2" Classes="k" Text="{DynamicResource Loc.0c77fe09ab336a3e}"/>
                         <TextBlock Grid.Row="2" Grid.Column="1" Classes="v" Text="{Binding ClientText}"
-                                   ToolTip.Tip="This connection as the server sees it (Cloudflare tells; the other servers don't)"/>
+                                   ToolTip.Tip="{DynamicResource Loc.8b9c3eb9c2bbe65b}"/>
                     </Grid>
 
                     <!-- status + copy; one error, saying why, when the test can't run -->
                     <Grid x:Name="StatusRow" ColumnDefinitions="*, Auto" ColumnSpacing="8" Classes.empty="{Binding !HasStatus}">
                         <TextBlock Classes="status" Text="{Binding Status}" ToolTip.Tip="{Binding Status}"/>
-                        <Button x:Name="CopyWide" Grid.Column="1" Classes="ghost" Content="Copy result" Command="{Binding CopyResultCommand}"
-                                IsEnabled="{Binding HasResult}" ToolTip.Tip="Copy the result as text"/>
+                        <Button x:Name="CopyWide" Grid.Column="1" Classes="ghost" Content="{DynamicResource Loc.c467973d015e9cb7}" Command="{Binding CopyResultCommand}"
+                                IsEnabled="{Binding HasResult}" ToolTip.Tip="{DynamicResource Loc.bcd3c0193921e20f}"/>
                     </Grid>
                     <Border Classes="errorBanner" IsVisible="{Binding HasError}">
                         <TextBlock Text="{Binding Error}"/>
@@ -727,19 +727,19 @@
         <Border Grid.Row="2" x:Name="HistCard" Classes="card output">
             <Grid RowDefinitions="Auto, Auto, Auto, Auto, *">
                 <Grid Grid.Row="0" ColumnDefinitions="*, Auto" Margin="16,8,8,8">
-                    <TextBlock Classes="cardHeader" Text="History" Margin="0" VerticalAlignment="Center"/>
-                    <Button Grid.Column="1" Classes="ghost" Content="Clear" Command="{Binding ClearHistoryCommand}"
-                            IsVisible="{Binding HasHistory}" ToolTip.Tip="Forget the saved results"/>
+                    <TextBlock Classes="cardHeader" Text="{DynamicResource Loc.0e76960093379060}" Margin="0" VerticalAlignment="Center"/>
+                    <Button Grid.Column="1" Classes="ghost" Content="{DynamicResource Loc.83b12c2216efb4fd}" Command="{Binding ClearHistoryCommand}"
+                            IsVisible="{Binding HasHistory}" ToolTip.Tip="{DynamicResource Loc.90c71fc0fe628bb0}"/>
                 </Grid>
                 <Border Grid.Row="1" Classes="divider"/>
 
                 <Grid Grid.Row="2" x:Name="HistHead" Classes="hrow" Margin="16,6,16,6" ColumnDefinitions="Auto, Auto, Auto, Auto, Auto, *">
-                    <TextBlock Classes="head cDate" Text="Date"/>
-                    <TextBlock Grid.Column="1" Classes="head num cDown" Text="Download"/>
-                    <TextBlock Grid.Column="2" Classes="head num cUp" Text="Upload"/>
-                    <TextBlock Classes="head num cPing" Text="Ping"/>
-                    <TextBlock Classes="head num cJit" Text="Jitter"/>
-                    <TextBlock Classes="head cServer" Text="Server"/>
+                    <TextBlock Classes="head cDate" Text="{DynamicResource Loc.99c40ab405926cb5}"/>
+                    <TextBlock Grid.Column="1" Classes="head num cDown" Text="{DynamicResource Loc.d6eafe8235910042}"/>
+                    <TextBlock Grid.Column="2" Classes="head num cUp" Text="{DynamicResource Loc.865e89de78d94c74}"/>
+                    <TextBlock Classes="head num cPing" Text="{DynamicResource Loc.6a4c3a4483b04488}"/>
+                    <TextBlock Classes="head num cJit" Text="{DynamicResource Loc.91fbe4c855fbe075}"/>
+                    <TextBlock Classes="head cServer" Text="{DynamicResource Loc.aef7de28d52977f1}"/>
                 </Grid>
                 <Border Grid.Row="3" x:Name="HistHeadRule" Classes="divider"/>
 
@@ -763,7 +763,7 @@
                                         <Run Text="{Binding ServerText}"/><Run Text="  "/><Run Text="{Binding IspText}" Foreground="{DynamicResource Text.Muted}"/>
                                     </TextBlock>
                                     <TextBlock Classes="cMeta">
-                                        <Run Text="ping "/><Run Text="{Binding PingText}"/><Run Text=" ms · jitter "/><Run Text="{Binding JitterText}"/><Run Text=" ms · "/><Run Text="{Binding ServerText}"/>
+                                        <Run Text="{DynamicResource Loc.6a7507a61f7787e1}"/><Run Text="{Binding PingText}"/><Run Text="{DynamicResource Loc.bb06e550deea94bc}"/><Run Text="{Binding JitterText}"/><Run Text="{DynamicResource Loc.1c856d576577236a}"/><Run Text="{Binding ServerText}"/>
                                     </TextBlock>
                                 </Grid>
                             </DataTemplate>
@@ -771,7 +771,7 @@
                     </ListBox>
 
                     <TextBlock Classes="muted" IsHitTestVisible="False" IsVisible="{Binding !HasHistory}"
-                               Text="Finished tests show up here (the last 20)."
+                               Text="{DynamicResource Loc.9d74c841dc1cc95e}"
                                HorizontalAlignment="Center" VerticalAlignment="Center" TextAlignment="Center"
                                TextWrapping="Wrap" MaxWidth="360" Margin="24"/>
                 </Panel>

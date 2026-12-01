@@ -290,8 +290,8 @@
             <StackPanel Spacing="12">
                 <!-- host · port (TCP mode) · Start. No column spacing: the hidden port column would still take one. -->
                 <Grid x:Name="TargetRow" helpers:Responsive.BreakWidth="300" ColumnDefinitions="*, Auto, Auto" RowDefinitions="Auto, Auto">
-                    <TextBlock Classes="fieldLabel" Text="Host"/>
-                    <TextBlock Grid.Column="1" Classes="fieldLabel" Text="Port" Margin="10,0,0,4" IsVisible="{Binding IsTcpMode}"/>
+                    <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.4a823118b9ba8baa}"/>
+                    <TextBlock Grid.Column="1" Classes="fieldLabel" Text="{DynamicResource Loc.72e9a59f5a1d6289}" Margin="10,0,0,4" IsVisible="{Binding IsTcpMode}"/>
                     <AutoCompleteBox Grid.Row="1" Grid.Column="0" Classes="field" x:Name="HostBox" helpers:InputAssist.SelectAllOnFocus="True" helpers:InputAssist.PasteMode="Host" helpers:InputAssist.PasteButton="True"
                                      helpers:InputAssist.PortTarget="{Binding PortTargetName}"
                                      Text="{Binding TargetHost}"
@@ -299,7 +299,7 @@
                                      FilterMode="ContainsOrdinal"
                                      MinimumPrefixLength="0"
                                      PlaceholderText="{Binding HostPlaceholder}"
-                                     AutomationProperties.Name="Host name or IP">
+                                     AutomationProperties.Name="{DynamicResource Loc.afa00ee1356d5d79}">
                         <AutoCompleteBox.KeyBindings>
                             <KeyBinding Gesture="Enter" Command="{Binding TogglePingCommand}" />
                         </AutoCompleteBox.KeyBindings>
@@ -310,8 +310,8 @@
                              Text="{Binding TcpPortText}" PlaceholderText="443" MaxLength="5" TextInputOptions.ContentType="Digits"
                              helpers:InputAssist.SelectAllOnFocus="True"
                              IsVisible="{Binding IsTcpMode}" IsEnabled="{Binding !IsPinging}"
-                             ToolTip.Tip="TCP port to connect to (1-65535): 443 HTTPS, 80 HTTP, 22 SSH, 53 DNS"
-                             AutomationProperties.Name="Port">
+                             ToolTip.Tip="{DynamicResource Loc.0a96ae706180b095}"
+                             AutomationProperties.Name="{DynamicResource Loc.72e9a59f5a1d6289}">
                         <TextBox.KeyBindings>
                             <KeyBinding Gesture="Enter" Command="{Binding TogglePingCommand}" />
                         </TextBox.KeyBindings>
@@ -321,8 +321,8 @@
                             Command="{Binding TogglePingCommand}"
                             Classes.active="{Binding IsPinging}">
                         <Panel>
-                            <TextBlock Text="Start" IsVisible="{Binding !IsPinging}"/>
-                            <TextBlock Text="Stop" IsVisible="{Binding IsPinging}"/>
+                            <TextBlock Text="{DynamicResource Loc.e4bb9f1ece9af926}" IsVisible="{Binding !IsPinging}"/>
+                            <TextBlock Text="{DynamicResource Loc.cae7d57bc067a514}" IsVisible="{Binding IsPinging}"/>
                         </Panel>
                     </Button>
                 </Grid>
@@ -332,32 +332,32 @@
                      onto a second line on a phone instead of clipping. -->
                 <WrapPanel ItemSpacing="24" LineSpacing="8">
                     <ListBox x:Name="ModeSwitch" Classes="modeSwitch modes" SelectedIndex="{Binding ModeIndex}" IsEnabled="{Binding !IsPinging}"
-                             AutomationProperties.Name="Mode">
+                             AutomationProperties.Name="{DynamicResource Loc.5e23ec6a300dc60a}">
                         <!-- four modes: segments sized to their labels (four of Traceroute's width didn't fit a phone,
                              nor beside the alerts on the desktop) -->
                         <ListBox.ItemsPanel>
                             <ItemsPanelTemplate><StackPanel Orientation="Horizontal"/></ItemsPanelTemplate>
                         </ListBox.ItemsPanel>
-                        <ListBoxItem ToolTip.Tip="ICMP ping every interval, with live statistics">Ping</ListBoxItem>
-                        <ListBoxItem ToolTip.Tip="Trace the route hop by hop, once">Traceroute</ListBoxItem>
-                        <ListBoxItem ToolTip.Tip="Trace the route and keep probing every hop once a second: loss and latency per hop">MTR</ListBoxItem>
-                        <ListBoxItem ToolTip.Tip="TCP ping: connect to a port every interval and time it (SYN to SYN/ACK). Works where ICMP is blocked">TCP</ListBoxItem>
+                        <ListBoxItem ToolTip.Tip="{DynamicResource Loc.8dd04fd815ad26e6}">Ping</ListBoxItem>
+                        <ListBoxItem ToolTip.Tip="{DynamicResource Loc.de41545900a7449f}">Traceroute</ListBoxItem>
+                        <ListBoxItem ToolTip.Tip="{DynamicResource Loc.620b25260837c270}">MTR</ListBoxItem>
+                        <ListBoxItem ToolTip.Tip="{DynamicResource Loc.82288201f5bfa13f}">TCP</ListBoxItem>
                     </ListBox>
                     <WrapPanel ItemSpacing="24" LineSpacing="4" VerticalAlignment="Center" IsVisible="{Binding IsLoopMode}">
-                        <CheckBox IsChecked="{Binding NotifyOnline}" Content="Alert when up" VerticalAlignment="Center"
-                                  ToolTip.Tip="Play a sound when the host (TCP: the port) starts answering again"/>
-                        <CheckBox IsChecked="{Binding NotifyOffline}" Content="Alert when down" VerticalAlignment="Center"
-                                  ToolTip.Tip="Play a sound when the host (TCP: the port) stops answering"/>
+                        <CheckBox IsChecked="{Binding NotifyOnline}" Content="{DynamicResource Loc.2d0ad6262a41baf8}" VerticalAlignment="Center"
+                                  ToolTip.Tip="{DynamicResource Loc.e8b226b07faec341}"/>
+                        <CheckBox IsChecked="{Binding NotifyOffline}" Content="{DynamicResource Loc.fe8594fe1661ab8f}" VerticalAlignment="Center"
+                                  ToolTip.Tip="{DynamicResource Loc.3ba4686b05b258f5}"/>
                     </WrapPanel>
                     <!-- the interface the probes leave from, in every mode (ping -I, mtr -I): taken at Start like the
                          mode, so locked while a run goes on. The list is read again whenever it opens. -->
                     <StackPanel Orientation="Horizontal" Spacing="8" VerticalAlignment="Center">
                         <!-- a glyph, not a caption: with a caption the row no longer fitted beside the alerts -->
-                        <Path Classes="btnIco" Data="{StaticResource IcoNetwork}" ToolTip.Tip="Interface the probes leave from"/>
+                        <Path Classes="btnIco" Data="{StaticResource IcoNetwork}" ToolTip.Tip="{DynamicResource Loc.88899bb72042e623}"/>
                         <ComboBox x:Name="IfaceBox" Classes="field iface" ItemsSource="{Binding Iface.Options}" SelectedItem="{Binding Iface.Selected}"
                                   IsEnabled="{Binding !IsPinging}" DropDownOpened="IfaceBox_DropDownOpened"
-                                  AutomationProperties.Name="Interface"
-                                  ToolTip.Tip="The network interface the probes leave from, like ping -I (Wi-Fi, Ethernet, a VPN). Default route: the system chooses. Stop to change">
+                                  AutomationProperties.Name="{DynamicResource Loc.c26b3ed4ce70e202}"
+                                  ToolTip.Tip="{DynamicResource Loc.6525557cba0a0546}">
                             <ComboBox.ItemTemplate>
                                 <DataTemplate x:DataType="vm:IfaceOption">
                                     <TextBlock Text="{Binding Label}" TextTrimming="CharacterEllipsis" ToolTip.Tip="{Binding Tip}"/>
@@ -373,16 +373,16 @@
         <Border Grid.Row="1" Classes="card output" IsVisible="{Binding IsLogMode}">
             <Grid RowDefinitions="Auto, Auto, *, Auto">
                 <Grid Grid.Row="0" x:Name="OutHead" helpers:Responsive.BreakWidth="480" ColumnDefinitions="*, Auto, Auto" Margin="16,8,8,8">
-                    <TextBlock Classes="cardHeader" Text="Output" Margin="0" VerticalAlignment="Center"/>
+                    <TextBlock Classes="cardHeader" Text="{DynamicResource Loc.b2439bcb8dee14b6}" Margin="0" VerticalAlignment="Center"/>
 
                     <!-- packet / timing options (ping and TCP ping): the values that differ from the defaults show
                          on the button itself, so the page needs no extra row for them -->
                     <Button Grid.Column="1" x:Name="OptionsBtn" Classes="ghost opts" Classes.set="{Binding HasOptionsSummary}"
                             Margin="0,0,8,0" IsVisible="{Binding IsLoopMode}"
-                            ToolTip.Tip="{Binding OptionsTip}" AutomationProperties.Name="Options">
+                            ToolTip.Tip="{Binding OptionsTip}" AutomationProperties.Name="{DynamicResource Loc.d0db8b5e364b6989}">
                         <StackPanel Orientation="Horizontal" Spacing="7">
                             <Path Classes="btnIco" Data="{StaticResource GlyphSliders}"/>
-                            <TextBlock Text="Options" VerticalAlignment="Center" IsVisible="{Binding !HasOptionsSummary}"/>
+                            <TextBlock Text="{DynamicResource Loc.d0db8b5e364b6989}" VerticalAlignment="Center" IsVisible="{Binding !HasOptionsSummary}"/>
                             <TextBlock Classes="optSummary" Text="{Binding OptionsSummary}" IsVisible="{Binding HasOptionsSummary}"/>
                         </StackPanel>
                         <Button.Flyout>
@@ -391,51 +391,51 @@
                                     <!-- the packet: ICMP only -->
                                     <Grid ColumnDefinitions="62, *, 12, 44, *" RowDefinitions="Auto, Auto" RowSpacing="8"
                                           IsVisible="{Binding IsPingMode}">
-                                        <TextBlock Classes="optLabel" Text="Size" ToolTip.Tip="{Binding SizeTip}"/>
+                                        <TextBlock Classes="optLabel" Text="{DynamicResource Loc.1af851907331c0ed}" ToolTip.Tip="{Binding SizeTip}"/>
                                         <NumericUpDown Grid.Column="1" x:Name="SizeBox" Classes="field" Value="{Binding PayloadSize}"
                                                        Minimum="0" Maximum="65500" Increment="1" FormatString="0" ShowButtonSpinner="False"
                                                        IsEnabled="{Binding !SizeLocked}" ToolTip.Tip="{Binding SizeTip}"
-                                                       AutomationProperties.Name="Payload size (bytes)">
-                                            <NumericUpDown.InnerRightContent><TextBlock Classes="unit" Text="B"/></NumericUpDown.InnerRightContent>
+                                                       AutomationProperties.Name="{DynamicResource Loc.f2b75ac5cd1be82e}">
+                                            <NumericUpDown.InnerRightContent><TextBlock Classes="unit" Text="{DynamicResource Loc.df7e70e5021544f4}"/></NumericUpDown.InnerRightContent>
                                         </NumericUpDown>
-                                        <TextBlock Grid.Column="3" Classes="optLabel" Text="TTL"/>
+                                        <TextBlock Grid.Column="3" Classes="optLabel" Text="{DynamicResource Loc.76f6014fb662c0ae}"/>
                                         <NumericUpDown Grid.Column="4" x:Name="TtlBox" Classes="field" Value="{Binding TtlValue}"
                                                        Minimum="1" Maximum="255" Increment="1" FormatString="0" ShowButtonSpinner="False"
                                                        PlaceholderText="Auto"
-                                                       ToolTip.Tip="Time to live: routers the packet may cross (1-255). Empty = the system's default"
-                                                       AutomationProperties.Name="TTL"/>
-                                        <CheckBox Grid.Row="1" Grid.ColumnSpan="5" x:Name="DfBox" IsChecked="{Binding DontFragment}" Content="Don't fragment"
-                                                  ToolTip.Tip="A packet bigger than the path MTU fails with &quot;Packet too big&quot; instead of being split (for finding the MTU). IPv4 flag"/>
+                                                       ToolTip.Tip="{DynamicResource Loc.9bacdce054a487af}"
+                                                       AutomationProperties.Name="{DynamicResource Loc.76f6014fb662c0ae}"/>
+                                        <CheckBox Grid.Row="1" Grid.ColumnSpan="5" x:Name="DfBox" IsChecked="{Binding DontFragment}" Content="{DynamicResource Loc.243f4a4d2af2e59f}"
+                                                  ToolTip.Tip="{DynamicResource Loc.5a0c8f05dc58a48e}"/>
                                     </Grid>
                                     <!-- timing: ping and TCP -->
                                     <Grid ColumnDefinitions="62, *, 12, 44, *" RowDefinitions="Auto, Auto" RowSpacing="8">
-                                        <TextBlock Classes="optLabel" Text="Interval"/>
+                                        <TextBlock Classes="optLabel" Text="{DynamicResource Loc.6f45b0005e3b7c18}"/>
                                         <NumericUpDown Grid.Column="1" x:Name="IntervalBox" Classes="field" Value="{Binding IntervalSec}"
                                                        Minimum="0.2" Maximum="3600" Increment="0.5" FormatString="0.##" ShowButtonSpinner="False"
-                                                       ToolTip.Tip="Seconds from one probe to the next (0.2 or more)"
-                                                       AutomationProperties.Name="Interval (seconds)">
-                                            <NumericUpDown.InnerRightContent><TextBlock Classes="unit" Text="s"/></NumericUpDown.InnerRightContent>
+                                                       ToolTip.Tip="{DynamicResource Loc.0b1252edec7c2a76}"
+                                                       AutomationProperties.Name="{DynamicResource Loc.5366bcb797c007fe}">
+                                            <NumericUpDown.InnerRightContent><TextBlock Classes="unit" Text="{DynamicResource Loc.043a718774c572bd}"/></NumericUpDown.InnerRightContent>
                                         </NumericUpDown>
-                                        <TextBlock Grid.Column="3" Classes="optLabel" Text="Count"/>
+                                        <TextBlock Grid.Column="3" Classes="optLabel" Text="{DynamicResource Loc.37bac4952becf21a}"/>
                                         <NumericUpDown Grid.Column="4" x:Name="CountBox" Classes="field" Value="{Binding CountValue}"
                                                        Minimum="0" Maximum="1000000" Increment="1" FormatString="0" ShowButtonSpinner="False"
                                                        PlaceholderText="∞"
-                                                       ToolTip.Tip="Probes to send, then stop. Empty or 0 = until stopped"
-                                                       AutomationProperties.Name="Count"/>
-                                        <TextBlock Grid.Row="1" Classes="optLabel" Text="Timeout"/>
+                                                       ToolTip.Tip="{DynamicResource Loc.cdd24faa000c9280}"
+                                                       AutomationProperties.Name="{DynamicResource Loc.37bac4952becf21a}"/>
+                                        <TextBlock Grid.Row="1" Classes="optLabel" Text="{DynamicResource Loc.70594d932950a164}"/>
                                         <NumericUpDown Grid.Row="1" Grid.Column="1" x:Name="TimeoutBox" Classes="field" Value="{Binding TimeoutSec}"
                                                        Minimum="0.1" Maximum="60" Increment="0.5" FormatString="0.##" ShowButtonSpinner="False"
-                                                       ToolTip.Tip="Seconds to wait for each reply (TCP: for the SYN/ACK)"
-                                                       AutomationProperties.Name="Timeout (seconds)">
-                                            <NumericUpDown.InnerRightContent><TextBlock Classes="unit" Text="s"/></NumericUpDown.InnerRightContent>
+                                                       ToolTip.Tip="{DynamicResource Loc.79b14c3708f173e2}"
+                                                       AutomationProperties.Name="{DynamicResource Loc.1f966032d11151c8}">
+                                            <NumericUpDown.InnerRightContent><TextBlock Classes="unit" Text="{DynamicResource Loc.043a718774c572bd}"/></NumericUpDown.InnerRightContent>
                                         </NumericUpDown>
                                     </Grid>
                                     <!-- which address of a name that has both; picks the target, so only between runs -->
                                     <Grid ColumnDefinitions="62, *">
-                                        <TextBlock Classes="optLabel" Text="IP"/>
+                                        <TextBlock Classes="optLabel" Text="{DynamicResource Loc.bf5505174a73b283}"/>
                                         <ListBox Grid.Column="1" x:Name="IpSwitch" Classes="modeSwitch ipSeg" SelectedIndex="{Binding IpVersionIndex}"
-                                                 IsEnabled="{Binding !IsPinging}" AutomationProperties.Name="IP version"
-                                                 ToolTip.Tip="Which address to use when the name has both (Auto: IPv4 first). Stop to change">
+                                                 IsEnabled="{Binding !IsPinging}" AutomationProperties.Name="{DynamicResource Loc.0f9c33e753e506e5}"
+                                                 ToolTip.Tip="{DynamicResource Loc.9e3467da29c9b3eb}">
                                             <ListBoxItem>Auto</ListBoxItem>
                                             <ListBoxItem>IPv4</ListBoxItem>
                                             <ListBoxItem>IPv6</ListBoxItem>
@@ -444,17 +444,17 @@
                                     <Border Classes="divider" Margin="0,2,0,0"/>
                                     <Grid ColumnDefinitions="*, Auto">
                                         <TextBlock Classes="muted" FontSize="{StaticResource Font.Small}" VerticalAlignment="Center"
-                                                   Text="Applies from the next probe"/>
-                                        <Button Grid.Column="1" Classes="ghost" Content="Defaults" Command="{Binding ResetOptionsCommand}"
-                                                ToolTip.Tip="Every option back to its default"/>
+                                                   Text="{DynamicResource Loc.e698c7918c234fbe}"/>
+                                        <Button Grid.Column="1" Classes="ghost" Content="{DynamicResource Loc.610b7468ce69872f}" Command="{Binding ResetOptionsCommand}"
+                                                ToolTip.Tip="{DynamicResource Loc.5197e0c0a2b51a67}"/>
                                     </Grid>
                                 </StackPanel>
                             </Flyout>
                         </Button.Flyout>
                     </Button>
 
-                    <Button Grid.Column="2" Classes="ghost" Command="{Binding CopyLogCommand}" Content="Copy"
-                            ToolTip.Tip="Copy the whole log"/>
+                    <Button Grid.Column="2" Classes="ghost" Command="{Binding CopyLogCommand}" Content="{DynamicResource Loc.e21f935f11d7e966}"
+                            ToolTip.Tip="{DynamicResource Loc.1a3c85c13a3b03fe}"/>
                 </Grid>
                 <Border Grid.Row="1" Classes="divider"/>
 
@@ -495,41 +495,41 @@
                         <WrapPanel ItemSpacing="18" LineSpacing="8" VerticalAlignment="Center">
                             <StackPanel Orientation="Horizontal" Spacing="18">
                                 <StackPanel Classes="stat">
-                                    <TextBlock Classes="statCap" Text="Sent"/>
+                                    <TextBlock Classes="statCap" Text="{DynamicResource Loc.c16bc82bf1f04ede}"/>
                                     <TextBlock Classes="statVal" Text="{Binding SentText}"/>
                                 </StackPanel>
                                 <StackPanel Classes="stat">
-                                    <TextBlock Classes="statCap" Text="Received"/>
+                                    <TextBlock Classes="statCap" Text="{DynamicResource Loc.49f19beeecf442ef}"/>
                                     <TextBlock Classes="statVal" Text="{Binding ReceivedText}"/>
                                 </StackPanel>
                                 <StackPanel Classes="stat">
-                                    <TextBlock Classes="statCap" Text="Loss"/>
+                                    <TextBlock Classes="statCap" Text="{DynamicResource Loc.df292782b26eef5b}"/>
                                     <TextBlock Classes="statVal" Classes.warn="{Binding SomeLoss}" Classes.bad="{Binding AllLost}"
                                                Text="{Binding LossText}"/>
                                 </StackPanel>
                             </StackPanel>
                             <StackPanel Orientation="Horizontal" Spacing="18">
-                                <StackPanel Classes="stat" ToolTip.Tip="Fastest reply">
-                                    <TextBlock Classes="statCap" Text="Min"/>
+                                <StackPanel Classes="stat" ToolTip.Tip="{DynamicResource Loc.3ca1b82de03dfbce}">
+                                    <TextBlock Classes="statCap" Text="{DynamicResource Loc.dea79332147ffe1f}"/>
                                     <TextBlock Classes="statVal" Text="{Binding MinText}"/>
                                 </StackPanel>
-                                <StackPanel Classes="stat" ToolTip.Tip="Average round trip">
-                                    <TextBlock Classes="statCap" Text="Avg"/>
+                                <StackPanel Classes="stat" ToolTip.Tip="{DynamicResource Loc.44f791a82afa6a5e}">
+                                    <TextBlock Classes="statCap" Text="{DynamicResource Loc.41835ff14ac6b8c7}"/>
                                     <TextBlock Classes="statVal" Text="{Binding AvgText}"/>
                                 </StackPanel>
-                                <StackPanel Classes="stat" ToolTip.Tip="Slowest reply">
-                                    <TextBlock Classes="statCap" Text="Max"/>
+                                <StackPanel Classes="stat" ToolTip.Tip="{DynamicResource Loc.c8e8e0c529bb5de5}">
+                                    <TextBlock Classes="statCap" Text="{DynamicResource Loc.a1a5936d3b0f8a69}"/>
                                     <TextBlock Classes="statVal" Text="{Binding MaxText}"/>
                                 </StackPanel>
-                                <StackPanel Classes="stat" ToolTip.Tip="Mean deviation (jitter): how much the round trips vary">
-                                    <TextBlock Classes="statCap" Text="Mdev"/>
+                                <StackPanel Classes="stat" ToolTip.Tip="{DynamicResource Loc.950797ce4aa08c61}">
+                                    <TextBlock Classes="statCap" Text="{DynamicResource Loc.59de4c2d798dc151}"/>
                                     <TextBlock Classes="statVal" Text="{Binding MdevText}"/>
                                 </StackPanel>
                             </StackPanel>
                         </WrapPanel>
                         <ctl:LatencySparkline Height="30" Points="60" MinScale="5" Headroom="1.25" VerticalAlignment="Center"
                                               Series="{Binding PingSeries}" Version="{Binding PingSeriesVersion}"
-                                              ToolTip.Tip="Round trips of the last 60 probes; red marks one that got no reply"/>
+                                              ToolTip.Tip="{DynamicResource Loc.26e30433e20f40b8}"/>
                     </Grid>
                     </DataTemplate></ctl:Deferred>
                 </Border>
@@ -541,9 +541,9 @@
             <ctl:Deferred><DataTemplate x:DataType="vm:PingViewModel">
             <Grid x:Name="MtrRoot" helpers:Responsive.BreakWidth="600" RowDefinitions="Auto, Auto, Auto, Auto, *, Auto">
                 <Grid Grid.Row="0" ColumnDefinitions="*, Auto" Margin="16,8,8,8">
-                    <TextBlock Classes="cardHeader" Text="Hops" Margin="0" VerticalAlignment="Center"/>
-                    <Button Grid.Column="1" Classes="ghost" Command="{Binding CopyLogCommand}" Content="Copy"
-                            ToolTip.Tip="Copy the table as an mtr-style report"/>
+                    <TextBlock Classes="cardHeader" Text="{DynamicResource Loc.ee332425df0b0069}" Margin="0" VerticalAlignment="Center"/>
+                    <Button Grid.Column="1" Classes="ghost" Command="{Binding CopyLogCommand}" Content="{DynamicResource Loc.e21f935f11d7e966}"
+                            ToolTip.Tip="{DynamicResource Loc.72844262840f7aa8}"/>
                 </Grid>
                 <Border Grid.Row="1" Classes="divider"/>
 
@@ -551,15 +551,15 @@
                 <Grid Grid.Row="2" x:Name="MtrHead" Classes="hop" Margin="16,6,16,6"
                       ColumnDefinitions="Auto, *, Auto, Auto, Auto, Auto, Auto, Auto, Auto, Auto">
                     <TextBlock Classes="head cTtl" Text="#"/>
-                    <TextBlock Classes="head cHost" Text="Host"/>
-                    <TextBlock Classes="head num cLoss" Text="Loss"/>
-                    <TextBlock Classes="head num cSent" Text="Sent"/>
-                    <TextBlock Classes="head num cLast" Text="Last"/>
-                    <TextBlock Classes="head num cAvg" Text="Avg"/>
-                    <TextBlock Classes="head num cBest" Text="Best"/>
-                    <TextBlock Classes="head num cWorst" Text="Worst"/>
-                    <TextBlock Classes="head num cStd" Text="StDev" ToolTip.Tip="Standard deviation of the round trips (ms)"/>
-                    <TextBlock Classes="head cGraph" Text="Recent" Width="64" Margin="10,0,0,0"/>
+                    <TextBlock Classes="head cHost" Text="{DynamicResource Loc.4a823118b9ba8baa}"/>
+                    <TextBlock Classes="head num cLoss" Text="{DynamicResource Loc.df292782b26eef5b}"/>
+                    <TextBlock Classes="head num cSent" Text="{DynamicResource Loc.c16bc82bf1f04ede}"/>
+                    <TextBlock Classes="head num cLast" Text="{DynamicResource Loc.eb970eb0951c6cde}"/>
+                    <TextBlock Classes="head num cAvg" Text="{DynamicResource Loc.41835ff14ac6b8c7}"/>
+                    <TextBlock Classes="head num cBest" Text="{DynamicResource Loc.c47d21c643c02c57}"/>
+                    <TextBlock Classes="head num cWorst" Text="{DynamicResource Loc.0d7bf19de5645a72}"/>
+                    <TextBlock Classes="head num cStd" Text="{DynamicResource Loc.fcbedc0c2dca5ca7}" ToolTip.Tip="{DynamicResource Loc.4ca728f0b1f2658c}"/>
+                    <TextBlock Classes="head cGraph" Text="{DynamicResource Loc.690dbe9dc0993c42}" Width="64" Margin="10,0,0,0"/>
                 </Grid>
                 <Border Grid.Row="3" x:Name="MtrHeadRule" Classes="divider"/>
 
@@ -590,7 +590,7 @@
                                                 <TextBlock Text="{Binding Note}"/>
                                             </Border>
                                             <Path Classes="hopChevron" Classes.open="{Binding Who.IsOpen, FallbackValue=False}" IsVisible="{Binding CanOpen}"
-                                                  VerticalAlignment="Center" ToolTip.Tip="Who runs this address"/>
+                                                  VerticalAlignment="Center" ToolTip.Tip="{DynamicResource Loc.74535c40d693d824}"/>
                                         </StackPanel>
                                     </Grid>
                                     <TextBlock Classes="num cLoss" Classes.warn="{Binding SomeLoss}" Classes.bad="{Binding AllLost}" Text="{Binding LossText}"/>
@@ -613,7 +613,7 @@
                     <!-- empty state -->
                     <TextBlock Classes="muted" IsHitTestVisible="False"
                                IsVisible="{Binding Mtr.ShowHint}"
-                               Text="Enter a host and press Start: loss and latency per hop show up here."
+                               Text="{DynamicResource Loc.e643784b272282f9}"
                                HorizontalAlignment="Center" VerticalAlignment="Center" TextAlignment="Center"
                                TextWrapping="Wrap" MaxWidth="360" Margin="24"/>
                 </Panel>

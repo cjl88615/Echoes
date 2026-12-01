@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:versionCode="22" android:versionName="1.2.0">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.cjl88615.it" android:versionCode="1" android:versionName="1.0.0">
 	<!-- targetSdk 36: what Google Play asks of new apps and updates since 2026-08-31. -->
 	<uses-sdk android:minSdkVersion="23" android:targetSdkVersion="36" />
 	<uses-permission android:name="android.permission.INTERNET" />
@@ -20,5 +20,5 @@
 	     The app's own requests (HttpClient over the managed SocketsHttpHandler) aren't affected either way.
 	     enableOnBackInvokedCallback=false: with targetSdk 36 on Android 16 the system would stop sending the back key
 	     to the app; this keeps back as it was at targetSdk 34 (Avalonia's back handling, MobileShellView.OnBackRequested). -->
-	<application android:label="Echoes" android:icon="@mipmap/icon" android:roundIcon="@mipmap/icon" android:allowBackup="false" android:dataExtractionRules="@xml/data_extraction_rules" android:supportsRtl="true" android:usesCleartextTraffic="true" android:enableOnBackInvokedCallback="false" />
+	<application android:label="IT" android:icon="@mipmap/it_icon" android:roundIcon="@mipmap/it_icon" android:allowBackup="false" android:dataExtractionRules="@xml/data_extraction_rules" android:supportsRtl="true" android:usesCleartextTraffic="true" android:enableOnBackInvokedCallback="false" />
 </manifest>

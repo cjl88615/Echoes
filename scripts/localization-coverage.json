@@ -1,0 +1,794 @@
+{
+  "summary": {
+    "xml_files": 29,
+    "unique_resource_keys": 1707,
+    "resource_references": 2410,
+    "chinese_translated_occurrences": 2254,
+    "unchanged_technical_or_untranslated_occurrences": 156,
+    "navigation_items": 22,
+    "license_sha256": "b831c393162245ddff41c2ccd389a6a47cf60cdcaf40600a7ba2a1d9124d2bf4",
+    "tests": "PASS (static only; no .NET/Android runtime executed)"
+  },
+  "remaining": [
+    {
+      "path": "Views/AboutView.axaml",
+      "key": "Loc.f415bf7b07a9b2c0",
+      "text": "IT"
+    },
+    {
+      "path": "Views/AboutView.axaml",
+      "key": "Loc.f415bf7b07a9b2c0",
+      "text": "IT"
+    },
+    {
+      "path": "Views/AboutView.axaml",
+      "key": "Loc.7c32699ff595e13b",
+      "text": "UI"
+    },
+    {
+      "path": "Views/AboutView.axaml",
+      "key": "Loc.f911e414cf6bdfc5",
+      "text": "GitHub"
+    },
+    {
+      "path": "Views/CloudflareView.axaml",
+      "key": "Loc.73eb90305adeab81",
+      "text": "HSTS"
+    },
+    {
+      "path": "Views/CloudflareView.axaml",
+      "key": "Loc.020965a2f08f4028",
+      "text": "DNS"
+    },
+    {
+      "path": "Views/CloudflareView.axaml",
+      "key": "Loc.b7694afffa009718",
+      "text": "DNSSEC…"
+    },
+    {
+      "path": "Views/CloudflareView.axaml",
+      "key": "Loc.76f6014fb662c0ae",
+      "text": "TTL"
+    },
+    {
+      "path": "Views/CloudflareView.axaml",
+      "key": "Loc.0fb512e0efc5f0b1",
+      "text": "SSL/TLS"
+    },
+    {
+      "path": "Views/CloudflareView.axaml",
+      "key": "Loc.76f6014fb662c0ae",
+      "text": "TTL"
+    },
+    {
+      "path": "Views/CloudflareView.axaml",
+      "key": "Loc.37eafaf79eac3e5c",
+      "text": "DNSSEC"
+    },
+    {
+      "path": "Views/CurlView.axaml",
+      "key": "Loc.e7a241debad56609",
+      "text": "URL"
+    },
+    {
+      "path": "Views/CurlView.axaml",
+      "key": "Loc.70f1a50a42c5c345",
+      "text": "application/x-www-form-urlencoded"
+    },
+    {
+      "path": "Views/CurlView.axaml",
+      "key": "Loc.81acaafba961bb83",
+      "text": "Aa"
+    },
+    {
+      "path": "Views/CurlView.axaml",
+      "key": "Loc.0e35f6e9742e074d",
+      "text": "Basic"
+    },
+    {
+      "path": "Views/CurlView.axaml",
+      "key": "Loc.710e0dbdd4229985",
+      "text": "Bearer"
+    },
+    {
+      "path": "Views/CurlView.axaml",
+      "key": "Loc.141395eb35564fe5",
+      "text": "Cookies"
+    },
+    {
+      "path": "Views/CurlView.axaml",
+      "key": "Loc.427e4b79b1f0fc90",
+      "text": "curl"
+    },
+    {
+      "path": "Views/CurlView.axaml",
+      "key": "Loc.357e7188a643a3f1",
+      "text": ".NET"
+    },
+    {
+      "path": "Views/CurlView.axaml",
+      "key": "Loc.56d6f32151ad8474",
+      "text": "HTTP"
+    },
+    {
+      "path": "Views/CurlView.axaml",
+      "key": "Loc.043a718774c572bd",
+      "text": "s"
+    },
+    {
+      "path": "Views/CurlView.axaml",
+      "key": "Loc.d1c18ec0b1092683",
+      "text": "TLS"
+    },
+    {
+      "path": "Views/DnsView.axaml",
+      "key": "Loc.559aead08264d579",
+      "text": "A"
+    },
+    {
+      "path": "Views/DnsView.axaml",
+      "key": "Loc.63c1dd951ffedf6f",
+      "text": "AAAA"
+    },
+    {
+      "path": "Views/DnsView.axaml",
+      "key": "Loc.76b26edb75578663",
+      "text": "CNAME"
+    },
+    {
+      "path": "Views/DnsView.axaml",
+      "key": "Loc.910e94a9ef93f719",
+      "text": "MX"
+    },
+    {
+      "path": "Views/DnsView.axaml",
+      "key": "Loc.d3dc6ac9490999b5",
+      "text": "TXT"
+    },
+    {
+      "path": "Views/DnsView.axaml",
+      "key": "Loc.4b8f6e7e7d992196",
+      "text": "NS"
+    },
+    {
+      "path": "Views/DnsView.axaml",
+      "key": "Loc.4f38d81e4ecf174b",
+      "text": "SOA"
+    },
+    {
+      "path": "Views/DnsView.axaml",
+      "key": "Loc.9375a1ca0e98ad71",
+      "text": "SRV"
+    },
+    {
+      "path": "Views/DnsView.axaml",
+      "key": "Loc.084696b5b2f035fe",
+      "text": "CAA"
+    },
+    {
+      "path": "Views/DnsView.axaml",
+      "key": "Loc.5bec9f52928af0c6",
+      "text": "PTR"
+    },
+    {
+      "path": "Views/DnsView.axaml",
+      "key": "Loc.ceff4c73b708ba64",
+      "text": "WHOIS"
+    },
+    {
+      "path": "Views/DnsView.axaml",
+      "key": "Loc.88f5e787280820e8",
+      "text": "WHOIS / RDAP"
+    },
+    {
+      "path": "Views/DoctorView.axaml",
+      "key": "Loc.bf5505174a73b283",
+      "text": "IP"
+    },
+    {
+      "path": "Views/HetznerView.axaml",
+      "key": "Loc.6a4c3a4483b04488",
+      "text": "Ping"
+    },
+    {
+      "path": "Views/HetznerView.axaml",
+      "key": "Loc.01c4d3c21642b217",
+      "text": "SSH"
+    },
+    {
+      "path": "Views/HetznerView.axaml",
+      "key": "Loc.ceff4c73b708ba64",
+      "text": "WHOIS"
+    },
+    {
+      "path": "Views/HetznerView.axaml",
+      "key": "Loc.020965a2f08f4028",
+      "text": "DNS"
+    },
+    {
+      "path": "Views/HetznerView.axaml",
+      "key": "Loc.76f6014fb662c0ae",
+      "text": "TTL"
+    },
+    {
+      "path": "Views/IpInfoView.axaml",
+      "key": "Loc.23b08ce69b568d23",
+      "text": "ASN"
+    },
+    {
+      "path": "Views/MobileShellView.axaml",
+      "key": "Loc.f415bf7b07a9b2c0",
+      "text": "IT"
+    },
+    {
+      "path": "Views/MobileShellView.axaml",
+      "key": "Loc.f415bf7b07a9b2c0",
+      "text": "IT"
+    },
+    {
+      "path": "Views/MobileShellView.axaml",
+      "key": "Loc.4c94485e0c21ae6c",
+      "text": "v"
+    },
+    {
+      "path": "Views/MobileShellView.axaml",
+      "key": "Loc.6a4c3a4483b04488",
+      "text": "Ping"
+    },
+    {
+      "path": "Views/MobileShellView.axaml",
+      "key": "Loc.6a4c3a4483b04488",
+      "text": "Ping"
+    },
+    {
+      "path": "Views/MobileShellView.axaml",
+      "key": "Loc.6a4c3a4483b04488",
+      "text": "Ping"
+    },
+    {
+      "path": "Views/MobileShellView.axaml",
+      "key": "Loc.020965a2f08f4028",
+      "text": "DNS"
+    },
+    {
+      "path": "Views/MobileShellView.axaml",
+      "key": "Loc.020965a2f08f4028",
+      "text": "DNS"
+    },
+    {
+      "path": "Views/MobileShellView.axaml",
+      "key": "Loc.addc90cfd45b0f45",
+      "text": "cURL"
+    },
+    {
+      "path": "Views/MobileShellView.axaml",
+      "key": "Loc.addc90cfd45b0f45",
+      "text": "cURL"
+    },
+    {
+      "path": "Views/MobileShellView.axaml",
+      "key": "Loc.addc90cfd45b0f45",
+      "text": "cURL"
+    },
+    {
+      "path": "Views/MobileShellView.axaml",
+      "key": "Loc.f9191531404c4016",
+      "text": "Cloudflare"
+    },
+    {
+      "path": "Views/MobileShellView.axaml",
+      "key": "Loc.f9191531404c4016",
+      "text": "Cloudflare"
+    },
+    {
+      "path": "Views/MobileShellView.axaml",
+      "key": "Loc.f9191531404c4016",
+      "text": "Cloudflare"
+    },
+    {
+      "path": "Views/MobileShellView.axaml",
+      "key": "Loc.f4b707e6d01f7b42",
+      "text": "Hetzner Cloud"
+    },
+    {
+      "path": "Views/MobileShellView.axaml",
+      "key": "Loc.f4b707e6d01f7b42",
+      "text": "Hetzner Cloud"
+    },
+    {
+      "path": "Views/MobileShellView.axaml",
+      "key": "Loc.f4b707e6d01f7b42",
+      "text": "Hetzner Cloud"
+    },
+    {
+      "path": "Views/MobileShellView.axaml",
+      "key": "Loc.01c4d3c21642b217",
+      "text": "SSH"
+    },
+    {
+      "path": "Views/MobileShellView.axaml",
+      "key": "Loc.01c4d3c21642b217",
+      "text": "SSH"
+    },
+    {
+      "path": "Views/MobileShellView.axaml",
+      "key": "Loc.01c4d3c21642b217",
+      "text": "SSH"
+    },
+    {
+      "path": "Views/MonitorView.axaml",
+      "key": "Loc.6a4c3a4483b04488",
+      "text": "Ping"
+    },
+    {
+      "path": "Views/MonitorView.axaml",
+      "key": "Loc.2e9430507b92dee1",
+      "text": "TCP"
+    },
+    {
+      "path": "Views/MonitorView.axaml",
+      "key": "Loc.56d6f32151ad8474",
+      "text": "HTTP"
+    },
+    {
+      "path": "Views/MonitorView.axaml",
+      "key": "Loc.043a718774c572bd",
+      "text": "s"
+    },
+    {
+      "path": "Views/MonitorView.axaml",
+      "key": "Loc.f785c3ce1d580c8f",
+      "text": "ms"
+    },
+    {
+      "path": "Views/MonitorView.axaml",
+      "key": "Loc.d1c18ec0b1092683",
+      "text": "TLS"
+    },
+    {
+      "path": "Views/MonitorView.axaml",
+      "key": "Loc.020965a2f08f4028",
+      "text": "DNS"
+    },
+    {
+      "path": "Views/MonitorView.axaml",
+      "key": "Loc.76b26edb75578663",
+      "text": "CNAME"
+    },
+    {
+      "path": "Views/MonitorView.axaml",
+      "key": "Loc.f771f4d32eee4ed2",
+      "text": "p95"
+    },
+    {
+      "path": "Views/MonitorView.axaml",
+      "key": "Loc.6a4c3a4483b04488",
+      "text": "Ping"
+    },
+    {
+      "path": "Views/NetworkInfoView.axaml",
+      "key": "Loc.b12b510bd0933587",
+      "text": "IPv4"
+    },
+    {
+      "path": "Views/NetworkInfoView.axaml",
+      "key": "Loc.1f6368e6ecc0aa62",
+      "text": "MAC"
+    },
+    {
+      "path": "Views/NetworkInfoView.axaml",
+      "key": "Loc.0b0f0a267e77991b",
+      "text": "IPv6"
+    },
+    {
+      "path": "Views/NetworkInfoView.axaml",
+      "key": "Loc.337253f2e8d4d14a",
+      "text": "Wi-Fi"
+    },
+    {
+      "path": "Views/NetworkInfoView.axaml",
+      "key": "Loc.337253f2e8d4d14a",
+      "text": "Wi-Fi"
+    },
+    {
+      "path": "Views/NetworkInfoView.axaml",
+      "key": "Loc.61e55a43ed27f5e4",
+      "text": "BSSID"
+    },
+    {
+      "path": "Views/NetworkInfoView.axaml",
+      "key": "Loc.1f6368e6ecc0aa62",
+      "text": "MAC"
+    },
+    {
+      "path": "Views/PingView.axaml",
+      "key": "Loc.df7e70e5021544f4",
+      "text": "B"
+    },
+    {
+      "path": "Views/PingView.axaml",
+      "key": "Loc.76f6014fb662c0ae",
+      "text": "TTL"
+    },
+    {
+      "path": "Views/PingView.axaml",
+      "key": "Loc.76f6014fb662c0ae",
+      "text": "TTL"
+    },
+    {
+      "path": "Views/PingView.axaml",
+      "key": "Loc.043a718774c572bd",
+      "text": "s"
+    },
+    {
+      "path": "Views/PingView.axaml",
+      "key": "Loc.043a718774c572bd",
+      "text": "s"
+    },
+    {
+      "path": "Views/PingView.axaml",
+      "key": "Loc.bf5505174a73b283",
+      "text": "IP"
+    },
+    {
+      "path": "Views/PingView.axaml",
+      "key": "Loc.59de4c2d798dc151",
+      "text": "Mdev"
+    },
+    {
+      "path": "Views/PortScannerView.axaml",
+      "key": "Loc.2e9430507b92dee1",
+      "text": "TCP"
+    },
+    {
+      "path": "Views/PortScannerView.axaml",
+      "key": "Loc.dc4030f9688d6e67",
+      "text": "UDP"
+    },
+    {
+      "path": "Views/ProxyView.axaml",
+      "key": "Loc.a71f282f6e571c08",
+      "text": "SOCKS5"
+    },
+    {
+      "path": "Views/ProxyView.axaml",
+      "key": "Loc.c2d8a24d4cab7a4b",
+      "text": "SOCKS4 / 4a"
+    },
+    {
+      "path": "Views/ProxyView.axaml",
+      "key": "Loc.56d6f32151ad8474",
+      "text": "HTTP"
+    },
+    {
+      "path": "Views/ProxyView.axaml",
+      "key": "Loc.223fa52fd5895d6b",
+      "text": "UDP (SOCKS5)"
+    },
+    {
+      "path": "Views/SocketView.axaml",
+      "key": "Loc.2adc1280d346d502",
+      "text": "WebSocket"
+    },
+    {
+      "path": "Views/SocketView.axaml",
+      "key": "Loc.e7a241debad56609",
+      "text": "URL"
+    },
+    {
+      "path": "Views/SocketView.axaml",
+      "key": "Loc.6a4c3a4483b04488",
+      "text": "Ping"
+    },
+    {
+      "path": "Views/SocketView.axaml",
+      "key": "Loc.d1c18ec0b1092683",
+      "text": "TLS"
+    },
+    {
+      "path": "Views/SocketView.axaml",
+      "key": "Loc.db1a21a0bc2ef8fb",
+      "text": "JSON"
+    },
+    {
+      "path": "Views/SpeedTestView.axaml",
+      "key": "Loc.ecf1d7c868ee46fc",
+      "text": "Mbps"
+    },
+    {
+      "path": "Views/SpeedTestView.axaml",
+      "key": "Loc.ecf1d7c868ee46fc",
+      "text": "Mbps"
+    },
+    {
+      "path": "Views/SpeedTestView.axaml",
+      "key": "Loc.6a4c3a4483b04488",
+      "text": "Ping"
+    },
+    {
+      "path": "Views/SpeedTestView.axaml",
+      "key": "Loc.f785c3ce1d580c8f",
+      "text": "ms"
+    },
+    {
+      "path": "Views/SpeedTestView.axaml",
+      "key": "Loc.f785c3ce1d580c8f",
+      "text": "ms"
+    },
+    {
+      "path": "Views/SpeedTestView.axaml",
+      "key": "Loc.6a4c3a4483b04488",
+      "text": "Ping"
+    },
+    {
+      "path": "Views/SpeedTestView.axaml",
+      "key": "Loc.1c856d576577236a",
+      "text": " ms · "
+    },
+    {
+      "path": "Views/SshView.axaml",
+      "key": "Loc.503c7b3151d04796",
+      "text": ">_"
+    },
+    {
+      "path": "Views/SshView.axaml",
+      "key": "Loc.8c14fdf5c613f56e",
+      "text": "^C"
+    },
+    {
+      "path": "Views/SshView.axaml",
+      "key": "Loc.db9a4c7d4c195ebf",
+      "text": "CPU"
+    },
+    {
+      "path": "Views/SshView.axaml",
+      "key": "Loc.3f302a2a7158a024",
+      "text": "PID"
+    },
+    {
+      "path": "Views/SshView.axaml",
+      "key": "Loc.15f303d8c29e16b0",
+      "text": "CPU%"
+    },
+    {
+      "path": "Views/SshView.axaml",
+      "key": "Loc.24c2d793d71b0ab3",
+      "text": "MEM%"
+    },
+    {
+      "path": "Views/StringLabView.axaml",
+      "key": "Loc.f03d8fe5a6319b92",
+      "text": "Base64"
+    },
+    {
+      "path": "Views/StringLabView.axaml",
+      "key": "Loc.254164553b03cd15",
+      "text": "Base64URL"
+    },
+    {
+      "path": "Views/StringLabView.axaml",
+      "key": "Loc.e7a241debad56609",
+      "text": "URL"
+    },
+    {
+      "path": "Views/StringLabView.axaml",
+      "key": "Loc.642710e2ddb5779e",
+      "text": "MD5"
+    },
+    {
+      "path": "Views/StringLabView.axaml",
+      "key": "Loc.4690219b0143db1f",
+      "text": "SHA-1"
+    },
+    {
+      "path": "Views/StringLabView.axaml",
+      "key": "Loc.bbd07c4fc02c99b9",
+      "text": "SHA-256"
+    },
+    {
+      "path": "Views/StringLabView.axaml",
+      "key": "Loc.6326b325b4a8ba4b",
+      "text": "SHA-384"
+    },
+    {
+      "path": "Views/StringLabView.axaml",
+      "key": "Loc.c0a7d000ea534bb0",
+      "text": "SHA-512"
+    },
+    {
+      "path": "Views/StringLabView.axaml",
+      "key": "Loc.a968776358c7cade",
+      "text": "SHA3-256"
+    },
+    {
+      "path": "Views/StringLabView.axaml",
+      "key": "Loc.db4d2fbff65b3dcb",
+      "text": "SHA3-512"
+    },
+    {
+      "path": "Views/StringLabView.axaml",
+      "key": "Loc.18ca10f18413e2f8",
+      "text": "CRC32"
+    },
+    {
+      "path": "Views/StringLabView.axaml",
+      "key": "Loc.1e089e14b7251c58",
+      "text": "JWT"
+    },
+    {
+      "path": "Views/StringLabView.axaml",
+      "key": "Loc.8cb9f3eef4f72946",
+      "text": "HS256"
+    },
+    {
+      "path": "Views/StringLabView.axaml",
+      "key": "Loc.b86148c4ba72a9be",
+      "text": "HS384"
+    },
+    {
+      "path": "Views/StringLabView.axaml",
+      "key": "Loc.f0c8e1c754dd5ecb",
+      "text": "HS512"
+    },
+    {
+      "path": "Views/StringLabView.axaml",
+      "key": "Loc.6d998ab0da3662e0",
+      "text": "+ iat / exp"
+    },
+    {
+      "path": "Views/StringLabView.axaml",
+      "key": "Loc.987aa078ffa10015",
+      "text": "camelCase"
+    },
+    {
+      "path": "Views/StringLabView.axaml",
+      "key": "Loc.49efb87333ca91e9",
+      "text": "PascalCase"
+    },
+    {
+      "path": "Views/StringLabView.axaml",
+      "key": "Loc.fa021f16eecaa222",
+      "text": "snake__case"
+    },
+    {
+      "path": "Views/StringLabView.axaml",
+      "key": "Loc.1960a3c5d2e79cca",
+      "text": "kebab-case"
+    },
+    {
+      "path": "Views/StringLabView.axaml",
+      "key": "Loc.04f37ab57f7588b6",
+      "text": "CONSTANT__CASE"
+    },
+    {
+      "path": "Views/StringLabView.axaml",
+      "key": "Loc.360b0723902f17ea",
+      "text": "dot.case"
+    },
+    {
+      "path": "Views/StringLabView.axaml",
+      "key": "Loc.22f98c4c36db0bf2",
+      "text": "path/case"
+    },
+    {
+      "path": "Views/StringLabView.axaml",
+      "key": "Loc.3bb91c1555bf7ab3",
+      "text": "Train-Case"
+    },
+    {
+      "path": "Views/StringLabView.axaml",
+      "key": "Loc.db1a21a0bc2ef8fb",
+      "text": "JSON"
+    },
+    {
+      "path": "Views/StringLabView.axaml",
+      "key": "Loc.40658e9af8fd9222",
+      "text": "XML"
+    },
+    {
+      "path": "Views/StringLabView.axaml",
+      "key": "Loc.441db9f9ee5c398a",
+      "text": "XML → JSON"
+    },
+    {
+      "path": "Views/StringLabView.axaml",
+      "key": "Loc.e5288f049b44e5b8",
+      "text": "JSON → YAML"
+    },
+    {
+      "path": "Views/StringLabView.axaml",
+      "key": "Loc.94216e1a69428dee",
+      "text": "YAML → JSON"
+    },
+    {
+      "path": "Views/StringLabView.axaml",
+      "key": "Loc.249e7cd81e10b9b6",
+      "text": "JSON → CSV"
+    },
+    {
+      "path": "Views/StringLabView.axaml",
+      "key": "Loc.8915a950bf95adbe",
+      "text": "CSV → JSON"
+    },
+    {
+      "path": "Views/StringLabView.axaml",
+      "key": "Loc.a97cede5ce78d72a",
+      "text": "CSV → Markdown"
+    },
+    {
+      "path": "Views/StringLabView.axaml",
+      "key": "Loc.dd9d24965dbedc02",
+      "text": "Cron"
+    },
+    {
+      "path": "Views/StringLabView.axaml",
+      "key": "Loc.aa2e157f0d92955a",
+      "text": "1–12 / JAN"
+    },
+    {
+      "path": "Views/StringLabView.axaml",
+      "key": "Loc.7df4d275cea424ed",
+      "text": "0–7 / SUN"
+    },
+    {
+      "path": "Views/StringLabView.axaml",
+      "key": "Loc.2aa373295b0cdb3d",
+      "text": "UUID v4"
+    },
+    {
+      "path": "Views/StringLabView.axaml",
+      "key": "Loc.51ed1ac0cab85379",
+      "text": "UUID v7"
+    },
+    {
+      "path": "Views/StringLabView.axaml",
+      "key": "Loc.e8658e8ed1448fbe",
+      "text": "ULID"
+    },
+    {
+      "path": "Views/StringLabView.axaml",
+      "key": "Loc.5cd751748356d7cd",
+      "text": "Nano ID"
+    },
+    {
+      "path": "Views/TlsView.axaml",
+      "key": "Loc.db544c564b28ece6",
+      "text": "SNI"
+    },
+    {
+      "path": "Views/TlsView.axaml",
+      "key": "Loc.8487724bc34b8bc3",
+      "text": "STARTTLS"
+    },
+    {
+      "path": "Views/TlsView.axaml",
+      "key": "Loc.bbd07c4fc02c99b9",
+      "text": "SHA-256"
+    },
+    {
+      "path": "Views/TlsView.axaml",
+      "key": "Loc.4690219b0143db1f",
+      "text": "SHA-1"
+    },
+    {
+      "path": "Views/TlsView.axaml",
+      "key": "Loc.384fb9a44fabe158",
+      "text": "PEM"
+    },
+    {
+      "path": "Views/TlsView.axaml",
+      "key": "Loc.bbd07c4fc02c99b9",
+      "text": "SHA-256"
+    },
+    {
+      "path": "Views/WebServerView.axaml",
+      "key": "Loc.205ecf3f81bf7ebb",
+      "text": "HTTPS"
+    },
+    {
+      "path": "Views/WebServerView.axaml",
+      "key": "Loc.d1c18ec0b1092683",
+      "text": "TLS"
+    }
+  ]
+}

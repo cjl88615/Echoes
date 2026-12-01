@@ -538,36 +538,36 @@
                     <Ellipse Grid.Column="0" Classes="acctDot" Classes.on="{Binding IsConnected}"/>
                     <ComboBox x:Name="ProjectPicker" Grid.Column="1" Classes="field" ItemsSource="{Binding Projects}"
                               SelectedItem="{Binding SelectedProject}" IsVisible="{Binding HasProjects}"
-                              PlaceholderText="Choose a project" ToolTip.Tip="Switch project" AutomationProperties.Name="Project">
+                              PlaceholderText="Choose a project" ToolTip.Tip="{DynamicResource Loc.47da83441d20f6ed}" AutomationProperties.Name="{DynamicResource Loc.9859597853197476}">
                         <ComboBox.ItemTemplate>
                             <DataTemplate x:DataType="vm:HzProject"><TextBlock Text="{Binding Name}" TextTrimming="CharacterEllipsis"/></DataTemplate>
                         </ComboBox.ItemTemplate>
                     </ComboBox>
-                    <TextBlock Grid.Column="1" Classes="acctSummary" Text="No project yet" IsVisible="{Binding !HasProjects}"/>
+                    <TextBlock Grid.Column="1" Classes="acctSummary" Text="{DynamicResource Loc.5b84d424e1af7d96}" IsVisible="{Binding !HasProjects}"/>
                     <StackPanel Grid.Column="3" Orientation="Horizontal" Spacing="4">
                         <Button Classes="ghost" Command="{Binding AddProjectCommand}" Padding="10,0"
-                                ToolTip.Tip="Add another Hetzner Cloud project" AutomationProperties.Name="Add project">
+                                ToolTip.Tip="{DynamicResource Loc.06afc2fa31762cb1}" AutomationProperties.Name="{DynamicResource Loc.5ebd1527b617f393}">
                             <StackPanel Orientation="Horizontal" Spacing="6">
                                 <Path Classes="glyph" Data="{StaticResource HzGlyphPlus}"/>
-                                <TextBlock Classes="wideOnly" Text="Add project" VerticalAlignment="Center"/>
+                                <TextBlock Classes="wideOnly" Text="{DynamicResource Loc.5ebd1527b617f393}" VerticalAlignment="Center"/>
                             </StackPanel>
                         </Button>
                         <Button Classes="ghost" Command="{Binding EditProjectCommand}" Padding="10,0" IsVisible="{Binding HasProject}"
-                                ToolTip.Tip="Edit this project: name, API token, proxy" AutomationProperties.Name="Edit project">
+                                ToolTip.Tip="{DynamicResource Loc.933a854caa6fb60a}" AutomationProperties.Name="{DynamicResource Loc.a4dc383357146dc7}">
                             <StackPanel Orientation="Horizontal" Spacing="6">
                                 <Path Classes="glyph" Data="{StaticResource HzGlyphEdit}"/>
-                                <TextBlock Classes="wideOnly" Text="Edit" VerticalAlignment="Center"/>
+                                <TextBlock Classes="wideOnly" Text="{DynamicResource Loc.464c4ffd019e1e96}" VerticalAlignment="Center"/>
                             </StackPanel>
                         </Button>
                         <Button Classes="ghost" Command="{Binding RequestRemoveProjectCommand}" Padding="10,0" IsVisible="{Binding HasProject}"
-                                ToolTip.Tip="Remove this project from Echoes (asks first)" AutomationProperties.Name="Remove project">
+                                ToolTip.Tip="{DynamicResource Loc.b7c1f4e2095df7b2}" AutomationProperties.Name="{DynamicResource Loc.704e738861ba6e0b}">
                             <StackPanel Orientation="Horizontal" Spacing="6">
                                 <Path Classes="glyph" Data="{StaticResource HzGlyphTrash}"/>
-                                <TextBlock Classes="wideOnly" Text="Remove" VerticalAlignment="Center"/>
+                                <TextBlock Classes="wideOnly" Text="{DynamicResource Loc.c3812fc4acb861d5}" VerticalAlignment="Center"/>
                             </StackPanel>
                         </Button>
                         <Button Classes="icon" Command="{Binding RefreshCommand}" IsEnabled="{Binding !IsBusy}" IsVisible="{Binding HasProject}"
-                                ToolTip.Tip="Reload this tab" AutomationProperties.Name="Reload">
+                                ToolTip.Tip="{DynamicResource Loc.6b17f73199cc5630}" AutomationProperties.Name="{DynamicResource Loc.bdc090ec61e3fcfc}">
                             <Path Classes="glyph" Data="{StaticResource HzGlyphRefresh}"/>
                         </Button>
                     </StackPanel>
@@ -579,8 +579,8 @@
                         <TextBlock Classes="confirmText"
                                    Text="{Binding SelectedProject.Name, StringFormat='Remove {0}? Its token is deleted from this device and its dynamic DNS stops.', FallbackValue=''}"/>
                         <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="6" VerticalAlignment="Center">
-                            <Button Classes="secondary" Content="Cancel" Command="{Binding CancelRemoveProjectCommand}"/>
-                            <Button Classes="danger" Content="Remove" Command="{Binding RemoveProjectCommand}"/>
+                            <Button Classes="secondary" Content="{DynamicResource Loc.19766ed6ccb2f4a3}" Command="{Binding CancelRemoveProjectCommand}"/>
+                            <Button Classes="danger" Content="{DynamicResource Loc.c3812fc4acb861d5}" Command="{Binding RemoveProjectCommand}"/>
                         </StackPanel>
                     </Grid>
                 </Border>
@@ -594,20 +594,20 @@
                             <TextBlock Classes="hint" Text="{Binding FormHint}"/>
                         </StackPanel>
                         <Button Grid.Column="1" Classes="icon" VerticalAlignment="Top"
-                                ToolTip.Tip="How do I get an API token?" AutomationProperties.Name="How to get an API token">
+                                ToolTip.Tip="{DynamicResource Loc.4dd079bb14cb494a}" AutomationProperties.Name="{DynamicResource Loc.42d9e6aaf0652977}">
                             <Path Classes="glyph" Data="{StaticResource HzGlyphHelp}"/>
                             <Button.Flyout>
                                 <Flyout Placement="Bottom">
                                     <StackPanel MaxWidth="300" Spacing="8" Margin="2">
-                                        <TextBlock Text="Which API token?" FontWeight="SemiBold" FontSize="{StaticResource Font.Body}"
+                                        <TextBlock Text="{DynamicResource Loc.7828717476dc1c47}" FontWeight="SemiBold" FontSize="{StaticResource Font.Body}"
                                                    Foreground="{DynamicResource Text.Primary}"/>
                                         <TextBlock TextWrapping="Wrap" FontSize="{StaticResource Font.Small}" LineHeight="18"
                                                    Foreground="{DynamicResource Text.Secondary}"
-                                                   Text="In the Hetzner Console open the project, then Security → API tokens → Generate API token. A token belongs to one project: add one per project."/>
+                                                   Text="{DynamicResource Loc.c3a008dec63347b0}"/>
                                         <TextBlock TextWrapping="Wrap" FontSize="{StaticResource Font.Small}" LineHeight="18"
                                                    Foreground="{DynamicResource Text.Secondary}"
-                                                   Text="Read &amp; Write: power actions, firewall rules and DNS changes work. Read: you can look, and Echoes says so when Hetzner refuses a change."/>
-                                        <TextBlock Text="Hetzner shows a token only once. Echoes keeps it encrypted on this device and never shows it again."
+                                                   Text="{DynamicResource Loc.7c911267edf75f07}"/>
+                                        <TextBlock Text="{DynamicResource Loc.1af8a41522beb846}"
                                                    TextWrapping="Wrap" FontSize="{StaticResource Font.Small}" FontStyle="Italic"
                                                    Foreground="{DynamicResource Text.Muted}"/>
                                     </StackPanel>
@@ -619,14 +619,14 @@
                     <!-- name | token (wide) · stacked (narrow): placed by the styles -->
                     <Grid x:Name="ProjTop" ColumnDefinitions="*, 2*" RowDefinitions="Auto, Auto" ColumnSpacing="16">
                         <StackPanel x:Name="ProjNameField">
-                            <TextBlock Classes="fieldLabel" Text="Name"/>
+                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.dcd1d5223f73b3a9}"/>
                             <TextBox Classes="field" Text="{Binding FormName}" MaxLength="60" PlaceholderText="Optional, e.g. Production"/>
                         </StackPanel>
                         <StackPanel x:Name="ProjTokenField">
-                            <TextBlock Classes="fieldLabel" Text="API token"/>
+                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.63a6d0f611449678}"/>
                             <TextBox Classes="field" Text="{Binding FormToken}" PasswordChar="●" IsUndoEnabled="False"
-                                     PlaceholderText="{Binding TokenPlaceholder}" AutomationProperties.Name="API token"
-                                     ToolTip.Tip="Hetzner Console → your project → Security → API tokens">
+                                     PlaceholderText="{Binding TokenPlaceholder}" AutomationProperties.Name="{DynamicResource Loc.63a6d0f611449678}"
+                                     ToolTip.Tip="{DynamicResource Loc.d6206bf413ded2b8}">
                                 <TextBox.KeyBindings>
                                     <KeyBinding Command="{Binding SubmitProjectCommand}" Gesture="Enter"/>
                                 </TextBox.KeyBindings>
@@ -634,22 +634,22 @@
                         </StackPanel>
                     </Grid>
 
-                    <CheckBox IsChecked="{Binding FormUseProxy}" Content="Use a proxy"
-                              ToolTip.Tip="Send this project's API calls through an HTTP or SOCKS5 proxy"/>
+                    <CheckBox IsChecked="{Binding FormUseProxy}" Content="{DynamicResource Loc.712f2dd05d9747e0}"
+                              ToolTip.Tip="{DynamicResource Loc.d421ff028f905a55}"/>
                     <Grid x:Name="ProjProxy" ColumnDefinitions="2*, *, *" RowDefinitions="Auto, Auto" ColumnSpacing="12" Margin="0,-4,0,0"
                           IsVisible="{Binding FormUseProxy}">
                         <StackPanel x:Name="ProjProxyAddrField">
-                            <TextBlock Classes="fieldLabel" Text="Proxy"/>
+                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.a68ee4167406a050}"/>
                             <AutoCompleteBox Classes="field" helpers:InputAssist.SelectAllOnFocus="True" Text="{Binding FormProxy}" TextInputOptions.ContentType="Url"
                                              ItemsSource="{Binding ProxyHistory}" FilterMode="ContainsOrdinal" MinimumPrefixLength="0"
-                                             PlaceholderText="host:port" ToolTip.Tip="HTTP or SOCKS5 proxy, e.g. 127.0.0.1:1080"/>
+                                             PlaceholderText="host:port" ToolTip.Tip="{DynamicResource Loc.38406a02b350b572}"/>
                         </StackPanel>
                         <StackPanel x:Name="ProjProxyUserField">
-                            <TextBlock Classes="fieldLabel" Text="User"/>
+                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.b512d97e7cbf97c2}"/>
                             <TextBox Classes="field" Text="{Binding FormProxyUser}" PlaceholderText="Optional"/>
                         </StackPanel>
                         <StackPanel x:Name="ProjProxyPassField">
-                            <TextBlock Classes="fieldLabel" Text="Password"/>
+                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.e7cf3ef4f17c3999}"/>
                             <TextBox Classes="field" Text="{Binding FormProxyPass}" PasswordChar="*" IsUndoEnabled="False" PlaceholderText="Optional"/>
                         </StackPanel>
                     </Grid>
@@ -660,9 +660,9 @@
 
                     <WrapPanel ItemSpacing="8" LineSpacing="8">
                         <Button Classes="primary" Command="{Binding SubmitProjectCommand}" Content="{Binding SubmitLabel}"/>
-                        <Button Classes="secondary" Command="{Binding SaveProjectAnywayCommand}" Content="Save anyway"
-                                IsVisible="{Binding CanSaveUnchecked}" ToolTip.Tip="Save it without the check; it connects once Hetzner can be reached"/>
-                        <Button Classes="secondary" Command="{Binding CancelProjectCommand}" Content="Cancel" IsVisible="{Binding CanCancelForm}"/>
+                        <Button Classes="secondary" Command="{Binding SaveProjectAnywayCommand}" Content="{DynamicResource Loc.ef4c87b5083fbe48}"
+                                IsVisible="{Binding CanSaveUnchecked}" ToolTip.Tip="{DynamicResource Loc.847f054057ef175b}"/>
+                        <Button Classes="secondary" Command="{Binding CancelProjectCommand}" Content="{DynamicResource Loc.19766ed6ccb2f4a3}" IsVisible="{Binding CanCancelForm}"/>
                     </WrapPanel>
                 </StackPanel>
             </StackPanel>
@@ -673,13 +673,13 @@
             <Border Classes="note warning" Margin="0,12,0,0" IsVisible="{Binding SelectedProject.Restored, FallbackValue=False}">
                 <Grid ColumnDefinitions="*, Auto" ColumnSpacing="10">
                     <TextBlock VerticalAlignment="Center"
-                               Text="This project came from a backup. Its dynamic DNS stays paused until you confirm it is yours."/>
-                    <Button Grid.Column="1" Classes="secondary" Content="It's mine" Command="{Binding ConfirmRestoredProjectCommand}"
-                            VerticalAlignment="Center" ToolTip.Tip="Let dynamic DNS use this project's token"/>
+                               Text="{DynamicResource Loc.69bd0f3b79c72658}"/>
+                    <Button Grid.Column="1" Classes="secondary" Content="{DynamicResource Loc.5c9798e0156c0fa4}" Command="{Binding ConfirmRestoredProjectCommand}"
+                            VerticalAlignment="Center" ToolTip.Tip="{DynamicResource Loc.5c9c5ab74ec83006}"/>
                 </Grid>
             </Border>
             <Border Classes="note warning" Margin="0,12,0,0" IsVisible="{Binding SelectedProject.ReadOnly, FallbackValue=False}">
-                <TextBlock Text="This token can only read. To make changes, open the project in the Hetzner Console, go to Security → API tokens, generate a Read &amp; Write token, and paste it here with Edit."/>
+                <TextBlock Text="{DynamicResource Loc.4f820139c734c425}"/>
             </Border>
             <Border Classes="note warning" Margin="0,12,0,0" IsVisible="{Binding HasStoreNote}">
                 <TextBlock Text="{Binding StoreNote}"/>
@@ -695,7 +695,7 @@
             </TabControl.ItemsPanel>
 
             <!-- ======================= SERVERS ======================= -->
-            <TabItem Header="Servers">
+            <TabItem Header="{DynamicResource Loc.68d7beb6df59ee85}">
                 <ctl:Deferred><DataTemplate x:DataType="vm:HetznerViewModel">
                 <Grid x:Name="ServersPage" ColumnDefinitions="5*, 6*" Classes.detail="{Binding ServerDetailOpen}">
                     <Border x:Name="ServerListCard" Classes="card output" ClipToBounds="True">
@@ -723,7 +723,7 @@
                                 </ListBox.ItemTemplate>
                             </ListBox>
                             <TextBlock Classes="emptyText" IsVisible="{Binding ShowServersEmpty}" Text="{Binding ServersEmptyText}"/>
-                            <TextBlock Classes="emptyText" IsVisible="{Binding IsLoadingServers}" Text="Loading servers…"/>
+                            <TextBlock Classes="emptyText" IsVisible="{Binding IsLoadingServers}" Text="{DynamicResource Loc.d6034a7692b591cc}"/>
                         </Panel>
                     </Border>
 
@@ -734,7 +734,7 @@
                                 <StackPanel Spacing="10" Margin="0,0,12,0">
                                     <Grid ColumnDefinitions="Auto, *, Auto" ColumnSpacing="8">
                                         <Button Grid.Column="0" Classes="icon narrowOnly" Command="{Binding CloseServerDetailsCommand}"
-                                                ToolTip.Tip="All servers" AutomationProperties.Name="Back to all servers">
+                                                ToolTip.Tip="{DynamicResource Loc.3205261a65371c8a}" AutomationProperties.Name="{DynamicResource Loc.f333f2f313887271}">
                                             <Path Classes="glyph" Data="{StaticResource HzGlyphBack}"/>
                                         </Button>
                                         <StackPanel Grid.Column="1" Spacing="2" VerticalAlignment="Center">
@@ -751,24 +751,24 @@
                                     <!-- power: soft actions at once, hard ones (power off, reset) under More, asking first -->
                                     <WrapPanel ItemSpacing="8" LineSpacing="8" IsEnabled="{Binding !IsPowerRunning}">
                                         <Button Classes="secondary" Command="{Binding PowerOnCommand}" IsEnabled="{Binding SelectedServer.CanPowerOn, FallbackValue=False}"
-                                                ToolTip.Tip="Start the server">
+                                                ToolTip.Tip="{DynamicResource Loc.c3014a7663c1b240}">
                                             <StackPanel Orientation="Horizontal" Spacing="6">
                                                 <Path Classes="glyph" Data="{StaticResource HzGlyphPower}"/>
-                                                <TextBlock Text="Power on" VerticalAlignment="Center"/>
+                                                <TextBlock Text="{DynamicResource Loc.95dec187d950a703}" VerticalAlignment="Center"/>
                                             </StackPanel>
                                         </Button>
-                                        <Button Classes="secondary" Content="Shut down" Command="{Binding ShutdownCommand}"
+                                        <Button Classes="secondary" Content="{DynamicResource Loc.a4193461e8ac7221}" Command="{Binding ShutdownCommand}"
                                                 IsEnabled="{Binding SelectedServer.CanPowerOff, FallbackValue=False}"
-                                                ToolTip.Tip="Ask the operating system to shut down (ACPI)"/>
-                                        <Button Classes="secondary" Content="Reboot" Command="{Binding RebootCommand}"
+                                                ToolTip.Tip="{DynamicResource Loc.9bf79079581489bc}"/>
+                                        <Button Classes="secondary" Content="{DynamicResource Loc.fba023ca78ebb022}" Command="{Binding RebootCommand}"
                                                 IsEnabled="{Binding SelectedServer.CanPowerOff, FallbackValue=False}"
-                                                ToolTip.Tip="Ask the operating system to restart (ACPI)"/>
-                                        <Button Classes="icon" ToolTip.Tip="Hard power actions" AutomationProperties.Name="More power actions">
+                                                ToolTip.Tip="{DynamicResource Loc.4eb2ff18a54f9d65}"/>
+                                        <Button Classes="icon" ToolTip.Tip="{DynamicResource Loc.438be23430882676}" AutomationProperties.Name="{DynamicResource Loc.7c26713577d8528d}">
                                             <Path Classes="glyph dots" Data="{StaticResource HzGlyphMore}"/>
                                             <Button.Flyout>
                                                 <MenuFlyout Placement="BottomEdgeAlignedRight">
-                                                    <MenuItem Header="Power off (cut the power)…" Command="{Binding RequestPowerOffCommand}"/>
-                                                    <MenuItem Header="Reset (hard restart)…" Command="{Binding RequestResetCommand}"/>
+                                                    <MenuItem Header="{DynamicResource Loc.850698b5d23888db}" Command="{Binding RequestPowerOffCommand}"/>
+                                                    <MenuItem Header="{DynamicResource Loc.f531851dfc31e959}" Command="{Binding RequestResetCommand}"/>
                                                 </MenuFlyout>
                                             </Button.Flyout>
                                         </Button>
@@ -778,7 +778,7 @@
                                         <Grid ColumnDefinitions="*, Auto" RowDefinitions="Auto, Auto" ColumnSpacing="8">
                                             <TextBlock Grid.ColumnSpan="2" Classes="confirmText" Text="{Binding ConfirmHardText}"/>
                                             <StackPanel Grid.Row="1" Grid.Column="1" Orientation="Horizontal" Spacing="6" Margin="0,8,0,0">
-                                                <Button Classes="secondary" Content="Cancel" Command="{Binding CancelHardCommand}"/>
+                                                <Button Classes="secondary" Content="{DynamicResource Loc.19766ed6ccb2f4a3}" Command="{Binding CancelHardCommand}"/>
                                                 <Button Classes="danger" Content="{Binding ConfirmHardButton}" Command="{Binding ConfirmHardActionCommand}"/>
                                             </StackPanel>
                                         </Grid>
@@ -798,7 +798,7 @@
                                                         <SelectableTextBlock Grid.Column="1" Classes="fieldValue" Classes.mono="{Binding Mono}" Text="{Binding Value}"/>
                                                         <Button Grid.Column="2" Classes="rowBtn" VerticalAlignment="Center" IsVisible="{Binding CanCopy}"
                                                                 Command="{Binding $parent[UserControl].((vm:HetznerViewModel)DataContext).CopyFieldCommand}"
-                                                                CommandParameter="{Binding}" ToolTip.Tip="Copy" AutomationProperties.Name="Copy">
+                                                                CommandParameter="{Binding}" ToolTip.Tip="{DynamicResource Loc.e21f935f11d7e966}" AutomationProperties.Name="{DynamicResource Loc.e21f935f11d7e966}">
                                                             <Path Classes="glyph" Data="{StaticResource HzGlyphCopy}"/>
                                                         </Button>
                                                     </Grid>
@@ -809,12 +809,12 @@
 
                                     <!-- hand the address to other tools -->
                                     <WrapPanel ItemSpacing="8" LineSpacing="8" IsVisible="{Binding SelectedServer.HasHost, FallbackValue=False}">
-                                        <Button Classes="ghost" Content="Ping" Command="{Binding PingServerCommand}" IsVisible="{Binding HasLinks}"
-                                                ToolTip.Tip="Ping this server in the Ping tool"/>
-                                        <Button Classes="ghost" Content="SSH" Command="{Binding SshServerCommand}" IsVisible="{Binding HasLinks}"
-                                                ToolTip.Tip="Open the SSH tool with this server's address"/>
-                                        <Button Classes="ghost" Content="WHOIS" Command="{Binding WhoisServerCommand}" IsVisible="{Binding HasLinks}"
-                                                ToolTip.Tip="Who runs this address (WHOIS)"/>
+                                        <Button Classes="ghost" Content="{DynamicResource Loc.6a4c3a4483b04488}" Command="{Binding PingServerCommand}" IsVisible="{Binding HasLinks}"
+                                                ToolTip.Tip="{DynamicResource Loc.d079e7c3e25f595d}"/>
+                                        <Button Classes="ghost" Content="{DynamicResource Loc.01c4d3c21642b217}" Command="{Binding SshServerCommand}" IsVisible="{Binding HasLinks}"
+                                                ToolTip.Tip="{DynamicResource Loc.76ffd4081b9ef04a}"/>
+                                        <Button Classes="ghost" Content="{DynamicResource Loc.ceff4c73b708ba64}" Command="{Binding WhoisServerCommand}" IsVisible="{Binding HasLinks}"
+                                                ToolTip.Tip="{DynamicResource Loc.e281aa3dd7103c1a}"/>
                                     </WrapPanel>
                                 </StackPanel>
                             </ScrollViewer>
@@ -825,13 +825,13 @@
             </TabItem>
 
             <!-- ======================= FIREWALLS ======================= -->
-            <TabItem Header="Firewalls">
+            <TabItem Header="{DynamicResource Loc.5e70278b556911cc}">
                 <ctl:Deferred><DataTemplate x:DataType="vm:HetznerViewModel">
                 <Grid RowDefinitions="Auto, Auto, *, Auto" RowSpacing="8">
                     <Grid ColumnDefinitions="*, Auto" ColumnSpacing="8">
                         <ComboBox x:Name="FirewallPicker" Classes="field" ItemsSource="{Binding Firewalls}" SelectedItem="{Binding SelectedFirewall}"
-                                  IsEnabled="{Binding CanPickFirewall}" PlaceholderText="Choose a firewall" AutomationProperties.Name="Firewall"
-                                  HorizontalAlignment="Stretch" ToolTip.Tip="Save or discard the changes before choosing another firewall">
+                                  IsEnabled="{Binding CanPickFirewall}" PlaceholderText="Choose a firewall" AutomationProperties.Name="{DynamicResource Loc.f12efc4df249bedf}"
+                                  HorizontalAlignment="Stretch" ToolTip.Tip="{DynamicResource Loc.b2f369102a977695}">
                             <ComboBox.ItemTemplate>
                                 <DataTemplate x:DataType="vm:HzFirewall">
                                     <TextBlock TextTrimming="CharacterEllipsis">
@@ -844,14 +844,14 @@
                         <Button Grid.Column="1" Classes="primary" Command="{Binding NewRuleCommand}" IsEnabled="{Binding HasFirewall}">
                             <StackPanel Orientation="Horizontal" Spacing="6">
                                 <Path Classes="glyph" Data="{StaticResource HzGlyphPlus}"/>
-                                <TextBlock Text="Add rule" VerticalAlignment="Center"/>
+                                <TextBlock Text="{DynamicResource Loc.a27cff51a2e03e61}" VerticalAlignment="Center"/>
                             </StackPanel>
                         </Button>
                     </Grid>
                     <StackPanel Grid.Row="1" Spacing="8" IsVisible="{Binding HasFirewall}">
                         <TextBlock Classes="tabHint" Text="{Binding SelectedFirewall.AppliedList, FallbackValue='', StringFormat='Applied to: {0}'}"/>
                         <Border Classes="note warning" IsVisible="{Binding FirewallUnreadable}">
-                            <TextBlock Text="This firewall has a rule this version of Echoes can't show, and a save here would drop it. Edit its rules in the Hetzner Console."/>
+                            <TextBlock Text="{DynamicResource Loc.c9bf475772f28c2a}"/>
                         </Border>
                     </StackPanel>
 
@@ -876,11 +876,11 @@
                                             </WrapPanel>
                                             <StackPanel Grid.Column="1" Grid.RowSpan="3" Orientation="Horizontal" Spacing="2" VerticalAlignment="Top">
                                                 <Button Classes="rowBtn" Command="{Binding $parent[UserControl].((vm:HetznerViewModel)DataContext).EditRuleCommand}"
-                                                        CommandParameter="{Binding}" ToolTip.Tip="Edit" AutomationProperties.Name="Edit rule">
+                                                        CommandParameter="{Binding}" ToolTip.Tip="{DynamicResource Loc.464c4ffd019e1e96}" AutomationProperties.Name="{DynamicResource Loc.29d23cbfd9429815}">
                                                     <Path Classes="glyph" Data="{StaticResource HzGlyphEdit}"/>
                                                 </Button>
                                                 <Button Classes="rowBtn del" Command="{Binding $parent[UserControl].((vm:HetznerViewModel)DataContext).RemoveRuleCommand}"
-                                                        CommandParameter="{Binding}" ToolTip.Tip="Remove (asked again before saving)" AutomationProperties.Name="Remove rule">
+                                                        CommandParameter="{Binding}" ToolTip.Tip="{DynamicResource Loc.612e61bbe1db465a}" AutomationProperties.Name="{DynamicResource Loc.3fab7379af907d88}">
                                                     <Path Classes="glyph" Data="{StaticResource HzGlyphTrash}"/>
                                                 </Button>
                                             </StackPanel>
@@ -892,10 +892,10 @@
                                 </ListBox.ItemTemplate>
                             </ListBox>
                             <TextBlock Classes="emptyText" IsVisible="{Binding ShowFirewallsEmpty}"
-                                       Text="This project has no firewalls. Create one in the Hetzner Console; its rules can then be edited here."/>
-                            <TextBlock Classes="emptyText" IsVisible="{Binding IsLoadingFirewalls}" Text="Loading firewalls…"/>
+                                       Text="{DynamicResource Loc.08d819ba57829061}"/>
+                            <TextBlock Classes="emptyText" IsVisible="{Binding IsLoadingFirewalls}" Text="{DynamicResource Loc.e6f1c9f8627318c6}"/>
                             <TextBlock Classes="emptyText" IsVisible="{Binding ShowNoRules}"
-                                       Text="No rules: with the firewall applied, nothing gets in. Add a rule."/>
+                                       Text="{DynamicResource Loc.d21a595def5736ab}"/>
                         </Panel>
                     </Border>
 
@@ -904,8 +904,8 @@
                         <Grid ColumnDefinitions="*, Auto" ColumnSpacing="8">
                             <TextBlock VerticalAlignment="Center" Text="{Binding RuleChangesText}"/>
                             <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="6">
-                                <Button Classes="secondary" Content="Discard" Command="{Binding DiscardRulesCommand}"/>
-                                <Button Classes="primary" Content="Review and save" Command="{Binding ReviewRulesCommand}"/>
+                                <Button Classes="secondary" Content="{DynamicResource Loc.eb1a70e39274bb76}" Command="{Binding DiscardRulesCommand}"/>
+                                <Button Classes="primary" Content="{DynamicResource Loc.eef50cc19541db5d}" Command="{Binding ReviewRulesCommand}"/>
                             </StackPanel>
                         </Grid>
                     </Border>
@@ -914,23 +914,23 @@
             </TabItem>
 
             <!-- ======================= DNS ======================= -->
-            <TabItem Header="DNS">
+            <TabItem Header="{DynamicResource Loc.020965a2f08f4028}">
                 <ctl:Deferred><DataTemplate x:DataType="vm:HetznerViewModel">
                 <Grid RowDefinitions="Auto, Auto, Auto, *" RowSpacing="8">
                     <Grid ColumnDefinitions="*, Auto" ColumnSpacing="8">
                         <ComboBox x:Name="ZonePicker" Classes="field" ItemsSource="{Binding Zones}" SelectedItem="{Binding SelectedZone}" HorizontalAlignment="Stretch"
-                                  PlaceholderText="Choose a zone" AutomationProperties.Name="Zone" IsVisible="{Binding !!Zones.Count}">
+                                  PlaceholderText="Choose a zone" AutomationProperties.Name="{DynamicResource Loc.a8a06e4a5695553c}" IsVisible="{Binding !!Zones.Count}">
                             <ComboBox.ItemTemplate>
                                 <DataTemplate x:DataType="vm:HzZone"><TextBlock Text="{Binding Name}" TextTrimming="CharacterEllipsis"/></DataTemplate>
                             </ComboBox.ItemTemplate>
                         </ComboBox>
                         <TextBlock Classes="tabHint" VerticalAlignment="Center" IsVisible="{Binding ShowZonesEmpty}"
-                                   Text="No DNS zones in this project yet."/>
+                                   Text="{DynamicResource Loc.d449a4b87bd4324b}"/>
                         <Button Grid.Column="1" Classes="secondary" Command="{Binding OpenAddZoneCommand}"
-                                ToolTip.Tip="Add a DNS zone to this project" AutomationProperties.Name="Add zone">
+                                ToolTip.Tip="{DynamicResource Loc.0b8a3fbf4f76e0b2}" AutomationProperties.Name="{DynamicResource Loc.c2195ee99be72123}">
                             <StackPanel Orientation="Horizontal" Spacing="6">
                                 <Path Classes="glyph" Data="{StaticResource HzGlyphPlus}"/>
-                                <TextBlock Text="Add zone" VerticalAlignment="Center"/>
+                                <TextBlock Text="{DynamicResource Loc.c2195ee99be72123}" VerticalAlignment="Center"/>
                             </StackPanel>
                         </Button>
                     </Grid>
@@ -942,14 +942,14 @@
                                     Classes.success="{Binding SelectedZone.IsOk, FallbackValue=False}"
                                     Classes.warning="{Binding SelectedZone.IsUpdating, FallbackValue=False}"
                                     Classes.danger="{Binding SelectedZone.IsError, FallbackValue=False}"
-                                    ToolTip.Tip="Whether Hetzner's name servers have the zone's current records">
+                                    ToolTip.Tip="{DynamicResource Loc.ce2dafcc8a584147}">
                                 <TextBlock Text="{Binding SelectedZone.StatusText, FallbackValue=''}"/>
                             </Border>
                             <Border Classes="badge" VerticalAlignment="Center"
                                     Classes.success="{Binding SelectedZone.DelegationOk, FallbackValue=False}"
                                     Classes.warning="{Binding SelectedZone.DelegationWarn, FallbackValue=False}"
                                     Classes.danger="{Binding SelectedZone.DelegationBad, FallbackValue=False}"
-                                    ToolTip.Tip="Whether the domain's registrar points to Hetzner's name servers">
+                                    ToolTip.Tip="{DynamicResource Loc.04c79ef7f028729a}">
                                 <TextBlock Text="{Binding SelectedZone.DelegationText, FallbackValue=''}"/>
                             </Border>
                             <TextBlock Classes="recMeta" Text="{Binding SelectedZone.RecordCountText, FallbackValue=''}"/>
@@ -957,10 +957,10 @@
                         </WrapPanel>
                         <Border Classes="note warning" IsVisible="{Binding SelectedZone.NeedsDelegation, FallbackValue=False}">
                             <Grid ColumnDefinitions="*, Auto" RowDefinitions="Auto, Auto" ColumnSpacing="8">
-                                <TextBlock Text="Set these name servers at your domain's registrar:"/>
+                                <TextBlock Text="{DynamicResource Loc.024028e3fd940377}"/>
                                 <SelectableTextBlock Grid.Row="1" Margin="0,4,0,0" Text="{Binding SelectedZone.AssignedText, FallbackValue=''}"/>
                                 <Button Grid.Column="1" Grid.RowSpan="2" Classes="rowBtn" Command="{Binding CopyNameServersCommand}" VerticalAlignment="Center"
-                                        ToolTip.Tip="Copy the name servers" AutomationProperties.Name="Copy the name servers">
+                                        ToolTip.Tip="{DynamicResource Loc.ae6b0c3fcf8a05b7}" AutomationProperties.Name="{DynamicResource Loc.ae6b0c3fcf8a05b7}">
                                     <Path Classes="glyph" Data="{StaticResource HzGlyphCopy}"/>
                                 </Button>
                             </Grid>
@@ -972,7 +972,7 @@
                           helpers:Responsive.BreakWidth="680" IsVisible="{Binding HasZone}">
                         <Grid x:Name="DnsFind" ColumnDefinitions="*, Auto" ColumnSpacing="8">
                             <TextBox Grid.Column="0" Classes="field" Text="{Binding SearchText}" PlaceholderText="Search"
-                                     helpers:InputAssist.SelectAllOnFocus="True" Padding="8,0,8,0" AutomationProperties.Name="Search record sets">
+                                     helpers:InputAssist.SelectAllOnFocus="True" Padding="8,0,8,0" AutomationProperties.Name="{DynamicResource Loc.2f826c1bffd4d718}">
                                 <TextBox.InnerLeftContent>
                                     <Path Classes="glyph" Data="{StaticResource HzGlyphSearch}" Stroke="{DynamicResource Text.Muted}" Margin="12,0,0,0"/>
                                 </TextBox.InnerLeftContent>
@@ -982,29 +982,29 @@
                                 </TextBox.InnerRightContent>
                             </TextBox>
                             <ComboBox x:Name="TypeFilterBox" Grid.Column="1" Classes="field" ItemsSource="{Binding TypeFilters}"
-                                      SelectedItem="{Binding SelectedTypeFilter}" ToolTip.Tip="Show one record type" AutomationProperties.Name="Record type"/>
+                                      SelectedItem="{Binding SelectedTypeFilter}" ToolTip.Tip="{DynamicResource Loc.26da5e8a3fc54ce0}" AutomationProperties.Name="{DynamicResource Loc.91cf117b1d709a49}"/>
                         </Grid>
                         <WrapPanel x:Name="DnsActions" ItemSpacing="8" LineSpacing="8">
                             <Button Classes="primary" Command="{Binding NewRrsetCommand}" IsEnabled="{Binding SelectedZone.IsPrimary, FallbackValue=False}">
                                 <StackPanel Orientation="Horizontal" Spacing="6">
                                     <Path Classes="glyph" Data="{StaticResource HzGlyphPlus}"/>
-                                    <TextBlock Text="Add record set" VerticalAlignment="Center"/>
+                                    <TextBlock Text="{DynamicResource Loc.7827518dd3121f58}" VerticalAlignment="Center"/>
                                 </StackPanel>
                             </Button>
-                            <Button Classes="icon" ToolTip.Tip="More" AutomationProperties.Name="More DNS actions">
+                            <Button Classes="icon" ToolTip.Tip="{DynamicResource Loc.d47d7cb0e4f8fd2b}" AutomationProperties.Name="{DynamicResource Loc.fe11ed5fe8feb202}">
                                 <Path Classes="glyph dots" Data="{StaticResource HzGlyphMore}"/>
                                 <Button.Flyout>
                                     <MenuFlyout Placement="BottomEdgeAlignedRight">
-                                        <MenuItem Header="Export the zone file…" Click="OnExportZoneFile"/>
-                                        <MenuItem Header="Import a zone file…" Click="OnImportZoneFile"/>
-                                        <MenuItem Header="Dynamic DNS…" Command="{Binding OpenDdnsCommand}"/>
-                                        <MenuItem Header="Reload record sets" Command="{Binding ReloadRrsetsCommand}"/>
+                                        <MenuItem Header="{DynamicResource Loc.4477276371893345}" Click="OnExportZoneFile"/>
+                                        <MenuItem Header="{DynamicResource Loc.f71bfe047e7a1ee8}" Click="OnImportZoneFile"/>
+                                        <MenuItem Header="{DynamicResource Loc.74d87716170d2ad8}" Command="{Binding OpenDdnsCommand}"/>
+                                        <MenuItem Header="{DynamicResource Loc.8f097c3da1cfd515}" Command="{Binding ReloadRrsetsCommand}"/>
                                     </MenuFlyout>
                                 </Button.Flyout>
                             </Button>
                             <Button Classes="chip" Command="{Binding OpenDdnsCommand}" IsVisible="{Binding HasDdns}"
                                     Classes.on="{Binding DdnsAllOk}" Classes.pending="{Binding DdnsHasProblem}"
-                                    ToolTip.Tip="Dynamic DNS: the record sets kept on this device's public IP" AutomationProperties.Name="Dynamic DNS">
+                                    ToolTip.Tip="{DynamicResource Loc.43b71cd180d269fc}" AutomationProperties.Name="{DynamicResource Loc.504a67a03dfdb9b0}">
                                 <StackPanel Orientation="Horizontal" Spacing="6">
                                     <Path Classes="glyph" Data="{StaticResource HzGlyphSync}"/>
                                     <TextBlock Text="{Binding DdnsChipText}" VerticalAlignment="Center"/>
@@ -1018,10 +1018,10 @@
                             <!-- column heads (wide only), mirroring the row's columns -->
                             <Border x:Name="RrHeader" BorderThickness="0,0,0,1" BorderBrush="{DynamicResource Border.Subtle}">
                                 <Grid ColumnDefinitions="Auto, 2*, 3*, Auto, Auto" ColumnSpacing="12" Margin="12,8,4,8">
-                                    <TextBlock Grid.Column="0" Classes="colHead" Text="Type" Width="56"/>
-                                    <TextBlock Grid.Column="1" Classes="colHead" Text="Name"/>
-                                    <TextBlock Grid.Column="2" Classes="colHead" Text="Values"/>
-                                    <TextBlock Grid.Column="3" Classes="colHead" Text="TTL" Width="52" TextAlignment="Right"/>
+                                    <TextBlock Grid.Column="0" Classes="colHead" Text="{DynamicResource Loc.baaddf70fb5d432b}" Width="56"/>
+                                    <TextBlock Grid.Column="1" Classes="colHead" Text="{DynamicResource Loc.dcd1d5223f73b3a9}"/>
+                                    <TextBlock Grid.Column="2" Classes="colHead" Text="{DynamicResource Loc.53b09e104f608daa}"/>
+                                    <TextBlock Grid.Column="3" Classes="colHead" Text="{DynamicResource Loc.76f6014fb662c0ae}" Width="52" TextAlignment="Right"/>
                                     <Border Grid.Column="4" Width="100"/>
                                 </Grid>
                             </Border>
@@ -1044,24 +1044,24 @@
                                                         <Button Classes="rowBtn ddns" Classes.on="{Binding DdnsOn}" Classes.err="{Binding DdnsError}"
                                                                 IsVisible="{Binding CanDdns}" IsEnabled="{Binding IsIdle}"
                                                                 Command="{Binding $parent[UserControl].((vm:HetznerViewModel)DataContext).ToggleDdnsCommand}"
-                                                                CommandParameter="{Binding}" ToolTip.Tip="{Binding DdnsTip}" AutomationProperties.Name="Keep updated with my IP">
+                                                                CommandParameter="{Binding}" ToolTip.Tip="{Binding DdnsTip}" AutomationProperties.Name="{DynamicResource Loc.97a57c7e878dcc4c}">
                                                             <Path Classes="glyph" Data="{StaticResource HzGlyphSync}"/>
                                                         </Button>
                                                     </Panel>
                                                     <!-- fixed slots, so every row's columns line up: edit (or the lock of a protected set), delete -->
                                                     <Panel Classes="wideAction" Width="{DynamicResource Control.Height}">
                                                         <Path Classes="glyph" Data="{StaticResource HzGlyphLock}" HorizontalAlignment="Center" IsVisible="{Binding Protected}"
-                                                              ToolTip.Tip="Protected: change it in the Hetzner Console"/>
+                                                              ToolTip.Tip="{DynamicResource Loc.4430e81d60b67d0b}"/>
                                                         <Button Classes="rowBtn" IsEnabled="{Binding IsIdle}" IsVisible="{Binding IsEditable}"
                                                                 Command="{Binding $parent[UserControl].((vm:HetznerViewModel)DataContext).EditRrsetCommand}"
-                                                                CommandParameter="{Binding}" ToolTip.Tip="Edit" AutomationProperties.Name="Edit record set">
+                                                                CommandParameter="{Binding}" ToolTip.Tip="{DynamicResource Loc.464c4ffd019e1e96}" AutomationProperties.Name="{DynamicResource Loc.582817792e91378d}">
                                                             <Path Classes="glyph" Data="{StaticResource HzGlyphEdit}"/>
                                                         </Button>
                                                     </Panel>
                                                     <Panel Classes="wideAction" Width="{DynamicResource Control.Height}">
                                                         <Button Classes="rowBtn del" IsEnabled="{Binding IsIdle}" IsVisible="{Binding IsEditable}"
                                                                 Command="{Binding $parent[UserControl].((vm:HetznerViewModel)DataContext).RequestDeleteRrsetCommand}"
-                                                                CommandParameter="{Binding}" ToolTip.Tip="Delete" AutomationProperties.Name="Delete record set">
+                                                                CommandParameter="{Binding}" ToolTip.Tip="{DynamicResource Loc.e2d0a54968ead24e}" AutomationProperties.Name="{DynamicResource Loc.13851632163246d4}">
                                                             <Path Classes="glyph" Data="{StaticResource HzGlyphTrash}"/>
                                                         </Button>
                                                     </Panel>
@@ -1071,15 +1071,15 @@
                                             <Border Classes="confirm" IsVisible="{Binding PendingDelete}" Margin="6,3">
                                                 <Grid ColumnDefinitions="*, Auto" ColumnSpacing="8">
                                                     <TextBlock Classes="confirmText" TextTrimming="CharacterEllipsis" TextWrapping="NoWrap">
-                                                        <Run Text="Delete"/>
+                                                        <Run Text="{DynamicResource Loc.e2d0a54968ead24e}"/>
                                                         <Run Text="{Binding FullName, Mode=OneWay}"/>
                                                         <Run Text="{Binding Type, StringFormat='({0})?', Mode=OneWay}"/>
                                                     </TextBlock>
                                                     <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="6">
-                                                        <Button Classes="secondary" Content="Cancel"
+                                                        <Button Classes="secondary" Content="{DynamicResource Loc.19766ed6ccb2f4a3}"
                                                                 Command="{Binding $parent[UserControl].((vm:HetznerViewModel)DataContext).CancelDeleteRrsetCommand}"
                                                                 CommandParameter="{Binding}"/>
-                                                        <Button Classes="danger" Content="Delete"
+                                                        <Button Classes="danger" Content="{DynamicResource Loc.e2d0a54968ead24e}"
                                                                 Command="{Binding $parent[UserControl].((vm:HetznerViewModel)DataContext).DeleteRrsetCommand}"
                                                                 CommandParameter="{Binding}"/>
                                                     </StackPanel>
@@ -1090,7 +1090,7 @@
                                 </ListBox.ItemTemplate>
                             </ListBox>
                             <TextBlock Grid.Row="1" Classes="emptyText" IsVisible="{Binding ShowRrsetsEmpty}" Text="{Binding RrsetsEmptyText}"/>
-                            <TextBlock Grid.Row="1" Classes="emptyText" IsVisible="{Binding IsLoadingRrsets}" Text="Loading record sets…"/>
+                            <TextBlock Grid.Row="1" Classes="emptyText" IsVisible="{Binding IsLoadingRrsets}" Text="{DynamicResource Loc.08a570a0b4b26914}"/>
                         </Grid>
                     </Border>
                 </Grid>
@@ -1111,9 +1111,9 @@
                     <TextBlock Text="{Binding EmptyText}" FontSize="{StaticResource Font.Small}" Foreground="{DynamicResource Text.Muted}"
                                HorizontalAlignment="Center" TextAlignment="Center" TextWrapping="Wrap" LineHeight="18"/>
                     <WrapPanel HorizontalAlignment="Center" Margin="0,6,0,0" ItemSpacing="8" LineSpacing="8">
-                        <Button Classes="primary" Command="{Binding ConnectCommand}" Content="Try again"
+                        <Button Classes="primary" Command="{Binding ConnectCommand}" Content="{DynamicResource Loc.d8b8392e2c542950}"
                                 IsVisible="{Binding !!ConnectProblem.Length}"/>
-                        <Button Classes="primary" Command="{Binding AddProjectCommand}" Content="Add project"
+                        <Button Classes="primary" Command="{Binding AddProjectCommand}" Content="{DynamicResource Loc.5ebd1527b617f393}"
                                 IsVisible="{Binding ShowAddFromEmpty}"/>
                     </WrapPanel>
                 </StackPanel>
@@ -1138,26 +1138,26 @@
               <Border Classes="card" Padding="20" MaxWidth="520" Margin="0,8" HorizontalAlignment="Stretch" VerticalAlignment="Center">
                   <StackPanel Spacing="12">
                       <StackPanel Spacing="4">
-                          <TextBlock Classes="sectionTitle" Text="Add rule" IsVisible="{Binding IsNewRule}"/>
-                          <TextBlock Classes="sectionTitle" Text="Edit rule" IsVisible="{Binding !IsNewRule}"/>
+                          <TextBlock Classes="sectionTitle" Text="{DynamicResource Loc.a27cff51a2e03e61}" IsVisible="{Binding IsNewRule}"/>
+                          <TextBlock Classes="sectionTitle" Text="{DynamicResource Loc.29d23cbfd9429815}" IsVisible="{Binding !IsNewRule}"/>
                           <TextBlock Classes="pageText" Text="{Binding SelectedFirewall.Name, FallbackValue='', StringFormat='In {0}. It is saved with the others when you review and save.'}"/>
                       </StackPanel>
                       <Grid ColumnDefinitions="Auto, *" ColumnSpacing="12">
                           <StackPanel>
-                              <TextBlock Classes="fieldLabel" Text="Direction"/>
-                              <ListBox Classes="modeSwitch" SelectedIndex="{Binding EditDirection}" AutomationProperties.Name="Direction">
-                                  <ListBoxItem Content="In"/>
-                                  <ListBoxItem Content="Out"/>
+                              <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.9c8a9579abe55bdc}"/>
+                              <ListBox Classes="modeSwitch" SelectedIndex="{Binding EditDirection}" AutomationProperties.Name="{DynamicResource Loc.9c8a9579abe55bdc}">
+                                  <ListBoxItem Content="{DynamicResource Loc.8bc1d53cc57c24b7}"/>
+                                  <ListBoxItem Content="{DynamicResource Loc.9a3c5460432ba66a}"/>
                               </ListBox>
                           </StackPanel>
                           <StackPanel Grid.Column="1">
-                              <TextBlock Classes="fieldLabel" Text="Protocol"/>
+                              <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.cf0883343f4abef7}"/>
                               <ComboBox Classes="field" ItemsSource="{Binding ProtocolOptions}" SelectedItem="{Binding EditProtocol}"
-                                        HorizontalAlignment="Stretch" AutomationProperties.Name="Protocol"/>
+                                        HorizontalAlignment="Stretch" AutomationProperties.Name="{DynamicResource Loc.cf0883343f4abef7}"/>
                           </StackPanel>
                       </Grid>
                       <StackPanel IsVisible="{Binding EditHasPort}">
-                          <TextBlock Classes="fieldLabel" Text="Port"/>
+                          <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.72e9a59f5a1d6289}"/>
                           <TextBox Classes="field" Text="{Binding EditPort}" PlaceholderText="22, 8000-8100 or any" MaxLength="20"/>
                       </StackPanel>
                       <StackPanel>
@@ -1166,24 +1166,24 @@
                                    Height="NaN" VerticalContentAlignment="Top" Padding="10,8" FontFamily="{StaticResource MonoFont}"
                                    PlaceholderText="0.0.0.0/0 and ::/0 mean anywhere"/>
                           <WrapPanel ItemSpacing="8" LineSpacing="8" Margin="0,8,0,0">
-                              <Button Classes="ghost" Content="Add my IPv4" Command="{Binding AddMyIpCommand}" CommandParameter="4"
-                                      IsEnabled="{Binding !IsDetectingIp}" ToolTip.Tip="This device's public IPv4, as a single host (/32)"/>
-                              <Button Classes="ghost" Content="Add my IPv6" Command="{Binding AddMyIpCommand}" CommandParameter="6"
-                                      IsEnabled="{Binding !IsDetectingIp}" ToolTip.Tip="This device's public IPv6, as a single host (/128)"/>
-                              <TextBlock Classes="hint" Text="Looking up your IP…" IsVisible="{Binding IsDetectingIp}" VerticalAlignment="Center"/>
+                              <Button Classes="ghost" Content="{DynamicResource Loc.28707218a217d6d7}" Command="{Binding AddMyIpCommand}" CommandParameter="4"
+                                      IsEnabled="{Binding !IsDetectingIp}" ToolTip.Tip="{DynamicResource Loc.89271284609885d7}"/>
+                              <Button Classes="ghost" Content="{DynamicResource Loc.1684dedc13f2e583}" Command="{Binding AddMyIpCommand}" CommandParameter="6"
+                                      IsEnabled="{Binding !IsDetectingIp}" ToolTip.Tip="{DynamicResource Loc.e721c990d4c87dbc}"/>
+                              <TextBlock Classes="hint" Text="{DynamicResource Loc.51291816708b70fd}" IsVisible="{Binding IsDetectingIp}" VerticalAlignment="Center"/>
                           </WrapPanel>
                       </StackPanel>
                       <StackPanel>
-                          <TextBlock Classes="fieldLabel" Text="Description"/>
+                          <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.526e0087cc3f254d}"/>
                           <TextBox Classes="field" Text="{Binding EditDescription}" PlaceholderText="Optional" MaxLength="255"/>
                       </StackPanel>
                       <Border Classes="note danger" IsVisible="{Binding RuleEditorError, Converter={x:Static StringConverters.IsNotNullOrEmpty}}">
                           <TextBlock Text="{Binding RuleEditorError}"/>
                       </Border>
                       <StackPanel Orientation="Horizontal" Spacing="8" HorizontalAlignment="Right">
-                          <Button Classes="ghost" Content="Cancel" Command="{Binding CancelRuleCommand}"/>
-                          <Button Classes="primary" Content="Keep" Command="{Binding ApplyRuleCommand}"
-                                  ToolTip.Tip="Keep it in the changes; nothing is sent until you review and save"/>
+                          <Button Classes="ghost" Content="{DynamicResource Loc.19766ed6ccb2f4a3}" Command="{Binding CancelRuleCommand}"/>
+                          <Button Classes="primary" Content="{DynamicResource Loc.183f00f483d3844e}" Command="{Binding ApplyRuleCommand}"
+                                  ToolTip.Tip="{DynamicResource Loc.03cf1964b2fc0f10}"/>
                       </StackPanel>
                   </StackPanel>
               </Border>
@@ -1198,7 +1198,7 @@
               <Border Classes="card" Padding="20" MaxWidth="600" Margin="0,8" HorizontalAlignment="Stretch" VerticalAlignment="Center">
                   <StackPanel Spacing="12">
                       <StackPanel Spacing="4">
-                          <TextBlock Classes="sectionTitle" Text="Review the changes"/>
+                          <TextBlock Classes="sectionTitle" Text="{DynamicResource Loc.797fac9015629bc2}"/>
                           <TextBlock Classes="pageText" Text="{Binding SelectedFirewall.Name, FallbackValue='', StringFormat='{}{0} gets exactly the rules in the list. These are the differences:'}"/>
                       </StackPanel>
                       <Border Classes="note warning" IsVisible="{Binding HasPreviewNote}">
@@ -1226,8 +1226,8 @@
                           <CheckBox IsChecked="{Binding PreviewConfirmed}" Content="{Binding PreviewRemoveText}"/>
                       </Border>
                       <StackPanel Orientation="Horizontal" Spacing="8" HorizontalAlignment="Right">
-                          <Button Classes="ghost" Content="Back" Command="{Binding CloseRulePreviewCommand}"/>
-                          <Button Classes="primary" Content="Save the rules" Command="{Binding SaveRulesCommand}" IsEnabled="{Binding CanSaveRules}"/>
+                          <Button Classes="ghost" Content="{DynamicResource Loc.76900f1bfd16c8d4}" Command="{Binding CloseRulePreviewCommand}"/>
+                          <Button Classes="primary" Content="{DynamicResource Loc.03639cc67e0c0577}" Command="{Binding SaveRulesCommand}" IsEnabled="{Binding CanSaveRules}"/>
                       </StackPanel>
                   </StackPanel>
               </Border>
@@ -1242,41 +1242,41 @@
               <Border Classes="card" Padding="20" MaxWidth="520" Margin="0,8" HorizontalAlignment="Stretch" VerticalAlignment="Center">
                   <StackPanel Spacing="12">
                       <StackPanel Spacing="4">
-                          <TextBlock Classes="sectionTitle" Text="Add record set" IsVisible="{Binding IsNewRrset}"/>
-                          <TextBlock Classes="sectionTitle" Text="Edit record set" IsVisible="{Binding !IsNewRrset}"/>
+                          <TextBlock Classes="sectionTitle" Text="{DynamicResource Loc.7827518dd3121f58}" IsVisible="{Binding IsNewRrset}"/>
+                          <TextBlock Classes="sectionTitle" Text="{DynamicResource Loc.582817792e91378d}" IsVisible="{Binding !IsNewRrset}"/>
                           <TextBlock Classes="pageText" Text="{Binding SelectedZone.Name, FallbackValue='', StringFormat='In {0}'}"/>
                       </StackPanel>
                       <Grid ColumnDefinitions="Auto, *" ColumnSpacing="12">
                           <StackPanel>
-                              <TextBlock Classes="fieldLabel" Text="Type"/>
+                              <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.baaddf70fb5d432b}"/>
                               <ComboBox Classes="field" ItemsSource="{Binding RrTypeOptions}" SelectedItem="{Binding EditRrType}" Width="110"
-                                        IsEnabled="{Binding IsNewRrset}" AutomationProperties.Name="Record type"/>
+                                        IsEnabled="{Binding IsNewRrset}" AutomationProperties.Name="{DynamicResource Loc.91cf117b1d709a49}"/>
                           </StackPanel>
                           <StackPanel Grid.Column="1">
-                              <TextBlock Classes="fieldLabel" Text="Name"/>
+                              <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.dcd1d5223f73b3a9}"/>
                               <TextBox Classes="field" Text="{Binding EditRrName}" IsEnabled="{Binding IsNewRrset}"
-                                       PlaceholderText="www, or @ (empty) for the zone itself" AutomationProperties.Name="Name"/>
+                                       PlaceholderText="www, or @ (empty) for the zone itself" AutomationProperties.Name="{DynamicResource Loc.dcd1d5223f73b3a9}"/>
                           </StackPanel>
                       </Grid>
                       <StackPanel>
-                          <TextBlock Classes="fieldLabel" Text="Values"/>
+                          <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.53b09e104f608daa}"/>
                           <TextBox Classes="field" Text="{Binding EditRrValues}" AcceptsReturn="True" TextWrapping="NoWrap" MinHeight="96" MaxHeight="200"
                                    Height="NaN" VerticalContentAlignment="Top" Padding="10,8" FontFamily="{StaticResource MonoFont}"
-                                   AutomationProperties.Name="Values"/>
+                                   AutomationProperties.Name="{DynamicResource Loc.53b09e104f608daa}"/>
                           <TextBlock Classes="hint" Margin="0,4,0,0" Text="{Binding EditRrHint}"/>
                       </StackPanel>
                       <StackPanel>
-                          <TextBlock Classes="fieldLabel" Text="TTL (seconds)"/>
+                          <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.19649d60fb11a6b1}"/>
                           <TextBox Classes="field" Text="{Binding EditRrTtl}" PlaceholderText="Empty: the zone's default" MaxLength="10"/>
                       </StackPanel>
-                      <CheckBox IsChecked="{Binding EditRrDdns}" IsVisible="{Binding ShowRrDdns}" Content="Keep updated with my IP (dynamic DNS)"
-                                ToolTip.Tip="Echoes keeps this record set's one value on this device's public IP, checked every 5 minutes"/>
+                      <CheckBox IsChecked="{Binding EditRrDdns}" IsVisible="{Binding ShowRrDdns}" Content="{DynamicResource Loc.e668fb44827b69d7}"
+                                ToolTip.Tip="{DynamicResource Loc.55fbab82d9a26463}"/>
                       <Border Classes="note danger" IsVisible="{Binding RrsetEditorError, Converter={x:Static StringConverters.IsNotNullOrEmpty}}">
                           <TextBlock Text="{Binding RrsetEditorError}"/>
                       </Border>
                       <StackPanel Orientation="Horizontal" Spacing="8" HorizontalAlignment="Right">
-                          <Button Classes="ghost" Content="Cancel" Command="{Binding CancelRrsetCommand}"/>
-                          <Button Classes="primary" Content="Save" Command="{Binding SaveRrsetCommand}" IsEnabled="{Binding !IsSavingRrset}"/>
+                          <Button Classes="ghost" Content="{DynamicResource Loc.19766ed6ccb2f4a3}" Command="{Binding CancelRrsetCommand}"/>
+                          <Button Classes="primary" Content="{DynamicResource Loc.1509f561f2416598}" Command="{Binding SaveRrsetCommand}" IsEnabled="{Binding !IsSavingRrset}"/>
                       </StackPanel>
                   </StackPanel>
               </Border>
@@ -1291,11 +1291,11 @@
               <Border Classes="card" Padding="20" MaxWidth="480" Margin="0,8" HorizontalAlignment="Stretch" VerticalAlignment="Center">
                   <StackPanel Spacing="12">
                       <StackPanel Spacing="4">
-                          <TextBlock Classes="sectionTitle" Text="Add a DNS zone"/>
-                          <TextBlock Classes="pageText" Text="A domain you own, like example.com (not a subdomain). Hetzner then gives it name servers to set at your registrar."/>
+                          <TextBlock Classes="sectionTitle" Text="{DynamicResource Loc.d01f46f41e50ec05}"/>
+                          <TextBlock Classes="pageText" Text="{DynamicResource Loc.3a049e87eae086cf}"/>
                       </StackPanel>
                       <StackPanel>
-                          <TextBlock Classes="fieldLabel" Text="Domain"/>
+                          <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.79fa33618d8eaa1f}"/>
                           <TextBox Classes="field" Text="{Binding NewZoneName}" PlaceholderText="example.com" TextInputOptions.ContentType="Url">
                               <TextBox.KeyBindings>
                                   <KeyBinding Command="{Binding CreateZoneCommand}" Gesture="Enter"/>
@@ -1303,15 +1303,15 @@
                           </TextBox>
                       </StackPanel>
                       <StackPanel>
-                          <TextBlock Classes="fieldLabel" Text="Default TTL (seconds)"/>
+                          <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.a9eee9ef9745371f}"/>
                           <TextBox Classes="field" Text="{Binding NewZoneTtl}" MaxLength="10"/>
                       </StackPanel>
                       <Border Classes="note danger" IsVisible="{Binding AddZoneError, Converter={x:Static StringConverters.IsNotNullOrEmpty}}">
                           <TextBlock Text="{Binding AddZoneError}"/>
                       </Border>
                       <StackPanel Orientation="Horizontal" Spacing="8" HorizontalAlignment="Right">
-                          <Button Classes="ghost" Content="Cancel" Command="{Binding CloseAddZoneCommand}"/>
-                          <Button Classes="primary" Content="Add zone" Command="{Binding CreateZoneCommand}" IsEnabled="{Binding !IsAddingZone}"/>
+                          <Button Classes="ghost" Content="{DynamicResource Loc.19766ed6ccb2f4a3}" Command="{Binding CloseAddZoneCommand}"/>
+                          <Button Classes="primary" Content="{DynamicResource Loc.c2195ee99be72123}" Command="{Binding CreateZoneCommand}" IsEnabled="{Binding !IsAddingZone}"/>
                       </StackPanel>
                   </StackPanel>
               </Border>
@@ -1326,7 +1326,7 @@
               <Border Classes="card" Padding="20" MaxWidth="600" Margin="0,8" HorizontalAlignment="Stretch" VerticalAlignment="Center">
                   <StackPanel Spacing="12">
                       <StackPanel Spacing="4">
-                          <TextBlock Classes="sectionTitle" Text="Import a zone file"/>
+                          <TextBlock Classes="sectionTitle" Text="{DynamicResource Loc.b21c8150f0a50050}"/>
                           <TextBlock Classes="pageText" Text="{Binding ImportFileName}"/>
                           <TextBlock Classes="pageText" Text="{Binding ImportSummary}"/>
                       </StackPanel>
@@ -1344,8 +1344,8 @@
                                     Content="{Binding SelectedZone.Name, FallbackValue='', StringFormat='Replace every record set of {0} with this file'}"/>
                       </Border>
                       <StackPanel Orientation="Horizontal" Spacing="8" HorizontalAlignment="Right">
-                          <Button Classes="ghost" Content="Cancel" Command="{Binding CloseImportCommand}"/>
-                          <Button Classes="danger" Content="Import" Command="{Binding ImportZoneFileCommand}" IsEnabled="{Binding CanImport}"/>
+                          <Button Classes="ghost" Content="{DynamicResource Loc.19766ed6ccb2f4a3}" Command="{Binding CloseImportCommand}"/>
+                          <Button Classes="danger" Content="{DynamicResource Loc.2cff9baabf56ca00}" Command="{Binding ImportZoneFileCommand}" IsEnabled="{Binding CanImport}"/>
                       </StackPanel>
                   </StackPanel>
               </Border>
@@ -1360,23 +1360,23 @@
               <Grid RowDefinitions="Auto, Auto, *, Auto, Auto" RowSpacing="12">
                   <Grid ColumnDefinitions="*, Auto" ColumnSpacing="8">
                       <StackPanel Spacing="4">
-                          <TextBlock Classes="sectionTitle" Text="Dynamic DNS"/>
-                          <TextBlock Classes="pageText" Text="These A / AAAA record sets follow this device's public IP (checked every 5 min)."
-                                     ToolTip.Tip="Echoes checks the IP every 5 minutes while it runs (in the tray too) and changes a record set only when two IP services agree."/>
+                          <TextBlock Classes="sectionTitle" Text="{DynamicResource Loc.504a67a03dfdb9b0}"/>
+                          <TextBlock Classes="pageText" Text="{DynamicResource Loc.1190b8f8c4c8aee4}"
+                                     ToolTip.Tip="{DynamicResource Loc.0a8421088a9f5452}"/>
                       </StackPanel>
                       <Button Grid.Column="1" Classes="secondary" Command="{Binding DdnsCheckNowCommand}" VerticalAlignment="Top"
-                              IsEnabled="{Binding HasDdns}" ToolTip.Tip="Look up the public IP and check every record set now"
-                              AutomationProperties.Name="Check now">
+                              IsEnabled="{Binding HasDdns}" ToolTip.Tip="{DynamicResource Loc.faddc723a1160f61}"
+                              AutomationProperties.Name="{DynamicResource Loc.2937cffb37abce97}">
                           <StackPanel Orientation="Horizontal" Spacing="6">
                               <Path Classes="glyph" Data="{StaticResource HzGlyphRefresh}"/>
-                              <TextBlock Classes="wideOnly" Text="Check now" VerticalAlignment="Center"/>
+                              <TextBlock Classes="wideOnly" Text="{DynamicResource Loc.2937cffb37abce97}" VerticalAlignment="Center"/>
                           </StackPanel>
                       </Button>
                   </Grid>
                   <StackPanel Grid.Row="1" Spacing="8">
                       <TextBlock Classes="tabHint" Text="{Binding DdnsPublicText}"/>
                       <Border Classes="note warning" IsVisible="{Binding DdnsUnreadable}">
-                          <TextBlock Text="Saved dynamic DNS records can't be read now (device key unavailable). They're kept; restart Echoes."/>
+                          <TextBlock Text="{DynamicResource Loc.8ad7171880a9c817}"/>
                       </Border>
                   </StackPanel>
                   <Border Grid.Row="2" Classes="card output" ClipToBounds="True">
@@ -1394,8 +1394,8 @@
                                                   </Border>
                                                   <Button Grid.Column="2" Grid.RowSpan="2" Classes="rowBtn del" VerticalAlignment="Top"
                                                           Command="{Binding $parent[UserControl].((vm:HetznerViewModel)DataContext).RemoveDdnsCommand}"
-                                                          CommandParameter="{Binding}" AutomationProperties.Name="Stop updating this record set"
-                                                          ToolTip.Tip="Stop updating this record set (it stays in DNS). Deletes its saved token copy.">
+                                                          CommandParameter="{Binding}" AutomationProperties.Name="{DynamicResource Loc.02ed55a0821380d0}"
+                                                          ToolTip.Tip="{DynamicResource Loc.84bdc26d038ea5ef}">
                                                       <Path Classes="glyph" Data="{StaticResource HzGlyphTrash}"/>
                                                   </Button>
                                                   <TextBlock Grid.Row="1" Grid.ColumnSpan="2" Margin="0,3,0,0"
@@ -1417,14 +1417,14 @@
                               </ItemsControl>
                           </ScrollViewer>
                           <TextBlock Classes="emptyText" IsVisible="{Binding !HasDdns}"
-                                     Text="No record set follows your IP yet. Use ↻ on an A or AAAA record set, or tick &quot;Keep updated with my IP&quot; in its editor."/>
+                                     Text="{DynamicResource Loc.57ba20601f9a19c9}"/>
                       </Panel>
                   </Border>
                   <Border Grid.Row="3" Classes="note info">
-                      <TextBlock Text="A device-encrypted copy of the project's token keeps updates running; removing the record set or the project deletes it. Needs a Read &amp; Write token."/>
+                      <TextBlock Text="{DynamicResource Loc.89344b39396f63d7}"/>
                   </Border>
                   <Grid Grid.Row="4" ColumnDefinitions="*, Auto">
-                      <Button Grid.Column="1" Classes="primary" Content="Close" Command="{Binding CloseDdnsCommand}" MinWidth="88"/>
+                      <Button Grid.Column="1" Classes="primary" Content="{DynamicResource Loc.7d9eb7acb13e2462}" Command="{Binding CloseDdnsCommand}" MinWidth="88"/>
                   </Grid>
               </Grid>
           </Border>

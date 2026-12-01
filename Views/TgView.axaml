@@ -38,7 +38,7 @@
                     <TextBox Classes="field sendOnEnter" Classes.invalid="{Binding HasError}" Text="{Binding Value}"
                              PlaceholderText="{Binding Placeholder}" IsVisible="{Binding ShowText}"
                              AutomationProperties.Name="{Binding Name}"/>
-                    <Border Classes="fileChip" IsVisible="{Binding HasUpload}" ToolTip.Tip="Sent as a multipart upload">
+                    <Border Classes="fileChip" IsVisible="{Binding HasUpload}" ToolTip.Tip="{DynamicResource Loc.9f4c25fff56f00d0}">
                         <Grid ColumnDefinitions="Auto, *, Auto" ColumnSpacing="8">
                             <Path Classes="glyph" Data="{StaticResource TgGlyphFile}"/>
                             <TextBlock Grid.Column="1" Text="{Binding UploadName}" TextTrimming="CharacterEllipsis" VerticalAlignment="Center"
@@ -47,13 +47,13 @@
                         </Grid>
                     </Border>
                     <Button Grid.Column="1" Classes="quiet danger" Command="{Binding ClearUploadCommand}" IsVisible="{Binding HasUpload}"
-                            ToolTip.Tip="Remove the file" AutomationProperties.Name="Remove the file">
+                            ToolTip.Tip="{DynamicResource Loc.26d14bacf3d1db4c}" AutomationProperties.Name="{DynamicResource Loc.26d14bacf3d1db4c}">
                         <Path Classes="glyph" Data="{StaticResource TgGlyphClose}"/>
                     </Button>
-                    <Button Grid.Column="2" Classes="secondary compact" Click="OnChooseFile" ToolTip.Tip="Upload a file from this device">
+                    <Button Grid.Column="2" Classes="secondary compact" Click="OnChooseFile" ToolTip.Tip="{DynamicResource Loc.6dc0a41827554126}">
                         <StackPanel Orientation="Horizontal" Spacing="6">
                             <Path Classes="glyph" Data="{StaticResource TgGlyphFile}"/>
-                            <TextBlock Text="Choose file…" VerticalAlignment="Center"/>
+                            <TextBlock Text="{DynamicResource Loc.5c6623857cc7b764}" VerticalAlignment="Center"/>
                         </StackPanel>
                     </Button>
                 </Grid>
@@ -799,18 +799,18 @@
                     <TextBox x:Name="TokenBox" Classes="field"
                              helpers:InputAssist.PasteMode="Token" helpers:InputAssist.PasteButton="True"
                              Text="{Binding BotToken}" PasswordChar="●" IsUndoEnabled="False"
-                             PlaceholderText="Bot token" ToolTip.Tip="The token @BotFather gave you. Saved encrypted on this device."
-                             AutomationProperties.Name="Bot token">
+                             PlaceholderText="Bot token" ToolTip.Tip="{DynamicResource Loc.17ebd3c615e0a1d6}"
+                             AutomationProperties.Name="{DynamicResource Loc.5bb9aecca02143b5}">
                         <TextBox.KeyBindings>
                             <KeyBinding Gesture="Enter" Command="{Binding ConnectCommand}"/>
                         </TextBox.KeyBindings>
                     </TextBox>
                     <Button Grid.Column="1" Classes.primary="{Binding !IsConnected}" Classes.secondary="{Binding IsConnected}"
                             Command="{Binding ConnectCommand}" MinWidth="96"
-                            ToolTip.Tip="Check the token with getMe and show the bot">
+                            ToolTip.Tip="{DynamicResource Loc.a31c6fa80a2a10e6}">
                         <Panel>
-                            <TextBlock Text="Connect" IsVisible="{Binding !IsConnecting}"/>
-                            <TextBlock Text="Checking…" IsVisible="{Binding IsConnecting}"/>
+                            <TextBlock Text="{DynamicResource Loc.1a2303ede07493ac}" IsVisible="{Binding !IsConnecting}"/>
+                            <TextBlock Text="{DynamicResource Loc.ec963ffc911b8401}" IsVisible="{Binding IsConnecting}"/>
                         </Panel>
                     </Button>
                 </Grid>
@@ -837,35 +837,35 @@
                             <SelectableTextBlock Classes="botHandle" Text="{Binding BotUsername}"/>
                             <SelectableTextBlock Classes="botId" Text="{Binding BotIdText}" Margin="0,0,4,0"/>
                             <Border Classes="chip" Classes.on="{Binding CanJoinGroups}"
-                                    ToolTip.Tip="can_join_groups: the bot can be added to groups (@BotFather → /setjoingroups).">
+                                    ToolTip.Tip="{DynamicResource Loc.2ea82c87af22c358}">
                                 <StackPanel Orientation="Horizontal" Spacing="3">
                                     <Path Classes="mark" Data="{StaticResource TgMarkYes}" IsVisible="{Binding CanJoinGroups}"/>
                                     <Path Classes="mark" Data="{StaticResource TgMarkNo}" IsVisible="{Binding !CanJoinGroups}"/>
-                                    <TextBlock Text="Joins groups"/>
+                                    <TextBlock Text="{DynamicResource Loc.b9492bf1e3c52551}"/>
                                 </StackPanel>
                             </Border>
                             <Border Classes="chip" Classes.on="{Binding CanReadAllMessages}"
-                                    ToolTip.Tip="can_read_all_group_messages: off means privacy mode, the bot only sees commands and replies in groups (@BotFather → /setprivacy).">
+                                    ToolTip.Tip="{DynamicResource Loc.03224835366ebec7}">
                                 <StackPanel Orientation="Horizontal" Spacing="3">
                                     <Path Classes="mark" Data="{StaticResource TgMarkYes}" IsVisible="{Binding CanReadAllMessages}"/>
                                     <Path Classes="mark" Data="{StaticResource TgMarkNo}" IsVisible="{Binding !CanReadAllMessages}"/>
-                                    <TextBlock Text="Reads all messages"/>
+                                    <TextBlock Text="{DynamicResource Loc.657d1066376e9992}"/>
                                 </StackPanel>
                             </Border>
                             <Border Classes="chip" Classes.on="{Binding SupportsInline}"
-                                    ToolTip.Tip="supports_inline_queries: inline mode (@BotFather → /setinline).">
+                                    ToolTip.Tip="{DynamicResource Loc.7989e93b6f1447e0}">
                                 <StackPanel Orientation="Horizontal" Spacing="3">
                                     <Path Classes="mark" Data="{StaticResource TgMarkYes}" IsVisible="{Binding SupportsInline}"/>
                                     <Path Classes="mark" Data="{StaticResource TgMarkNo}" IsVisible="{Binding !SupportsInline}"/>
-                                    <TextBlock Text="Inline queries"/>
+                                    <TextBlock Text="{DynamicResource Loc.a6f95c520e073f5c}"/>
                                 </StackPanel>
                             </Border>
                         </WrapPanel>
                         <TextBlock Classes="hint" Text="{Binding StatusLine}" IsVisible="{Binding !HasBot}"/>
                     </Panel>
 
-                    <CheckBox Grid.Column="2" Content="Proxy" IsChecked="{Binding UseProxy}" VerticalAlignment="Center"
-                              ToolTip.Tip="Send the bot's calls through an HTTP or SOCKS5 proxy"/>
+                    <CheckBox Grid.Column="2" Content="{DynamicResource Loc.a68ee4167406a050}" IsChecked="{Binding UseProxy}" VerticalAlignment="Center"
+                              ToolTip.Tip="{DynamicResource Loc.e118bf13b8630765}"/>
                 </Grid>
 
                 <!-- proxy: address | user | password (password kept in memory only) -->
@@ -874,10 +874,10 @@
                                      Text="{Binding ProxyAddress}" TextInputOptions.ContentType="Url" ItemsSource="{Binding ProxyHistory}"
                                      FilterMode="ContainsOrdinal" MinimumPrefixLength="0"
                                      PlaceholderText="Proxy, e.g. 127.0.0.1:1080"
-                                     ToolTip.Tip="host:port. Ports 1080 / 1081 / 9050 mean SOCKS5, others HTTP; or write the scheme (http://, socks5://)."/>
+                                     ToolTip.Tip="{DynamicResource Loc.dfaed82e00ff540c}"/>
                     <TextBox x:Name="ProxyUserBox" Classes="field" Text="{Binding ProxyUser}" PlaceholderText="User (optional)"/>
                     <TextBox x:Name="ProxyPassBox" Classes="field" Text="{Binding ProxyPass}" PasswordChar="●" IsUndoEnabled="False"
-                             PlaceholderText="Password (optional)" ToolTip.Tip="Saved encrypted on this device"/>
+                             PlaceholderText="Password (optional)" ToolTip.Tip="{DynamicResource Loc.d1e5725b7210a8e1}"/>
                 </Grid>
             </StackPanel>
         </Border>
@@ -889,8 +889,8 @@
             <!-- phone: which pane -->
             <TabControl x:Name="PhoneSwitch" Grid.Row="0" Grid.ColumnSpan="3" Classes="seg" Padding="0" Margin="0,0,0,8"
                         SelectedIndex="{Binding PhoneTabIndex}">
-                <TabItem Header="Request"/>
-                <TabItem Header="Response"/>
+                <TabItem Header="{DynamicResource Loc.59f03d642b41e22f}"/>
+                <TabItem Header="{DynamicResource Loc.9061383b8e228ef3}"/>
             </TabControl>
 
             <!-- ============ NAVIGATOR: methods (grouped, searchable) | history ============ -->
@@ -898,14 +898,14 @@
                 <Grid RowDefinitions="Auto, Auto, *, Auto">
                     <Grid Grid.Row="0" ColumnDefinitions="Auto, *" ColumnSpacing="4" Margin="8,8,8,0">
                         <Button x:Name="NavBack" Classes="quiet" Command="{Binding CloseBrowseCommand}"
-                                ToolTip.Tip="Back to the request" AutomationProperties.Name="Back to the request">
+                                ToolTip.Tip="{DynamicResource Loc.590fdb947efca347}" AutomationProperties.Name="{DynamicResource Loc.590fdb947efca347}">
                             <Path Classes="glyph" Data="{StaticResource TgGlyphBack}"/>
                         </Button>
                         <ListBox Grid.Column="1" Classes="switch" SelectedIndex="{Binding NavTabIndex}" HorizontalAlignment="Stretch">
                             <ListBoxItem>Methods</ListBoxItem>
                             <ListBoxItem>
                                 <StackPanel Orientation="Horizontal" Spacing="6">
-                                    <TextBlock Text="History" VerticalAlignment="Center"/>
+                                    <TextBlock Text="{DynamicResource Loc.0e76960093379060}" VerticalAlignment="Center"/>
                                     <Border Classes="count" IsVisible="{Binding HasHistory}">
                                         <TextBlock Text="{Binding HistoryCountText}"/>
                                     </Border>
@@ -917,7 +917,7 @@
                     <!-- methods -->
                     <TextBox Grid.Row="1" x:Name="MethodSearchBox" Classes="field" Margin="8,8,8,4"
                              Text="{Binding MethodSearch}" PlaceholderText="Search methods"
-                             IsVisible="{Binding ShowMethods}" AutomationProperties.Name="Search methods">
+                             IsVisible="{Binding ShowMethods}" AutomationProperties.Name="{DynamicResource Loc.8879762477924128}">
                         <TextBox.InnerLeftContent>
                             <Path Classes="glyph" Data="{StaticResource TgGlyphSearch}" Margin="10,0,0,0" Stroke="{DynamicResource Text.Muted}"/>
                         </TextBox.InnerLeftContent>
@@ -927,7 +927,7 @@
                     </TextBox>
                     <ListBox Grid.Row="2" x:Name="MethodList" Classes="picker" IsVisible="{Binding ShowMethods}"
                              ItemsSource="{Binding NavRows}" SelectedItem="{Binding SelectedNavRow}"
-                             Tapped="OnMethodTapped" AutomationProperties.Name="Methods">
+                             Tapped="OnMethodTapped" AutomationProperties.Name="{DynamicResource Loc.8696622f344183c4}">
                         <ListBox.ItemTemplate>
                             <DataTemplate x:DataType="vm:TgNavRow">
                                 <Panel>
@@ -951,7 +951,7 @@
                     <!-- history -->
                     <ListBox Grid.Row="1" Grid.RowSpan="2" x:Name="HistoryList" Classes="history" Margin="0,8,0,0"
                              IsVisible="{Binding ShowHistory}" ItemsSource="{Binding History}"
-                             Tapped="OnHistoryTapped" AutomationProperties.Name="History">
+                             Tapped="OnHistoryTapped" AutomationProperties.Name="{DynamicResource Loc.0e76960093379060}">
                         <ListBox.ItemTemplate>
                             <DataTemplate x:DataType="vm:TgHistoryItem">
                                 <Grid ColumnDefinitions="*, Auto" ColumnSpacing="4">
@@ -967,7 +967,7 @@
                                     </StackPanel>
                                     <Button Grid.Column="1" Classes="quiet" VerticalAlignment="Center"
                                             Command="{Binding $parent[UserControl].((vm:TgViewModel)DataContext).RerunCommand}"
-                                            CommandParameter="{Binding}" ToolTip.Tip="Send again" AutomationProperties.Name="Send again">
+                                            CommandParameter="{Binding}" ToolTip.Tip="{DynamicResource Loc.feead925e2600648}" AutomationProperties.Name="{DynamicResource Loc.feead925e2600648}">
                                         <Path Classes="glyph" Data="{StaticResource TgGlyphRerun}"/>
                                     </Button>
                                 </Grid>
@@ -975,7 +975,7 @@
                         </ListBox.ItemTemplate>
                     </ListBox>
                     <StackPanel Grid.Row="1" Grid.RowSpan="2" Margin="14,14,14,0" Spacing="6" IsVisible="{Binding ShowHistoryEmpty}">
-                        <TextBlock x:Name="HistoryEmptyText" Classes="hint" Text="Sent calls show up here until you close Echoes. Click one to reopen it."/>
+                        <TextBlock x:Name="HistoryEmptyText" Classes="hint" Text="{DynamicResource Loc.5740fee75129b8d0}"/>
                     </StackPanel>
                     <Border Grid.Row="3" Classes="paneFooter" Padding="8,6">
                         <Border.IsVisible>
@@ -985,9 +985,9 @@
                             </MultiBinding>
                         </Border.IsVisible>
                         <Grid ColumnDefinitions="*, Auto" ColumnSpacing="8">
-                            <TextBlock Classes="hint" VerticalAlignment="Center" Text="This session only"/>
-                            <Button Grid.Column="1" Classes="ghost compact" Content="Clear" Command="{Binding ClearHistoryCommand}"
-                                    ToolTip.Tip="Forget the calls of this session"/>
+                            <TextBlock Classes="hint" VerticalAlignment="Center" Text="{DynamicResource Loc.3e421de8cf7b2953}"/>
+                            <Button Grid.Column="1" Classes="ghost compact" Content="{DynamicResource Loc.83b12c2216efb4fd}" Command="{Binding ClearHistoryCommand}"
+                                    ToolTip.Tip="{DynamicResource Loc.175b9fdaa0aee4d3}"/>
                         </Grid>
                     </Border>
                 </Grid>
@@ -1001,14 +1001,14 @@
                         <Grid ColumnDefinitions="*, Auto" ColumnSpacing="8">
                             <TextBlock x:Name="MethodTitlePlain" Classes="methodTitle" Text="{Binding MethodTitle}"/>
                             <Button x:Name="MethodPickButton" Classes="methodPick" Command="{Binding BrowseCommand}"
-                                    ToolTip.Tip="Pick another method" AutomationProperties.Name="Pick a method">
+                                    ToolTip.Tip="{DynamicResource Loc.3dd39a691528f973}" AutomationProperties.Name="{DynamicResource Loc.e1cdcc01e67cf6b4}">
                                 <StackPanel Orientation="Horizontal" Spacing="6">
                                     <TextBlock Classes="methodTitle" Text="{Binding MethodTitle}" MaxWidth="260"/>
                                     <Path Classes="glyph" Data="{StaticResource TgGlyphDown}"/>
                                 </StackPanel>
                             </Button>
                             <ListBox Grid.Column="1" Classes="switch" SelectedIndex="{Binding EditorModeIndex}"
-                                     ToolTip.Tip="Edit the parameters as a form, or as the raw JSON request">
+                                     ToolTip.Tip="{DynamicResource Loc.a0c59d11e10e15d0}">
                                 <ListBoxItem>Form</ListBoxItem>
                                 <ListBoxItem>JSON</ListBoxItem>
                             </ListBox>
@@ -1027,8 +1027,8 @@
                             <!-- custom method: its name -->
                             <StackPanel Spacing="4" IsVisible="{Binding IsCustom}">
                                 <Grid ColumnDefinitions="*, Auto">
-                                    <TextBlock Classes="pName plain" Text="Method name"/>
-                                    <TextBlock Grid.Column="1" Classes="pType" Text="any Bot API method"/>
+                                    <TextBlock Classes="pName plain" Text="{DynamicResource Loc.d4bfaabc44623811}"/>
+                                    <TextBlock Grid.Column="1" Classes="pType" Text="{DynamicResource Loc.c0e02f96552a4e90}"/>
                                 </Grid>
                                 <TextBox Classes="field mono sendOnEnter" Classes.invalid="{Binding HasCustomNameError}"
                                          Text="{Binding CustomMethodName}" PlaceholderText="e.g. getMyName"/>
@@ -1036,12 +1036,12 @@
                             </StackPanel>
 
                             <Border Classes="note" IsVisible="{Binding TakesNoParams}">
-                                <TextBlock Text="No parameters: just press Send."/>
+                                <TextBlock Text="{DynamicResource Loc.cfb679285b38ef4c}"/>
                             </Border>
 
                             <!-- required -->
                             <StackPanel Spacing="3" IsVisible="{Binding HasRequired}">
-                                <TextBlock Classes="section" Text="Required"/>
+                                <TextBlock Classes="section" Text="{DynamicResource Loc.4850b174b713d88c}"/>
                                 <TextBlock Classes="hint" Text="{Binding RequiredNote}" IsVisible="{Binding HasRequiredNote}"/>
                             </StackPanel>
                             <ItemsControl ItemsSource="{Binding RequiredFields}" IsVisible="{Binding HasRequired}">
@@ -1080,12 +1080,12 @@
                                         <StackPanel Spacing="4">
                                             <Grid ColumnDefinitions="2*, 3*, Auto" ColumnSpacing="6">
                                                 <TextBox Classes="field mono sendOnEnter" Classes.invalid="{Binding HasError}" Text="{Binding Key}"
-                                                         PlaceholderText="name" AutomationProperties.Name="Parameter name"/>
+                                                         PlaceholderText="name" AutomationProperties.Name="{DynamicResource Loc.d7cb455aa6905a1b}"/>
                                                 <TextBox Grid.Column="1" Classes="field sendOnEnter" Text="{Binding Value}"
-                                                         PlaceholderText="value (text or JSON)" AutomationProperties.Name="Parameter value"/>
+                                                         PlaceholderText="value (text or JSON)" AutomationProperties.Name="{DynamicResource Loc.69ee02f5925edfc5}"/>
                                                 <Button Grid.Column="2" Classes="quiet danger"
                                                         Command="{Binding $parent[UserControl].((vm:TgViewModel)DataContext).RemoveExtraCommand}"
-                                                        CommandParameter="{Binding}" ToolTip.Tip="Remove" AutomationProperties.Name="Remove parameter">
+                                                        CommandParameter="{Binding}" ToolTip.Tip="{DynamicResource Loc.c3812fc4acb861d5}" AutomationProperties.Name="{DynamicResource Loc.674964c2c65eda36}">
                                                     <Path Classes="glyph" Data="{StaticResource TgGlyphClose}"/>
                                                 </Button>
                                             </Grid>
@@ -1095,10 +1095,10 @@
                                 </ItemsControl.ItemTemplate>
                             </ItemsControl>
                             <Button Classes="ghost compact" HorizontalAlignment="Left" Command="{Binding AddExtraCommand}"
-                                    ToolTip.Tip="Add a parameter the form doesn't list">
+                                    ToolTip.Tip="{DynamicResource Loc.3be563c64ac25fa6}">
                                 <StackPanel Orientation="Horizontal" Spacing="6">
                                     <Path Classes="glyph" Data="{StaticResource TgGlyphPlus}"/>
-                                    <TextBlock Text="Add parameter" VerticalAlignment="Center"/>
+                                    <TextBlock Text="{DynamicResource Loc.f4e0c4d76e5c18cc}" VerticalAlignment="Center"/>
                                 </StackPanel>
                             </Button>
                         </StackPanel>
@@ -1112,17 +1112,17 @@
                                  Text="{Binding RawJson}" AcceptsReturn="True" TextWrapping="NoWrap"
                                  ScrollViewer.HorizontalScrollBarVisibility="Auto" ScrollViewer.VerticalScrollBarVisibility="Auto"
                                  PlaceholderText="{}{ &quot;chat_id&quot;: 123, &quot;text&quot;: &quot;Hello&quot; }"
-                                 AutomationProperties.Name="Request JSON"/>
+                                 AutomationProperties.Name="{DynamicResource Loc.7ccff543b5f6f834}"/>
                         <Grid Grid.Row="2" ColumnDefinitions="*, Auto" ColumnSpacing="8">
                             <StackPanel VerticalAlignment="Center" Spacing="2">
                                 <TextBlock Classes="pError" Text="{Binding JsonError}" IsVisible="{Binding HasJsonError}"/>
                                 <TextBlock Classes="hint" Text="{Binding JsonModeUploadNote}"
                                            IsVisible="{Binding JsonModeUploadNote, Converter={x:Static StringConverters.IsNotNullOrEmpty}}"/>
-                                <TextBlock Classes="hint" Text="Comments and trailing commas are OK."
-                                           ToolTip.Tip="The request is sent as strict JSON." IsVisible="{Binding !HasJsonError}"/>
+                                <TextBlock Classes="hint" Text="{DynamicResource Loc.470fd0115d4cf1da}"
+                                           ToolTip.Tip="{DynamicResource Loc.2e9471365ee859d5}" IsVisible="{Binding !HasJsonError}"/>
                             </StackPanel>
-                            <Button Grid.Column="1" Classes="ghost compact" Content="Format" Command="{Binding FormatJsonCommand}"
-                                    ToolTip.Tip="Indent the JSON (and check it)"/>
+                            <Button Grid.Column="1" Classes="ghost compact" Content="{DynamicResource Loc.2f343666aaa88c44}" Command="{Binding FormatJsonCommand}"
+                                    ToolTip.Tip="{DynamicResource Loc.a07d4f59ed9eb142}"/>
                         </Grid>
                     </Grid>
 
@@ -1131,13 +1131,13 @@
                         <StackPanel Spacing="6">
                             <Grid ColumnDefinitions="Auto, *, Auto" ColumnSpacing="10">
                                 <Button x:Name="SendButton" Classes="toggle" Classes.active="{Binding IsSending}" Command="{Binding SendCommand}"
-                                        MinWidth="92" ToolTip.Tip="Send (Ctrl+Enter)">
+                                        MinWidth="92" ToolTip.Tip="{DynamicResource Loc.6336fe7d7f8d8b1d}">
                                     <Panel>
                                         <StackPanel Orientation="Horizontal" Spacing="6" IsVisible="{Binding !IsSending}">
                                             <Path Classes="glyph" Data="{StaticResource TgGlyphSend}"/>
-                                            <TextBlock Text="Send" VerticalAlignment="Center"/>
+                                            <TextBlock Text="{DynamicResource Loc.f6f4688ff23d50c6}" VerticalAlignment="Center"/>
                                         </StackPanel>
-                                        <TextBlock Text="Stop" IsVisible="{Binding IsSending}"/>
+                                        <TextBlock Text="{DynamicResource Loc.cae7d57bc067a514}" IsVisible="{Binding IsSending}"/>
                                     </Panel>
                                 </Button>
                                 <Panel Grid.Column="1" VerticalAlignment="Center">
@@ -1145,8 +1145,8 @@
                                                IsVisible="{Binding !IsSending}"/>
                                     <TextBlock Classes="formMsg" Text="{Binding SendingText}" IsVisible="{Binding IsSending}"/>
                                 </Panel>
-                                <Button Grid.Column="2" Classes="ghost compact" Content="Reset" Command="{Binding ResetFormCommand}"
-                                        ToolTip.Tip="Clear this method's fields"/>
+                                <Button Grid.Column="2" Classes="ghost compact" Content="{DynamicResource Loc.daee7606b339f3c3}" Command="{Binding ResetFormCommand}"
+                                        ToolTip.Tip="{DynamicResource Loc.e47cef0b9f1f3f86}"/>
                             </Grid>
                             <ProgressBar Classes="upload" Minimum="0" Maximum="100" Value="{Binding UploadPercent}"
                                          IsVisible="{Binding IsUploading}"/>
@@ -1161,9 +1161,9 @@
                     <!-- header -->
                     <Grid Grid.Row="0" ColumnDefinitions="Auto, *, Auto" ColumnSpacing="8" Margin="12,8,6,8" MinHeight="{DynamicResource Control.Height}">
                         <StackPanel Grid.Column="0" Orientation="Horizontal" Spacing="6" VerticalAlignment="Center">
-                            <TextBlock Classes="paneLabel" Text="Response" IsVisible="{Binding !HasResponse}"/>
+                            <TextBlock Classes="paneLabel" Text="{DynamicResource Loc.9061383b8e228ef3}" IsVisible="{Binding !HasResponse}"/>
                             <Border Classes="badge info" IsVisible="{Binding IsSending}">
-                                <TextBlock Text="Sending…"/>
+                                <TextBlock Text="{DynamicResource Loc.b8ed5279e897be5d}"/>
                             </Border>
                             <Border Classes="badge" Classes.success="{Binding RespOk}" Classes.warning="{Binding RespWarn}"
                                     Classes.danger="{Binding RespError}" IsVisible="{Binding HasResponse}">
@@ -1173,15 +1173,15 @@
                         </StackPanel>
                         <TextBlock Grid.Column="1" Classes="respMeta" Text="{Binding RespMeta}" IsVisible="{Binding HasResponse}"/>
                         <StackPanel Grid.Column="2" Orientation="Horizontal" Spacing="2" IsVisible="{Binding HasResponse}">
-                            <Button Classes="quiet" Command="{Binding CopyResponseCommand}" ToolTip.Tip="Copy the whole response"
-                                    AutomationProperties.Name="Copy response">
+                            <Button Classes="quiet" Command="{Binding CopyResponseCommand}" ToolTip.Tip="{DynamicResource Loc.f303b2d8b381fb15}"
+                                    AutomationProperties.Name="{DynamicResource Loc.f0f755afea88944b}">
                                 <Panel>
                                     <Path Classes="glyph" Data="{StaticResource TgGlyphCopy}" IsVisible="{Binding !JustCopied}"/>
                                     <Path Classes="glyph copied" Data="{StaticResource TgGlyphCheck}" IsVisible="{Binding JustCopied}"/>
                                 </Panel>
                             </Button>
-                            <Button Classes="quiet" Command="{Binding ClearResponseCommand}" ToolTip.Tip="Clear"
-                                    AutomationProperties.Name="Clear response">
+                            <Button Classes="quiet" Command="{Binding ClearResponseCommand}" ToolTip.Tip="{DynamicResource Loc.83b12c2216efb4fd}"
+                                    AutomationProperties.Name="{DynamicResource Loc.95dafcaa7e660666}">
                                 <Path Classes="glyph" Data="{StaticResource TgGlyphClose}"/>
                             </Button>
                         </StackPanel>
@@ -1205,21 +1205,21 @@
                             </ListBox>
                             <Button Grid.Column="2" Classes="ghost compact" Command="{Binding UseNextOffsetCommand}"
                                     IsVisible="{Binding HasNextOffset}" Content="{Binding NextOffsetText}"
-                                    ToolTip.Tip="Put last update_id + 1 into getUpdates' offset: the next call confirms these updates, so they aren't returned again"/>
+                                    ToolTip.Tip="{DynamicResource Loc.a703d45413d35ea7}"/>
                         </Grid>
 
                         <Border Classes="note" IsVisible="{Binding CanDownload}">
                             <Grid ColumnDefinitions="*, Auto" ColumnSpacing="8">
                                 <StackPanel Spacing="2" VerticalAlignment="Center"
-                                            ToolTip.Tip="Telegram keeps this download link valid for about an hour">
-                                    <TextBlock Classes="noteTitle" Text="Ready to download"/>
+                                            ToolTip.Tip="{DynamicResource Loc.e74e1cc26826e010}">
+                                    <TextBlock Classes="noteTitle" Text="{DynamicResource Loc.6cf0130193e2de3b}"/>
                                     <TextBlock FontFamily="{StaticResource MonoFont}" Text="{Binding DownloadUrlText}" TextTrimming="CharacterEllipsis" TextWrapping="NoWrap"/>
                                 </StackPanel>
                                 <Button Grid.Column="1" Classes="secondary compact" Click="OnSaveFile" VerticalAlignment="Center"
-                                        ToolTip.Tip="Download it (up to 20 MB) and save it">
+                                        ToolTip.Tip="{DynamicResource Loc.d3f6003b34c510e2}">
                                     <StackPanel Orientation="Horizontal" Spacing="6">
                                         <Path Classes="glyph" Data="{StaticResource TgGlyphSave}"/>
-                                        <TextBlock Text="Save file…" VerticalAlignment="Center"/>
+                                        <TextBlock Text="{DynamicResource Loc.39347ce53b294939}" VerticalAlignment="Center"/>
                                     </StackPanel>
                                 </Button>
                             </Grid>
@@ -1232,11 +1232,11 @@
                             <!-- JSON (capped for display; Copy takes the whole text) -->
                             <TextBox Classes="out" IsVisible="{Binding ShowJson}" IsReadOnly="True" AcceptsReturn="True" TextWrapping="Wrap"
                                      Text="{Binding RespJson, Converter={x:Static helpers:DisplayCapConverter.Instance}, Mode=OneWay}"
-                                     ScrollViewer.VerticalScrollBarVisibility="Auto" AutomationProperties.Name="Response JSON"/>
+                                     ScrollViewer.VerticalScrollBarVisibility="Auto" AutomationProperties.Name="{DynamicResource Loc.074303137346910d}"/>
 
                             <!-- getUpdates as a list (virtualized) -->
                             <ListBox Classes="updates" IsVisible="{Binding ShowUpdatesList}" ItemsSource="{Binding Updates}"
-                                     DoubleTapped="OnUpdateDoubleTapped" AutomationProperties.Name="Updates">
+                                     DoubleTapped="OnUpdateDoubleTapped" AutomationProperties.Name="{DynamicResource Loc.22e2bada8f1c65cd}">
                                 <ListBox.ItemTemplate>
                                     <DataTemplate x:DataType="vm:TgUpdateRow">
                                         <Grid ColumnDefinitions="*, Auto" ColumnSpacing="8">
@@ -1248,15 +1248,15 @@
                                                 </Grid>
                                                 <TextBlock Classes="updLine" Text="{Binding Line}"/>
                                                 <TextBlock Classes="updMeta">
-                                                    <Run Text="{Binding UpdateIdText}"/><Run Text="   chat "/><Run Text="{Binding ChatIdText}"/><Run Text="   "/><Run Text="{Binding ChatType}"/>
+                                                    <Run Text="{Binding UpdateIdText}"/><Run Text="{DynamicResource Loc.fbab171f3d272e6d}"/><Run Text="{Binding ChatIdText}"/><Run Text="   "/><Run Text="{Binding ChatType}"/>
                                                 </TextBlock>
                                             </StackPanel>
                                             <Button Grid.Column="1" Classes="secondary compact" VerticalAlignment="Center" IsVisible="{Binding HasChat}"
                                                     Command="{Binding $parent[UserControl].((vm:TgViewModel)DataContext).UseChatCommand}"
-                                                    CommandParameter="{Binding}" ToolTip.Tip="Put this chat's id into chat_id">
+                                                    CommandParameter="{Binding}" ToolTip.Tip="{DynamicResource Loc.30247c219c428501}">
                                                 <StackPanel Orientation="Horizontal" Spacing="6">
                                                     <Path Classes="glyph" Data="{StaticResource TgGlyphUse}"/>
-                                                    <TextBlock Text="Use chat" VerticalAlignment="Center"/>
+                                                    <TextBlock Text="{DynamicResource Loc.bfa3c102e4edec4a}" VerticalAlignment="Center"/>
                                                 </StackPanel>
                                             </Button>
                                         </Grid>
@@ -1266,32 +1266,32 @@
 
                             <!-- getUpdates came back empty -->
                             <StackPanel IsVisible="{Binding ShowNoUpdates}" Margin="16,16,16,0" Spacing="8" MaxWidth="460" HorizontalAlignment="Left">
-                                <TextBlock Classes="emptyTitle" Text="No updates waiting"/>
-                                <TextBlock Classes="stepText" Text="Message your bot in Telegram (or add it to a group), then run getUpdates again."/>
-                                <TextBlock Classes="stepText" Text="Still empty? A webhook may be set: see getWebhookInfo, or remove it with deleteWebhook."/>
+                                <TextBlock Classes="emptyTitle" Text="{DynamicResource Loc.3c21fa430ccca51a}"/>
+                                <TextBlock Classes="stepText" Text="{DynamicResource Loc.ad9fccb4e22b394f}"/>
+                                <TextBlock Classes="stepText" Text="{DynamicResource Loc.fb2cf2f35a515524}"/>
                             </StackPanel>
 
                             <!-- first run: nothing sent yet -->
                             <ScrollViewer IsVisible="{Binding ShowEmptyState}" HorizontalScrollBarVisibility="Disabled">
                                 <StackPanel Margin="16,16,16,16" Spacing="12" MaxWidth="460" HorizontalAlignment="Left">
-                                    <TextBlock Classes="emptyTitle" Text="Nothing sent yet"/>
+                                    <TextBlock Classes="emptyTitle" Text="{DynamicResource Loc.be2706000569954f}"/>
                                     <Grid ColumnDefinitions="Auto, *" ColumnSpacing="10">
                                         <Border Classes="step"><TextBlock Text="1"/></Border>
-                                        <TextBlock Grid.Column="1" Classes="stepText" Text="Paste your bot's token and press Connect."/>
+                                        <TextBlock Grid.Column="1" Classes="stepText" Text="{DynamicResource Loc.720419f5989a531d}"/>
                                     </Grid>
                                     <Grid ColumnDefinitions="Auto, *" ColumnSpacing="10">
                                         <Border Classes="step"><TextBlock Text="2"/></Border>
-                                        <TextBlock Grid.Column="1" Classes="stepText" Text="Pick a method. getUpdates lists who wrote to the bot; Use chat fills chat_id."/>
+                                        <TextBlock Grid.Column="1" Classes="stepText" Text="{DynamicResource Loc.b529e73014c6ec1e}"/>
                                     </Grid>
                                     <Grid ColumnDefinitions="Auto, *" ColumnSpacing="10">
                                         <Border Classes="step"><TextBlock Text="3"/></Border>
-                                        <TextBlock x:Name="SendStepText" Grid.Column="1" Classes="stepText" Text="Fill in the fields and press Send (Ctrl+Enter)."/>
+                                        <TextBlock x:Name="SendStepText" Grid.Column="1" Classes="stepText" Text="{DynamicResource Loc.7a657d62f6b73e41}"/>
                                     </Grid>
                                 </StackPanel>
                             </ScrollViewer>
 
-                            <TextBlock IsVisible="{Binding ShowWaiting}" Classes="hint" Margin="16" Text="Waiting for Telegram…"/>
-                            <TextBlock IsVisible="{Binding ShowNoBody}" Classes="hint" Margin="16" Text="No response body came back."/>
+                            <TextBlock IsVisible="{Binding ShowWaiting}" Classes="hint" Margin="16" Text="{DynamicResource Loc.a295c7a809fe2635}"/>
+                            <TextBlock IsVisible="{Binding ShowNoBody}" Classes="hint" Margin="16" Text="{DynamicResource Loc.b79294d449512874}"/>
                         </Panel>
                     </Border>
                 </Grid>

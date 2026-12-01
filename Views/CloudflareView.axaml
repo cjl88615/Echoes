@@ -37,7 +37,7 @@
                             <TextBlock Classes="setTitle" Text="{Binding Title}"/>
                             <TextBlock Classes="setDesc" Text="{Binding Description}"/>
                             <TextBlock Classes="setNote" Text="{Binding Note}" IsVisible="{Binding HasNote}"/>
-                            <TextBlock Classes="setBusy" Text="Saving…" IsVisible="{Binding IsBusy}"/>
+                            <TextBlock Classes="setBusy" Text="{DynamicResource Loc.23e39291d6135814}" IsVisible="{Binding IsBusy}"/>
                             <TextBlock Classes="setError" Text="{Binding Error}" IsVisible="{Binding HasError}"/>
                         </StackPanel>
                         <ToggleSwitch Grid.Column="1" Classes="set" IsVisible="{Binding ShowToggle}" IsChecked="{Binding IsOn}"
@@ -50,7 +50,7 @@
                             </ComboBox.ItemTemplate>
                         </ComboBox>
                         <Border Grid.Column="1" Classes="badge" IsVisible="{Binding ShowNotAvailable}" VerticalAlignment="Center">
-                            <TextBlock Text="Not available"/>
+                            <TextBlock Text="{DynamicResource Loc.67a926f7008e2b0e}"/>
                         </Border>
                         <Border Grid.Column="1" Classes="badge info" IsVisible="{Binding PlanLocked}" VerticalAlignment="Center">
                             <TextBlock Text="{Binding PlanBadge}"/>
@@ -67,8 +67,8 @@
                         <Grid ColumnDefinitions="*, Auto" ColumnSpacing="8">
                             <TextBlock Classes="confirmText" Text="{Binding ConfirmOffText}"/>
                             <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="6" VerticalAlignment="Center">
-                                <Button Classes="secondary" Content="Cancel" Command="{Binding CancelOffCommand}"/>
-                                <Button Classes="danger" Content="Turn off" Command="{Binding ConfirmOffCommand}"/>
+                                <Button Classes="secondary" Content="{DynamicResource Loc.19766ed6ccb2f4a3}" Command="{Binding CancelOffCommand}"/>
+                                <Button Classes="danger" Content="{DynamicResource Loc.06f0e210b27d4d62}" Command="{Binding ConfirmOffCommand}"/>
                             </StackPanel>
                         </Grid>
                     </Border>
@@ -79,7 +79,7 @@
         <!-- ===== top of a settings tab, only while it loads or when it couldn't load ===== -->
         <DataTemplate x:Key="SettingsState" x:DataType="vm:CloudflareViewModel">
             <StackPanel Spacing="8">
-                <TextBlock Classes="tabHint" Text="Loading settings…" IsVisible="{Binding CurrentSettings.IsLoading, FallbackValue=False}"/>
+                <TextBlock Classes="tabHint" Text="{DynamicResource Loc.e71a13459ccdcc88}" IsVisible="{Binding CurrentSettings.IsLoading, FallbackValue=False}"/>
                 <Border Classes="note danger" IsVisible="{Binding CurrentSettings.HasLoadError, FallbackValue=False}">
                     <TextBlock Text="{Binding CurrentSettings.LoadError, FallbackValue=''}"/>
                 </Border>
@@ -94,16 +94,16 @@
                         <Path Classes="glyph" Data="{StaticResource CfGlyphShield}"/>
                     </Border>
                     <StackPanel Grid.Column="1" Spacing="3" VerticalAlignment="Center">
-                        <TextBlock Classes="setTitle" Text="I'm under attack mode"/>
-                        <TextBlock Classes="setDesc" Text="Challenges every visitor first. Use it during a DDoS."
-                                   ToolTip.Tip="Shows every visitor a short challenge first. Use it during a DDoS attack."/>
+                        <TextBlock Classes="setTitle" Text="{DynamicResource Loc.3d77f068e2db973c}"/>
+                        <TextBlock Classes="setDesc" Text="{DynamicResource Loc.df12acfa51b8c953}"
+                                   ToolTip.Tip="{DynamicResource Loc.1df22b279004b9d3}"/>
                         <TextBlock Classes="setNote" Text="{Binding Note}"
                                    IsVisible="{Binding Note, Converter={x:Static StringConverters.IsNotNullOrEmpty}}"/>
-                        <TextBlock Classes="setBusy" Text="Saving…" IsVisible="{Binding IsBusy}"/>
+                        <TextBlock Classes="setBusy" Text="{DynamicResource Loc.23e39291d6135814}" IsVisible="{Binding IsBusy}"/>
                         <TextBlock Classes="setError" Text="{Binding Error}" IsVisible="{Binding HasError}"/>
                     </StackPanel>
                     <ToggleSwitch Grid.Column="2" Classes="set" IsChecked="{Binding IsOn}" IsEnabled="{Binding CanEdit}"
-                                  OnContent="On" OffContent="Off" AutomationProperties.Name="I'm under attack mode"/>
+                                  OnContent="On" OffContent="Off" AutomationProperties.Name="{DynamicResource Loc.3d77f068e2db973c}"/>
                 </Grid>
             </Border>
         </DataTemplate>
@@ -113,52 +113,52 @@
             <StackPanel Spacing="10" Margin="16,12">
                 <Grid ColumnDefinitions="*, Auto" ColumnSpacing="12">
                     <StackPanel Spacing="3" VerticalAlignment="Center">
-                        <TextBlock Classes="setTitle" Text="HSTS" ToolTip.Tip="HTTP Strict Transport Security"/>
-                        <TextBlock Classes="setDesc" Text="Browsers use HTTPS only, even for http:// links."
-                                   ToolTip.Tip="Tells browsers to reach this site over HTTPS only, even when someone types http://."/>
+                        <TextBlock Classes="setTitle" Text="{DynamicResource Loc.73eb90305adeab81}" ToolTip.Tip="{DynamicResource Loc.c622aa59de5e0898}"/>
+                        <TextBlock Classes="setDesc" Text="{DynamicResource Loc.e0c18e2b4e823c4c}"
+                                   ToolTip.Tip="{DynamicResource Loc.7518ebbf107138b8}"/>
                         <TextBlock Classes="setNote" Text="{Binding Summary}"/>
-                        <TextBlock Classes="setBusy" Text="Saving…" IsVisible="{Binding IsBusy}"/>
+                        <TextBlock Classes="setBusy" Text="{DynamicResource Loc.23e39291d6135814}" IsVisible="{Binding IsBusy}"/>
                     </StackPanel>
-                    <Button Grid.Column="1" Classes="secondary" Content="Change" Command="{Binding BeginEditCommand}"
+                    <Button Grid.Column="1" Classes="secondary" Content="{DynamicResource Loc.c0bf75bd78bf9572}" Command="{Binding BeginEditCommand}"
                             IsVisible="{Binding !IsEditing}" IsEnabled="{Binding CanChange}" VerticalAlignment="Center"/>
                 </Grid>
                 <StackPanel Spacing="10" IsVisible="{Binding IsEditing}">
                     <Border Classes="divider"/>
                     <Grid ColumnDefinitions="*, Auto" ColumnSpacing="12">
-                        <TextBlock Classes="setTitle" Text="Send HSTS header" VerticalAlignment="Center"/>
+                        <TextBlock Classes="setTitle" Text="{DynamicResource Loc.33f9201c673ba91e}" VerticalAlignment="Center"/>
                         <ToggleSwitch Grid.Column="1" Classes="set" IsChecked="{Binding EditEnabled}" OnContent="On" OffContent="Off"
-                                      AutomationProperties.Name="Send the HSTS header"/>
+                                      AutomationProperties.Name="{DynamicResource Loc.6baeaaa099688a61}"/>
                     </Grid>
                     <Grid x:Name="HstsAge" ColumnDefinitions="*, Auto" RowDefinitions="Auto, Auto" ColumnSpacing="12" IsVisible="{Binding EditEnabled}">
-                        <TextBlock Classes="setTitle" Text="Max age" VerticalAlignment="Center"
-                                   ToolTip.Tip="How long browsers keep insisting on HTTPS"/>
+                        <TextBlock Classes="setTitle" Text="{DynamicResource Loc.6ea87b42228d4256}" VerticalAlignment="Center"
+                                   ToolTip.Tip="{DynamicResource Loc.01db7d9d5c96cd9e}"/>
                         <ComboBox Classes="field setChoice" ItemsSource="{Binding MaxAgeOptions}" SelectedItem="{Binding EditMaxAge}"
-                                  ToolTip.Tip="How long browsers keep insisting on HTTPS" AutomationProperties.Name="Max age">
+                                  ToolTip.Tip="{DynamicResource Loc.01db7d9d5c96cd9e}" AutomationProperties.Name="{DynamicResource Loc.6ea87b42228d4256}">
                             <ComboBox.ItemTemplate>
                                 <DataTemplate x:DataType="vm:CfOption"><TextBlock Text="{Binding Label}"/></DataTemplate>
                             </ComboBox.ItemTemplate>
                         </ComboBox>
                     </Grid>
                     <WrapPanel ItemSpacing="16" LineSpacing="4">
-                        <CheckBox IsChecked="{Binding EditSubdomains}" IsVisible="{Binding EditEnabled}" Content="Include subdomains"
-                                  ToolTip.Tip="Apply to subdomains too (includeSubDomains)"/>
-                        <CheckBox IsChecked="{Binding EditPreload}" IsVisible="{Binding EditEnabled}" Content="Preload"
-                                  ToolTip.Tip="Preload: browsers can ship the policy built in"/>
-                        <CheckBox IsChecked="{Binding EditNosniff}" Content="No-sniff header"
-                                  ToolTip.Tip="Also send X-Content-Type-Options: nosniff"/>
+                        <CheckBox IsChecked="{Binding EditSubdomains}" IsVisible="{Binding EditEnabled}" Content="{DynamicResource Loc.504d83dc47e57aca}"
+                                  ToolTip.Tip="{DynamicResource Loc.28a0ff04ca430c50}"/>
+                        <CheckBox IsChecked="{Binding EditPreload}" IsVisible="{Binding EditEnabled}" Content="{DynamicResource Loc.b39edfe3bc54b745}"
+                                  ToolTip.Tip="{DynamicResource Loc.3bdd5b9417ffa7b7}"/>
+                        <CheckBox IsChecked="{Binding EditNosniff}" Content="{DynamicResource Loc.f2d9776648a2e919}"
+                                  ToolTip.Tip="{DynamicResource Loc.f875f07217598b9b}"/>
                     </WrapPanel>
                     <Border Classes="note warning" IsVisible="{Binding NeedsAcknowledge}">
                         <StackPanel Spacing="8">
-                            <TextBlock Text="Browsers will refuse plain HTTP for the whole max age, even if you turn HTTPS or Cloudflare off later. Every covered hostname must keep working over HTTPS."/>
-                            <CheckBox IsChecked="{Binding Acknowledged}" Content="I understand"/>
+                            <TextBlock Text="{DynamicResource Loc.8b5d945ad09592de}"/>
+                            <CheckBox IsChecked="{Binding Acknowledged}" Content="{DynamicResource Loc.860296446ec43c52}"/>
                         </StackPanel>
                     </Border>
                     <Border Classes="note danger" IsVisible="{Binding HasError}">
                         <TextBlock Text="{Binding Error}"/>
                     </Border>
                     <StackPanel Orientation="Horizontal" Spacing="8" HorizontalAlignment="Right">
-                        <Button Classes="ghost" Content="Cancel" Command="{Binding CancelEditCommand}"/>
-                        <Button Classes="primary" Content="Save" Command="{Binding SaveEditCommand}" IsEnabled="{Binding CanSave}"/>
+                        <Button Classes="ghost" Content="{DynamicResource Loc.19766ed6ccb2f4a3}" Command="{Binding CancelEditCommand}"/>
+                        <Button Classes="primary" Content="{DynamicResource Loc.1509f561f2416598}" Command="{Binding SaveEditCommand}" IsEnabled="{Binding CanSave}"/>
                     </StackPanel>
                 </StackPanel>
             </StackPanel>
@@ -173,7 +173,7 @@
                     <SelectableTextBlock Classes="fieldValue" Classes.mono="{Binding Mono}" Text="{Binding Value}"/>
                     <Button Grid.Column="2" Grid.RowSpan="2" Classes="rowBtn" VerticalAlignment="Center"
                             Command="{Binding $parent[UserControl].((vm:CloudflareViewModel)DataContext).CopyFieldCommand}" CommandParameter="{Binding}"
-                            ToolTip.Tip="Copy" AutomationProperties.Name="Copy">
+                            ToolTip.Tip="{DynamicResource Loc.e21f935f11d7e966}" AutomationProperties.Name="{DynamicResource Loc.e21f935f11d7e966}">
                         <Path Classes="glyph" Data="{StaticResource CfGlyphCopy}"/>
                     </Button>
                 </Grid>
@@ -212,7 +212,7 @@
                             Command="{Binding $parent[UserControl].((vm:CloudflareViewModel)DataContext).NewRuleCommand}">
                         <StackPanel Orientation="Horizontal" Spacing="6">
                             <Path Classes="glyph" Data="{StaticResource CfGlyphPlus}"/>
-                            <TextBlock Text="Add rule" VerticalAlignment="Center"/>
+                            <TextBlock Text="{DynamicResource Loc.a27cff51a2e03e61}" VerticalAlignment="Center"/>
                         </StackPanel>
                     </Button>
                 </Grid>
@@ -228,7 +228,7 @@
                                     <Panel>
                                         <Grid ColumnDefinitions="Auto, *, Auto" ColumnSpacing="10" Margin="12,6,4,6">
                                             <ToggleSwitch Classes="mini" IsChecked="{Binding Enabled}" IsEnabled="{Binding IsIdle}"
-                                                          ToolTip.Tip="Turn the rule on or off" AutomationProperties.Name="Rule on"/>
+                                                          ToolTip.Tip="{DynamicResource Loc.45172b7880d14635}" AutomationProperties.Name="{DynamicResource Loc.ab4bf54533bc63e2}"/>
                                             <StackPanel Grid.Column="1" Spacing="3" VerticalAlignment="Center">
                                                 <Grid ColumnDefinitions="*, Auto" ColumnSpacing="8">
                                                     <TextBlock Classes="recName" Text="{Binding Title}"/>
@@ -243,12 +243,12 @@
                                             <StackPanel Grid.Column="2" Orientation="Horizontal" Spacing="4" VerticalAlignment="Center">
                                                 <Button Classes="rowBtn" IsEnabled="{Binding IsIdle}"
                                                         Command="{Binding $parent[UserControl].((vm:CloudflareViewModel)DataContext).EditRuleCommand}"
-                                                        CommandParameter="{Binding}" ToolTip.Tip="Edit" AutomationProperties.Name="Edit rule">
+                                                        CommandParameter="{Binding}" ToolTip.Tip="{DynamicResource Loc.464c4ffd019e1e96}" AutomationProperties.Name="{DynamicResource Loc.29d23cbfd9429815}">
                                                     <Path Classes="glyph" Data="{StaticResource CfGlyphEdit}"/>
                                                 </Button>
                                                 <Button Classes="rowBtn del" IsEnabled="{Binding IsIdle}"
                                                         Command="{Binding $parent[UserControl].((vm:CloudflareViewModel)DataContext).RequestDeleteRuleCommand}"
-                                                        CommandParameter="{Binding}" ToolTip.Tip="Delete" AutomationProperties.Name="Delete rule">
+                                                        CommandParameter="{Binding}" ToolTip.Tip="{DynamicResource Loc.e2d0a54968ead24e}" AutomationProperties.Name="{DynamicResource Loc.075d11395e22e588}">
                                                     <Path Classes="glyph" Data="{StaticResource CfGlyphTrash}"/>
                                                 </Button>
                                             </StackPanel>
@@ -258,10 +258,10 @@
                                                 <TextBlock Classes="confirmText" Text="{Binding Title, StringFormat='Delete {0}?'}"
                                                            TextTrimming="CharacterEllipsis" TextWrapping="NoWrap"/>
                                                 <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="6">
-                                                    <Button Classes="secondary" Content="Cancel"
+                                                    <Button Classes="secondary" Content="{DynamicResource Loc.19766ed6ccb2f4a3}"
                                                             Command="{Binding $parent[UserControl].((vm:CloudflareViewModel)DataContext).CancelDeleteRuleCommand}"
                                                             CommandParameter="{Binding}"/>
-                                                    <Button Classes="danger" Content="Delete"
+                                                    <Button Classes="danger" Content="{DynamicResource Loc.e2d0a54968ead24e}"
                                                             Command="{Binding $parent[UserControl].((vm:CloudflareViewModel)DataContext).DeleteRuleCommand}"
                                                             CommandParameter="{Binding}"/>
                                                 </StackPanel>
@@ -271,7 +271,7 @@
                                 </DataTemplate>
                             </ListBox.ItemTemplate>
                         </ListBox>
-                        <TextBlock Classes="emptyText" IsVisible="{Binding ShowLoading}" Text="Loading rules…"/>
+                        <TextBlock Classes="emptyText" IsVisible="{Binding ShowLoading}" Text="{DynamicResource Loc.354167fd0e2d5aec}"/>
                         <TextBlock Classes="emptyText" IsVisible="{Binding IsEmpty}" Text="{Binding EmptyText}"/>
                     </Panel>
                 </Border>
@@ -1292,16 +1292,16 @@
                                 StrokeLineCap="Round" StrokeJoin="Round" Width="24" Height="24" Stretch="None"
                                 HorizontalAlignment="Center" VerticalAlignment="Center"/>
                       </Border>
-                      <TextBlock Classes="sectionTitle" Text="Encrypted vault" HorizontalAlignment="Center" Margin="0,4,0,0"/>
+                      <TextBlock Classes="sectionTitle" Text="{DynamicResource Loc.31939e0615d2f632}" HorizontalAlignment="Center" Margin="0,4,0,0"/>
                       <TextBlock IsVisible="{Binding HasVault}" TextWrapping="Wrap" TextAlignment="Center"
                                  FontSize="{StaticResource Font.Small}" Foreground="{DynamicResource Text.Secondary}"
-                                 Text="Enter your master password to unlock."/>
+                                 Text="{DynamicResource Loc.2b57cb25d9efe33b}"/>
                       <TextBlock IsVisible="{Binding !HasVault}" TextWrapping="Wrap" TextAlignment="Center"
                                  FontSize="{StaticResource Font.Small}" Foreground="{DynamicResource Text.Secondary}"
-                                 Text="Set a master password to encrypt your tokens. It can't be recovered."/>
+                                 Text="{DynamicResource Loc.09b7194f1b467333}"/>
                   </StackPanel>
                   <StackPanel>
-                      <TextBlock Classes="fieldLabel" Text="Master password"/>
+                      <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.f4c2ee7d031e215c}"/>
                       <TextBox Classes="field" Text="{Binding MasterKey}" PasswordChar="*" IsUndoEnabled="False" PlaceholderText="Master password">
                           <TextBox.KeyBindings>
                               <KeyBinding Command="{Binding UnlockCommand}" Gesture="Enter"/>
@@ -1329,33 +1329,33 @@
                     <Ellipse Grid.Column="0" Classes="acctDot" Classes.on="{Binding !!Zones.Count}"/>
                     <ComboBox x:Name="AccountPicker" Grid.Column="1" Classes="field" ItemsSource="{Binding Profiles}"
                               SelectedItem="{Binding SelectedProfile}" IsVisible="{Binding HasAccounts}"
-                              PlaceholderText="Choose an account" ToolTip.Tip="Switch account" AutomationProperties.Name="Account">
+                              PlaceholderText="Choose an account" ToolTip.Tip="{DynamicResource Loc.fedce010cffcb86e}" AutomationProperties.Name="{DynamicResource Loc.7e1b0d5641f2640c}">
                         <ComboBox.ItemTemplate>
                             <DataTemplate x:DataType="vm:CfProfile"><TextBlock Text="{Binding Name}" TextTrimming="CharacterEllipsis"/></DataTemplate>
                         </ComboBox.ItemTemplate>
                     </ComboBox>
-                    <TextBlock Grid.Column="1" Classes="acctSummary" Text="No account yet" IsVisible="{Binding !HasAccounts}"/>
+                    <TextBlock Grid.Column="1" Classes="acctSummary" Text="{DynamicResource Loc.ac706ae7d7a8aae3}" IsVisible="{Binding !HasAccounts}"/>
                     <TextBlock Grid.Column="2" Classes="acctStatus wideOnly" Text="{Binding AccountStatus}"/>
                     <StackPanel Grid.Column="3" Orientation="Horizontal" Spacing="4">
                         <Button Classes="ghost" Command="{Binding AddAccountCommand}" Padding="10,0"
-                                ToolTip.Tip="Add another Cloudflare account" AutomationProperties.Name="Add account">
+                                ToolTip.Tip="{DynamicResource Loc.16d1abc503d3f5b7}" AutomationProperties.Name="{DynamicResource Loc.ee7ee5830f091690}">
                             <StackPanel Orientation="Horizontal" Spacing="6">
                                 <Path Classes="glyph" Data="{StaticResource CfGlyphPlus}"/>
-                                <TextBlock Classes="wideOnly" Text="Add account" VerticalAlignment="Center"/>
+                                <TextBlock Classes="wideOnly" Text="{DynamicResource Loc.ee7ee5830f091690}" VerticalAlignment="Center"/>
                             </StackPanel>
                         </Button>
                         <Button Classes="ghost" Command="{Binding EditAccountCommand}" Padding="10,0" IsVisible="{Binding HasAccounts}"
-                                ToolTip.Tip="Edit or remove this account: name, API token, proxy" AutomationProperties.Name="Edit account">
+                                ToolTip.Tip="{DynamicResource Loc.a4dfae90eaa1350f}" AutomationProperties.Name="{DynamicResource Loc.ab6a164be0c31afa}">
                             <StackPanel Orientation="Horizontal" Spacing="6">
                                 <Path Classes="glyph" Data="{StaticResource CfGlyphEdit}"/>
-                                <TextBlock Classes="wideOnly" Text="Edit" VerticalAlignment="Center"/>
+                                <TextBlock Classes="wideOnly" Text="{DynamicResource Loc.464c4ffd019e1e96}" VerticalAlignment="Center"/>
                             </StackPanel>
                         </Button>
                         <Button Classes="ghost" Command="{Binding LockAppCommand}" Padding="10,0"
-                                ToolTip.Tip="Lock the vault (Notes lock too)" AutomationProperties.Name="Lock">
+                                ToolTip.Tip="{DynamicResource Loc.cc85ea40f3c4cbb4}" AutomationProperties.Name="{DynamicResource Loc.db44b8db4f05d720}">
                             <StackPanel Orientation="Horizontal" Spacing="6">
                                 <Path Classes="glyph" Data="{StaticResource CfGlyphLock}"/>
-                                <TextBlock Classes="wideOnly" Text="Lock" VerticalAlignment="Center"/>
+                                <TextBlock Classes="wideOnly" Text="{DynamicResource Loc.db44b8db4f05d720}" VerticalAlignment="Center"/>
                             </StackPanel>
                         </Button>
                     </StackPanel>
@@ -1373,37 +1373,37 @@
                     <!-- name | sign-in method (wide) · stacked (narrow): placed by the styles -->
                     <Grid x:Name="AcctTop" ColumnDefinitions="*, Auto" RowDefinitions="Auto, Auto" ColumnSpacing="16">
                         <StackPanel x:Name="AcctNameField">
-                            <TextBlock Classes="fieldLabel" Text="Name"/>
+                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.dcd1d5223f73b3a9}"/>
                             <TextBox Classes="field" Text="{Binding Draft.Name}" MaxLength="60" PlaceholderText="Optional, e.g. Work"/>
                         </StackPanel>
                         <StackPanel x:Name="AcctMethodField">
                             <!-- phones: no label (the two choices say it), so the key + proxy form fits the screen -->
-                            <TextBlock Classes="fieldLabel wideOnly" Text="Sign in with"/>
+                            <TextBlock Classes="fieldLabel wideOnly" Text="{DynamicResource Loc.11aaa14268df51b7}"/>
                             <StackPanel Orientation="Horizontal" Spacing="6">
-                                <ListBox Classes="segPick" Margin="0" SelectedIndex="{Binding Draft.AuthIndex}" AutomationProperties.Name="Sign in with"
-                                         ToolTip.Tip="Sign in with an API token or the Global API key">
-                                    <ListBoxItem Content="API token"/>
-                                    <ListBoxItem Content="Global API key"/>
+                                <ListBox Classes="segPick" Margin="0" SelectedIndex="{Binding Draft.AuthIndex}" AutomationProperties.Name="{DynamicResource Loc.11aaa14268df51b7}"
+                                         ToolTip.Tip="{DynamicResource Loc.b913a814f305ba6a}">
+                                    <ListBoxItem Content="{DynamicResource Loc.63a6d0f611449678}"/>
+                                    <ListBoxItem Content="{DynamicResource Loc.e9d461b227b3e09c}"/>
                                 </ListBox>
                                 <!-- Help: which token, and which permission each feature needs -->
                                 <Button Classes="icon" VerticalAlignment="Center"
-                                        ToolTip.Tip="Which API token do I need?" AutomationProperties.Name="Which API token?">
+                                        ToolTip.Tip="{DynamicResource Loc.c9af5012c52e793c}" AutomationProperties.Name="{DynamicResource Loc.7828717476dc1c47}">
                                     <Path Classes="glyph" Data="{StaticResource CfGlyphHelp}"/>
                                     <Button.Flyout>
                                         <Flyout Placement="Bottom">
                                             <StackPanel MaxWidth="300" Spacing="8" Margin="2">
-                                                <TextBlock Text="Which API token?" FontWeight="SemiBold" FontSize="{StaticResource Font.Body}"
+                                                <TextBlock Text="{DynamicResource Loc.7828717476dc1c47}" FontWeight="SemiBold" FontSize="{StaticResource Font.Body}"
                                                            Foreground="{DynamicResource Text.Primary}"/>
                                                 <TextBlock TextWrapping="Wrap" FontSize="{StaticResource Font.Small}" LineHeight="18"
                                                            Foreground="{DynamicResource Text.Secondary}"
-                                                           Text="Cloudflare dashboard → My Profile → API Tokens → Create Token. Start from the &quot;Edit zone DNS&quot; template and give it the permissions for what you use here:"/>
+                                                           Text="{DynamicResource Loc.0ca701aa6875d89d}"/>
                                                 <TextBlock TextWrapping="Wrap" FontSize="{StaticResource Font.Small}" LineHeight="18"
                                                            Foreground="{DynamicResource Text.Secondary}" FontFamily="{StaticResource MonoFont}"
-                                                           Text="Zone → Zone : Read&#10;  list your zones (always needed)&#10;Zone → DNS : Edit&#10;  records, backup, import, DNSSEC&#10;Zone → Zone Settings : Edit&#10;  SSL/TLS, HSTS, security, speed, cache&#10;Zone → Cache Purge : Purge&#10;  purge the cache&#10;Zone → Analytics : Read&#10;  the traffic overview&#10;Zone → Zone WAF : Edit&#10;  WAF custom rules&#10;Zone → Firewall Services : Edit&#10;  IP access rules&#10;Zone → Bot Management : Edit&#10;  Bot Fight Mode, AI crawlers&#10;Zone → Single Redirect : Edit&#10;  redirect rules&#10;Zone → SSL and Certificates : Edit&#10;  edge certificates, Universal SSL&#10;Zone → Zone : Edit&#10;  pause Cloudflare, add a site"/>
+                                                           Text="{DynamicResource Loc.ec569bab39c8c691}"/>
                                                 <TextBlock TextWrapping="Wrap" FontSize="{StaticResource Font.Small}" LineHeight="18"
                                                            Foreground="{DynamicResource Text.Secondary}"
-                                                           Text="Zone Resources: Include → All zones (or pick yours). A missing permission shows up as an error (code 10000 / 9109) that names the one to add."/>
-                                                <TextBlock Text="The Global API key (with your account email) has full access to your account. A scoped token is safer."
+                                                           Text="{DynamicResource Loc.c8bb24fb89758985}"/>
+                                                <TextBlock Text="{DynamicResource Loc.f4569b1d6c41fb02}"
                                                            TextWrapping="Wrap" FontSize="{StaticResource Font.Small}" FontStyle="Italic"
                                                            Foreground="{DynamicResource Text.Muted}"/>
                                             </StackPanel>
@@ -1416,10 +1416,10 @@
 
                     <!-- credentials: an API token, or the Global API key + account email -->
                     <StackPanel IsVisible="{Binding Draft.UseApiToken}">
-                        <TextBlock Classes="fieldLabel" Text="API token"/>
+                        <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.63a6d0f611449678}"/>
                         <TextBox Classes="field" Text="{Binding Draft.ApiToken}" PasswordChar="●" IsUndoEnabled="False"
-                                 PlaceholderText="Paste your API token" AutomationProperties.Name="API token"
-                                 ToolTip.Tip="Create it in the Cloudflare dashboard: My Profile → API Tokens (the ? shows which permissions)">
+                                 PlaceholderText="Paste your API token" AutomationProperties.Name="{DynamicResource Loc.63a6d0f611449678}"
+                                 ToolTip.Tip="{DynamicResource Loc.1ff4df4db34717d8}">
                             <TextBox.KeyBindings>
                                 <KeyBinding Command="{Binding SubmitAccountCommand}" Gesture="Enter"/>
                             </TextBox.KeyBindings>
@@ -1429,14 +1429,14 @@
                     <Grid x:Name="KeyEmailFields" ColumnDefinitions="*, *" RowDefinitions="Auto, Auto" ColumnSpacing="12"
                           IsVisible="{Binding !Draft.UseApiToken}">
                         <StackPanel x:Name="AcctEmailField">
-                            <TextBlock Classes="fieldLabel" Text="Account email"/>
+                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.316ef5f98986d29b}"/>
                             <TextBox Classes="field" Text="{Binding Draft.ApiEmail}" PlaceholderText="you@example.com"/>
                         </StackPanel>
                         <StackPanel x:Name="AcctKeyField">
-                            <TextBlock Classes="fieldLabel" Text="Global API key"/>
+                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.e9d461b227b3e09c}"/>
                             <TextBox Classes="field" Text="{Binding Draft.ApiKey}" PasswordChar="●" IsUndoEnabled="False"
-                                     PlaceholderText="Paste the key" AutomationProperties.Name="Global API key"
-                                     ToolTip.Tip="Cloudflare dashboard → My Profile → API Tokens → Global API Key">
+                                     PlaceholderText="Paste the key" AutomationProperties.Name="{DynamicResource Loc.e9d461b227b3e09c}"
+                                     ToolTip.Tip="{DynamicResource Loc.2818944377586211}">
                                 <TextBox.KeyBindings>
                                     <KeyBinding Command="{Binding SubmitAccountCommand}" Gesture="Enter"/>
                                 </TextBox.KeyBindings>
@@ -1445,22 +1445,22 @@
                     </Grid>
 
                     <!-- proxy: the fields appear only when it's on -->
-                    <CheckBox IsChecked="{Binding Draft.UseProxy}" Content="Use a proxy"
-                              ToolTip.Tip="Send this account's API calls through an HTTP or SOCKS5 proxy"/>
+                    <CheckBox IsChecked="{Binding Draft.UseProxy}" Content="{DynamicResource Loc.712f2dd05d9747e0}"
+                              ToolTip.Tip="{DynamicResource Loc.b1013d13a299bc30}"/>
                     <Grid ColumnDefinitions="2*, *, *" RowDefinitions="Auto, Auto" ColumnSpacing="12" Margin="0,-4,0,0"
                           IsVisible="{Binding Draft.UseProxy}">
                         <StackPanel x:Name="CfProxyAddrField">
-                            <TextBlock Classes="fieldLabel" Text="Proxy"/>
+                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.a68ee4167406a050}"/>
                             <AutoCompleteBox Classes="field" helpers:InputAssist.SelectAllOnFocus="True" Text="{Binding Draft.ProxyAddress}" TextInputOptions.ContentType="Url"
                                      ItemsSource="{Binding ProxyHistory}" FilterMode="ContainsOrdinal" MinimumPrefixLength="0"
-                                     PlaceholderText="host:port" ToolTip.Tip="HTTP or SOCKS5 proxy, e.g. 127.0.0.1:1080"/>
+                                     PlaceholderText="host:port" ToolTip.Tip="{DynamicResource Loc.38406a02b350b572}"/>
                         </StackPanel>
                         <StackPanel x:Name="CfProxyUserField">
-                            <TextBlock Classes="fieldLabel" Text="User"/>
+                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.b512d97e7cbf97c2}"/>
                             <TextBox Classes="field" Text="{Binding Draft.ProxyUser}" PlaceholderText="Optional"/>
                         </StackPanel>
                         <StackPanel x:Name="CfProxyPassField">
-                            <TextBlock Classes="fieldLabel" Text="Password"/>
+                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.e7cf3ef4f17c3999}"/>
                             <TextBox Classes="field" Text="{Binding Draft.ProxyPass}" PasswordChar="*" IsUndoEnabled="False" PlaceholderText="Optional"/>
                         </StackPanel>
                     </Grid>
@@ -1476,8 +1476,8 @@
                             <TextBlock Classes="confirmText"
                                        Text="{Binding SelectedProfile.Name, StringFormat='Remove {0}? Its token or key is deleted from the vault.', FallbackValue=''}"/>
                             <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="6" VerticalAlignment="Center">
-                                <Button Classes="secondary" Content="Cancel" Command="{Binding CancelDeleteProfileCommand}"/>
-                                <Button Classes="danger" Content="Remove" Command="{Binding DeleteProfileCommand}"/>
+                                <Button Classes="secondary" Content="{DynamicResource Loc.19766ed6ccb2f4a3}" Command="{Binding CancelDeleteProfileCommand}"/>
+                                <Button Classes="danger" Content="{DynamicResource Loc.c3812fc4acb861d5}" Command="{Binding DeleteProfileCommand}"/>
                             </StackPanel>
                         </Grid>
                     </Border>
@@ -1485,15 +1485,15 @@
                     <Grid ColumnDefinitions="*, Auto" ColumnSpacing="8">
                         <WrapPanel Grid.Column="0" ItemSpacing="8" LineSpacing="8">
                             <Button x:Name="SubmitAccountButton" Classes="primary" Command="{Binding SubmitAccountCommand}" Content="{Binding SubmitLabel}"/>
-                            <Button Classes="secondary" Command="{Binding SaveAccountAnywayCommand}" Content="Save anyway"
-                                    IsVisible="{Binding CanSaveUnchecked}" ToolTip.Tip="Save it without the check; it connects once Cloudflare can be reached"/>
-                            <Button Classes="secondary" Command="{Binding CancelAccountCommand}" Content="Cancel" IsVisible="{Binding CanCancelAccount}"/>
+                            <Button Classes="secondary" Command="{Binding SaveAccountAnywayCommand}" Content="{DynamicResource Loc.ef4c87b5083fbe48}"
+                                    IsVisible="{Binding CanSaveUnchecked}" ToolTip.Tip="{DynamicResource Loc.803d5a2fdf488871}"/>
+                            <Button Classes="secondary" Command="{Binding CancelAccountCommand}" Content="{DynamicResource Loc.19766ed6ccb2f4a3}" IsVisible="{Binding CanCancelAccount}"/>
                         </WrapPanel>
                         <Button Grid.Column="1" Classes="ghost" Command="{Binding RequestDeleteProfileCommand}" Padding="10,0" VerticalAlignment="Top"
-                                IsVisible="{Binding IsEditingAccount}" ToolTip.Tip="Remove this account from Echoes" AutomationProperties.Name="Remove account">
+                                IsVisible="{Binding IsEditingAccount}" ToolTip.Tip="{DynamicResource Loc.7e01190d19a95671}" AutomationProperties.Name="{DynamicResource Loc.fd35618c19209f10}">
                             <StackPanel Orientation="Horizontal" Spacing="6">
                                 <Path Classes="glyph" Data="{StaticResource CfGlyphTrash}"/>
-                                <TextBlock Text="Remove" VerticalAlignment="Center"/>
+                                <TextBlock Text="{DynamicResource Loc.c3812fc4acb861d5}" VerticalAlignment="Center"/>
                             </StackPanel>
                         </Button>
                     </Grid>
@@ -1507,17 +1507,17 @@
             <StackPanel Grid.Row="0" Margin="0,12,0,0" Spacing="8" IsVisible="{Binding !!Zones.Count}">
                 <Grid ColumnDefinitions="*, Auto, Auto" ColumnSpacing="8">
                     <ComboBox x:Name="ZonePicker" Grid.Column="0" Classes="field" ItemsSource="{Binding Zones}" SelectedItem="{Binding SelectedZone}"
-                              PlaceholderText="Choose a zone" AutomationProperties.Name="Zone">
+                              PlaceholderText="Choose a zone" AutomationProperties.Name="{DynamicResource Loc.a8a06e4a5695553c}">
                         <ComboBox.ItemTemplate>
                             <DataTemplate x:DataType="vm:CfZone"><TextBlock Text="{Binding Name}"/></DataTemplate>
                         </ComboBox.ItemTemplate>
                     </ComboBox>
                     <Button Grid.Column="1" Classes="icon" Command="{Binding OpenAddZoneCommand}"
-                            ToolTip.Tip="Add a site to Cloudflare" AutomationProperties.Name="Add a site">
+                            ToolTip.Tip="{DynamicResource Loc.6bf7047f0f5e2697}" AutomationProperties.Name="{DynamicResource Loc.337ddce00eec0bf7}">
                         <Path Classes="glyph" Data="{StaticResource CfGlyphPlus}"/>
                     </Button>
                     <Button Grid.Column="2" Classes="icon" Command="{Binding RefreshCommand}" IsEnabled="{Binding !IsBusy}"
-                            ToolTip.Tip="Reload this zone: records, settings, rules" AutomationProperties.Name="Reload the zone">
+                            ToolTip.Tip="{DynamicResource Loc.8afeaeac2e15dbbf}" AutomationProperties.Name="{DynamicResource Loc.acda5aa7e47f515e}">
                         <Path Classes="glyph" Data="{StaticResource CfGlyphRefresh}"/>
                     </Button>
                 </Grid>
@@ -1531,11 +1531,11 @@
                         <TextBlock Text="{Binding SelectedZone.StatusText, FallbackValue=''}"/>
                     </Border>
                     <Border Classes="badge danger" VerticalAlignment="Center" IsVisible="{Binding SelectedZone.UnderAttack, FallbackValue=False}"
-                            ToolTip.Tip="I'm under attack mode is on: every visitor gets a challenge first">
-                        <TextBlock Text="Under attack"/>
+                            ToolTip.Tip="{DynamicResource Loc.d49e002b93de1790}">
+                        <TextBlock Text="{DynamicResource Loc.88b0ce3f195a5892}"/>
                     </Border>
                     <TextBlock Classes="zoneMeta" Text="{Binding SelectedZone.PlanText, FallbackValue=''}"/>
-                    <TextBlock Classes="zoneMeta" Text="·  Name servers" IsVisible="{Binding SelectedZone.HasNameServers, FallbackValue=False}"/>
+                    <TextBlock Classes="zoneMeta" Text="{DynamicResource Loc.de0fedabaf65b6a7}" IsVisible="{Binding SelectedZone.HasNameServers, FallbackValue=False}"/>
                     <SelectableTextBlock Classes="zoneNs" Text="{Binding SelectedZone.NameServer1, FallbackValue=''}"
                                          IsVisible="{Binding SelectedZone.HasNameServers, FallbackValue=False}"/>
                     <SelectableTextBlock Classes="zoneNs" Text="{Binding SelectedZone.NameServer2, FallbackValue=''}"
@@ -1544,18 +1544,18 @@
                                IsVisible="{Binding SelectedZone.MoreNameServers, Converter={x:Static StringConverters.IsNotNullOrEmpty}, FallbackValue=False}"/>
                     <Button Classes="rowBtn" Command="{Binding CopyNameServersCommand}" Margin="-4,0,0,0"
                             IsVisible="{Binding SelectedZone.HasNameServers, FallbackValue=False}"
-                            ToolTip.Tip="Copy the name servers" AutomationProperties.Name="Copy the name servers">
+                            ToolTip.Tip="{DynamicResource Loc.ae6b0c3fcf8a05b7}" AutomationProperties.Name="{DynamicResource Loc.ae6b0c3fcf8a05b7}">
                         <Path Classes="glyph" Data="{StaticResource CfGlyphCopy}"/>
                     </Button>
                     <Button Classes="chip" Command="{Binding OpenDnssecCommand}"
                             Classes.on="{Binding SelectedZone.DnssecOn, FallbackValue=False}"
                             Classes.pending="{Binding SelectedZone.DnssecPending, FallbackValue=False}"
                             Content="{Binding SelectedZone.DnssecText, FallbackValue='DNSSEC'}"
-                            ToolTip.Tip="DNSSEC: its status, and the DS record for your registrar"/>
+                            ToolTip.Tip="{DynamicResource Loc.ea7866f923f396d7}"/>
                 </WrapPanel>
                 <Border Classes="note warning" IsVisible="{Binding SelectedZone.IsPending, FallbackValue=False}">
-                    <TextBlock Text="Set these name servers at your registrar to activate."
-                               ToolTip.Tip="This zone isn't active yet. Cloudflare activates it once your domain registrar points to these name servers."/>
+                    <TextBlock Text="{DynamicResource Loc.d11376d950ba5917}"
+                               ToolTip.Tip="{DynamicResource Loc.8bbd1495e182bbfa}"/>
                 </Border>
             </StackPanel>
 
@@ -1567,7 +1567,7 @@
                 </TabControl.ItemsPanel>
 
                 <!-- ======================= OVERVIEW ======================= -->
-                <TabItem Header="Overview">
+                <TabItem Header="{DynamicResource Loc.d4b1ea5708dd5329}">
                     <ctl:Deferred><DataTemplate x:DataType="vm:CloudflareViewModel">
                     <ScrollViewer HorizontalScrollBarVisibility="Disabled" VerticalScrollBarVisibility="Auto">
                         <Grid x:Name="OverviewGrid" ColumnDefinitions="*, Auto" RowDefinitions="Auto, Auto, Auto" ColumnSpacing="12" RowSpacing="12"
@@ -1576,11 +1576,11 @@
                             <Border x:Name="TrafficCard" Classes="card" Padding="12" VerticalAlignment="Top">
                                 <StackPanel Spacing="12">
                                     <Grid ColumnDefinitions="*, Auto" ColumnSpacing="8">
-                                        <TextBlock Classes="setTitle" Text="Traffic" VerticalAlignment="Center"/>
+                                        <TextBlock Classes="setTitle" Text="{DynamicResource Loc.4876efb7ff7cfbd7}" VerticalAlignment="Center"/>
                                         <ListBox Grid.Column="1" Classes="segPick rangePick" ItemsSource="{Binding AnalyticsRanges}"
                                                  SelectedIndex="{Binding AnalyticsRange}"/>
                                     </Grid>
-                                    <TextBlock Classes="tabHint" Text="Loading traffic…" IsVisible="{Binding CurrentAnalytics.ShowLoading, FallbackValue=False}"/>
+                                    <TextBlock Classes="tabHint" Text="{DynamicResource Loc.e581375d2c0db608}" IsVisible="{Binding CurrentAnalytics.ShowLoading, FallbackValue=False}"/>
                                     <Border Classes="note danger" IsVisible="{Binding CurrentAnalytics.HasError, FallbackValue=False}">
                                         <TextBlock Text="{Binding CurrentAnalytics.Error, FallbackValue=''}"/>
                                     </Border>
@@ -1589,37 +1589,37 @@
                                             <Border Classes="stat">
                                                 <StackPanel>
                                                     <TextBlock Classes="statNum" Text="{Binding CurrentAnalytics.Requests, FallbackValue='–'}"/>
-                                                    <TextBlock Classes="statLabel" Text="Requests"/>
+                                                    <TextBlock Classes="statLabel" Text="{DynamicResource Loc.ada27592c9578e90}"/>
                                                 </StackPanel>
                                             </Border>
                                             <Border Classes="stat" ToolTip.Tip="{Binding CurrentAnalytics.CachedSub, FallbackValue=''}">
                                                 <StackPanel>
                                                     <TextBlock Classes="statNum" Text="{Binding CurrentAnalytics.Cached, FallbackValue='–'}"/>
-                                                    <TextBlock Classes="statLabel" Text="From cache"/>
+                                                    <TextBlock Classes="statLabel" Text="{DynamicResource Loc.6d4e859611ee59e6}"/>
                                                 </StackPanel>
                                             </Border>
                                             <Border Classes="stat" ToolTip.Tip="{Binding CurrentAnalytics.BandwidthSub, FallbackValue=''}">
                                                 <StackPanel>
                                                     <TextBlock Classes="statNum" Text="{Binding CurrentAnalytics.Bandwidth, FallbackValue='–'}"/>
-                                                    <TextBlock Classes="statLabel" Text="Data served"/>
+                                                    <TextBlock Classes="statLabel" Text="{DynamicResource Loc.e939c5b77b834dfe}"/>
                                                 </StackPanel>
                                             </Border>
                                             <Border Classes="stat">
                                                 <StackPanel>
                                                     <TextBlock Classes="statNum" Text="{Binding CurrentAnalytics.Visitors, FallbackValue='–'}"/>
-                                                    <TextBlock Classes="statLabel" Text="Unique visitors"/>
+                                                    <TextBlock Classes="statLabel" Text="{DynamicResource Loc.a8edb2959cd65e37}"/>
                                                 </StackPanel>
                                             </Border>
                                             <Border Classes="stat">
                                                 <StackPanel>
                                                     <TextBlock Classes="statNum" Text="{Binding CurrentAnalytics.PageViews, FallbackValue='–'}"/>
-                                                    <TextBlock Classes="statLabel" Text="Page views"/>
+                                                    <TextBlock Classes="statLabel" Text="{DynamicResource Loc.fbd70afd774a1ec7}"/>
                                                 </StackPanel>
                                             </Border>
                                             <Border Classes="stat">
                                                 <StackPanel>
                                                     <TextBlock Classes="statNum" Text="{Binding CurrentAnalytics.Threats, FallbackValue='–'}"/>
-                                                    <TextBlock Classes="statLabel" Text="Threats stopped"/>
+                                                    <TextBlock Classes="statLabel" Text="{DynamicResource Loc.c48ec3f72869b33c}"/>
                                                 </StackPanel>
                                             </Border>
                                         </UniformGrid>
@@ -1652,7 +1652,7 @@
                             <Border x:Name="CountryCard" Classes="card" Padding="12" VerticalAlignment="Top"
                                     IsVisible="{Binding CurrentAnalytics.HasCountries, FallbackValue=False}">
                                 <StackPanel Spacing="10">
-                                    <TextBlock Classes="setTitle" Text="Top countries"/>
+                                    <TextBlock Classes="setTitle" Text="{DynamicResource Loc.6a4cb0dbf7ea0076}"/>
                                     <ItemsControl ItemsSource="{Binding CurrentAnalytics.Countries, FallbackValue={x:Null}}">
                                         <ItemsControl.ItemsPanel>
                                             <ItemsPanelTemplate><StackPanel Spacing="8"/></ItemsPanelTemplate>
@@ -1679,11 +1679,11 @@
                 </TabItem>
 
                 <!-- ======================= DNS RECORDS ======================= -->
-                <TabItem AutomationProperties.Name="DNS records">
+                <TabItem AutomationProperties.Name="{DynamicResource Loc.00ce58132c4b5752}">
                     <TabItem.Header>
                         <StackPanel Orientation="Horizontal">
-                            <TextBlock Text="DNS"/>
-                            <TextBlock Classes="wideOnly" Text=" records"/>
+                            <TextBlock Text="{DynamicResource Loc.020965a2f08f4028}"/>
+                            <TextBlock Classes="wideOnly" Text="{DynamicResource Loc.b0db912a3bc74b04}"/>
                         </StackPanel>
                     </TabItem.Header>
                     <ctl:Deferred><DataTemplate x:DataType="vm:CloudflareViewModel">
@@ -1703,45 +1703,45 @@
                                     </TextBox.InnerRightContent>
                                 </TextBox>
                                 <ComboBox x:Name="TypeFilterBox" Grid.Column="1" Classes="field" ItemsSource="{Binding TypeFilters}"
-                                          SelectedItem="{Binding SelectedTypeFilter}" ToolTip.Tip="Show one record type"/>
+                                          SelectedItem="{Binding SelectedTypeFilter}" ToolTip.Tip="{DynamicResource Loc.26da5e8a3fc54ce0}"/>
                             </Grid>
                             <WrapPanel x:Name="DnsActions" ItemSpacing="8" LineSpacing="8">
                                 <Button Classes="primary" Command="{Binding NewRecordCommand}">
                                     <StackPanel Orientation="Horizontal" Spacing="6">
                                         <Path Classes="glyph" Data="{StaticResource CfGlyphPlus}"/>
-                                        <TextBlock Text="Add record" VerticalAlignment="Center"/>
+                                        <TextBlock Text="{DynamicResource Loc.950eea0391ccfaa2}" VerticalAlignment="Center"/>
                                     </StackPanel>
                                 </Button>
                                 <Button x:Name="BackupButton" Classes="secondary" Click="OnBackup" IsEnabled="{Binding CanBackup}"
-                                        ToolTip.Tip="Save this zone's records to a JSON file">
+                                        ToolTip.Tip="{DynamicResource Loc.a18997fa255ce234}">
                                     <StackPanel Orientation="Horizontal" Spacing="6">
                                         <Path Classes="glyph" Data="{StaticResource CfGlyphBackup}"/>
-                                        <TextBlock Text="Backup" VerticalAlignment="Center"/>
+                                        <TextBlock Text="{DynamicResource Loc.838557924a5cdfb2}" VerticalAlignment="Center"/>
                                     </StackPanel>
                                 </Button>
                                 <Button x:Name="RestoreButton" Classes="secondary" Click="OnRestore" IsEnabled="{Binding CanBackup}"
-                                        ToolTip.Tip="Restore records from a backup file (shows a preview first)">
+                                        ToolTip.Tip="{DynamicResource Loc.b9d8a573667dbef6}">
                                     <StackPanel Orientation="Horizontal" Spacing="6">
                                         <Path Classes="glyph" Data="{StaticResource CfGlyphRestore}"/>
-                                        <TextBlock Text="Restore" VerticalAlignment="Center"/>
+                                        <TextBlock Text="{DynamicResource Loc.a76e13b9839270eb}" VerticalAlignment="Center"/>
                                     </StackPanel>
                                 </Button>
-                                <Button Classes="icon" ToolTip.Tip="More" AutomationProperties.Name="More record actions">
+                                <Button Classes="icon" ToolTip.Tip="{DynamicResource Loc.d47d7cb0e4f8fd2b}" AutomationProperties.Name="{DynamicResource Loc.bfe19e9370e3c5cd}">
                                     <Path Classes="glyph dots" Data="{StaticResource CfGlyphMore}"/>
                                     <Button.Flyout>
                                         <MenuFlyout Placement="BottomEdgeAlignedRight">
-                                            <MenuItem Header="Import a BIND zone file…" Click="OnImportZoneFile"/>
-                                            <MenuItem Header="Export as BIND zone file" Click="OnExportZoneFile"/>
-                                            <MenuItem Header="DNSSEC…" Command="{Binding OpenDnssecCommand}"/>
-                                            <MenuItem Header="Dynamic DNS…" Command="{Binding OpenDdnsCommand}"/>
-                                            <MenuItem Header="Reload records" Command="{Binding ReloadRecordsCommand}"/>
+                                            <MenuItem Header="{DynamicResource Loc.6b31564c94b17b86}" Click="OnImportZoneFile"/>
+                                            <MenuItem Header="{DynamicResource Loc.13db22348252af64}" Click="OnExportZoneFile"/>
+                                            <MenuItem Header="{DynamicResource Loc.b7694afffa009718}" Command="{Binding OpenDnssecCommand}"/>
+                                            <MenuItem Header="{DynamicResource Loc.74d87716170d2ad8}" Command="{Binding OpenDdnsCommand}"/>
+                                            <MenuItem Header="{DynamicResource Loc.df4744b575dc05be}" Command="{Binding ReloadRecordsCommand}"/>
                                         </MenuFlyout>
                                     </Button.Flyout>
                                 </Button>
                                 <!-- dynamic DNS: shown once a record follows the public IP (green: all fine, amber: a check failed) -->
                                 <Button Classes="chip tool" Command="{Binding OpenDdnsCommand}" IsVisible="{Binding HasDdns}"
                                         Classes.on="{Binding DdnsAllOk}" Classes.pending="{Binding DdnsHasProblem}"
-                                        ToolTip.Tip="Dynamic DNS: the records kept on this device's public IP" AutomationProperties.Name="Dynamic DNS">
+                                        ToolTip.Tip="{DynamicResource Loc.5c535def549afc9e}" AutomationProperties.Name="{DynamicResource Loc.504a67a03dfdb9b0}">
                                     <StackPanel Orientation="Horizontal" Spacing="6">
                                         <Path Classes="glyph" Data="{StaticResource CfGlyphSync}"/>
                                         <TextBlock Text="{Binding DdnsChipText}" VerticalAlignment="Center"/>
@@ -1755,12 +1755,12 @@
                                 <!-- column heads (wide only) — mirror the row template's columns -->
                                 <Border x:Name="RecHeader" Grid.Row="0" BorderThickness="0,0,0,1" BorderBrush="{DynamicResource Border.Subtle}">
                                     <Grid ColumnDefinitions="Auto, 2*, 3*, Auto, Auto" ColumnSpacing="12" Margin="12,8,4,8">
-                                        <TextBlock Grid.Column="0" Classes="colHead" Text="Type" Width="62"/>
-                                        <TextBlock Grid.Column="1" Classes="colHead" Text="Name"/>
-                                        <TextBlock Grid.Column="2" Classes="colHead" Text="Content"/>
+                                        <TextBlock Grid.Column="0" Classes="colHead" Text="{DynamicResource Loc.baaddf70fb5d432b}" Width="62"/>
+                                        <TextBlock Grid.Column="1" Classes="colHead" Text="{DynamicResource Loc.dcd1d5223f73b3a9}"/>
+                                        <TextBlock Grid.Column="2" Classes="colHead" Text="{DynamicResource Loc.47bd29075f8b8019}"/>
                                         <StackPanel Grid.Column="3" Orientation="Horizontal" Spacing="12">
-                                            <TextBlock Classes="colHead" Text="Proxy" Width="80" TextAlignment="Center"/>
-                                            <TextBlock Classes="colHead" Text="TTL" Width="52" TextAlignment="Right"/>
+                                            <TextBlock Classes="colHead" Text="{DynamicResource Loc.a68ee4167406a050}" Width="80" TextAlignment="Center"/>
+                                            <TextBlock Classes="colHead" Text="{DynamicResource Loc.76f6014fb662c0ae}" Width="52" TextAlignment="Right"/>
                                         </StackPanel>
                                         <Border Grid.Column="4" Width="106"/>
                                     </Grid>
@@ -1794,9 +1794,9 @@
                                                             <Button Classes="pill" Classes.on="{Binding Proxied}" IsVisible="{Binding CanProxy}" IsEnabled="{Binding IsIdle}"
                                                                     Command="{Binding $parent[UserControl].((vm:CloudflareViewModel)DataContext).ToggleProxiedCommand}"
                                                                     CommandParameter="{Binding}"
-                                                                    ToolTip.Tip="Proxied (orange cloud) hides your origin's IP. Click to switch."
+                                                                    ToolTip.Tip="{DynamicResource Loc.03b21cc1d3d33b9d}"
                                                                     Content="{Binding ProxiedText}"/>
-                                                            <TextBlock Classes="dnsOnly" Text="DNS only" IsVisible="{Binding ShowDnsOnly}"/>
+                                                            <TextBlock Classes="dnsOnly" Text="{DynamicResource Loc.9f7f82a4887e3ef7}" IsVisible="{Binding ShowDnsOnly}"/>
                                                         </Panel>
                                                         <TextBlock Classes="recTtl" Text="{Binding TtlText}" Width="52" HorizontalAlignment="Right"/>
                                                     </StackPanel>
@@ -1807,18 +1807,18 @@
                                                                     IsVisible="{Binding CanDdns}"
                                                                     Command="{Binding $parent[UserControl].((vm:CloudflareViewModel)DataContext).ToggleDdnsCommand}"
                                                                     CommandParameter="{Binding}" ToolTip.Tip="{Binding DdnsTip}"
-                                                                    AutomationProperties.Name="Keep updated with my IP">
+                                                                    AutomationProperties.Name="{DynamicResource Loc.97a57c7e878dcc4c}">
                                                                 <Path Classes="glyph" Data="{StaticResource CfGlyphSync}"/>
                                                             </Button>
                                                         </Panel>
                                                         <Button Classes="rowBtn" IsEnabled="{Binding IsIdle}"
                                                                 Command="{Binding $parent[UserControl].((vm:CloudflareViewModel)DataContext).EditRecordCommand}"
-                                                                CommandParameter="{Binding}" ToolTip.Tip="Edit" AutomationProperties.Name="Edit record">
+                                                                CommandParameter="{Binding}" ToolTip.Tip="{DynamicResource Loc.464c4ffd019e1e96}" AutomationProperties.Name="{DynamicResource Loc.20d0af43d405945d}">
                                                             <Path Classes="glyph" Data="{StaticResource CfGlyphEdit}"/>
                                                         </Button>
                                                         <Button Classes="rowBtn del" IsEnabled="{Binding IsIdle}"
                                                                 Command="{Binding $parent[UserControl].((vm:CloudflareViewModel)DataContext).RequestDeleteRecordCommand}"
-                                                                CommandParameter="{Binding}" ToolTip.Tip="Delete" AutomationProperties.Name="Delete record">
+                                                                CommandParameter="{Binding}" ToolTip.Tip="{DynamicResource Loc.e2d0a54968ead24e}" AutomationProperties.Name="{DynamicResource Loc.ca3ee22df45a3dbc}">
                                                             <Path Classes="glyph" Data="{StaticResource CfGlyphTrash}"/>
                                                         </Button>
                                                     </StackPanel>
@@ -1830,10 +1830,10 @@
                                                         <TextBlock Classes="confirmText" Text="{Binding Name, StringFormat='Delete {0}?'}"
                                                                    TextTrimming="CharacterEllipsis" TextWrapping="NoWrap"/>
                                                         <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="6">
-                                                            <Button Classes="secondary" Content="Cancel"
+                                                            <Button Classes="secondary" Content="{DynamicResource Loc.19766ed6ccb2f4a3}"
                                                                     Command="{Binding $parent[UserControl].((vm:CloudflareViewModel)DataContext).CancelDeleteRecordCommand}"
                                                                     CommandParameter="{Binding}"/>
-                                                            <Button Classes="danger" Content="Delete"
+                                                            <Button Classes="danger" Content="{DynamicResource Loc.e2d0a54968ead24e}"
                                                                     Command="{Binding $parent[UserControl].((vm:CloudflareViewModel)DataContext).DeleteRecordCommand}"
                                                                     CommandParameter="{Binding}"/>
                                                         </StackPanel>
@@ -1856,10 +1856,10 @@
                 </TabItem>
 
                 <!-- ======================= SSL / TLS ======================= -->
-                <TabItem Header="SSL/TLS">
+                <TabItem Header="{DynamicResource Loc.0fb512e0efc5f0b1}">
                     <ctl:Deferred><DataTemplate x:DataType="vm:CloudflareViewModel">
                     <TabControl Classes="sub" SelectedIndex="{Binding SslTabIndex}">
-                        <TabItem Header="Encryption">
+                        <TabItem Header="{DynamicResource Loc.82f4e719a19ce7e5}">
                             <ctl:Deferred><DataTemplate x:DataType="vm:CloudflareViewModel">
                             <ScrollViewer HorizontalScrollBarVisibility="Disabled" VerticalScrollBarVisibility="Auto">
                                 <StackPanel Classes="setStack" Spacing="12">
@@ -1879,11 +1879,11 @@
                             </ScrollViewer>
                             </DataTemplate></ctl:Deferred>
                         </TabItem>
-                        <TabItem Header="Edge certificates">
+                        <TabItem Header="{DynamicResource Loc.f905b4b6bf8fda85}">
                             <ctl:Deferred><DataTemplate x:DataType="vm:CloudflareViewModel">
                             <ScrollViewer HorizontalScrollBarVisibility="Disabled" VerticalScrollBarVisibility="Auto">
                                 <StackPanel Classes="setStack" Spacing="12">
-                                    <TextBlock Classes="tabHint" Text="Loading certificates…"
+                                    <TextBlock Classes="tabHint" Text="{DynamicResource Loc.e0db70d975eb6366}"
                                                IsVisible="{Binding CurrentExtras.Certificates.ShowLoading, FallbackValue=False}"/>
                                     <Border Classes="note danger" IsVisible="{Binding CurrentExtras.Certificates.HasError, FallbackValue=False}">
                                         <TextBlock Text="{Binding CurrentExtras.Certificates.Error, FallbackValue=''}"/>
@@ -1932,10 +1932,10 @@
                 </TabItem>
 
                 <!-- ======================= SECURITY ======================= -->
-                <TabItem Header="Security">
+                <TabItem Header="{DynamicResource Loc.8f6fb4eb7f42c0e2}">
                     <ctl:Deferred><DataTemplate x:DataType="vm:CloudflareViewModel">
                     <TabControl Classes="sub" SelectedIndex="{Binding SecurityTabIndex}">
-                        <TabItem Header="Settings">
+                        <TabItem Header="{DynamicResource Loc.74a883a037bc227f}">
                             <ctl:Deferred><DataTemplate x:DataType="vm:CloudflareViewModel">
                             <ScrollViewer HorizontalScrollBarVisibility="Disabled" VerticalScrollBarVisibility="Auto">
                                 <StackPanel Classes="setStack" Spacing="12">
@@ -1948,7 +1948,7 @@
                                         <ItemsControl ItemsSource="{Binding CurrentSettings.SecurityRows, FallbackValue={x:Null}}" ItemTemplate="{StaticResource SettingRow}"/>
                                     </Border>
                                     <!-- bots (their own endpoint) -->
-                                    <TextBlock Classes="tabHint" Text="Loading bot settings…" IsVisible="{Binding CurrentExtras.Bot.ShowLoading, FallbackValue=False}"/>
+                                    <TextBlock Classes="tabHint" Text="{DynamicResource Loc.373bca8da5bd23b8}" IsVisible="{Binding CurrentExtras.Bot.ShowLoading, FallbackValue=False}"/>
                                     <Border Classes="note danger" IsVisible="{Binding CurrentExtras.Bot.HasError, FallbackValue=False}">
                                         <TextBlock Text="{Binding CurrentExtras.Bot.Error, FallbackValue=''}"/>
                                     </Border>
@@ -1963,13 +1963,13 @@
                             </DataTemplate></ctl:Deferred>
                         </TabItem>
 
-                        <TabItem Header="WAF rules">
+                        <TabItem Header="{DynamicResource Loc.0f0cc3dbc1708584}">
                             <ctl:Deferred><DataTemplate x:DataType="vm:CloudflareViewModel">
                             <ContentControl Content="{Binding CurrentExtras.Waf, FallbackValue={x:Null}}" ContentTemplate="{StaticResource RuleList}"/>
                             </DataTemplate></ctl:Deferred>
                         </TabItem>
 
-                        <TabItem Header="IP access">
+                        <TabItem Header="{DynamicResource Loc.c0499c678e583dda}">
                             <ctl:Deferred><DataTemplate x:DataType="vm:CloudflareViewModel">
                             <Grid RowDefinitions="Auto, *">
                                 <!-- add: the kind of value (IP, range, AS number, country) is recognized from the text itself -->
@@ -1979,14 +1979,14 @@
                                               helpers:Responsive.BreakWidth="560">
                                             <TextBox x:Name="AccessValueBox" Classes="field mono" Text="{Binding AccessInput}"
                                                      PlaceholderText="IP, range, ASN or country" helpers:InputAssist.SelectAllOnFocus="True"
-                                                     ToolTip.Tip="An IP (192.0.2.7), a range (198.51.100.0/24), an AS number (AS13335) or a country (US)"
-                                                     AutomationProperties.Name="IP, range, AS number or country">
+                                                     ToolTip.Tip="{DynamicResource Loc.91762923f8109f9b}"
+                                                     AutomationProperties.Name="{DynamicResource Loc.0175db5c0a25b992}">
                                                 <TextBox.KeyBindings>
                                                     <KeyBinding Gesture="Enter" Command="{Binding AddAccessRuleCommand}"/>
                                                 </TextBox.KeyBindings>
                                             </TextBox>
                                             <ComboBox x:Name="AccessModeBox" Classes="field" ItemsSource="{Binding AccessModeOptions}" SelectedItem="{Binding AccessMode}"
-                                                      ToolTip.Tip="What happens to matching visitors">
+                                                      ToolTip.Tip="{DynamicResource Loc.58e92bf1848929af}">
                                                 <ComboBox.ItemTemplate>
                                                     <DataTemplate x:DataType="vm:CfOption"><TextBlock Text="{Binding Label}"/></DataTemplate>
                                                 </ComboBox.ItemTemplate>
@@ -1997,7 +1997,7 @@
                                                 </TextBox.KeyBindings>
                                             </TextBox>
                                             <Button x:Name="AccessAddButton" Classes="primary" Command="{Binding AddAccessRuleCommand}"
-                                                    IsEnabled="{Binding !IsAddingAccess}" Content="Add"/>
+                                                    IsEnabled="{Binding !IsAddingAccess}" Content="{DynamicResource Loc.9fd728c66c9a256b}"/>
                                         </Grid>
                                         <TextBlock Classes="hint" Margin="2,0,0,0" Text="{Binding AccessDetected}"
                                                    IsVisible="{Binding AccessDetected, Converter={x:Static StringConverters.IsNotNullOrEmpty}}"/>
@@ -2026,7 +2026,7 @@
                                                             </StackPanel>
                                                             <Button Grid.Column="1" Classes="rowBtn del" IsEnabled="{Binding IsIdle}" VerticalAlignment="Center"
                                                                     Command="{Binding $parent[UserControl].((vm:CloudflareViewModel)DataContext).RequestDeleteAccessCommand}"
-                                                                    CommandParameter="{Binding}" ToolTip.Tip="Delete" AutomationProperties.Name="Delete rule">
+                                                                    CommandParameter="{Binding}" ToolTip.Tip="{DynamicResource Loc.e2d0a54968ead24e}" AutomationProperties.Name="{DynamicResource Loc.075d11395e22e588}">
                                                                 <Path Classes="glyph" Data="{StaticResource CfGlyphTrash}"/>
                                                             </Button>
                                                         </Grid>
@@ -2035,10 +2035,10 @@
                                                                 <TextBlock Classes="confirmText" Text="{Binding Value, StringFormat='Delete the rule for {0}?'}"
                                                                            TextTrimming="CharacterEllipsis" TextWrapping="NoWrap"/>
                                                                 <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="6">
-                                                                    <Button Classes="secondary" Content="Cancel"
+                                                                    <Button Classes="secondary" Content="{DynamicResource Loc.19766ed6ccb2f4a3}"
                                                                             Command="{Binding $parent[UserControl].((vm:CloudflareViewModel)DataContext).CancelDeleteAccessCommand}"
                                                                             CommandParameter="{Binding}"/>
-                                                                    <Button Classes="danger" Content="Delete"
+                                                                    <Button Classes="danger" Content="{DynamicResource Loc.e2d0a54968ead24e}"
                                                                             Command="{Binding $parent[UserControl].((vm:CloudflareViewModel)DataContext).DeleteAccessCommand}"
                                                                             CommandParameter="{Binding}"/>
                                                                 </StackPanel>
@@ -2048,12 +2048,12 @@
                                                 </DataTemplate>
                                             </ListBox.ItemTemplate>
                                         </ListBox>
-                                        <TextBlock Classes="emptyText" Text="Loading IP access rules…"
+                                        <TextBlock Classes="emptyText" Text="{DynamicResource Loc.3b0ead9601136b1e}"
                                                    IsVisible="{Binding CurrentExtras.Access.ShowLoading, FallbackValue=False}"/>
                                         <TextBlock Classes="emptyText" Text="{Binding CurrentExtras.Access.Error, FallbackValue=''}"
                                                    Foreground="{DynamicResource Danger}" IsVisible="{Binding CurrentExtras.Access.HasError, FallbackValue=False}"/>
                                         <TextBlock Classes="emptyText" IsVisible="{Binding CurrentExtras.Access.IsEmpty, FallbackValue=False}"
-                                                   Text="No IP access rules yet. Add an IP, a range, an AS number or a country above."/>
+                                                   Text="{DynamicResource Loc.53f9af041b660a5b}"/>
                                     </Panel>
                                 </Border>
                             </Grid>
@@ -2064,16 +2064,16 @@
                 </TabItem>
 
                 <!-- ======================= SPEED & CACHE ======================= -->
-                <TabItem AutomationProperties.Name="Speed and cache">
+                <TabItem AutomationProperties.Name="{DynamicResource Loc.73509cd3abe2b157}">
                     <TabItem.Header>
                         <StackPanel Orientation="Horizontal">
-                            <TextBlock Text="Speed"/>
-                            <TextBlock Classes="wideOnly" Text=" &amp; cache"/>
+                            <TextBlock Text="{DynamicResource Loc.c372fee9b4566b85}"/>
+                            <TextBlock Classes="wideOnly" Text="{DynamicResource Loc.1c0306f778641f9b}"/>
                         </StackPanel>
                     </TabItem.Header>
                     <ctl:Deferred><DataTemplate x:DataType="vm:CloudflareViewModel">
                     <TabControl Classes="sub" SelectedIndex="{Binding SpeedTabIndex}">
-                        <TabItem Header="Optimization">
+                        <TabItem Header="{DynamicResource Loc.72244ea575fa305d}">
                             <ctl:Deferred><DataTemplate x:DataType="vm:CloudflareViewModel">
                             <ScrollViewer HorizontalScrollBarVisibility="Disabled" VerticalScrollBarVisibility="Auto">
                                 <StackPanel Classes="setStack" Spacing="12">
@@ -2086,7 +2086,7 @@
                             </ScrollViewer>
                             </DataTemplate></ctl:Deferred>
                         </TabItem>
-                        <TabItem Header="Cache">
+                        <TabItem Header="{DynamicResource Loc.a76ce82a974999d8}">
                             <ctl:Deferred><DataTemplate x:DataType="vm:CloudflareViewModel">
                             <ScrollViewer HorizontalScrollBarVisibility="Disabled" VerticalScrollBarVisibility="Auto">
                                 <StackPanel Classes="setStack" Spacing="12">
@@ -2098,19 +2098,19 @@
                                         <StackPanel Spacing="12">
                                             <Grid x:Name="PurgeAllRow" ColumnDefinitions="*, Auto" RowDefinitions="Auto, Auto" ColumnSpacing="12">
                                                 <StackPanel Spacing="3" VerticalAlignment="Center">
-                                                    <TextBlock Classes="setTitle" Text="Purge everything"/>
-                                                    <TextBlock Classes="setDesc" Text="Drops all cached files; expect more origin load for a while."
-                                                               ToolTip.Tip="Drops every cached file of this site. Your origin serves the next requests, so expect more load for a while."/>
+                                                    <TextBlock Classes="setTitle" Text="{DynamicResource Loc.0d121cd66da05403}"/>
+                                                    <TextBlock Classes="setDesc" Text="{DynamicResource Loc.6e3fd9fe0358179b}"
+                                                               ToolTip.Tip="{DynamicResource Loc.4189e6a7cf5b61ef}"/>
                                                 </StackPanel>
-                                                <Button Classes="danger" Content="Purge everything" Command="{Binding RequestPurgeAllCommand}" IsVisible="{Binding !PurgeAllConfirm}"
+                                                <Button Classes="danger" Content="{DynamicResource Loc.0d121cd66da05403}" Command="{Binding RequestPurgeAllCommand}" IsVisible="{Binding !PurgeAllConfirm}"
                                                         IsEnabled="{Binding !IsPurging}" VerticalAlignment="Center"/>
                                             </Grid>
                                             <Border Classes="confirm" IsVisible="{Binding PurgeAllConfirm}">
                                                 <Grid ColumnDefinitions="*, Auto" ColumnSpacing="8">
                                                     <TextBlock Classes="confirmText" Text="{Binding SelectedZone.Name, StringFormat='Purge the whole cache of {0}?', FallbackValue=''}"/>
                                                     <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="6" VerticalAlignment="Center">
-                                                        <Button Classes="secondary" Content="Cancel" Command="{Binding CancelPurgeAllCommand}"/>
-                                                        <Button Classes="danger" Content="Purge" Command="{Binding PurgeAllCommand}"/>
+                                                        <Button Classes="secondary" Content="{DynamicResource Loc.19766ed6ccb2f4a3}" Command="{Binding CancelPurgeAllCommand}"/>
+                                                        <Button Classes="danger" Content="{DynamicResource Loc.17c60a21a9c25fc4}" Command="{Binding PurgeAllCommand}"/>
                                                     </StackPanel>
                                                 </Grid>
                                             </Border>
@@ -2118,9 +2118,9 @@
                                             <Border Classes="divider"/>
 
                                             <StackPanel Spacing="3">
-                                                <TextBlock Classes="setTitle" Text="Purge by URL"/>
-                                                <TextBlock Classes="setDesc" Text="One full URL per line."
-                                                           ToolTip.Tip="One full URL per line (http:// or https://) on this site. They're sent 30 at a time."/>
+                                                <TextBlock Classes="setTitle" Text="{DynamicResource Loc.dc7e44cb08bf0d18}"/>
+                                                <TextBlock Classes="setDesc" Text="{DynamicResource Loc.64f2d4f4a7208cc0}"
+                                                           ToolTip.Tip="{DynamicResource Loc.9d3d7ab12e227e8c}"/>
                                             </StackPanel>
                                             <TextBox x:Name="PurgeUrlsBox" Classes="field multiline" Text="{Binding PurgeUrlsText}" AcceptsReturn="True" TextWrapping="NoWrap"
                                                      Height="112" FontFamily="{StaticResource MonoFont}" FontSize="{StaticResource Font.Small}"
@@ -2128,7 +2128,7 @@
                                                      PlaceholderText="https://example.com/style.css&#10;https://example.com/images/logo.png"
                                                      ScrollViewer.HorizontalScrollBarVisibility="Auto"/>
                                             <TextBlock Classes="setError" Text="{Binding PurgeUrlsError}" IsVisible="{Binding HasPurgeUrlsError}" Margin="2,0,0,0"/>
-                                            <Button Classes="secondary" Content="Purge URLs" Command="{Binding PurgeUrlsCommand}" IsEnabled="{Binding !IsPurging}"
+                                            <Button Classes="secondary" Content="{DynamicResource Loc.9d3feefe2df0592f}" Command="{Binding PurgeUrlsCommand}" IsEnabled="{Binding !IsPurging}"
                                                     HorizontalAlignment="Left"/>
                                         </StackPanel>
                                     </Border>
@@ -2145,7 +2145,7 @@
                 </TabItem>
 
                 <!-- ======================= NETWORK ======================= -->
-                <TabItem Header="Network">
+                <TabItem Header="{DynamicResource Loc.1744b96470b51bf3}">
                     <ctl:Deferred><DataTemplate x:DataType="vm:CloudflareViewModel">
                     <ScrollViewer HorizontalScrollBarVisibility="Disabled" VerticalScrollBarVisibility="Auto">
                         <StackPanel Classes="setStack" Spacing="12">
@@ -2160,16 +2160,16 @@
                                 <StackPanel Spacing="10">
                                     <Grid x:Name="PauseRow" ColumnDefinitions="*, Auto" RowDefinitions="Auto, Auto" ColumnSpacing="12">
                                         <StackPanel Spacing="3" VerticalAlignment="Center">
-                                            <TextBlock Classes="setTitle" Text="Pause Cloudflare"/>
-                                            <TextBlock Classes="setDesc" Text="Traffic skips Cloudflare: your origin IP is public; SSL, cache and security stop."
-                                                       ToolTip.Tip="While paused, visitors connect straight to your origin: its IP is public, and SSL, caching and security settings stop applying. DNS stays on Cloudflare."/>
-                                            <TextBlock Classes="setNote" Text="Paused: traffic goes straight to your origin."
+                                            <TextBlock Classes="setTitle" Text="{DynamicResource Loc.35a8f6b910c8c677}"/>
+                                            <TextBlock Classes="setDesc" Text="{DynamicResource Loc.a9dc4e9d33195583}"
+                                                       ToolTip.Tip="{DynamicResource Loc.206f45155d67c4aa}"/>
+                                            <TextBlock Classes="setNote" Text="{DynamicResource Loc.29ac7b3c9530b1c6}"
                                                        IsVisible="{Binding SelectedZone.Paused, FallbackValue=False}"/>
                                         </StackPanel>
                                         <Panel x:Name="PauseButtons" VerticalAlignment="Center" IsVisible="{Binding !PauseConfirm}">
-                                            <Button Classes="danger" Content="Pause" Command="{Binding RequestPauseCommand}"
+                                            <Button Classes="danger" Content="{DynamicResource Loc.858e4ba7a29fd38b}" Command="{Binding RequestPauseCommand}"
                                                     IsVisible="{Binding !SelectedZone.Paused, FallbackValue=True}" IsEnabled="{Binding !IsPausing}"/>
-                                            <Button Classes="primary" Content="Resume" Command="{Binding RequestPauseCommand}"
+                                            <Button Classes="primary" Content="{DynamicResource Loc.d640c7421da06661}" Command="{Binding RequestPauseCommand}"
                                                     IsVisible="{Binding SelectedZone.Paused, FallbackValue=False}" IsEnabled="{Binding !IsPausing}"/>
                                         </Panel>
                                     </Grid>
@@ -2177,8 +2177,8 @@
                                         <Grid ColumnDefinitions="*, Auto" ColumnSpacing="8">
                                             <TextBlock Classes="confirmText" Text="{Binding SelectedZone.Name, StringFormat='Pause Cloudflare on {0}? Your origin IP becomes public.', FallbackValue=''}"/>
                                             <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="6" VerticalAlignment="Center">
-                                                <Button Classes="secondary" Content="Cancel" Command="{Binding CancelPauseCommand}"/>
-                                                <Button Classes="danger" Content="Pause" Command="{Binding ConfirmPauseCommand}"/>
+                                                <Button Classes="secondary" Content="{DynamicResource Loc.19766ed6ccb2f4a3}" Command="{Binding CancelPauseCommand}"/>
+                                                <Button Classes="danger" Content="{DynamicResource Loc.858e4ba7a29fd38b}" Command="{Binding ConfirmPauseCommand}"/>
                                             </StackPanel>
                                         </Grid>
                                     </Border>
@@ -2190,7 +2190,7 @@
                 </TabItem>
 
                 <!-- ======================= RULES (single redirects) ======================= -->
-                <TabItem Header="Rules">
+                <TabItem Header="{DynamicResource Loc.4228aeb07c410ffc}">
                     <ctl:Deferred><DataTemplate x:DataType="vm:CloudflareViewModel">
                     <ContentControl Content="{Binding CurrentExtras.Redirects, FallbackValue={x:Null}}" ContentTemplate="{StaticResource RuleList}"/>
                     </DataTemplate></ctl:Deferred>
@@ -2213,13 +2213,13 @@
                     <Button Classes="primary" Command="{Binding LoadZonesCommand}" Content="{Binding ConnectLabel}"
                             IsVisible="{Binding CanRetryConnect}"/>
                     <!-- no account yet: the form is folded away (Cancel isn't offered then, but keep a way back) -->
-                    <Button Classes="primary" Command="{Binding AddAccountCommand}" Content="Add account"
+                    <Button Classes="primary" Command="{Binding AddAccountCommand}" Content="{DynamicResource Loc.ee7ee5830f091690}"
                             IsVisible="{Binding !HasAccounts}"/>
                     <!-- the token works but has no zone: maybe there is none yet -->
                     <Button Classes="secondary" Command="{Binding OpenAddZoneCommand}" IsVisible="{Binding CanAddSiteFromEmpty}">
                         <StackPanel Orientation="Horizontal" Spacing="6">
                             <Path Classes="glyph" Data="{StaticResource CfGlyphPlus}"/>
-                            <TextBlock Text="Add a site" VerticalAlignment="Center"/>
+                            <TextBlock Text="{DynamicResource Loc.337ddce00eec0bf7}" VerticalAlignment="Center"/>
                         </StackPanel>
                     </Button>
                 </WrapPanel>
@@ -2246,8 +2246,8 @@
               <Border Classes="card" Padding="24" MaxWidth="520" Margin="0,8" HorizontalAlignment="Stretch" VerticalAlignment="Center">
                   <StackPanel Spacing="14">
                       <StackPanel Spacing="4">
-                          <TextBlock Classes="sectionTitle" Text="Add record" IsVisible="{Binding IsNewRecord}"/>
-                          <TextBlock Classes="sectionTitle" Text="Edit record" IsVisible="{Binding !IsNewRecord}"/>
+                          <TextBlock Classes="sectionTitle" Text="{DynamicResource Loc.950eea0391ccfaa2}" IsVisible="{Binding IsNewRecord}"/>
+                          <TextBlock Classes="sectionTitle" Text="{DynamicResource Loc.20d0af43d405945d}" IsVisible="{Binding !IsNewRecord}"/>
                           <TextBlock Text="{Binding SelectedZone.Name, FallbackValue=''}" FontSize="{StaticResource Font.Small}"
                                      Foreground="{DynamicResource Text.Muted}"/>
                       </StackPanel>
@@ -2255,15 +2255,15 @@
                       <Grid x:Name="EdForm" ColumnDefinitions="*, 2*" RowDefinitions="Auto, Auto" ColumnSpacing="12"
                             helpers:Responsive.BreakWidth="380">
                           <StackPanel x:Name="EdTypeField">
-                              <TextBlock Classes="fieldLabel" Text="Type"/>
+                              <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.baaddf70fb5d432b}"/>
                               <ComboBox Classes="field" ItemsSource="{Binding RecordTypes}" SelectedItem="{Binding NewRecordType}"
                                         FontFamily="{StaticResource MonoFont}" IsVisible="{Binding IsNewRecord}"/>
                               <!-- an existing record keeps its type -->
                               <TextBox Classes="field mono" Text="{Binding EditType, Mode=OneWay}" IsReadOnly="True" IsVisible="{Binding !IsNewRecord}"
-                                       ToolTip.Tip="A record's type can't change: add a new record instead"/>
+                                       ToolTip.Tip="{DynamicResource Loc.b9a2c797382ad7a9}"/>
                           </StackPanel>
                           <StackPanel x:Name="EdNameField">
-                              <TextBlock Classes="fieldLabel" Text="Name"/>
+                              <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.dcd1d5223f73b3a9}"/>
                               <TextBox Classes="field" helpers:InputAssist.SelectAllOnFocus="True" Text="{Binding EditName}"
                                        PlaceholderText="{Binding NamePlaceholder}"/>
                           </StackPanel>
@@ -2276,30 +2276,30 @@
                                    PlaceholderText="{Binding ContentPlaceholder}"/>
                       </StackPanel>
                       <StackPanel IsVisible="{Binding ShowTxtField}">
-                          <TextBlock Classes="fieldLabel" Text="Content"/>
+                          <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.47bd29075f8b8019}"/>
                           <TextBox Classes="field multiline mono" Text="{Binding EditContent}" TextWrapping="Wrap" Height="88"
                                    PlaceholderText="{Binding ContentPlaceholder}"/>
                       </StackPanel>
                       <!-- a type without fields here: shown, never sent -->
                       <StackPanel IsVisible="{Binding ShowReadOnlyContent}" Spacing="6">
-                          <TextBlock Classes="fieldLabel" Text="Content" Margin="2,0,0,0"/>
+                          <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.47bd29075f8b8019}" Margin="2,0,0,0"/>
                           <TextBox Classes="field multiline mono" Text="{Binding EditContent, Mode=OneWay}" IsReadOnly="True" TextWrapping="Wrap"/>
-                          <TextBlock Classes="hint" Text="Not editable here; name, TTL and comment changes keep it as is."/>
+                          <TextBlock Classes="hint" Text="{DynamicResource Loc.a7afd77f350a951b}"/>
                       </StackPanel>
 
                       <!-- CAA: flags, tag, value -->
                       <Grid IsVisible="{Binding ShowCaaFields}" ColumnDefinitions="*, 2*" RowDefinitions="Auto, Auto" ColumnSpacing="12" RowSpacing="12">
                           <StackPanel Grid.Column="0">
-                              <TextBlock Classes="fieldLabel" Text="Flags"/>
-                              <TextBox Classes="field mono" Text="{Binding EditCaaFlags}" PlaceholderText="0" ToolTip.Tip="0, or 128 for issuer critical"/>
+                              <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.f38d9950af4f9fa9}"/>
+                              <TextBox Classes="field mono" Text="{Binding EditCaaFlags}" PlaceholderText="0" ToolTip.Tip="{DynamicResource Loc.58815ff30d406b3c}"/>
                           </StackPanel>
                           <StackPanel Grid.Column="1">
-                              <TextBlock Classes="fieldLabel" Text="Tag"/>
+                              <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.1503916a2ab2b0fd}"/>
                               <ComboBox Classes="field" ItemsSource="{Binding CaaTags}" SelectedItem="{Binding EditCaaTag}"
-                                        ToolTip.Tip="issue: who may issue certificates · issuewild: wildcard certificates · iodef: where to report"/>
+                                        ToolTip.Tip="{DynamicResource Loc.935afe79d0d05cf0}"/>
                           </StackPanel>
                           <StackPanel Grid.Row="1" Grid.ColumnSpan="2">
-                              <TextBlock Classes="fieldLabel" Text="Value"/>
+                              <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.8e37953d23daca5f}"/>
                               <TextBox Classes="field mono" Text="{Binding EditCaaValue}" PlaceholderText="letsencrypt.org"/>
                           </StackPanel>
                       </Grid>
@@ -2307,19 +2307,19 @@
                       <!-- SRV: priority, weight, port, target -->
                       <Grid IsVisible="{Binding ShowSrvFields}" ColumnDefinitions="*, *, *" RowDefinitions="Auto, Auto" ColumnSpacing="12" RowSpacing="12">
                           <StackPanel Grid.Column="0">
-                              <TextBlock Classes="fieldLabel" Text="Priority"/>
+                              <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.d60dbba079223254}"/>
                               <TextBox Classes="field mono" Text="{Binding EditSrvPriority}" TextInputOptions.ContentType="Digits" PlaceholderText="10"/>
                           </StackPanel>
                           <StackPanel Grid.Column="1">
-                              <TextBlock Classes="fieldLabel" Text="Weight"/>
+                              <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.81d27ef6d5033c3e}"/>
                               <TextBox Classes="field mono" Text="{Binding EditSrvWeight}" TextInputOptions.ContentType="Digits" PlaceholderText="5"/>
                           </StackPanel>
                           <StackPanel Grid.Column="2">
-                              <TextBlock Classes="fieldLabel" Text="Port"/>
+                              <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.72e9a59f5a1d6289}"/>
                               <TextBox Classes="field mono" Text="{Binding EditSrvPort}" TextInputOptions.ContentType="Digits" PlaceholderText="443"/>
                           </StackPanel>
                           <StackPanel Grid.Row="1" Grid.ColumnSpan="3">
-                              <TextBlock Classes="fieldLabel" Text="Target"/>
+                              <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.978354db0c00fc78}"/>
                               <TextBox Classes="field mono" Text="{Binding EditSrvTarget}" PlaceholderText="sip.example.com"/>
                           </StackPanel>
                       </Grid>
@@ -2327,35 +2327,35 @@
                       <!-- TTL (+ MX priority) -->
                       <Grid ColumnDefinitions="*, *" ColumnSpacing="12">
                           <StackPanel Grid.Column="0">
-                              <TextBlock Classes="fieldLabel" Text="TTL"/>
+                              <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.76f6014fb662c0ae}"/>
                               <ComboBox Classes="field" ItemsSource="{Binding TtlOptions}" SelectedItem="{Binding EditTtl}" IsEnabled="{Binding CanEditTtl}"
-                                        ToolTip.Tip="How long resolvers may cache the answer. Proxied records are always Auto.">
+                                        ToolTip.Tip="{DynamicResource Loc.7df2ab617415c59e}">
                                   <ComboBox.ItemTemplate>
                                       <DataTemplate x:DataType="vm:CfOption"><TextBlock Text="{Binding Label}"/></DataTemplate>
                                   </ComboBox.ItemTemplate>
                               </ComboBox>
                           </StackPanel>
                           <StackPanel Grid.Column="1" IsVisible="{Binding ShowPriorityField}">
-                              <TextBlock Classes="fieldLabel" Text="Priority"/>
-                              <TextBox Classes="field mono" Text="{Binding EditPriority}" TextInputOptions.ContentType="Digits" PlaceholderText="10" ToolTip.Tip="Lower is preferred (0–65535)"/>
+                              <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.d60dbba079223254}"/>
+                              <TextBox Classes="field mono" Text="{Binding EditPriority}" TextInputOptions.ContentType="Digits" PlaceholderText="10" ToolTip.Tip="{DynamicResource Loc.8e74b55b3072936a}"/>
                           </StackPanel>
                           <!-- beside the TTL: only A / AAAA / CNAME can be proxied, and only MX has a priority -->
                           <CheckBox Grid.Column="1" IsChecked="{Binding EditProxied}" IsVisible="{Binding ShowProxiedField}"
-                                    VerticalAlignment="Bottom" Content="Proxied" AutomationProperties.Name="Proxied through Cloudflare"
-                                    ToolTip.Tip="Proxied through Cloudflare (orange cloud): visitors reach Cloudflare instead of your origin, whose IP stays hidden. The TTL is then automatic."/>
+                                    VerticalAlignment="Bottom" Content="{DynamicResource Loc.1e5e35d7da5fcbc2}" AutomationProperties.Name="{DynamicResource Loc.eba60b316013d31d}"
+                                    ToolTip.Tip="{DynamicResource Loc.1da2f661aa26c4b8}"/>
                       </Grid>
 
                       <!-- dynamic DNS (A / AAAA): applied with Save -->
                       <StackPanel Spacing="4" IsVisible="{Binding ShowDdnsField}">
-                          <CheckBox IsChecked="{Binding EditDdns}" Content="Keep updated with my IP"
-                                    ToolTip.Tip="Dynamic DNS: Echoes points this record at this device's public IP and keeps it there"/>
+                          <CheckBox IsChecked="{Binding EditDdns}" Content="{DynamicResource Loc.97a57c7e878dcc4c}"
+                                    ToolTip.Tip="{DynamicResource Loc.07d2ab4b07c14582}"/>
                           <TextBlock Classes="hint" Margin="28,0,0,0" IsVisible="{Binding EditDdns}"
-                                     Text="Checked every 5 min, using a device-encrypted token copy."
-                                     ToolTip.Tip="Checked every 5 minutes while Echoes runs (also in the tray). Echoes keeps a device-encrypted copy of this account's token for it."/>
+                                     Text="{DynamicResource Loc.4828ce1864ce7b1c}"
+                                     ToolTip.Tip="{DynamicResource Loc.b2856ec7ddcd4101}"/>
                       </StackPanel>
 
                       <StackPanel>
-                          <TextBlock Classes="fieldLabel" Text="Comment"/>
+                          <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.44f5e3fbec57be75}"/>
                           <TextBox Classes="field" Text="{Binding EditComment}" PlaceholderText="Optional, not in DNS" MaxLength="500"/>
                       </StackPanel>
 
@@ -2369,26 +2369,26 @@
                           <Grid ColumnDefinitions="Auto, *, Auto, Auto" ColumnSpacing="8" IsVisible="{Binding !EditorDeleteConfirm}">
                               <!-- only an existing record can be deleted (a new one has no id yet) -->
                               <Button Grid.Column="0" Classes="ghost" Command="{Binding RequestEditorDeleteCommand}"
-                                      IsVisible="{Binding !IsNewRecord}" IsEnabled="{Binding !IsSaving}" ToolTip.Tip="Delete this record">
+                                      IsVisible="{Binding !IsNewRecord}" IsEnabled="{Binding !IsSaving}" ToolTip.Tip="{DynamicResource Loc.c20520ccea963974}">
                                   <StackPanel Orientation="Horizontal" Spacing="6">
                                       <Path Classes="glyph" Data="{StaticResource CfGlyphTrash}"/>
-                                      <TextBlock Text="Delete" VerticalAlignment="Center"/>
+                                      <TextBlock Text="{DynamicResource Loc.e2d0a54968ead24e}" VerticalAlignment="Center"/>
                                   </StackPanel>
                               </Button>
-                              <Button Grid.Column="2" Classes="ghost" Content="Cancel" Command="{Binding CancelEditCommand}"/>
+                              <Button Grid.Column="2" Classes="ghost" Content="{DynamicResource Loc.19766ed6ccb2f4a3}" Command="{Binding CancelEditCommand}"/>
                               <Button Grid.Column="3" Classes="primary" Command="{Binding SaveRecordCommand}" IsEnabled="{Binding !IsSaving}" MinWidth="88">
                                   <Panel>
-                                      <TextBlock Text="Save" IsVisible="{Binding !IsSaving}"/>
-                                      <TextBlock Text="Saving…" IsVisible="{Binding IsSaving}"/>
+                                      <TextBlock Text="{DynamicResource Loc.1509f561f2416598}" IsVisible="{Binding !IsSaving}"/>
+                                      <TextBlock Text="{DynamicResource Loc.23e39291d6135814}" IsVisible="{Binding IsSaving}"/>
                                   </Panel>
                               </Button>
                           </Grid>
                           <Border Classes="confirm" IsVisible="{Binding EditorDeleteConfirm}">
                               <Grid ColumnDefinitions="*, Auto" ColumnSpacing="8">
-                                  <TextBlock Classes="confirmText" Text="Delete this record? This can't be undone."/>
+                                  <TextBlock Classes="confirmText" Text="{DynamicResource Loc.5d50c9ac1f053be5}"/>
                                   <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="6" VerticalAlignment="Center">
-                                      <Button Classes="secondary" Content="Cancel" Command="{Binding CancelEditorDeleteCommand}"/>
-                                      <Button Classes="danger" Content="Delete" Command="{Binding DeleteEditedRecordCommand}"/>
+                                      <Button Classes="secondary" Content="{DynamicResource Loc.19766ed6ccb2f4a3}" Command="{Binding CancelEditorDeleteCommand}"/>
+                                      <Button Classes="danger" Content="{DynamicResource Loc.e2d0a54968ead24e}" Command="{Binding DeleteEditedRecordCommand}"/>
                                   </StackPanel>
                               </Grid>
                           </Border>
@@ -2406,7 +2406,7 @@
               <Border Classes="card" Padding="24" MaxWidth="640" Margin="0,8" HorizontalAlignment="Stretch" VerticalAlignment="Center">
                   <StackPanel Spacing="12">
                       <StackPanel Spacing="4">
-                          <TextBlock Classes="sectionTitle" Text="Restore DNS records"/>
+                          <TextBlock Classes="sectionTitle" Text="{DynamicResource Loc.fbd9a9e66f43ec2c}"/>
                           <TextBlock Text="{Binding RestoreSource}" FontSize="{StaticResource Font.Small}" Foreground="{DynamicResource Text.Secondary}" TextWrapping="Wrap"/>
                           <TextBlock Text="{Binding RestoreTarget, StringFormat='Into {0}'}" FontSize="{StaticResource Font.Small}" Foreground="{DynamicResource Text.Muted}"/>
                       </StackPanel>
@@ -2415,7 +2415,7 @@
                       <StackPanel Spacing="12" IsVisible="{Binding IsRestorePreview}">
                           <Border Classes="note warning" IsVisible="{Binding RestoreZoneDiffers}">
                               <StackPanel Spacing="8">
-                                  <TextBlock Text="This backup is from another zone."/>
+                                  <TextBlock Text="{DynamicResource Loc.e6e0380eb53c2dee}"/>
                                   <CheckBox IsChecked="{Binding RestoreRename}" Content="{Binding RestoreRenameText}"/>
                               </StackPanel>
                           </Border>
@@ -2423,25 +2423,25 @@
                               <Border Classes="stat add">
                                   <StackPanel>
                                       <TextBlock Classes="statNum" Text="{Binding RestoreAdds}"/>
-                                      <TextBlock Classes="statLabel" Text="to add"/>
+                                      <TextBlock Classes="statLabel" Text="{DynamicResource Loc.72e8da5c86a31183}"/>
                                   </StackPanel>
                               </Border>
                               <Border Classes="stat upd">
                                   <StackPanel>
                                       <TextBlock Classes="statNum" Text="{Binding RestoreUpdates}"/>
-                                      <TextBlock Classes="statLabel" Text="to update"/>
+                                      <TextBlock Classes="statLabel" Text="{DynamicResource Loc.bc24f747995f0941}"/>
                                   </StackPanel>
                               </Border>
                               <Border Classes="stat">
                                   <StackPanel>
                                       <TextBlock Classes="statNum" Text="{Binding RestorePresent}"/>
-                                      <TextBlock Classes="statLabel" Text="unchanged" ToolTip.Tip="Already in the zone as in the backup"/>
+                                      <TextBlock Classes="statLabel" Text="{DynamicResource Loc.aaa8d3c8d74ad3e8}" ToolTip.Tip="{DynamicResource Loc.031e32f717513e76}"/>
                                   </StackPanel>
                               </Border>
                           </UniformGrid>
                           <Border Classes="note info">
-                              <TextBlock Text="A restore only adds and updates; it never deletes."
-                                         ToolTip.Tip="Records in the zone that aren't in the backup are left untouched. A restore never deletes anything."/>
+                              <TextBlock Text="{DynamicResource Loc.5f51b711a738f15f}"
+                                         ToolTip.Tip="{DynamicResource Loc.8127f811eb4ac19e}"/>
                           </Border>
                           <TextBlock Classes="hint" Text="{Binding RestoreNotes}" IsVisible="{Binding RestoreNotes, Converter={x:Static StringConverters.IsNotNullOrEmpty}}"/>
                       </StackPanel>
@@ -2462,16 +2462,16 @@
                       <!-- the decision first; the details follow -->
                       <Panel>
                           <Grid ColumnDefinitions="*, Auto, Auto" ColumnSpacing="8" IsVisible="{Binding IsRestorePreview}">
-                              <Button Grid.Column="1" Classes="ghost" Content="Cancel" Command="{Binding CancelRestoreCommand}"/>
+                              <Button Grid.Column="1" Classes="ghost" Content="{DynamicResource Loc.19766ed6ccb2f4a3}" Command="{Binding CancelRestoreCommand}"/>
                               <Button Grid.Column="2" Classes="primary" Content="{Binding ApplyRestoreLabel}" Command="{Binding ApplyRestoreCommand}"
                                       IsEnabled="{Binding CanApplyRestore}"/>
                           </Grid>
                           <Grid ColumnDefinitions="*, Auto" IsVisible="{Binding IsRestoring}">
-                              <Button Grid.Column="1" Classes="secondary" Content="Stop" Command="{Binding StopRestoreCommand}"
-                                      ToolTip.Tip="Stop after the current record"/>
+                              <Button Grid.Column="1" Classes="secondary" Content="{DynamicResource Loc.cae7d57bc067a514}" Command="{Binding StopRestoreCommand}"
+                                      ToolTip.Tip="{DynamicResource Loc.62892559bfa78e7a}"/>
                           </Grid>
                           <Grid ColumnDefinitions="*, Auto" IsVisible="{Binding IsRestoreDone}">
-                              <Button Grid.Column="1" Classes="primary" Content="Done" Command="{Binding FinishRestoreCommand}"/>
+                              <Button Grid.Column="1" Classes="primary" Content="{DynamicResource Loc.11a6767d5674c7e4}" Command="{Binding FinishRestoreCommand}"/>
                           </Grid>
                       </Panel>
 
@@ -2479,8 +2479,8 @@
                       <StackPanel IsVisible="{Binding !IsRestoring}">
                           <StackPanel Spacing="8" IsVisible="{Binding !!RestoreRows.Count}">
                               <Border Classes="divider" Margin="0,0,0,4"/>
-                              <TextBlock Classes="fieldLabel" Text="Changes and skipped entries" IsVisible="{Binding IsRestorePreview}" Margin="0"/>
-                              <TextBlock Classes="fieldLabel" Text="Not applied" IsVisible="{Binding IsRestoreDone}" Margin="0"/>
+                              <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.9804b62eca56cdde}" IsVisible="{Binding IsRestorePreview}" Margin="0"/>
+                              <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.3de0546b8c295653}" IsVisible="{Binding IsRestoreDone}" Margin="0"/>
                               <ItemsControl ItemsSource="{Binding RestoreRows}">
                                   <ItemsControl.ItemTemplate>
                                       <DataTemplate x:DataType="vm:CfRestoreRow">
@@ -2528,32 +2528,32 @@
                               <TextBlock Text="{Binding SelectedZone.Name, FallbackValue=''}" FontSize="{StaticResource Font.Small}"
                                          Foreground="{DynamicResource Text.Muted}"/>
                           </StackPanel>
-                          <CheckBox Grid.Column="1" IsChecked="{Binding RuleEnabled}" Content="Rule on" VerticalAlignment="Top"
-                                    ToolTip.Tip="The rule is on"/>
+                          <CheckBox Grid.Column="1" IsChecked="{Binding RuleEnabled}" Content="{DynamicResource Loc.ab4bf54533bc63e2}" VerticalAlignment="Top"
+                                    ToolTip.Tip="{DynamicResource Loc.df84c85054ca3491}"/>
                       </Grid>
 
                       <ComboBox Classes="field" ItemsSource="{Binding RuleExamples}" SelectedItem="{Binding SelectedRuleExample}"
-                                PlaceholderText="Start from an example…" ToolTip.Tip="Fills in the fields; change what you need"/>
+                                PlaceholderText="Start from an example…" ToolTip.Tip="{DynamicResource Loc.5c16cceb4e716094}"/>
 
                       <StackPanel>
-                          <TextBlock Classes="fieldLabel" Text="Name"/>
+                          <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.dcd1d5223f73b3a9}"/>
                           <TextBox Classes="field" Text="{Binding RuleName}" PlaceholderText="What the rule is for" MaxLength="500"/>
                       </StackPanel>
 
                       <StackPanel>
-                          <TextBlock Classes="fieldLabel" Text="When"/>
+                          <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.cf9c7aa24a26aac4}"/>
                           <TextBox Classes="field multiline mono" Text="{Binding RuleExpression}" AcceptsReturn="True" TextWrapping="Wrap" Height="96"
                                    FontSize="{StaticResource Font.Small}" PlaceholderText="(http.request.uri.path eq &quot;/login&quot;)"
-                                   AutomationProperties.Name="When the request matches"
-                                   ToolTip.Tip="Cloudflare's rule language: fields like ip.src, ip.src.country, http.host and http.request.uri.path; eq, ne, contains, in {…}; and, or, not."/>
+                                   AutomationProperties.Name="{DynamicResource Loc.cc7481a6b8b13b3e}"
+                                   ToolTip.Tip="{DynamicResource Loc.1f91bd9d74b9ccac}"/>
                           <TextBlock Classes="hint" Margin="2,6,0,0"
-                                     Text="Fields like ip.src, http.host, http.request.uri.path; eq, contains, in {…}; and, or."
-                                     ToolTip.Tip="Cloudflare's rule language: fields like ip.src, ip.src.country, http.host and http.request.uri.path; eq, ne, contains, in {…}; and, or, not."/>
+                                     Text="{DynamicResource Loc.d4e43d693b153bb4}"
+                                     ToolTip.Tip="{DynamicResource Loc.1f91bd9d74b9ccac}"/>
                       </StackPanel>
 
                       <!-- custom rule: what happens -->
                       <StackPanel IsVisible="{Binding ShowRuleAction}">
-                          <TextBlock Classes="fieldLabel" Text="Then"/>
+                          <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.0597f441dcca7c9b}"/>
                           <ComboBox Classes="field" ItemsSource="{Binding RuleActionOptions}" SelectedItem="{Binding RuleAction}">
                               <ComboBox.ItemTemplate>
                                   <DataTemplate x:DataType="vm:CfOption"><TextBlock Text="{Binding Label}"/></DataTemplate>
@@ -2564,7 +2564,7 @@
                       <!-- redirect: where to, which status code, the query string -->
                       <StackPanel IsVisible="{Binding ShowRedirectFields}" Spacing="14">
                           <StackPanel>
-                              <TextBlock Classes="fieldLabel" Text="Redirect to"/>
+                              <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.b23c26714c7b39d4}"/>
                               <TextBox Classes="field mono" Text="{Binding RuleTarget}" FontSize="{StaticResource Font.Small}"
                                        PlaceholderText="https://example.com/new-page  or  concat(…)"/>
                               <TextBlock Classes="hint" Margin="2,6,0,0" Text="{Binding RuleTargetKind}"
@@ -2573,15 +2573,15 @@
                           <Grid x:Name="RuleBottom" ColumnDefinitions="*, *" RowDefinitions="Auto, Auto" ColumnSpacing="12"
                                 helpers:Responsive.BreakWidth="420">
                               <StackPanel x:Name="RuleStatusField">
-                                  <TextBlock Classes="fieldLabel" Text="Status code"/>
+                                  <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.dfed0d2824a2c841}"/>
                                   <ComboBox Classes="field" ItemsSource="{Binding RedirectStatusOptions}" SelectedItem="{Binding RuleStatus}">
                                       <ComboBox.ItemTemplate>
                                           <DataTemplate x:DataType="vm:CfOption"><TextBlock Text="{Binding Label}"/></DataTemplate>
                                       </ComboBox.ItemTemplate>
                                   </ComboBox>
                               </StackPanel>
-                              <CheckBox x:Name="RulePreserveBox" IsChecked="{Binding RulePreserveQuery}" Content="Keep query string"
-                                        ToolTip.Tip="Keep the query string (?a=b) on the new URL"/>
+                              <CheckBox x:Name="RulePreserveBox" IsChecked="{Binding RulePreserveQuery}" Content="{DynamicResource Loc.630be1e707390499}"
+                                        ToolTip.Tip="{DynamicResource Loc.d3e9b33e5d0bf074}"/>
                           </Grid>
                       </StackPanel>
 
@@ -2594,26 +2594,26 @@
                       <Panel>
                           <Grid ColumnDefinitions="Auto, *, Auto, Auto" ColumnSpacing="8" IsVisible="{Binding !RuleDeleteConfirm}">
                               <Button Grid.Column="0" Classes="ghost" Command="{Binding RequestRuleEditorDeleteCommand}"
-                                      IsVisible="{Binding !IsNewRule}" IsEnabled="{Binding !IsSavingRule}" ToolTip.Tip="Delete this rule">
+                                      IsVisible="{Binding !IsNewRule}" IsEnabled="{Binding !IsSavingRule}" ToolTip.Tip="{DynamicResource Loc.095ce144b5c7dc7a}">
                                   <StackPanel Orientation="Horizontal" Spacing="6">
                                       <Path Classes="glyph" Data="{StaticResource CfGlyphTrash}"/>
-                                      <TextBlock Text="Delete" VerticalAlignment="Center"/>
+                                      <TextBlock Text="{DynamicResource Loc.e2d0a54968ead24e}" VerticalAlignment="Center"/>
                                   </StackPanel>
                               </Button>
-                              <Button Grid.Column="2" Classes="ghost" Content="Cancel" Command="{Binding CancelRuleEditorCommand}"/>
+                              <Button Grid.Column="2" Classes="ghost" Content="{DynamicResource Loc.19766ed6ccb2f4a3}" Command="{Binding CancelRuleEditorCommand}"/>
                               <Button Grid.Column="3" Classes="primary" Command="{Binding SaveRuleCommand}" IsEnabled="{Binding !IsSavingRule}" MinWidth="88">
                                   <Panel>
-                                      <TextBlock Text="Save" IsVisible="{Binding !IsSavingRule}"/>
-                                      <TextBlock Text="Saving…" IsVisible="{Binding IsSavingRule}"/>
+                                      <TextBlock Text="{DynamicResource Loc.1509f561f2416598}" IsVisible="{Binding !IsSavingRule}"/>
+                                      <TextBlock Text="{DynamicResource Loc.23e39291d6135814}" IsVisible="{Binding IsSavingRule}"/>
                                   </Panel>
                               </Button>
                           </Grid>
                           <Border Classes="confirm" IsVisible="{Binding RuleDeleteConfirm}">
                               <Grid ColumnDefinitions="*, Auto" ColumnSpacing="8">
-                                  <TextBlock Classes="confirmText" Text="Delete this rule? This can't be undone."/>
+                                  <TextBlock Classes="confirmText" Text="{DynamicResource Loc.a3454462f466b189}"/>
                                   <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="6" VerticalAlignment="Center">
-                                      <Button Classes="secondary" Content="Cancel" Command="{Binding CancelRuleEditorDeleteCommand}"/>
-                                      <Button Classes="danger" Content="Delete" Command="{Binding DeleteEditedRuleCommand}"/>
+                                      <Button Classes="secondary" Content="{DynamicResource Loc.19766ed6ccb2f4a3}" Command="{Binding CancelRuleEditorDeleteCommand}"/>
+                                      <Button Classes="danger" Content="{DynamicResource Loc.e2d0a54968ead24e}" Command="{Binding DeleteEditedRuleCommand}"/>
                                   </StackPanel>
                               </Grid>
                           </Border>
@@ -2632,7 +2632,7 @@
                   <StackPanel Classes="page" Spacing="14" helpers:Responsive.BreakWidth="440">
                       <Grid ColumnDefinitions="*, Auto" ColumnSpacing="8">
                           <StackPanel Spacing="4">
-                              <TextBlock Classes="sectionTitle" Text="DNSSEC"/>
+                              <TextBlock Classes="sectionTitle" Text="{DynamicResource Loc.37eafaf79eac3e5c}"/>
                               <TextBlock Text="{Binding SelectedZone.Name, FallbackValue=''}" FontSize="{StaticResource Font.Small}"
                                          Foreground="{DynamicResource Text.Muted}"/>
                           </StackPanel>
@@ -2644,7 +2644,7 @@
                           </Border>
                       </Grid>
 
-                      <TextBlock Classes="tabHint" Text="Reading the DNSSEC status…" IsVisible="{Binding CurrentDnssec.ShowLoading, FallbackValue=False}"/>
+                      <TextBlock Classes="tabHint" Text="{DynamicResource Loc.6677e86c391c6e2f}" IsVisible="{Binding CurrentDnssec.ShowLoading, FallbackValue=False}"/>
                       <Border Classes="note danger" IsVisible="{Binding CurrentDnssec.HasError, FallbackValue=False}">
                           <TextBlock Text="{Binding CurrentDnssec.Error, FallbackValue=''}"/>
                       </Border>
@@ -2653,31 +2653,31 @@
 
                       <!-- what goes to the registrar -->
                       <StackPanel Spacing="4" IsVisible="{Binding CurrentDnssec.HasFields, FallbackValue=False}">
-                          <TextBlock Classes="fieldLabel" Text="For your registrar" Margin="0,0,0,2"/>
+                          <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.9087120e33d9f4f0}" Margin="0,0,0,2"/>
                           <ItemsControl ItemsSource="{Binding CurrentDnssec.Fields, FallbackValue={x:Null}}" ItemTemplate="{StaticResource FieldRow}"/>
                           <TextBlock Classes="hint" Margin="0,6,0,0" Text="{Binding CurrentDnssec.Hint, FallbackValue=''}"
                                      IsVisible="{Binding CurrentDnssec.Hint, Converter={x:Static StringConverters.IsNotNullOrEmpty}, FallbackValue=False}"/>
                       </StackPanel>
 
-                      <TextBlock Classes="setBusy" Text="Saving…" IsVisible="{Binding CurrentDnssec.IsBusy, FallbackValue=False}"/>
+                      <TextBlock Classes="setBusy" Text="{DynamicResource Loc.23e39291d6135814}" IsVisible="{Binding CurrentDnssec.IsBusy, FallbackValue=False}"/>
                       <Border Classes="divider"/>
                       <Panel>
                           <Grid ColumnDefinitions="Auto, *, Auto" ColumnSpacing="8" IsVisible="{Binding !CurrentDnssec.ConfirmDisable, FallbackValue=True}">
                               <Panel Grid.Column="0">
-                                  <Button Classes="primary" Content="Turn on DNSSEC" Command="{Binding EnableDnssecCommand}"
+                                  <Button Classes="primary" Content="{DynamicResource Loc.71f0ba8fa222852f}" Command="{Binding EnableDnssecCommand}"
                                           IsVisible="{Binding CurrentDnssec.CanEnable, FallbackValue=False}"/>
-                                  <Button Classes="danger" Content="Turn off DNSSEC" Command="{Binding RequestDisableDnssecCommand}"
+                                  <Button Classes="danger" Content="{DynamicResource Loc.e57e3801c6ea26a0}" Command="{Binding RequestDisableDnssecCommand}"
                                           IsVisible="{Binding CurrentDnssec.CanDisable, FallbackValue=False}"/>
                               </Panel>
-                              <Button Grid.Column="2" Classes="ghost" Content="Close" Command="{Binding CloseDnssecCommand}"/>
+                              <Button Grid.Column="2" Classes="ghost" Content="{DynamicResource Loc.7d9eb7acb13e2462}" Command="{Binding CloseDnssecCommand}"/>
                           </Grid>
                           <Border Classes="confirm" IsVisible="{Binding CurrentDnssec.ConfirmDisable, FallbackValue=False}">
                               <Grid ColumnDefinitions="*, Auto" ColumnSpacing="8">
                                   <TextBlock Classes="confirmText"
-                                             Text="Remove the DS record at your registrar first, or the domain stops resolving. Turn DNSSEC off now?"/>
+                                             Text="{DynamicResource Loc.8fa8af5f11632710}"/>
                                   <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="6" VerticalAlignment="Center">
-                                      <Button Classes="secondary" Content="Cancel" Command="{Binding CancelDisableDnssecCommand}"/>
-                                      <Button Classes="danger" Content="Turn off" Command="{Binding DisableDnssecCommand}"/>
+                                      <Button Classes="secondary" Content="{DynamicResource Loc.19766ed6ccb2f4a3}" Command="{Binding CancelDisableDnssecCommand}"/>
+                                      <Button Classes="danger" Content="{DynamicResource Loc.06f0e210b27d4d62}" Command="{Binding DisableDnssecCommand}"/>
                                   </StackPanel>
                               </Grid>
                           </Border>
@@ -2697,17 +2697,17 @@
               <Grid x:Name="DdnsPage" RowDefinitions="Auto, Auto, *, Auto, Auto" RowSpacing="12" helpers:Responsive.BreakWidth="440">
                   <Grid ColumnDefinitions="*, Auto" ColumnSpacing="8">
                       <StackPanel Spacing="4">
-                          <TextBlock Classes="sectionTitle" Text="Dynamic DNS"/>
-                          <TextBlock Classes="pageText" Text="These A / AAAA records follow this device's public IP (checked every 5 min)."
-                                     ToolTip.Tip="Echoes checks the IP every 5 minutes while it runs (in the tray too) and changes a record only when two IP services agree."/>
+                          <TextBlock Classes="sectionTitle" Text="{DynamicResource Loc.504a67a03dfdb9b0}"/>
+                          <TextBlock Classes="pageText" Text="{DynamicResource Loc.7e002091a5a89fdf}"
+                                     ToolTip.Tip="{DynamicResource Loc.f86ec5472d9dbb34}"/>
                       </StackPanel>
                       <!-- icon-only on a phone -->
                       <Button Grid.Column="1" Classes="secondary" Command="{Binding DdnsCheckNowCommand}" VerticalAlignment="Top"
-                              IsEnabled="{Binding HasDdns}" ToolTip.Tip="Look up the public IP and check every record now"
-                              AutomationProperties.Name="Check now">
+                              IsEnabled="{Binding HasDdns}" ToolTip.Tip="{DynamicResource Loc.b1e3122ff7cba3aa}"
+                              AutomationProperties.Name="{DynamicResource Loc.2937cffb37abce97}">
                           <StackPanel Orientation="Horizontal" Spacing="6">
                               <Path Classes="glyph" Data="{StaticResource CfGlyphRefresh}"/>
-                              <TextBlock Classes="wideOnly" Text="Check now" VerticalAlignment="Center"/>
+                              <TextBlock Classes="wideOnly" Text="{DynamicResource Loc.2937cffb37abce97}" VerticalAlignment="Center"/>
                           </StackPanel>
                       </Button>
                   </Grid>
@@ -2715,7 +2715,7 @@
                   <StackPanel Grid.Row="1" Spacing="8">
                       <TextBlock Classes="tabHint" Text="{Binding DdnsPublicText}"/>
                       <Border Classes="note warning" IsVisible="{Binding DdnsUnreadable}">
-                          <TextBlock Text="Saved dynamic DNS records can't be read now (device key unavailable). They're kept; restart Echoes."/>
+                          <TextBlock Text="{DynamicResource Loc.8ad7171880a9c817}"/>
                       </Border>
                   </StackPanel>
 
@@ -2737,8 +2737,8 @@
                                                   </Border>
                                                   <Button Grid.Column="3" Grid.RowSpan="2" Classes="rowBtn del" VerticalAlignment="Top"
                                                           Command="{Binding $parent[UserControl].((vm:CloudflareViewModel)DataContext).RemoveDdnsCommand}"
-                                                          CommandParameter="{Binding}" AutomationProperties.Name="Stop updating this record"
-                                                          ToolTip.Tip="Stop updating this record (the record itself stays). Deletes its saved token copy.">
+                                                          CommandParameter="{Binding}" AutomationProperties.Name="{DynamicResource Loc.1fa2f6ca878dfe05}"
+                                                          ToolTip.Tip="{DynamicResource Loc.2bcdfdc6de59a2cd}">
                                                       <Path Classes="glyph" Data="{StaticResource CfGlyphTrash}"/>
                                                   </Button>
                                                   <!-- phone: the type badge gives its room to the name; the type leads this line instead -->
@@ -2770,16 +2770,16 @@
                               </ItemsControl>
                           </ScrollViewer>
                           <TextBlock Classes="emptyText" IsVisible="{Binding !HasDdns}"
-                                     Text="No record follows your IP yet. Use ↻ on an A or AAAA record, or tick &quot;Keep updated with my IP&quot; in its editor."/>
+                                     Text="{DynamicResource Loc.025f540221ddba0a}"/>
                       </Panel>
                   </Border>
 
                   <Border Grid.Row="3" Classes="note info">
-                      <TextBlock Text="A device-encrypted token copy keeps updates running while Echoes is locked; removing the record or account deletes it. Needs Zone → DNS : Edit."/>
+                      <TextBlock Text="{DynamicResource Loc.9c1159231eb8dbbd}"/>
                   </Border>
 
                   <Grid Grid.Row="4" ColumnDefinitions="*, Auto">
-                      <Button Grid.Column="1" Classes="primary" Content="Close" Command="{Binding CloseDdnsCommand}" MinWidth="88"/>
+                      <Button Grid.Column="1" Classes="primary" Content="{DynamicResource Loc.7d9eb7acb13e2462}" Command="{Binding CloseDdnsCommand}" MinWidth="88"/>
                   </Grid>
               </Grid>
           </Border>
@@ -2793,7 +2793,7 @@
               <Border Classes="card" Padding="24" MaxWidth="640" Margin="0,8" HorizontalAlignment="Stretch" VerticalAlignment="Center">
                   <StackPanel Spacing="12">
                       <StackPanel Spacing="4">
-                          <TextBlock Classes="sectionTitle" Text="Import a BIND zone file"/>
+                          <TextBlock Classes="sectionTitle" Text="{DynamicResource Loc.770dbb52b86f502b}"/>
                           <TextBlock Text="{Binding ImportSource}" FontSize="{StaticResource Font.Small}" Foreground="{DynamicResource Text.Secondary}" TextWrapping="Wrap"/>
                           <TextBlock Text="{Binding SelectedZone.Name, StringFormat='Into {0}', FallbackValue=''}" FontSize="{StaticResource Font.Small}"
                                      Foreground="{DynamicResource Text.Muted}"/>
@@ -2805,32 +2805,32 @@
                               <Border Classes="stat add">
                                   <StackPanel>
                                       <TextBlock Classes="statNum" Text="{Binding ImportNew}"/>
-                                      <TextBlock Classes="statLabel" Text="to add"/>
+                                      <TextBlock Classes="statLabel" Text="{DynamicResource Loc.72e8da5c86a31183}"/>
                                   </StackPanel>
                               </Border>
                               <Border Classes="stat">
                                   <StackPanel>
                                       <TextBlock Classes="statNum" Text="{Binding ImportExisting}"/>
-                                      <TextBlock Classes="statLabel" Text="in the zone"/>
+                                      <TextBlock Classes="statLabel" Text="{DynamicResource Loc.83d9648747650cc3}"/>
                                   </StackPanel>
                               </Border>
                               <Border Classes="stat">
                                   <StackPanel>
                                       <TextBlock Classes="statNum" Text="{Binding ImportSkipped}"/>
-                                      <TextBlock Classes="statLabel" Text="skipped"/>
+                                      <TextBlock Classes="statLabel" Text="{DynamicResource Loc.389595a44dc9dce7}"/>
                                   </StackPanel>
                               </Border>
                           </UniformGrid>
-                          <CheckBox IsChecked="{Binding ImportProxied}" Content="Proxy new records (orange cloud)"
-                                    ToolTip.Tip="Proxy the new A, AAAA and CNAME records. Off: they're added as DNS only, as at your old DNS host. Lines with cf_tags=cf-proxied keep their own setting."/>
+                          <CheckBox IsChecked="{Binding ImportProxied}" Content="{DynamicResource Loc.69fb62f463b4ae98}"
+                                    ToolTip.Tip="{DynamicResource Loc.e89b1b640b9b862b}"/>
                           <Border Classes="note info">
-                              <TextBlock Text="Only new records are sent; nothing in the zone is changed or deleted."/>
+                              <TextBlock Text="{DynamicResource Loc.9be5bd76d08ccd21}"/>
                           </Border>
                           <TextBlock Classes="hint" Text="{Binding ImportNotes}" IsVisible="{Binding ImportNotes, Converter={x:Static StringConverters.IsNotNullOrEmpty}}"/>
                       </StackPanel>
 
                       <!-- ===== sending ===== -->
-                      <TextBlock IsVisible="{Binding IsImporting}" Text="Importing…" FontSize="{StaticResource Font.Body}" Foreground="{DynamicResource Text.Primary}"/>
+                      <TextBlock IsVisible="{Binding IsImporting}" Text="{DynamicResource Loc.c01c4324f1fa14fc}" FontSize="{StaticResource Font.Body}" Foreground="{DynamicResource Text.Primary}"/>
 
                       <!-- ===== done ===== -->
                       <Border Classes="note" Classes.success="{Binding !ImportFailed}" Classes.danger="{Binding ImportFailed}" IsVisible="{Binding IsImportDone}">
@@ -2839,12 +2839,12 @@
 
                       <Panel>
                           <Grid ColumnDefinitions="*, Auto, Auto" ColumnSpacing="8" IsVisible="{Binding IsImportPreview}">
-                              <Button Grid.Column="1" Classes="ghost" Content="Cancel" Command="{Binding CancelImportCommand}"/>
+                              <Button Grid.Column="1" Classes="ghost" Content="{DynamicResource Loc.19766ed6ccb2f4a3}" Command="{Binding CancelImportCommand}"/>
                               <Button Grid.Column="2" Classes="primary" Content="{Binding ApplyImportLabel}" Command="{Binding ApplyImportCommand}"
                                       IsEnabled="{Binding CanApplyImport}"/>
                           </Grid>
                           <Grid ColumnDefinitions="*, Auto" IsVisible="{Binding IsImportDone}">
-                              <Button Grid.Column="1" Classes="primary" Content="Done" Command="{Binding FinishImportCommand}"/>
+                              <Button Grid.Column="1" Classes="primary" Content="{DynamicResource Loc.11a6767d5674c7e4}" Command="{Binding FinishImportCommand}"/>
                           </Grid>
                       </Panel>
 
@@ -2852,7 +2852,7 @@
                       <StackPanel Spacing="8" IsVisible="{Binding IsImportPreview}">
                           <StackPanel Spacing="8" IsVisible="{Binding !!ImportRows.Count}">
                               <Border Classes="divider" Margin="0,0,0,4"/>
-                              <TextBlock Classes="fieldLabel" Text="Records in the file" Margin="0"/>
+                              <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.00d28b76b03f485a}" Margin="0"/>
                               <ItemsControl ItemsSource="{Binding ImportRows}" ItemTemplate="{StaticResource ChangeRow}"/>
                               <TextBlock Classes="hint" Text="{Binding ImportRowsMore}" IsVisible="{Binding ImportRowsMore, Converter={x:Static StringConverters.IsNotNullOrEmpty}}"/>
                           </StackPanel>
@@ -2870,14 +2870,14 @@
               <Border Classes="card" Padding="24" MaxWidth="520" Margin="0,8" HorizontalAlignment="Stretch" VerticalAlignment="Center">
                   <StackPanel Classes="page" Spacing="14" helpers:Responsive.BreakWidth="440">
                       <StackPanel Spacing="4">
-                          <TextBlock Classes="sectionTitle" Text="Add a site"/>
-                          <TextBlock Classes="pageText" Text="It stays pending until its name servers point to Cloudflare."/>
+                          <TextBlock Classes="sectionTitle" Text="{DynamicResource Loc.337ddce00eec0bf7}"/>
+                          <TextBlock Classes="pageText" Text="{DynamicResource Loc.7fbb104127ef298b}"/>
                       </StackPanel>
 
                       <!-- the form -->
                       <StackPanel Spacing="12" IsVisible="{Binding IsAddZoneForm}">
                           <StackPanel>
-                              <TextBlock Classes="fieldLabel" Text="Domain"/>
+                              <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.79fa33618d8eaa1f}"/>
                               <TextBox Classes="field" Text="{Binding NewZoneName}" PlaceholderText="example.com" helpers:InputAssist.SelectAllOnFocus="True">
                                   <TextBox.KeyBindings>
                                       <KeyBinding Gesture="Enter" Command="{Binding AddZoneCommand}"/>
@@ -2885,25 +2885,25 @@
                               </TextBox>
                           </StackPanel>
                           <StackPanel IsVisible="{Binding ShowAccountPicker}">
-                              <TextBlock Classes="fieldLabel" Text="Account"/>
+                              <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.7e1b0d5641f2640c}"/>
                               <ComboBox Classes="field" ItemsSource="{Binding Accounts}" SelectedItem="{Binding NewZoneAccount}">
                                   <ComboBox.ItemTemplate>
                                       <DataTemplate x:DataType="vm:CfOption"><TextBlock Text="{Binding Label}"/></DataTemplate>
                                   </ComboBox.ItemTemplate>
                               </ComboBox>
                           </StackPanel>
-                          <TextBlock Classes="tabHint" Text="Looking up your account…" IsVisible="{Binding IsLoadingAccounts}"/>
+                          <TextBlock Classes="tabHint" Text="{DynamicResource Loc.ae2ed25f5f7ebdd2}" IsVisible="{Binding IsLoadingAccounts}"/>
                           <Border Classes="note danger" IsVisible="{Binding HasAddZoneError}">
                               <TextBlock Text="{Binding AddZoneError}"/>
                           </Border>
-                          <TextBlock Classes="hint" Text="Needs Zone → Zone : Edit on all zones of an account."
-                                     ToolTip.Tip="The token needs Zone → Zone : Edit with Zone Resources set to All zones from an account."/>
+                          <TextBlock Classes="hint" Text="{DynamicResource Loc.13e7b4cd94c8f9df}"
+                                     ToolTip.Tip="{DynamicResource Loc.ec0d055578a1ab36}"/>
                           <Grid ColumnDefinitions="*, Auto, Auto" ColumnSpacing="8">
-                              <Button Grid.Column="1" Classes="ghost" Content="Cancel" Command="{Binding CloseAddZoneCommand}"/>
+                              <Button Grid.Column="1" Classes="ghost" Content="{DynamicResource Loc.19766ed6ccb2f4a3}" Command="{Binding CloseAddZoneCommand}"/>
                               <Button Grid.Column="2" Classes="primary" Command="{Binding AddZoneCommand}" IsEnabled="{Binding !IsAddingZone}" MinWidth="88">
                                   <Panel>
-                                      <TextBlock Text="Add site" IsVisible="{Binding !IsAddingZone}"/>
-                                      <TextBlock Text="Adding…" IsVisible="{Binding IsAddingZone}"/>
+                                      <TextBlock Text="{DynamicResource Loc.7187353ffba7aa8f}" IsVisible="{Binding !IsAddingZone}"/>
+                                      <TextBlock Text="{DynamicResource Loc.c6de6f45c827f464}" IsVisible="{Binding IsAddingZone}"/>
                                   </Panel>
                               </Button>
                           </Grid>
@@ -2914,11 +2914,11 @@
                           <Border Classes="note success">
                               <TextBlock Text="{Binding AddedZone.Name, StringFormat='{}{0} is on Cloudflare now, waiting for its name servers.', FallbackValue=''}"/>
                           </Border>
-                          <TextBlock Classes="pageText" Text="Set these name servers at your registrar. The site turns active once Cloudflare sees them (minutes to a day)."/>
+                          <TextBlock Classes="pageText" Text="{DynamicResource Loc.1f38f54e31028775}"/>
                           <ItemsControl ItemsSource="{Binding AddedZoneFields}" ItemTemplate="{StaticResource FieldRow}"/>
-                          <TextBlock Classes="hint" Text="Next: add DNS records, or import a zone file (DNS → ⋯ → Import)."/>
+                          <TextBlock Classes="hint" Text="{DynamicResource Loc.7360476c5147ca9c}"/>
                           <Grid ColumnDefinitions="*, Auto">
-                              <Button Grid.Column="1" Classes="primary" Content="Open the site" Command="{Binding CloseAddZoneCommand}"/>
+                              <Button Grid.Column="1" Classes="primary" Content="{DynamicResource Loc.69ad873caed22d8c}" Command="{Binding CloseAddZoneCommand}"/>
                           </Grid>
                       </StackPanel>
                   </StackPanel>

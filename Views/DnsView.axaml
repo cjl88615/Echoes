@@ -605,13 +605,13 @@
 
                 <!-- the mode is picked before a run; locked while one goes on -->
                 <ListBox x:Name="DnsMode" Classes="modeSwitch" SelectedIndex="{Binding ModeIndex}" IsEnabled="{Binding !IsWorking}"
-                         AutomationProperties.Name="Mode">
+                         AutomationProperties.Name="{DynamicResource Loc.5e23ec6a300dc60a}">
                     <ListBox.ItemsPanel>
                         <ItemsPanelTemplate><UniformGrid Rows="1"/></ItemsPanelTemplate>
                     </ListBox.ItemsPanel>
-                    <ListBoxItem ToolTip.Tip="Any record types through your resolvers (plain, DoH or DoT), plus WHOIS">Lookup</ListBoxItem>
-                    <ListBoxItem ToolTip.Tip="One name against many resolvers: speed, reliability, and tampering / filtering">Compare</ListBoxItem>
-                    <ListBoxItem ToolTip.Tip="A domain's mail setup: MX, SPF, DMARC, DKIM, MTA-STS, TLS-RPT, blocklists">Email check</ListBoxItem>
+                    <ListBoxItem ToolTip.Tip="{DynamicResource Loc.ab37114c0db06bd0}">Lookup</ListBoxItem>
+                    <ListBoxItem ToolTip.Tip="{DynamicResource Loc.9551002064758715}">Compare</ListBoxItem>
+                    <ListBoxItem ToolTip.Tip="{DynamicResource Loc.b6c4f9c63da28324}">Email check</ListBoxItem>
                 </ListBox>
 
                 <!-- domain + record type(s) -->
@@ -619,12 +619,12 @@
                       ColumnDefinitions="*, 132, Auto" RowDefinitions="Auto, Auto, Auto" ColumnSpacing="8">
                     <!-- taken when a run starts, so locked while one goes on; the list is read again whenever it opens -->
                     <StackPanel x:Name="DnsIface">
-                        <TextBlock Classes="fieldLabel" Text="Interface"/>
+                        <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.c26b3ed4ce70e202}"/>
                         <ComboBox x:Name="IfaceBox" Classes="field" HorizontalAlignment="Stretch"
                                   ItemsSource="{Binding Iface.Options}" SelectedItem="{Binding Iface.Selected}"
                                   IsEnabled="{Binding !IsWorking}" DropDownOpened="IfaceBox_DropDownOpened"
-                                  AutomationProperties.Name="Interface"
-                                  ToolTip.Tip="The network interface the queries leave from (Wi-Fi, Ethernet, a VPN). With one chosen, &quot;system&quot; in the resolver list means the DNS servers of that interface (on Linux and macOS: the system's servers), asked through it. Default route: the system chooses. WHOIS isn't affected">
+                                  AutomationProperties.Name="{DynamicResource Loc.c26b3ed4ce70e202}"
+                                  ToolTip.Tip="{DynamicResource Loc.b76ea4849f565378}">
                             <ComboBox.ItemTemplate>
                                 <DataTemplate x:DataType="vm:IfaceOption">
                                     <TextBlock Text="{Binding Label}" TextTrimming="CharacterEllipsis" ToolTip.Tip="{Binding Tip}"/>
@@ -633,7 +633,7 @@
                         </ComboBox>
                     </StackPanel>
                     <StackPanel x:Name="DnsDomain">
-                        <TextBlock Classes="fieldLabel" Text="Domain"/>
+                        <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.79fa33618d8eaa1f}"/>
                         <AutoCompleteBox Classes="field" x:Name="DomainBox" helpers:InputAssist.SelectAllOnFocus="True" helpers:InputAssist.PasteMode="Domain" helpers:InputAssist.PasteButton="True" Text="{Binding DomainName}" PlaceholderText="example.com"
                                          ItemsSource="{Binding DomainHistory}" FilterMode="ContainsOrdinal" MinimumPrefixLength="0">
                             <AutoCompleteBox.KeyBindings>
@@ -645,17 +645,17 @@
                     <!-- Lookup: record types → compact multi-select dropdown; Compare: one type -->
                     <StackPanel x:Name="DnsTypes" IsVisible="{Binding !IsEmailMode}">
                         <Panel>
-                            <TextBlock Classes="fieldLabel" Text="Record types" IsVisible="{Binding IsLookupMode}"/>
-                            <TextBlock Classes="fieldLabel" Text="Type" IsVisible="{Binding IsCompareMode}"/>
+                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.2e5209ea69c23358}" IsVisible="{Binding IsLookupMode}"/>
+                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.baaddf70fb5d432b}" IsVisible="{Binding IsCompareMode}"/>
                         </Panel>
                         <Panel>
-                            <DropDownButton Classes="select" ToolTip.Tip="Record types to query" IsVisible="{Binding IsLookupMode}">
+                            <DropDownButton Classes="select" ToolTip.Tip="{DynamicResource Loc.5e1f912a925b7184}" IsVisible="{Binding IsLookupMode}">
                                 <TextBlock Text="{Binding SelectedTypesSummary}" VerticalAlignment="Center"
                                            TextTrimming="CharacterEllipsis"/>
                                 <DropDownButton.Flyout>
                                     <Flyout Placement="Bottom">
                                         <StackPanel Spacing="8" MinWidth="220">
-                                            <TextBlock Classes="fieldLabel" Text="Record types" Margin="2,0,0,0"/>
+                                            <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.2e5209ea69c23358}" Margin="2,0,0,0"/>
                                             <UniformGrid Columns="2" ColumnSpacing="8">
                                                 <UniformGrid.Styles>
                                                     <Style Selector="CheckBox">
@@ -663,16 +663,16 @@
                                                         <Setter Property="FontFamily" Value="{StaticResource MonoFont}"/>
                                                     </Style>
                                                 </UniformGrid.Styles>
-                                                <CheckBox IsChecked="{Binding TypeA}" Content="A"/>
-                                                <CheckBox IsChecked="{Binding TypeAAAA}" Content="AAAA"/>
-                                                <CheckBox IsChecked="{Binding TypeCNAME}" Content="CNAME"/>
-                                                <CheckBox IsChecked="{Binding TypeMX}" Content="MX"/>
-                                                <CheckBox IsChecked="{Binding TypeTXT}" Content="TXT"/>
-                                                <CheckBox IsChecked="{Binding TypeNS}" Content="NS"/>
-                                                <CheckBox IsChecked="{Binding TypeSOA}" Content="SOA"/>
-                                                <CheckBox IsChecked="{Binding TypeSRV}" Content="SRV"/>
-                                                <CheckBox IsChecked="{Binding TypeCAA}" Content="CAA"/>
-                                                <CheckBox IsChecked="{Binding TypePTR}" Content="PTR"/>
+                                                <CheckBox IsChecked="{Binding TypeA}" Content="{DynamicResource Loc.559aead08264d579}"/>
+                                                <CheckBox IsChecked="{Binding TypeAAAA}" Content="{DynamicResource Loc.63c1dd951ffedf6f}"/>
+                                                <CheckBox IsChecked="{Binding TypeCNAME}" Content="{DynamicResource Loc.76b26edb75578663}"/>
+                                                <CheckBox IsChecked="{Binding TypeMX}" Content="{DynamicResource Loc.910e94a9ef93f719}"/>
+                                                <CheckBox IsChecked="{Binding TypeTXT}" Content="{DynamicResource Loc.d3dc6ac9490999b5}"/>
+                                                <CheckBox IsChecked="{Binding TypeNS}" Content="{DynamicResource Loc.4b8f6e7e7d992196}"/>
+                                                <CheckBox IsChecked="{Binding TypeSOA}" Content="{DynamicResource Loc.4f38d81e4ecf174b}"/>
+                                                <CheckBox IsChecked="{Binding TypeSRV}" Content="{DynamicResource Loc.9375a1ca0e98ad71}"/>
+                                                <CheckBox IsChecked="{Binding TypeCAA}" Content="{DynamicResource Loc.084696b5b2f035fe}"/>
+                                                <CheckBox IsChecked="{Binding TypePTR}" Content="{DynamicResource Loc.5bec9f52928af0c6}"/>
                                             </UniformGrid>
                                         </StackPanel>
                                     </Flyout>
@@ -680,7 +680,7 @@
                             </DropDownButton>
                             <ComboBox Classes="field" x:Name="CompareTypeBox" IsVisible="{Binding IsCompareMode}"
                                       ItemsSource="{Binding CompareTypes}" SelectedItem="{Binding CompareType}"
-                                      FontFamily="{StaticResource MonoFont}" ToolTip.Tip="Record type to compare"/>
+                                      FontFamily="{StaticResource MonoFont}" ToolTip.Tip="{DynamicResource Loc.6bf38fe3e0cd168c}"/>
                         </Panel>
                     </StackPanel>
                 </Grid>
@@ -691,14 +691,14 @@
                      stacked (actions below) the cap is far below and has no effect. -->
                 <Grid x:Name="DnsResolvers" RowDefinitions="Auto, *, Auto, Auto" MaxHeight="{Binding #DnsActions.Bounds.Bottom}">
                     <Panel x:Name="DnsResHead" Grid.Row="0">
-                        <TextBlock Classes="fieldLabel" Text="Resolvers" VerticalAlignment="Bottom"/>
-                        <DropDownButton x:Name="PresetsButton" Classes="presets" Content="Presets" IsEnabled="{Binding !IsWorking}"
-                                        ToolTip.Tip="Add or remove common resolvers (plain, DoH, DoT)">
+                        <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.39ac5cbdf46e474a}" VerticalAlignment="Bottom"/>
+                        <DropDownButton x:Name="PresetsButton" Classes="presets" Content="{DynamicResource Loc.954f93fe1c66ae44}" IsEnabled="{Binding !IsWorking}"
+                                        ToolTip.Tip="{DynamicResource Loc.2a8344d3af380928}">
                             <DropDownButton.Flyout>
                                 <Flyout Placement="BottomEdgeAlignedRight">
                                     <StackPanel Spacing="8" Width="292">
-                                        <TextBlock Classes="fieldLabel" Text="Add or remove" Margin="2,0,0,0"
-                                                   ToolTip.Tip="A preset adds its line to the list; pick it again to take it out"/>
+                                        <TextBlock Classes="fieldLabel" Text="{DynamicResource Loc.732e4274a3fa1eca}" Margin="2,0,0,0"
+                                                   ToolTip.Tip="{DynamicResource Loc.c6e87c3e20edfd11}"/>
                                         <ItemsControl ItemsSource="{Binding PresetGroups}">
                                             <ItemsControl.ItemTemplate>
                                                 <DataTemplate x:DataType="vm:PresetGroup">
@@ -724,10 +724,10 @@
                                         </ItemsControl>
                                         <Border Classes="divider"/>
                                         <StackPanel Orientation="Horizontal" Spacing="8" HorizontalAlignment="Right">
-                                            <Button Classes="ghost" Content="Clear" Command="{Binding ClearResolversCommand}"
-                                                    ToolTip.Tip="Empty the list"/>
-                                            <Button Classes="secondary" Content="All presets" Command="{Binding UseAllPresetsCommand}"
-                                                    ToolTip.Tip="Replace the list with every preset in every form"/>
+                                            <Button Classes="ghost" Content="{DynamicResource Loc.83b12c2216efb4fd}" Command="{Binding ClearResolversCommand}"
+                                                    ToolTip.Tip="{DynamicResource Loc.20ffdf7361c0cca4}"/>
+                                            <Button Classes="secondary" Content="{DynamicResource Loc.7d26981654b7266d}" Command="{Binding UseAllPresetsCommand}"
+                                                    ToolTip.Tip="{DynamicResource Loc.c682c5874a5a25e4}"/>
                                         </StackPanel>
                                     </StackPanel>
                                 </Flyout>
@@ -739,7 +739,7 @@
                             ToolTip.Tip="{Binding ResolverHint}">
                         <Panel>
                             <ScrollViewer x:Name="ResolverScroll" HorizontalScrollBarVisibility="Disabled" VerticalScrollBarVisibility="Auto">
-                                <ItemsControl ItemsSource="{Binding ResolverRows}" AutomationProperties.Name="Resolvers">
+                                <ItemsControl ItemsSource="{Binding ResolverRows}" AutomationProperties.Name="{DynamicResource Loc.39ac5cbdf46e474a}">
                                     <ItemsControl.ItemTemplate>
                                         <DataTemplate x:DataType="vm:ResolverRow">
                                             <Grid Classes="resRow" ColumnDefinitions="*, Auto, Auto, Auto" ToolTip.Tip="{Binding Tip}">
@@ -752,14 +752,14 @@
                                                     <Button Classes="resBtn" IsVisible="{Binding !IsFirst}"
                                                             Command="{Binding $parent[ItemsControl].((vm:DnsViewModel)DataContext).MoveResolverUpCommand}"
                                                             CommandParameter="{Binding}"
-                                                            ToolTip.Tip="Ask it earlier (the email check uses the first that answers)"
-                                                            AutomationProperties.Name="Move up">
+                                                            ToolTip.Tip="{DynamicResource Loc.03891446d5f3b455}"
+                                                            AutomationProperties.Name="{DynamicResource Loc.c66feb5eb8f217c7}">
                                                         <Path Data="{StaticResource DnsUpGlyph}"/>
                                                     </Button>
                                                 </Panel>
                                                 <Button Grid.Column="3" Classes="resBtn remove"
                                                         Command="{Binding $parent[ItemsControl].((vm:DnsViewModel)DataContext).RemoveResolverCommand}"
-                                                        CommandParameter="{Binding}" ToolTip.Tip="Remove it" AutomationProperties.Name="Remove">
+                                                        CommandParameter="{Binding}" ToolTip.Tip="{DynamicResource Loc.8c189c994bf844ae}" AutomationProperties.Name="{DynamicResource Loc.c3812fc4acb861d5}">
                                                     <Path Data="{StaticResource DnsCrossGlyph}"/>
                                                 </Button>
                                             </Grid>
@@ -767,7 +767,7 @@
                                     </ItemsControl.ItemTemplate>
                                 </ItemsControl>
                             </ScrollViewer>
-                            <TextBlock Classes="resEmpty" IsVisible="{Binding !HasResolverRows}" Text="None: add one, or pick Presets"/>
+                            <TextBlock Classes="resEmpty" IsVisible="{Binding !HasResolverRows}" Text="{DynamicResource Loc.16f8069f79bb2c82}"/>
                         </Panel>
                     </Border>
                     <TextBlock Grid.Row="2" Classes="resError" Text="{Binding NewResolverError}"
@@ -776,14 +776,14 @@
                     <Grid Grid.Row="3" ColumnDefinitions="*, Auto" ColumnSpacing="6" Margin="0,6,0,0" IsEnabled="{Binding !IsWorking}">
                         <TextBox x:Name="ResolverAddBox" Classes="field mono" Text="{Binding NewResolverText}" TextInputOptions.ContentType="Url"
                                  PlaceholderText="Add: 9.9.9.9, https://…"
-                                 ToolTip.Tip="An IP or IP:port (plain DNS), https://host/dns-query (DoH), tls://host or host:853 (DoT), or system"
-                                 AutomationProperties.Name="Add a resolver">
+                                 ToolTip.Tip="{DynamicResource Loc.2346f9c02bb6113e}"
+                                 AutomationProperties.Name="{DynamicResource Loc.03486cba9892c7ff}">
                             <TextBox.KeyBindings>
                                 <KeyBinding Command="{Binding AddResolverCommand}" Gesture="Enter"/>
                             </TextBox.KeyBindings>
                         </TextBox>
                         <Button x:Name="ResolverAddBtn" Grid.Column="1" Classes="icon" Command="{Binding AddResolverCommand}"
-                                ToolTip.Tip="Add it to the list" AutomationProperties.Name="Add resolver">
+                                ToolTip.Tip="{DynamicResource Loc.50b83361df9df3e2}" AutomationProperties.Name="{DynamicResource Loc.bf07dc677f0d75ae}">
                             <Path Data="{StaticResource DnsPlusGlyph}" Width="13" Height="13" Stretch="Uniform"
                                   StrokeThickness="1.8" StrokeLineCap="Round" StrokeJoin="Round"/>
                         </Button>
@@ -793,13 +793,13 @@
                 <!-- WHOIS + the mode's action (Look up / Compare / Check), equal width; one full-width action in
                      Compare / Email check -->
                 <Grid x:Name="DnsActions" ColumnDefinitions="*, *" ColumnSpacing="8">
-                    <Button Grid.Column="0" x:Name="WhoisBtn" Classes="secondary" Command="{Binding RunWhoisCommand}" Content="WHOIS"
+                    <Button Grid.Column="0" x:Name="WhoisBtn" Classes="secondary" Command="{Binding RunWhoisCommand}" Content="{DynamicResource Loc.ceff4c73b708ba64}"
                             IsEnabled="{Binding !IsWorking}" HorizontalAlignment="Stretch" IsVisible="{Binding IsLookupMode}"
-                            ToolTip.Tip="Registration data (RDAP) for a domain, IP or AS number"/>
+                            ToolTip.Tip="{DynamicResource Loc.10a5ebd02458dcb3}"/>
                     <Panel x:Name="LookupHost" Classes.single="{Binding !IsLookupMode}">
                         <Button x:Name="PrimaryBtn" Classes="primary" Command="{Binding RunPrimaryCommand}" Content="{Binding PrimaryText}"
                                 HorizontalAlignment="Stretch" IsVisible="{Binding !IsWorking}" ToolTip.Tip="{Binding PrimaryTip}"/>
-                        <Button Classes="toggle active" Command="{Binding StopCommand}" Content="Stop"
+                        <Button Classes="toggle active" Command="{Binding StopCommand}" Content="{DynamicResource Loc.cae7d57bc067a514}"
                                 HorizontalAlignment="Stretch" IsVisible="{Binding IsWorking}"/>
                     </Panel>
                 </Grid>
@@ -812,12 +812,12 @@
             <Grid RowDefinitions="Auto, Auto, *">
                 <Grid Grid.Row="0" ColumnDefinitions="*, Auto" ColumnSpacing="12" Margin="16,8,8,8" MinHeight="{DynamicResource Control.Height}">
                     <StackPanel Orientation="Horizontal" Spacing="10" VerticalAlignment="Center">
-                        <TextBlock Classes="cardHeader" Margin="0" VerticalAlignment="Center" Text="Records"
+                        <TextBlock Classes="cardHeader" Margin="0" VerticalAlignment="Center" Text="{DynamicResource Loc.47a84e92d5b225ee}"
                                    IsVisible="{Binding ShowRecords}"/>
                         <Panel VerticalAlignment="Center" IsVisible="{Binding !ShowRecords}">
-                            <TextBlock Classes="cardHeader" Margin="0" Text="WHOIS / RDAP"
+                            <TextBlock Classes="cardHeader" Margin="0" Text="{DynamicResource Loc.88f5e787280820e8}"
                                        IsVisible="{Binding LogText, Converter={x:Static StringConverters.IsNotNullOrEmpty}}"/>
-                            <TextBlock Classes="cardHeader" Margin="0" Text="Results"
+                            <TextBlock Classes="cardHeader" Margin="0" Text="{DynamicResource Loc.219c4a6c86a716e9}"
                                        IsVisible="{Binding LogText, Converter={x:Static StringConverters.IsNullOrEmpty}}"/>
                         </Panel>
                         <Border Classes="badge" IsVisible="{Binding ShowRecords}">
@@ -826,10 +826,10 @@
                     </StackPanel>
                     <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="12">
                         <!-- wrap toggle for the WHOIS / RDAP text -->
-                        <CheckBox IsChecked="{Binding WrapResult}" Content="Wrap lines" VerticalAlignment="Center"
+                        <CheckBox IsChecked="{Binding WrapResult}" Content="{DynamicResource Loc.6727132ac799a256}" VerticalAlignment="Center"
                                   IsVisible="{Binding !ShowRecords}"/>
-                        <Button Classes="ghost" Command="{Binding CopyResultCommand}" Content="Copy"
-                                ToolTip.Tip="Copy all results"/>
+                        <Button Classes="ghost" Command="{Binding CopyResultCommand}" Content="{DynamicResource Loc.e21f935f11d7e966}"
+                                ToolTip.Tip="{DynamicResource Loc.da564ad9ed71d933}"/>
                     </StackPanel>
                 </Grid>
                 <Border Grid.Row="1" Classes="divider"/>
@@ -870,8 +870,8 @@
                                             <Button x:Name="IpToggle" Classes="icon ipToggle" Classes.on="{Binding Ips.IsOpen, FallbackValue=False}"
                                                     HorizontalAlignment="Right" VerticalAlignment="Center" IsVisible="{Binding HasIps}"
                                                     Command="{Binding Ips.ToggleCommand, FallbackValue={x:Null}}"
-                                                    ToolTip.Tip="Who holds this address (WHOIS), with WHOIS in full and IP Info for it"
-                                                    AutomationProperties.Name="Address details">
+                                                    ToolTip.Tip="{DynamicResource Loc.a2a0e5ccab695f8a}"
+                                                    AutomationProperties.Name="{DynamicResource Loc.74d6af338bf13b08}">
                                                 <Path Data="{StaticResource IcoAbout}"/>
                                             </Button>
                                         </Panel>
@@ -881,7 +881,7 @@
                                                     IsVisible="{Binding IsRecord}"
                                                     Command="{Binding $parent[ItemsControl].((vm:DnsViewModel)DataContext).CopyRowCommand}"
                                                     CommandParameter="{Binding}"
-                                                    ToolTip.Tip="Copy this record">
+                                                    ToolTip.Tip="{DynamicResource Loc.8bc2ab5343ac7cd1}">
                                                 <Path Data="{StaticResource DnsCopyGlyph}" Width="15" Height="15" Stretch="Uniform"
                                                       StrokeThickness="1.6" StrokeLineCap="Round" StrokeJoin="Round"/>
                                             </Button>
@@ -905,7 +905,7 @@
                     <!-- empty state (before the first lookup) -->
                     <Panel IsVisible="{Binding !ShowRecords}" IsHitTestVisible="False">
                         <TextBlock Classes="emptyText" IsVisible="{Binding LogText, Converter={x:Static StringConverters.IsNullOrEmpty}}"
-                                   Text="Look up a domain's records through your resolvers, or run WHOIS for its registration."/>
+                                   Text="{DynamicResource Loc.8d7427dbe337efd0}"/>
                     </Panel>
                 </Panel>
             </Grid>
@@ -917,10 +917,10 @@
             <ctl:Deferred><DataTemplate x:DataType="vm:DnsViewModel">
             <Grid RowDefinitions="Auto, Auto, Auto, Auto, *">
                 <Grid Grid.Row="0" ColumnDefinitions="Auto, *, Auto" ColumnSpacing="10" Margin="16,8,8,8" MinHeight="{DynamicResource Control.Height}">
-                    <TextBlock Classes="cardHeader" Margin="0" VerticalAlignment="Center" Text="Resolvers"/>
+                    <TextBlock Classes="cardHeader" Margin="0" VerticalAlignment="Center" Text="{DynamicResource Loc.39ac5cbdf46e474a}"/>
                     <TextBlock Grid.Column="1" Classes="headInfo" Text="{Binding CompareProgress}"/>
-                    <Button Grid.Column="2" Classes="ghost" Command="{Binding CopyResultCommand}" Content="Copy"
-                            ToolTip.Tip="Copy the comparison as text"/>
+                    <Button Grid.Column="2" Classes="ghost" Command="{Binding CopyResultCommand}" Content="{DynamicResource Loc.e21f935f11d7e966}"
+                            ToolTip.Tip="{DynamicResource Loc.dd3bd84d23663193}"/>
                 </Grid>
                 <Border Grid.Row="1" Classes="divider"/>
 
@@ -932,12 +932,12 @@
                 <!-- column captions (the one-line table only: the phone styles hide the inner grid + rule) -->
                 <StackPanel Grid.Row="3" IsVisible="{Binding HasCompareRows}">
                     <Grid x:Name="CmpHead" Classes="cmp" Margin="16,8,12,4" ColumnDefinitions="Auto, Auto, Auto, Auto, *, Auto, Auto">
-                        <TextBlock Classes="head cNameCol" Text="Resolver"/>
-                        <TextBlock Classes="head cVia" Text="Via"/>
-                        <TextBlock Classes="head num cMed" Text="Median" ToolTip.Tip="Median round trip of the rounds that answered (the first also connects)"/>
-                        <TextBlock Classes="head num cRate" Text="OK" ToolTip.Tip="Rounds that got a usable answer"/>
-                        <TextBlock Classes="head cAns" Text="Answers"/>
-                        <TextBlock Classes="head cVerdict" Text="Result" TextAlignment="Right"/>
+                        <TextBlock Classes="head cNameCol" Text="{DynamicResource Loc.2b98c9aad271376f}"/>
+                        <TextBlock Classes="head cVia" Text="{DynamicResource Loc.2ed8b8066255f7d2}"/>
+                        <TextBlock Classes="head num cMed" Text="{DynamicResource Loc.daab7c435134742a}" ToolTip.Tip="{DynamicResource Loc.98b2c959216a210a}"/>
+                        <TextBlock Classes="head num cRate" Text="{DynamicResource Loc.565339bc4d33d728}" ToolTip.Tip="{DynamicResource Loc.dc124ed0e08e4594}"/>
+                        <TextBlock Classes="head cAns" Text="{DynamicResource Loc.4ad0a0a6ae56d6bc}"/>
+                        <TextBlock Classes="head cVerdict" Text="{DynamicResource Loc.6e7d50e84f4731ef}" TextAlignment="Right"/>
                         <!-- above the rows' address toggles -->
                         <Panel Grid.Column="6" Classes="cmpIpSlot" IsVisible="{Binding CompareHasIps}"/>
                     </Grid>
@@ -976,8 +976,8 @@
                                                 <Button x:Name="CmpIpToggle" Classes="icon ipToggle" Classes.on="{Binding Ips.IsOpen, FallbackValue=False}"
                                                         HorizontalAlignment="Right" VerticalAlignment="Center" IsVisible="{Binding HasIps}"
                                                         Command="{Binding Ips.ToggleCommand, FallbackValue={x:Null}}"
-                                                        ToolTip.Tip="Who holds the addresses it answered (WHOIS), with WHOIS in full and IP Info"
-                                                        AutomationProperties.Name="Address details">
+                                                        ToolTip.Tip="{DynamicResource Loc.279ad3c4b59eefdd}"
+                                                        AutomationProperties.Name="{DynamicResource Loc.74d6af338bf13b08}">
                                                     <Path Data="{StaticResource IcoAbout}"/>
                                                 </Button>
                                             </Panel>
@@ -992,7 +992,7 @@
 
                     <TextBlock Classes="emptyText" IsHitTestVisible="False"
                                IsVisible="{Binding !HasCompareRows}"
-                               Text="Ranks the resolvers in the list by speed and flags plain ones whose answers differ from the encrypted ones."/>
+                               Text="{DynamicResource Loc.78d78df2d235d597}"/>
                 </Panel>
             </Grid>
             </DataTemplate></ctl:Deferred>
@@ -1003,15 +1003,15 @@
             <ctl:Deferred><DataTemplate x:DataType="vm:DnsViewModel">
             <Grid RowDefinitions="Auto, Auto, *">
                 <Grid Grid.Row="0" ColumnDefinitions="Auto, *, Auto" ColumnSpacing="10" Margin="16,8,8,8" MinHeight="{DynamicResource Control.Height}">
-                    <TextBlock Classes="cardHeader" Margin="0" VerticalAlignment="Center" Text="Email check"/>
+                    <TextBlock Classes="cardHeader" Margin="0" VerticalAlignment="Center" Text="{DynamicResource Loc.f7340813b6d8edff}"/>
                     <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="6" VerticalAlignment="Center" ClipToBounds="True">
-                        <Border Classes="badge success" IsVisible="{Binding !!MailOk}" ToolTip.Tip="Checks that passed">
+                        <Border Classes="badge success" IsVisible="{Binding !!MailOk}" ToolTip.Tip="{DynamicResource Loc.90424fc5e4bab697}">
                             <TextBlock Text="{Binding MailOk, StringFormat='{}{0} ok'}"/>
                         </Border>
-                        <Border Classes="badge warning" IsVisible="{Binding !!MailWarn}" ToolTip.Tip="Warnings">
+                        <Border Classes="badge warning" IsVisible="{Binding !!MailWarn}" ToolTip.Tip="{DynamicResource Loc.0e04cd10f9afd7e5}">
                             <TextBlock Text="{Binding MailWarn, StringFormat='{}{0} warn'}"/>
                         </Border>
-                        <Border Classes="badge danger" IsVisible="{Binding !!MailFail}" ToolTip.Tip="Problems">
+                        <Border Classes="badge danger" IsVisible="{Binding !!MailFail}" ToolTip.Tip="{DynamicResource Loc.a7b182f8c24ea564}">
                             <TextBlock Text="{Binding MailFail, StringFormat='{}{0} fail'}"/>
                         </Border>
                         <TextBlock Classes="headInfo" Text="{Binding MailSummary}" IsVisible="{Binding IsWorking}"/>
@@ -1020,10 +1020,10 @@
                         </Panel>
                     </StackPanel>
                     <Button Grid.Column="2" Classes="ghost" Command="{Binding CopyResultCommand}"
-                            ToolTip.Tip="Copy every finding and fix as text">
+                            ToolTip.Tip="{DynamicResource Loc.42818c8b9f2e596c}">
                         <Panel>
-                            <TextBlock Classes="wideInfo" Text="Copy report"/>
-                            <TextBlock Classes="narrowInfo" Text="Copy"/>
+                            <TextBlock Classes="wideInfo" Text="{DynamicResource Loc.ffedb1c8424a6b44}"/>
+                            <TextBlock Classes="narrowInfo" Text="{DynamicResource Loc.e21f935f11d7e966}"/>
                         </Panel>
                     </Button>
                 </Grid>
@@ -1049,7 +1049,7 @@
                                                 </TextBlock>
                                                 <SelectableTextBlock Classes="mailDetail" Text="{Binding Detail}" IsVisible="{Binding HasDetail}"/>
                                                 <TextBlock Classes="mailFix" IsVisible="{Binding HasFix}">
-                                                    <Run Text="Fix:" FontWeight="SemiBold" Foreground="{DynamicResource Text.Primary}"/>
+                                                    <Run Text="{DynamicResource Loc.943df968a5021d33}" FontWeight="SemiBold" Foreground="{DynamicResource Text.Primary}"/>
                                                     <Run Text="{Binding FixText}"/>
                                                 </TextBlock>
                                             </StackPanel>
@@ -1057,8 +1057,8 @@
                                             <Button x:Name="MailIpToggle" Grid.Column="2" Classes="icon ipToggle" Classes.on="{Binding Ips.IsOpen, FallbackValue=False}"
                                                     Margin="8,0,0,0" VerticalAlignment="Top" IsVisible="{Binding HasIps}"
                                                     Command="{Binding Ips.ToggleCommand, FallbackValue={x:Null}}"
-                                                    ToolTip.Tip="Who holds the addresses it names (WHOIS), with WHOIS in full and IP Info"
-                                                    AutomationProperties.Name="Address details">
+                                                    ToolTip.Tip="{DynamicResource Loc.fd2944f1c20c413b}"
+                                                    AutomationProperties.Name="{DynamicResource Loc.74d6af338bf13b08}">
                                                 <Path Data="{StaticResource IcoAbout}"/>
                                             </Button>
                                             <!-- place from the wide / narrow styles above -->
@@ -1075,7 +1075,7 @@
                     </Border>
 
                     <TextBlock Classes="emptyText" IsHitTestVisible="False"
-                               Text="Checks a domain's MX, SPF, DMARC, DKIM, MTA-STS, TLS-RPT and blocklists, with fixes."
+                               Text="{DynamicResource Loc.2fbe339ea84da17f}"
                                IsVisible="{Binding ShowMailEmpty}"/>
                 </Panel>
             </Grid>

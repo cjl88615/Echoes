@@ -51,34 +51,34 @@ public partial class PingViewModel
             {
                 case TcpPinger.Status.Connected:
                     _received++;
-                    UpdateLog($"Connected to {ep}: seq={seq} time={ms} ms", token);
+                    UpdateLog((LocalizationService.Language == "zh-CN" ? $"已连接 {ep}: seq={seq} time={ms} ms" : $"Connected to {ep}: seq={seq} time={ms} ms"), token);
                     break;
                 case TcpPinger.Status.Refused:
-                    UpdateLog($"Refused by {ep}: seq={seq} time={ms} ms (RST: host up, port closed)", token);
+                    UpdateLog((LocalizationService.Language == "zh-CN" ? $"{ep} 拒绝连接: seq={seq} time={ms} ms（RST：主机在线，端口关闭）" : $"Refused by {ep}: seq={seq} time={ms} ms (RST: host up, port closed)"), token);
                     break;
                 case TcpPinger.Status.Rejected:
-                    UpdateLog($"Rejected by {r.From}: seq={seq} ({r.Detail})", token);
+                    UpdateLog((LocalizationService.Language == "zh-CN" ? $"{r.From} 拒绝请求: seq={seq} ({r.Detail})" : $"Rejected by {r.From}: seq={seq} ({r.Detail})"), token);
                     break;
                 case TcpPinger.Status.Timeout:
                     // the timeout set, unless the system gave up sooner (Windows caps a single SYN's wait at ~3 s)
                     int waited = r.Ms + 50 < s.TimeoutMs ? (int)Math.Round(r.Ms / 100) * 100 : s.TimeoutMs;
-                    UpdateLog($"Timeout {ep}: seq={seq} (no answer in {PingSettings.Seconds(Math.Max(100, waited))}: dropped or filtered)", token);
+                    UpdateLog((LocalizationService.Language == "zh-CN" ? $"{ep} 超时: seq={seq}（{PingSettings.Seconds(Math.Max(100, waited))} 内无响应：丢弃或过滤）" : $"Timeout {ep}: seq={seq} (no answer in {PingSettings.Seconds(Math.Max(100, waited))}: dropped or filtered)"), token);
                     break;
                 case TcpPinger.Status.Unreachable:
                     UpdateLog(r.From is { } router
                         ? $"From {router}: seq={seq} {r.Detail} (to {ep})"
-                        : $"Unreachable {ep}: seq={seq} ({r.Detail})", token);
+                        : (LocalizationService.Language == "zh-CN" ? $"{ep} 不可达: seq={seq} ({r.Detail})" : $"Unreachable {ep}: seq={seq} ({r.Detail})"), token);
                     break;
                 case TcpPinger.Status.LocalError:
-                    UpdateLog($"Not sent: seq={seq} ({r.Detail})", token);
+                    UpdateLog((LocalizationService.Language == "zh-CN" ? $"未发送: seq={seq} ({r.Detail})" : $"Not sent: seq={seq} ({r.Detail})"), token);
                     break;
                 case TcpPinger.Status.Unsupported:
                     // no later probe can work (no IPv6 here): one clear error, not one per interval
                     _sent--;
-                    UpdateLog($"Error: can't connect to {addr}: {r.Detail}.", token);
+                    UpdateLog((LocalizationService.Language == "zh-CN" ? $"错误：无法连接 {addr}: {r.Detail}。" : $"Error: can't connect to {addr}: {r.Detail}."), token);
                     return;
                 default:
-                    UpdateLog($"Failed {ep}: seq={seq} ({r.Detail})", token);
+                    UpdateLog((LocalizationService.Language == "zh-CN" ? $"{ep} 失败: seq={seq} ({r.Detail})" : $"Failed {ep}: seq={seq} ({r.Detail})"), token);
                     break;
             }
 

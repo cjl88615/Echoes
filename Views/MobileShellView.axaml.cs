@@ -24,6 +24,9 @@ public partial class MobileShellView : UserControl
     public string? PageTitle { get => GetValue(PageTitleProperty); set => SetValue(PageTitleProperty, value); }
     public string? PageSubtitle { get => GetValue(PageSubtitleProperty); set => SetValue(PageSubtitleProperty, value); }
 
+    private void OnLanguageChanged()
+        => Dispatcher.UIThread.Post(UpdatePageHeader, DispatcherPriority.Background);
+
     private void UpdatePageHeader()
     {
         if (Nav?.SelectedItem is Controls.INavInfo nav)
@@ -42,10 +45,15 @@ public partial class MobileShellView : UserControl
         BackupHost.AttachedToVisualTree += (_, _) => { if (_vm is not null) ToolViews.Fill(BackupHost, "BACKUP", _vm); };
         Loaded += async (s, e) =>
         {
+            // Selection and resource bindings settle after construction. Refresh the
+            // initially selected page as well as later navigation/language changes.
+            UpdatePageHeader();
             if (DataContext is MainViewModel vm)
                 await vm.CheckForUpdatesIfStale();
         };
         AttachedToVisualTree += (_, _) => ApplySystemBars();
+        AttachedToVisualTree += (_, _) => LocalizationService.Changed += OnLanguageChanged;
+        DetachedFromVisualTree += (_, _) => LocalizationService.Changed -= OnLanguageChanged;
         ActualThemeVariantChanged += (_, _) => ApplySystemBars();
         AttachedToVisualTree += (_, _) =>
         {

@@ -28,7 +28,7 @@ namespace Echoes.Android;
 /// <para>Not LOCKED_BOOT_COMPLETED: that comes before the first unlock, while Echoes' data (credential-encrypted
 /// storage) can't be read yet — the profile would look unreadable.</para>
 /// </summary>
-[BroadcastReceiver(Name = "com.sinaxhpm.echoes.BootReceiver", Enabled = false, Exported = true, DirectBootAware = false)]
+[BroadcastReceiver(Name = "com.cjl88615.it.BootReceiver", Enabled = false, Exported = true, DirectBootAware = false)]
 [IntentFilter(new[] { Intent.ActionBootCompleted, Intent.ActionMyPackageReplaced })]
 public sealed class BootReceiver : BroadcastReceiver
 {
