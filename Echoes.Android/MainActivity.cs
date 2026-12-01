@@ -71,19 +71,36 @@ public class MainActivity : AvaloniaMainActivity
         var variant = app.ActualThemeVariant;
         if (!TryColor(app, "Bg.App", variant, out var page) || !TryColor(app, "Bg.Sidebar", variant, out var bar)) return;
         bool light = variant == Avalonia.Styling.ThemeVariant.Light;
+        var navigation = page;
+        // Android 6 / 7 cannot draw dark navigation icons. Keep a dark background there even in the light theme.
+        if (light && !OperatingSystem.IsAndroidVersionAtLeast(26))
+            navigation = TryColor(app, "Bg.App", Avalonia.Styling.ThemeVariant.Dark, out var darkPage)
+                ? darkPage : global::Android.Graphics.Color.Black;
         try
         {
             window.DecorView.SetBackgroundColor(page);
 #pragma warning disable CA1422   // no effect on Android 15+, where the app is drawn edge to edge (targetSdk 35+): there
                                  // Avalonia pads the content by the bars (TopLevel.AutoSafeAreaPadding) and they show it
             window.SetStatusBarColor(bar);
-            window.SetNavigationBarColor(page);
+            window.SetNavigationBarColor(navigation);
 #pragma warning restore CA1422
             if (OperatingSystem.IsAndroidVersionAtLeast(30) && window.InsetsController is { } controller)
             {
                 var looks = (int)(global::Android.Views.WindowInsetsControllerAppearance.LightStatusBars
                                   | global::Android.Views.WindowInsetsControllerAppearance.LightNavigationBars);
                 controller.SetSystemBarsAppearance(light ? looks : 0, looks);
+            }
+            else if (OperatingSystem.IsAndroidVersionAtLeast(23))
+            {
+                // Before WindowInsetsController (API 30), change just the appearance bits. Replacing all the flags
+                // would also undo Avalonia's layout / fullscreen settings and can move the content under the bars.
+#pragma warning disable CA1422
+                var looks = global::Android.Views.SystemUiFlags.LightStatusBar;
+                if (OperatingSystem.IsAndroidVersionAtLeast(26))
+                    looks |= global::Android.Views.SystemUiFlags.LightNavigationBar;
+                var current = window.DecorView.SystemUiFlags;
+                window.DecorView.SystemUiFlags = light ? current | looks : current & ~looks;
+#pragma warning restore CA1422
             }
         }
         catch (Exception ex) { Echoes.Helpers.CrashLog.Write("MainActivity.ApplySystemBars", ex); }

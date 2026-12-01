@@ -381,7 +381,7 @@
 						  PageTransition="{x:Null}">
 					<!-- Order MUST match the Nav ListBox above (Carousel is index-coupled to it). Each slot is an
 					     empty host that gets the tool named by its Nav item's Tag on first visit (ToolViews in
-					     MainView.axaml.cs) and keeps that view — and its state — for the rest of the session. -->
+					     ToolViews.cs) and keeps that view — and its state — for the rest of the session. -->
 					<Decorator/>	<!-- PING -->
 					<Decorator/>	<!-- DOCTOR -->
 					<Decorator/>	<!-- DNS -->

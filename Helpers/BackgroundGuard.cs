@@ -75,13 +75,15 @@ public static class BackgroundGuard
         }
     }
 
-    /// <summary>The app is in the foreground again (Android: MainActivity.OnStart): a start the OS refused while it was in
-    /// the background is made now, where it is allowed.</summary>
+    /// <summary>The app is in the foreground again (Android: MainActivity.OnStart): retry a refused start, or refresh an
+    /// existing service's requirements and notification without acquiring it again.</summary>
     public static void Reacquire()
     {
         lock (_lock)
         {
-            if (_jobs.Count > 0 && _failed) StartLocked();
+            if (_jobs.Count == 0) return;
+            if (_failed) StartLocked();
+            else UpdateLocked();   // also retries a Needs / Update call that failed while the service was running
         }
     }
 
@@ -107,7 +109,8 @@ public static class BackgroundGuard
         {
             if (_jobs.Count == 0) return;   // never let an unmatched release drive the count negative
             int at = _jobs.FindLastIndex(j => j.Reason == reason);
-            _jobs.RemoveAt(at >= 0 ? at : _jobs.Count - 1);
+            if (at < 0) return;   // a late / duplicate cleanup must not release another tool's guard
+            _jobs.RemoveAt(at);
             if (_jobs.Count == 0)
             {
                 _failed = false;
@@ -137,7 +140,7 @@ public static class BackgroundGuard
     {
         var needs = (Cpu: _jobs.Exists(j => j.Kind != GuardKind.Waits), Finite: _jobs.Exists(j => j.Kind == GuardKind.Finite));
         if (_needs == needs) return;
-        _needs = needs;
         _impl?.Needs(needs.Cpu, needs.Finite);
+        _needs = needs;   // only cache a state the platform accepted; a failed call must be retried
     }
 }

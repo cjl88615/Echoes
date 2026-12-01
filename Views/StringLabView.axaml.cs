@@ -10,7 +10,7 @@ namespace Echoes.Views;
 
 public partial class StringLabView : UserControl
 {
-    // No DataContext here: the shell assigns the shared view-model (ToolViews.Create in MainView.axaml.cs).
+    // No DataContext here: the shell assigns the shared view-model (ToolViews.Create in ToolViews.cs).
     // Setting one in the constructor built a throwaway VM and bound every control to it first.
     public StringLabView()
     {

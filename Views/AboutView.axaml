@@ -74,19 +74,13 @@
                 </StackPanel>
                 <Border Classes="divider"/>
                 <!-- details -->
-				<Grid ColumnDefinitions="Auto,*" RowDefinitions="Auto,Auto,Auto,Auto" RowSpacing="6">
+				<Grid ColumnDefinitions="Auto,*" RowDefinitions="Auto,Auto,Auto" RowSpacing="6">
 					<TextBlock Grid.Row="0" Classes="aboutKey" Text="{DynamicResource Loc.c78ffe19571018fb}"/>
 					<SelectableTextBlock Grid.Row="0" Grid.Column="1" Classes="aboutValue" Text="{Binding PlatformText}"/>
 					<TextBlock Grid.Row="1" Classes="aboutKey" Text="{DynamicResource Loc.1093115897879aa3}"/>
 					<SelectableTextBlock Grid.Row="1" Grid.Column="1" Classes="aboutValue" Text="{Binding RuntimeText}"/>
 					<TextBlock Grid.Row="2" Classes="aboutKey" Text="{DynamicResource Loc.7c32699ff595e13b}"/>
 					<SelectableTextBlock Grid.Row="2" Grid.Column="1" Classes="aboutValue" Text="{Binding UiText}"/>
-					<TextBlock Grid.Row="3" Classes="aboutKey" Text="{DynamicResource Loc.cec3a9b89b2e3913}" IsVisible="{Binding CanOpenDataFolder}"/>
-					<Grid Grid.Row="3" Grid.Column="1" ColumnDefinitions="*,Auto" IsVisible="{Binding CanOpenDataFolder}">
-						<SelectableTextBlock Classes="aboutValue" Text="{Binding DataFolder}" ToolTip.Tip="{Binding DataFolder}"/>
-						<Button Grid.Column="1" Classes="ghost" Content="{DynamicResource Loc.ed077f3d8125d60d}" Margin="8,0,0,0"
-								Command="{Binding OpenDataFolderInShellCommand}" ToolTip.Tip="{DynamicResource Loc.da0ae81d3ca5c20b}"/>
-					</Grid>
 				</Grid>
 
 				<Border Classes="divider"/>

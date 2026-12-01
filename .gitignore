@@ -381,3 +381,5 @@ FodyWeavers.xsd
 *.jks
 keystore.b64.txt
 
+# Local Python validation environment
+.venv-checks/
