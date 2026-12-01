@@ -28,12 +28,13 @@ jobs:
       - name: Tests (.NET 8)
         run: dotnet Echoes.Tests/bin/Release/net8.0/Echoes.Tests.dll
       - name: Tests (.NET 10)
-        env:
-          DOTNET_ROLL_FORWARD: LatestMajor
-        run: dotnet Echoes.Tests/bin/Release/net8.0/Echoes.Tests.dll
+        run: |
+          it_test_runtime="$(dotnet --list-runtimes | awk '$1 == "Microsoft.NETCore.App" && $2 ~ /^10\.[0-9]+\.[0-9]+$/ { print $2 }' | sort -V | tail -n 1)"
+          test -n "$it_test_runtime"
+          dotnet --fx-version "$it_test_runtime" --roll-forward Disable Echoes.Tests/bin/Release/net8.0/Echoes.Tests.dll
       # Keep the original privileged capture pass. Existing capability skips retain their reasons.
       - name: Tests as root (live capture)
-        run: sudo -E "$(command -v dotnet)" Echoes.Tests/bin/Release/net8.0/Echoes.Tests.dll
+        run: sudo -E env ECHOES_TESTS_LAN="$ECHOES_TESTS_LAN" "$(command -v dotnet)" Echoes.Tests/bin/Release/net8.0/Echoes.Tests.dll
       - name: Verify Android and localization contracts
         run: |
           python3 -m venv "$RUNNER_TEMP/it-checks"

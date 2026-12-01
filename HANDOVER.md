@@ -54,7 +54,7 @@
 | 新增 BackgroundGuard 回归 | 8 项包含在上述执行中，均通过 |
 | 真实 Avalonia UI / 语言 / 重启恢复 | 三个独立进程，124 PASS / 0 FAIL；源码哈希前后一致 |
 | 文档图片生成 | 四张 PNG 均由真实手机布局控件 + Skia 生成，并人工检查 |
-| 平台静态约束 | 94 项通过，原 34 个测试源与 MIT 完整性通过 |
+| 平台静态约束 | 95 项通过，原 34 个测试源与 MIT 完整性通过 |
 | 本地化静态检查 | 27 个 XAML、2,394 处资源引用、1,707 个键；通过 |
 | APK 辅助脚本测试 | 8 项通过 |
 | Markdown 本地链接及 diff 空白 | 通过 |
@@ -86,7 +86,7 @@ python3 tools/IT.UiChecks/run.py --screenshots docs/images
 - 默认分支可信构建只有三个签名 Secret 全部存在才签名；三项全部未设置则保留明确标注的 unsigned 产物，部分缺失则报错。
 - 使用已有 `IT_ANDROID_KEYSTORE`、`IT_ANDROID_KEYSTORE_PASSWORD`、`IT_ANDROID_KEY_ALIAS`，不更换发行身份。
 - Actions 产物包含 APK、实际包元数据、SHA256SUMS 与法律声明，保留 14 天；不会自动公开发布 Release。
-- 回归 CI 保留 .NET 8、.NET 10 和具备权限时的原 Linux capture / LAN 检查。
+- 回归 CI 保留 .NET 8、.NET 10 和具备权限时的原 Linux capture / LAN 检查。显式选择已安装的 10.x 运行时并禁止向更高主版本滚动；提权执行时显式传递原有 LAN 测试开关。
 
 ## 后续维护与回退
 

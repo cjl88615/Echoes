@@ -101,7 +101,9 @@ check("PR and nondefault branches cannot sign", "github.event_name != 'pull_requ
 check("APK manifest verified in CI", any("scripts/android_artifacts.py" in step.get("run", "") for step in android_job["steps"]))
 tests_job = workflow_data["tests.yml"]["jobs"]["tests"]
 check("live LAN tests remain enabled in CI", tests_job["env"].get("ECHOES_TESTS_LAN") == "1")
-check("privileged capture test retained", any('sudo -E "$(command -v dotnet)"' in step.get("run", "") for step in tests_job["steps"]))
+check("privileged capture and LAN tests retained", any('sudo -E env ECHOES_TESTS_LAN="$ECHOES_TESTS_LAN" "$(command -v dotnet)"' in step.get("run", "") for step in tests_job["steps"]))
+net10 = next(step for step in tests_job["steps"] if step.get("name") == "Tests (.NET 10)")
+check("NET 10 test host cannot roll to a newer major", '--fx-version "$it_test_runtime" --roll-forward Disable' in net10.get("run", "") and '/^10\\.' in net10.get("run", ""))
 check("private UI profiles excluded from artifacts", any("!tools/IT.UiChecks/evidence/**/isolated-profile*/**" in step.get("with", {}).get("path", "") for step in tests_job["steps"]))
 
 # A source ZIP has no Git metadata; checks above remain complete without it.
