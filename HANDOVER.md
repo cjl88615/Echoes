@@ -95,3 +95,16 @@ python3 tools/IT.UiChecks/run.py --screenshots docs/images
 回退使用对应提交的 `git revert`，保留公开历史。源码回退不会恢复手机已删除的私有数据；APK 覆盖升级仍须保持签名并增加 version code。
 
 本轮没有变更用户服务器、数据库或其他生产服务，也没有上传 APK 到第三方扫描服务。
+
+## 2026-12-02 主分支合并与发行验收
+
+- 经所有者明确授权，PR [#1](https://github.com/cjl88615/Echoes/pull/1) 已合并到 `master`。合并前主分支为 `b2c5b87c6edfc9b4a8c3ebcfad41cc0c68aa3f74`，优化分支为 `c2e6fa024e697271fdf57ea7549722e86bb85694`，合并提交为 `ecfc9fe8ce763e00ad709b84f8d1fad2851abf57`；已读回 PR merged 状态、主分支 SHA、双父提交及与已审查优化分支完全相同的 Git tree。
+- 合并前完整源码已在 NAS 做可读归档、SHA-256 和成员核验，并登记 `BKP-IT-MERGE-20261202-002116`。维护端回执为 `IT-Android/evidence/merge-20261202-backup.json`；未更换发行签名身份。
+- 独立本地复验：真实 Avalonia UI/语言持久化 124 PASS / 0 FAIL，三个进程；BackgroundGuard 8 项、APK 脚本 8 项和平台静态 95 项均通过；原 34 个测试源与合并前基线逐字节一致。隔离测试配置和测试密钥已清理，报告保留在候选副本的 `evidence/merge-preflight/`。
+- 合并后主分支自动触发 [Actions 46690282683](https://github.com/cjl88615/Echoes/actions/runs/46690282683)：`regression / tests` 与 `android` 均 SUCCESS。完整 APK 已在云端生成并使用既有发行身份签名，不再仅是 Android C# 编译通过或 PR 的 unsigned 产物。
+- 已下载该精确合并提交的真实产物，核对云端归档 digest、APK SHA-256、ZIP CRC、包元数据、v1/v2/v3 签名及 16 KiB ZIP 对齐。交付文件 `IT-1.0.1.apk` 为 **66,479,357 bytes**，SHA-256 为 `53ab2263fe757ccc7edbb7acd473a25ce35ba241cdc7d6d75259a17eb6ce53d5`。
+- APK 读回：名称 IT，包名 `com.cjl88615.it`，版本 `1.0.1` / code `2`，minSdk 23 / targetSdk 36，包含 ARM64 + ARMv7。发行证书 SHA-256 `ef1ad876ee82efc7b6f6afb7a887d79359a1ada002d88e8ce6fbcbffb00940d6` 与原 IT 1.0.0 完全一致，满足覆盖升级的包名、签名和版本码条件；**没有把这项元数据验收冒称为真机安装成功**。
+- 上文另一环境的接口枚举失败与打包限制作为历史观察保留，不覆盖、不改写；本次实际云端成功结果与本地独立检查另行记录。真实 Android 启动、覆盖安装、触摸/IME、系统栏、锁屏和开机广播，以及 16 KiB 设备/native ELF 兼容性仍未做真机验收。
+- 维护端当前产物留底为 `Hermes31/Outputs/IT-Android/1.0.1/`，交付按大文件规则另存 `Hermes31/Exports/IT-Android/`；不在源码中保存临时下载通行链接。未创建公开 GitHub Release。
+- 回滚此次合并使用 `git revert -m 1 ecfc9fe8ce763e00ad709b84f8d1fad2851abf57`，不重写历史。若手机已装 code2，回滚产品须以同签名和更高 version code 重新打包；源码回退不会还原或删除手机用户数据。
+- 本节是验收后的文档补记，不改变上述已构建产品源码；后续维护以实际最新提交、交接书及精确提交的构建记录为准。
