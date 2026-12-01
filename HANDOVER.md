@@ -1,76 +1,97 @@
 # IT Android 项目交接
 
-## 目标与不可改边界
+## 当前维护版本
 
-- 维护仓库：`https://github.com/cjl88615/Echoes`，默认分支 `master`。产品只交付 Android，名称 **IT**，提供可持久化的简体中文 / English 选择，首次默认中文。
-- 独立包名 `com.cjl88615.it`，显示版本 `1.0.0`，version code `1`；minSdk 23 / targetSdk 36。保留 ARM64 与 ARM 设备配置，实际 APK 的架构须从成品读取，不以命令中的 `-r` 推断。
-- 保留网络诊断、Ping / TCP Ping、原 Android 后台服务与原测试目的。禁止用硬编码、删除断言或新增跳过规则制造通过。
-- 原 MIT LICENSE 必须按字节保留，第三方声明随应用和安装包附带；去除产品界面、联系方式、宣传和旧更新链接中的上游品牌，不删除法律归属、不重写 Git 历史。内部 Echoes namespace / assembly / avares URI 为资源兼容保留。
+- 仓库：<https://github.com/cjl88615/Echoes>，默认分支 `master`。
+- 唯一交付平台：Android。产品名 **IT**，首次默认简体中文，可即时切换 English 并持久保存。
+- 包名 `com.cjl88615.it`；版本 **1.0.1**；version code **2**；最低 API **23**、目标 API **36**。
+- 发行 ABI：`arm64-v8a` 和 `armeabi-v7a`。实际 APK 必须由产物检查读取，不能根据 `-r` 或目录名推断。
+- 本轮基线：`b2c5b87c6edfc9b4a8c3ebcfad41cc0c68aa3f74`。该基线已包含 Android-only、IT 品牌和双语定制；本轮在其上优化，不重置为上游项目。
 
-## 入口、代码与依赖
+## 不能破坏的边界
 
-- 唯一产品：`Echoes.Android/Echoes.Android.csproj`，.NET 10 Android / Avalonia 12.1.4；WebView 12.1.1、MVVM Toolkit 8.4.2、DnsClient 1.8.0、SSH.NET 2026.0.0。
-- 启动：`Echoes.Android/Application.cs`、`MainActivity.cs`；后台：`KeepAliveService.cs`、`BootReceiver.cs`；Android 清单：`Properties/AndroidManifest.xml`。
-- 共享 UI：`App.axaml*`、`Views/`、`ViewModels/`；网络和配置引擎：`Helpers/`。`Echoes.csproj` 仅为 net8.0 共享测试库，不能发布桌面产品；`Echoes.Tests/` 保留原 34 个 C# 测试文件。
-- 本地化：`Assets/Localization/ui.json` 的 1707 个双语键、`Helpers/LocalizationService.cs`、`ViewModels/MainViewModel.Language.cs` 和 `PingViewModel.Language.cs`。启动创建界面前应用语言；关于页切换更新现有 DynamicResource，不重建 ViewModel 或清空输入。
-- `app.language` 通过原 ProfileService 保存并同步 Flush。原始网络结果、服务器返回、用户输入、历史协议日志不作全局翻译。其他高级工具的部分动态状态仍可能为英文。
-- IT 图标为 Android 原生 vector/adaptive icon；原许可和第三方声明可在“关于 → 开源许可”中离线展开。
-- 更新、源码和问题反馈仅指向本 fork；更新结果的 HTTPS GitHub URL 受本 fork releases 路径限制。尚未创建公开 Release，不以此宣称更新服务已有新版本。
+- 保持独立包名、已有发行签名和升级版本序列。不生成替代发行密钥，不把密钥、密码或用户配置提交源码。
+- 原 MIT LICENSE 按字节保留；SHA-256：`b831c393162245ddff41c2ccd389a6a47cf60cdcaf40600a7ba2a1d9124d2bf4`。离线许可与第三方声明继续随应用和产物交付。
+- 保留原 34 个测试源文件及其断言、主动 LAN 测试条件和能力检查；新增测试覆盖实际修复。
+- 保留内部 `Echoes` 程序集、namespace、`avares://Echoes/...` 和既有配置/备份格式。
+- 只交付 Android，并不要求删除网络引擎为 Linux 回归测试所需的宿主适配。共享测试库不可打包或发布成桌面产品。
 
-## 本次改动
+## 本轮改动
 
-1. 删除桌面、iOS、Apple/Windows 打包入口与发布工作流；清理上游商店文案、宣传素材和旧品牌图标。共享核心仍用于 Android 与回归测试。
-2. 设置 IT 名称、独立包身份、通知标题、手机页头和关于页品牌。
-3. 接入中英资源、原位切换及跨进程持久化，补齐静态中文；修复首次打开 Ping 时页头为空的问题。
-4. 增加真实 Avalonia headless 检查、静态本地化/平台保护检查、稳定发行签名脚本与 Android-only Actions。
-5. 重写 README、隐私说明与本交接书。应用没有本项目运营的账号/分析/广告/远程崩溃收集服务；用户自行启动的诊断及配置的第三方服务仍会联网。
+### 安卓结构与资源
 
-## 构建、签名与持续集成
+- 删除无产品入口的桌面 MainWindow、MainView、桌面多标签控件和工具启动器目录。
+- 从桌面文件中完整提取手机仍使用的按需加载路由到 `Views/ToolViews.cs`；保留 22 个导航入口、23 个工具、输入和运行状态保持、窄屏滚动及接口刷新缓存。
+- 删除 App 的桌面生命周期、托盘启动钩子与关于页的桌面文件夹入口；Android 的启动、后台持久化与单视图生命周期保持。
+- 删除七个无使用者的桌面图标/宣传素材。六个素材原本就被构建排除，因此源码减少不能等同于 APK 减少同样大小。
+- 移出历史生成的 UI 证据文件；以后由忽略目录和 Actions 产物保存，Git 历史仍可追溯。
 
-需要 .NET 10 SDK、Android workload、JDK 21、Android SDK 36；测试另需 .NET 8 runtime 与 Python3/PyYAML。
+### 实际运行修复
 
-```sh
-dotnet workload install android
-dotnet build Echoes.Android/Echoes.Android.csproj -c Release -f net10.0-android -r android-arm64 -p:AndroidPackageFormats=apk -p:AndroidBuildApplicationPackage=true -p:EmbedAssembliesIntoApk=true
-```
+- `BootReceiver` 使用独立的开机交接保活原因，避免完成交接时误释放运行监控的 CPU 要求。
+- `BackgroundGuard.Release` 的不匹配/重复释放不再移除其他工具的任务。
+- 保活需求只在平台接受后缓存；前台恢复会重试失败的需求/通知更新，而不会重复启动已有服务。
+- Android API 23–29 补齐浅色系统栏图标，保留已有系统 UI 位；API 23–25 的导航栏保持可读的深色背景。
+- `LocalizationService` 使用 Avalonia `ResourceDictionary.SetItems` 一次更新整套语言资源，避免 1,707 次全树资源通知。直接键查找、主题资源、输入、ViewModel 与语言变更事件顺序保持。
 
-- Linux 中文路径必须用 `LANG=C.UTF-8 LC_ALL=C.UTF-8`；本次曾真实遇到 Java/D8 的 `InvalidPathException`，环境为 C 时 `sun.jnu.encoding` 为 ASCII。修正区域设置后需继续验证打包，不把更换 JDK 本身说成根因修复。
-- CIFS/noexec 工作区的 `BaseIntermediateOutputPath` 应指向本机可执行构建缓存，源码和最终 APK 仍留工作区。
-- `.github/workflows/android.yml` 在可信 push/手动运行时先复用 `tests.yml`，再构建并签名；PR 只产未签名包，不传递签名秘密。自动产物不等于自动公开发布 Release。
-- `scripts/sign_apk.py` 做 zipalign、v1/v2/v3 签名、apksigner 验证、SHA-256。v1 用于兼容 Android 6；密码通过环境变量，不出现在命令行值中。
-- 仓库 Secrets 名称：`IT_ANDROID_KEYSTORE`、`IT_ANDROID_KEYSTORE_PASSWORD`、`IT_ANDROID_KEY_ALIAS`。本机发行身份仅在受保护的 `/root/.hermes/credentials/it_android_signing/`；禁止把该目录内容、私钥、密码或 UI 隔离配置提交/上传为证据。
-- UI 证据上传显式排除 `isolated-profile`。以后的升级须保持同一发行密钥，并增加 version code；密钥遗失不能通过换钥覆盖原安装。
+### 工程、构建与文档
 
-## 已执行验证与证据边界
+- `global.json` 固定 SDK 10.0.404 的同功能带补丁选择；`Directory.Packages.props` 集中现有依赖版本，没有借机升级 NuGet 包。
+- 解决方案包含 Android 产品与共享回归项目。
+- 平台/本地化检查支持浅克隆，使用已记录的法律、测试源和手机导航基线，不再要求所有 Helpers 永远字节不变。
+- 新 APK 检查读取真实包名、应用名、版本、SDK、ABI 和 ZIP CRC，生成动态文件名、`build-info.json` 与 `SHA256SUMS`。
+- 发行签名保留 v1/v2/v3，改为 16 KiB ZIP 对齐并再次核验；该检查不等于所有 native ELF 或 16 KiB 设备已验收。
+- README 增加四张真实共享 UI 渲染图；完整使用与开发说明位于 `docs/`。图片不是 Android 真机截图，不包含伪造的探测结果。
 
-- 共享回归最终复跑：734 项，Errors 0 / Failed 0 / Skipped 2；两个局域网扫描按原规则未设置 `ECHOES_TESTS_LAN=1` 而跳过，实过 732 项。CI 保留原主动局域网与 root capture 检查，不替换断言。
-- 真实 Avalonia headless：124 PASS / 0 FAIL，三个独立进程；覆盖 23 个工具和关于页、嵌入资源、中英切换、原输入/VM 保留、中文默认与英文/中文重启恢复、页头及离线法律声明。源码哈希前后相同。
-- 平台静态：229 项 PASS；原 34 个测试源文件、网络/shared helper（品牌 AppInfo 除外）及 MIT 与基线一致；权限与 SDK 级别保持。
-- 本地化静态：29 个 XAML、2410 处引用、1707 键；2254 处引用有独立中文值，156 处保留技术名/单位/示例或符号。二轮补译 646 条不是全部中文总数，不能据此认定其他键缺失。
-- 补充只读复核已完成；采纳 API23 签名兼容和设备/字体验收边界。复核未读取源码，其风险提示不等同于发现实际缺陷。
-- 云端实跑已完成：源码 `737850b4d4e55c5044dd0ccfa843ceb8faebc3d6` 的 [GitHub Actions 46668123176](https://github.com/cjl88615/Echoes/actions/runs/46668123176) 中 regression/tests 和 Android 两个 job 均 SUCCESS；已下载真实签名产物，独立校验包名、IT 名称、API23/36、ARM64+ARMv7、v1/v2/v3 和与本机相同的发行证书。云端 APK SHA-256 为 `b8fd7ce4a0809418cdd705e2346b0ba649dffe4f2e386366edffdf60ebedec6a`。不同构建环境的 APK 字节不要求相同；本地与云端产品代码一致，发行身份一致。
-- APK Release 本机构建成功（exit 0），生成并检查通用 ARM64 + ARMv7 包；发行签名验证通过，包含 v1/v2/v3，ZIP 全条目 CRC 校验通过。交付产物 `IT-1.0.0.apk` 为 67,097,877 bytes，SHA-256 `0383985a12151530fdf49778a6f0dc59820ded56bee7c7be3139b91d77e70aa3`；另已读回 GitHub 的完整 737 文件 tree 及九项关键文件。
-- **没有 Android 真机或模拟器运行记录**：本机无已连接 adb 设备，亦无 KVM。共享控件检查不代表安卓字体、窄屏触摸、IME、后台保活与每个联网工具已实机通过。原 Android 平台 API 分析警告继续保留，不能据此承诺所有高级功能可用。
+## 本地验证记录（2026-12-01）
 
-复验入口：
+以下是本轮真实执行的结果，不继承旧交接书的通过数字：
+
+| 检查 | 结果 |
+| --- | --- |
+| 共享 C# Release 编译 | 成功，0 警告 / 0 错误 |
+| 全部共享测试 | 742 项：710 通过、2 失败、30 按既有条件跳过；Errors 0 |
+| 新增 BackgroundGuard 回归 | 8 项包含在上述执行中，均通过 |
+| 真实 Avalonia UI / 语言 / 重启恢复 | 三个独立进程，124 PASS / 0 FAIL；源码哈希前后一致 |
+| 文档图片生成 | 四张 PNG 均由真实手机布局控件 + Skia 生成，并人工检查 |
+| 平台静态约束 | 95 项通过，原 34 个测试源与 MIT 完整性通过 |
+| 本地化静态检查 | 27 个 XAML、2,394 处资源引用、1,707 个键；通过 |
+| APK 辅助脚本测试 | 8 项通过 |
+| Markdown 本地链接及 diff 空白 | 通过 |
+| Android C# 编译 | 成功生成 Android Echoes.dll；既有平台 API / XML 注释警告保留 |
+| 本机完整 APK 打包 | 未完成：沙箱禁止 MSBuild task host 所需的 Unix socket，触发 MSB4216 / MSB4027 |
+
+两个共享测试失败均为 `NetIfaceLiveTests` 的本机接口枚举断言。使用相同运行时对**未修改的基线提交**执行同类测试，复现相同两处失败；测试源和 `Helpers/NetIface.cs` 哈希一致。另一个不依赖本项目的最小 .NET 程序调用 `NetworkInterface.GetAllNetworkInterfaces()`，直接得到 `NetworkInformationException: Operation not permitted`，确认当前执行环境拒绝接口枚举。未新增跳过规则或删改断言。
+
+完整 APK 验证交给仓库 [Android Actions](https://github.com/cjl88615/Echoes/actions/workflows/android.yml)；判断云端结果时请核对相应提交/PR的运行记录。仅有本地 C# 编译或静态检查，不代表 APK 已生成。
+
+本轮没有 Android 真机/模拟器验收。共享控件检查不证明原生系统栏、触摸、IME、锁屏监控、开机广播或各网络功能已通过真机测试。
+
+## 复验入口
 
 ```sh
 dotnet build Echoes.Tests/Echoes.Tests.csproj -c Release
 dotnet Echoes.Tests/bin/Release/net8.0/Echoes.Tests.dll
 python3 scripts/test_localization.py
 python3 Echoes.Android/tools/verify_platform.py
-python3 tools/IT.UiChecks/run.py
+python3 -m unittest discover -s scripts/tests -v
+python3 tools/IT.UiChecks/run.py --screenshots docs/images
 ```
 
-## 恢复与后续
+静态平台检查需要 PyYAML；UI 检查需要 Linux 网络命名空间权限，不能静默取消网络隔离。临时配置目录 `isolated-profile*` 不提交、不上传。完整命令与环境说明见 [开发指南](docs/DEVELOPMENT.md)。
 
-- 改动前准确基线：`df067c488bf7e329bf1381ceef1b4d1ab6dba2c7`；原 LICENSE SHA-256：`b831c393162245ddff41c2ccd389a6a47cf60cdcaf40600a7ba2a1d9124d2bf4`。
-- 基线源码已单独归档并核验，备份回执登记号 `BKP-IT-20261201-220831`。完整恢复位置由维护端的 `IT-Android/evidence/backup-receipt.json` 提供，不含在公开源码中。
-- 发行签名身份另已做认证加密恢复包并登记 `BKP-IT-SIGN-20261201-223115`，回执为维护端 `IT-Android/evidence/signing-backup-receipt.json`。明文密钥未落 NAS；解密钥仍仅在维护机受保护目录，不宣称已完成独立离线托管。
-- 回退用 `git revert <IT 定制提交>`，再跑上述检查；不 reset/rebase 公开历史。新包不会覆盖旧包；卸载/清除数据会删除本应用配置，源码回退不恢复手机私有数据。
-- 本次没有部署服务器、数据库迁移或生产服务重启。后续优先在真实 Android 上检查启动、两种语言、字体、Ping/TCP Ping、后台与重启恢复，再扩大高级功能验收。
-- 每次改动须同步更新本文件、README、版本与实际测试结果；产品品牌清理不得越过开源许可边界。
+## 发行与持续集成
 
-## 变更记录
+- PR 或非默认分支手动构建只提供 unsigned APK，不能直接安装；不读取发行签名步骤的 Secret。
+- 默认分支可信构建只有三个签名 Secret 全部存在才签名；三项全部未设置则保留明确标注的 unsigned 产物，部分缺失则报错。
+- 使用已有 `IT_ANDROID_KEYSTORE`、`IT_ANDROID_KEYSTORE_PASSWORD`、`IT_ANDROID_KEY_ALIAS`，不更换发行身份。
+- Actions 产物包含 APK、实际包元数据、SHA256SUMS 与法律声明，保留 14 天；不会自动公开发布 Release。
+- 回归 CI 保留 .NET 8、.NET 10 和具备权限时的原 Linux capture / LAN 检查。显式选择已安装的 10.x 运行时并禁止向更高主版本滚动；提权执行时显式传递原有 LAN 测试开关。
 
-- 2026-12-01：Android-only / IT / 中英选择集成，修复首次 Ping 页头，补充法律声明、验证工具及受保护发行签名配置；本地与云端构建、签名、远端源码读回已完成。最终补记只更新本交接书，不改产品源码，沿用以上已通过的源码版本与实际 APK 证据。真机运行仍未验，不等同于所有手机已验收。
+## 后续维护与回退
+
+优先在 Android 6–10 与较新 Android 设备检查浅色系统栏、语言切换、启动/停止多个后台任务、锁屏和开机恢复；再确认现有签名的覆盖升级与备份恢复。
+
+回退使用对应提交的 `git revert`，保留公开历史。源码回退不会恢复手机已删除的私有数据；APK 覆盖升级仍须保持签名并增加 version code。
+
+本轮没有变更用户服务器、数据库或其他生产服务，也没有上传 APK 到第三方扫描服务。

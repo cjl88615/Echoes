@@ -22,6 +22,7 @@ internal static class Program
     static void Check(string name, bool ok, object? detail = null)
     {
         Results.Add(new { name, status = ok ? "PASS" : "FAIL", detail });
+        Console.WriteLine($"{(ok ? "PASS" : "FAIL")} {name}");
         if (!ok) Failed++;
     }
     static void Pump() => Dispatcher.UIThread.RunJobs();
@@ -35,15 +36,26 @@ internal static class Program
         TabItem t => t.Header as string, _ => null };
     static int Main(string[] args)
     {
-        if (args.Length != 3) { Console.Error.WriteLine("Usage: IT.UiChecks <fresh|restore-en|restore-zh> <isolated-data-dir> <result.json>"); return 2; }
+        if (args.Length != 3 || args[0] is not ("fresh" or "restore-en" or "restore-zh" or "screenshots"))
+        {
+            Console.Error.WriteLine("Usage: IT.UiChecks <fresh|restore-en|restore-zh|screenshots> <isolated-data-dir> <result.json|image-dir>");
+            return 2;
+        }
         // Must precede first ProfileService/LocalizationService access, including App initialization.
         AppStorage.TestDir = Path.GetFullPath(args[1]);
         Directory.CreateDirectory(AppStorage.TestDir);
         try
         {
-            AppBuilder.Configure<ResourceOnlyApp>().UseHeadless(new AvaloniaHeadlessPlatformOptions()).SetupWithoutStarting();
+            var builder = AppBuilder.Configure<ResourceOnlyApp>();
+            Console.WriteLine("Initializing Avalonia for " + args[0]);
+            if (args[0] == "screenshots") builder = builder.UseSkia().WithInterFont();
+            builder.UseHeadless(new AvaloniaHeadlessPlatformOptions
+            {
+                UseHeadlessDrawing = args[0] != "screenshots"
+            }).SetupWithoutStarting();
             AppPlatform.IsMobile = true;
             LocalizationService.ApplySaved();
+            if (args[0] == "screenshots") return CaptureScreenshots(args[2]);
             using (var stream = AssetLoader.Open(new Uri("avares://Echoes/Assets/Localization/ui.json")))
                 Resources = JsonSerializer.Deserialize<Dictionary<string, Dictionary<string, string>>>(stream)!;
             Check("embedded-catalog-nonempty", Resources.Count > 0);
@@ -78,6 +90,7 @@ internal static class Program
                 var views = new List<(string tag, Control view)>();
                 for (int i = 0; i < nav.ItemCount; i++)
                 {
+                    Console.WriteLine("Opening page " + ((ListBoxItem)nav.Items[i]!).Tag);
                     nav.SelectedIndex = i; Pump();
                     string tag = ((ListBoxItem)nav.Items[i]!).Tag!.ToString()!;
                     if (tag == "DATA")
@@ -100,12 +113,16 @@ internal static class Program
                     Check("header-" + tag, shell.PageTitle == ((INavInfo)nav.Items[i]!).Title && !string.IsNullOrWhiteSpace(shell.PageTitle), shell.PageTitle);
                 }
                 views.Add(("ABOUT", about));
+                Console.WriteLine("Selecting diagnostic page for language checks");
                 nav.SelectedIndex = 1; Pump();
+                Console.WriteLine("Collecting localized controls");
                 string? zhTitle = shell.PageTitle;
                 var samples = views.Select(v => (v.tag, controls: Tree(v.view).Select(c => (control: c, text: Label(c))).Where(x => x.text != null).ToArray())).ToArray();
                 var navZh = nav.Items.Cast<INavInfo>().Select(n => n.Title).ToArray();
                 // Exercise the actual About button command binding rather than a substitute selector.
+                Console.WriteLine("Switching to English");
                 Tree(about).OfType<Button>().Single(b => Equals(b.Content, "English")).Command!.Execute(null); Pump();
+                Console.WriteLine("English resources applied");
                 CheckResources("en");
                 Check("language-en", LocalizationService.Language == "en" && vm.SelectedLanguageLabel == "English");
                 Check("header-live-en", shell.PageTitle != zhTitle, new { zhTitle, en = shell.PageTitle });
@@ -135,11 +152,52 @@ internal static class Program
             Check("profile-language-durable", profile.Contains("app.language") && profile.Contains(LocalizationService.Language), LocalizationService.Language);
             window.Close();
         }
-        catch (Exception ex) { Check("unhandled", false, ex.ToString()); }
+        catch (Exception ex)
+        {
+            if (args[0] == "screenshots") { Console.Error.WriteLine(ex); return 1; }
+            Check("unhandled", false, ex.ToString());
+        }
         var report = new { phase = args[0], pid = Environment.ProcessId, passed = Results.Count - Failed, failed = Failed, total = Results.Count, results = Results, limits = "Headless Linux: not Android device/font/touch acceptance; network namespace isolated; App startup services skipped; updater state held Checking." };
         Directory.CreateDirectory(Path.GetDirectoryName(Path.GetFullPath(args[2]))!);
         File.WriteAllText(args[2], JsonSerializer.Serialize(report, new JsonSerializerOptions { WriteIndented = true }));
         Console.WriteLine(JsonSerializer.Serialize(new { report.phase, report.pid, report.passed, report.failed, report.total }));
         return Failed == 0 ? 0 : 1;
+    }
+
+    // Documentation images use the real compiled mobile UI. No tool is started, no result is fabricated,
+    // and run.py applies the same network isolation and disposable profile as the regression phases.
+    static int CaptureScreenshots(string outputDirectory)
+    {
+        Directory.CreateDirectory(outputDirectory);
+        LocalizationService.Select("zh-CN");
+        var vm = new MainViewModel { UpdateState = UpdateCheckState.Checking };
+        vm.PingVM.TargetHost = "example.com";
+        var shell = new MobileShellView { DataContext = vm };
+        var window = new Window { Width = 430, Height = 930, Content = shell };
+        window.Show();
+        Pump();
+        var nav = shell.FindControl<ListBox>("Nav")!;
+        var split = shell.FindControl<SplitView>("Split")!;
+
+        Save("ping-zh.png");
+        split.IsPaneOpen = true;
+        Save("home-zh.png");
+        split.IsPaneOpen = false;
+        nav.SelectedIndex = Enumerable.Range(0, nav.ItemCount)
+            .Single(i => Equals(((ListBoxItem)nav.Items[i]!).Tag, "MONITOR"));
+        Save("monitor-zh.png");
+        vm.IsAboutOpen = true;
+        Save("settings-zh.png");
+        window.Close();
+        Console.WriteLine("Captured 4 mobile UI images; no Android device or network tool was run.");
+        return 0;
+
+        void Save(string name)
+        {
+            Pump();
+            using var frame = window.CaptureRenderedFrame()
+                ?? throw new InvalidOperationException("The Skia renderer did not produce a frame.");
+            frame.Save(Path.Combine(outputDirectory, name), Avalonia.Media.Imaging.PngBitmapEncoderOptions.Default);
+        }
     }
 }

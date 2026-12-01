@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.cjl88615.it" android:versionCode="1" android:versionName="1.0.0">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.cjl88615.it" android:versionCode="2" android:versionName="1.0.1">
 	<!-- targetSdk 36: what Google Play asks of new apps and updates since 2026-08-31. -->
 	<uses-sdk android:minSdkVersion="23" android:targetSdkVersion="36" />
 	<uses-permission android:name="android.permission.INTERNET" />

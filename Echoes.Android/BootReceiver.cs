@@ -33,6 +33,9 @@ namespace Echoes.Android;
 public sealed class BootReceiver : BroadcastReceiver
 {
     internal const string LogTag = "Echoes";
+    // A separate lease from the Monitor's Ticks lease. Sharing its reason would make the handoff's Release remove the
+    // monitor's newer lease, leaving only this Waits lease and dropping its CPU wake lock after a boot start.
+    private const string BackgroundReason = "Starting monitoring";
 
     public override void OnReceive(Context? context, Intent? intent)
     {
@@ -48,7 +51,7 @@ public sealed class BootReceiver : BroadcastReceiver
             }
             Log.Info(LogTag, "Boot start: " + action);
             // Now, inside the broadcast, while a foreground service may still be started from the background.
-            BackgroundGuard.Acquire(MonitorViewModel.BackgroundReason);
+            BackgroundGuard.Acquire(BackgroundReason);
             _ = Dispatcher.UIThread.InvokeAsync(StartMonitoringAsync);
         }
         catch (Exception ex)
@@ -80,7 +83,7 @@ public sealed class BootReceiver : BroadcastReceiver
         }
         finally
         {
-            BackgroundGuard.Release(MonitorViewModel.BackgroundReason);   // the running Monitor holds its own
+            BackgroundGuard.Release(BackgroundReason);   // the running Monitor holds its own Ticks lease
         }
     }
 }

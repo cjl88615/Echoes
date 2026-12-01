@@ -1,8 +1,9 @@
 """Read-only offline acceptance. Run: python3 scripts/test_localization.py"""
 from pathlib import Path
-import json,re,subprocess,hashlib,xml.etree.ElementTree as ET
+import json,re,hashlib,xml.etree.ElementTree as ET
 R=Path(__file__).resolve().parents[1]
 resources=json.loads((R/'Assets/Localization/ui.json').read_text())
+baseline=json.loads((R/'Echoes.Android/tools/platform-baseline.json').read_text())
 refs=[]; files=[]
 for p in sorted((R/'Views').rglob('*.axaml')):
  ET.fromstring(p.read_text()); files.append(str(p.relative_to(R)))
@@ -11,13 +12,12 @@ assert all(k in resources for _,k in refs)
 assert all(set(v)=={'en','zh-CN'} and all(isinstance(s,str) and s for s in v.values()) for v in resources.values())
 for k,v in resources.items():
  assert re.findall(r'\{\d+[^}]*\}',v['en']) == re.findall(r'\{\d+[^}]*\}',v['zh-CN']),k
-assert (R/'LICENSE').read_bytes()==subprocess.check_output(['git','show','df067c488bf7e329bf1381ceef1b4d1ab6dba2c7:LICENSE'],cwd=R)
+assert hashlib.sha256((R/'LICENSE').read_bytes()).hexdigest()==baseline['license_sha256']
 assert (R/'LICENSE').read_bytes()==(R/'Assets/Localization/LICENSE.txt').read_bytes()
 # Navigation identities and lazy hosts are session invariants, never translated.
 shell=(R/'Views/MobileShellView.axaml').read_text()
-base=subprocess.check_output(['git','show','df067c488bf7e329bf1381ceef1b4d1ab6dba2c7:Views/MobileShellView.axaml'],cwd=R).decode()
-assert re.findall(r'<ctl:NavListItem Tag="([^"]+)"',shell)==re.findall(r'<ctl:NavListItem Tag="([^"]+)"',base)
-assert shell.count('<Decorator')==base.count('<Decorator')
+assert re.findall(r'<ctl:NavListItem Tag="([^"]+)"',shell)==baseline['navigation_tags']
+assert shell.count('<Decorator')==baseline['lazy_hosts']
 for p in ['ViewModels/MainWindowViewModel.cs','ViewModels/MainViewModel.About.cs']:
  assert 'SinaXhpm/Echoes' not in (R/p).read_text()
 assert '/cjl88615/Echoes/releases/' in (R/'ViewModels/MainWindowViewModel.cs').read_text()

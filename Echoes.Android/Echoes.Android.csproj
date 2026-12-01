@@ -15,11 +15,11 @@
     <ApplicationId>com.cjl88615.it</ApplicationId>
     <ApplicationTitle>IT</ApplicationTitle>
     <!-- New package identity: independent version sequence. -->
-    <ApplicationVersion>1</ApplicationVersion>
-    <ApplicationDisplayVersion>1.0.0</ApplicationDisplayVersion>
+    <ApplicationVersion>2</ApplicationVersion>
+    <ApplicationDisplayVersion>1.0.1</ApplicationDisplayVersion>
     <!-- Assembly version follows the Android display version. -->
     <Version>$(ApplicationDisplayVersion)</Version>
-    <AndroidPackageFormat>apk</AndroidPackageFormat>
+    <AndroidPackageFormats>apk</AndroidPackageFormats>
     <!-- Ship only real-device ABIs; x86/x86_64 are emulator-only and roughly double the native payload. -->
     <RuntimeIdentifiers>android-arm64;android-arm</RuntimeIdentifiers>
   </PropertyGroup>
@@ -30,14 +30,14 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Avalonia" Version="12.1.4" />
-    <PackageReference Include="Avalonia.Android" Version="12.1.4" />
-    <PackageReference Include="Avalonia.Themes.Fluent" Version="12.1.4" />
-    <PackageReference Include="Avalonia.Fonts.Inter" Version="12.1.4" />
-    <PackageReference Include="Avalonia.Controls.WebView" Version="12.1.1" />
-    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
-    <PackageReference Include="DnsClient" Version="1.8.0" />
-    <PackageReference Include="SSH.NET" Version="2026.0.0" />
+    <PackageReference Include="Avalonia" />
+    <PackageReference Include="Avalonia.Android" />
+    <PackageReference Include="Avalonia.Themes.Fluent" />
+    <PackageReference Include="Avalonia.Fonts.Inter" />
+    <PackageReference Include="Avalonia.Controls.WebView" />
+    <PackageReference Include="CommunityToolkit.Mvvm" />
+    <PackageReference Include="DnsClient" />
+    <PackageReference Include="SSH.NET" />
   </ItemGroup>
 
   <!-- The Android SDK's implicit global usings (Android.App, Android.Widget) collide with Avalonia names in the shared
@@ -60,11 +60,6 @@
     <AvaloniaXaml Include="..\Styles\**\*.axaml" Link="Styles\%(RecursiveDir)%(Filename)%(Extension)" />
 
     <AvaloniaResource Include="..\Assets\**" Link="Assets\%(RecursiveDir)%(Filename)%(Extension)" />
-    <AvaloniaResource Remove="..\Assets\echoes.ico" />
-    <!-- Legacy desktop icon is not used on Android. -->
-    <AvaloniaResource Remove="..\Assets\echoes-windows.ico" />
-    <!-- Build-time / unused assets are not embedded. -->
-    <AvaloniaResource Remove="..\Assets\logo.png;..\Assets\logo.icns;..\Assets\echoes.mp4;..\Assets\avalonia-logo.ico" />
   </ItemGroup>
 
   <!-- Startup profile: the methods a cold start and a first visit to every tool run, recorded on a phone. Release builds

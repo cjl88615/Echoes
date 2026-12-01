@@ -1,35 +1,92 @@
 #!/usr/bin/env python3
-"""Real Avalonia UI/resource checks with independent process restore and isolated data."""
-import datetime, hashlib, json, os, pathlib, shutil, subprocess, sys
-HERE=pathlib.Path(__file__).resolve().parent
-ROOT=HERE.parent.parent
-OUT=HERE/'evidence'/datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%S%fZ')
-# Enforce the owner's NAS policy when executing on that workspace, without making CI host-dependent.
-if str(ROOT).startswith('/root/taliabudrive/'):
-    m=json.loads(subprocess.check_output(['findmnt','-J','-t','cifs','-T',str(ROOT),'-o','SOURCE,FSTYPE']))['filesystems'][0]
-    assert m=={'source':'//192.168.0.25/智能体工作台','fstype':'cifs'}
-OUT.mkdir(parents=True)
-env=os.environ.copy()
-cache='/root/.hermes/cache/it-android-build'
-if pathlib.Path(cache).exists() and not env.get('GITHUB_ACTIONS'):
-    for k,v in {'NUGET_PACKAGES':cache+'/nuget','DOTNET_CLI_HOME':cache+'/home','TMPDIR':cache+'/tmp'}.items(): env.setdefault(k,v)
-env.update(DOTNET_NOLOGO='1',DOTNET_CLI_TELEMETRY_OPTOUT='1')
-dotnet=env.get('IT_DOTNET') or shutil.which('dotnet') or cache+'/dotnet/dotnet'
-paths=[p for p in ROOT.rglob('*') if p.is_file() and '.git' not in p.parts and not {'bin','obj','evidence'}.intersection(p.relative_to(ROOT).parts) and (p.suffix in ('.cs','.axaml','.csproj') or p.name in ('ui.json','LICENSE.txt'))]
-manifest={str(p.relative_to(ROOT)):hashlib.sha256(p.read_bytes()).hexdigest() for p in paths}
-source={'commit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),'sha256':manifest}
-(OUT/'source.json').write_text(json.dumps(source,indent=2))
-commands=[]
-def run(name,args):
-    with (OUT/(name+'.log')).open('w') as f: r=subprocess.run(args,cwd=ROOT,env=env,stdout=f,stderr=subprocess.STDOUT,timeout=240)
-    commands.append({'name':name,'argv':args,'exit_code':r.returncode}); print(name,r.returncode,flush=True); return r.returncode
-exitcode=run('build',[dotnet,'build',str(HERE/'IT.UiChecks.csproj'),'-c','Release','--nologo'])
-if not exitcode:
-    fence=['unshare','-n','--'] if os.geteuid()==0 else ['sudo','-n','unshare','-n','--']
-    dll=HERE/'bin/Release/net8.0/IT.UiChecks.dll'
-    for phase in ('fresh','restore-en','restore-zh'):
-        code=run(phase,fence+[dotnet,str(dll),phase,str(OUT/'isolated-profile'),str(OUT/(phase+'.json'))]); exitcode=exitcode or code
-reports=[json.loads(p.read_text()) for p in OUT.glob('*.json') if p.name in ('fresh.json','restore-en.json','restore-zh.json')]
-summary={'evidence':str(OUT),'source_commit':source['commit'],'commands':commands,'passed':sum(r['passed'] for r in reports),'failed':sum(r['failed'] for r in reports),'total':sum(r['total'] for r in reports),'processes':len(reports),'exit_code':exitcode,'source_unchanged':all(hashlib.sha256((ROOT/p).read_bytes()).hexdigest()==h for p,h in manifest.items())}
-(OUT/'summary.json').write_text(json.dumps(summary,indent=2)); print(json.dumps(summary,indent=2))
-sys.exit(exitcode or (0 if summary['source_unchanged'] and len(reports)==3 else 2))
+"""Check real mobile UI/resources in isolated processes; optionally render README images."""
+import argparse
+import datetime
+import hashlib
+import json
+import os
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent.parent
+
+
+def network_fence():
+    # Keep network isolation mandatory. Root, unprivileged user namespaces and
+    # passwordless sudo cover ordinary Linux development and hosted CI runners.
+    candidates = [["unshare", "-n", "--"]] if os.geteuid() == 0 else [["unshare", "-Urn", "--"]]
+    if os.geteuid() != 0 and shutil.which("sudo"):
+        candidates.append(["sudo", "-n", "unshare", "-n", "--"])
+    for command in candidates:
+        try:
+            result = subprocess.run(command + ["true"], capture_output=True, timeout=10)
+            if result.returncode == 0:
+                return command
+        except (OSError, subprocess.TimeoutExpired):
+            pass
+    raise RuntimeError("UI checks require a Linux network namespace. Enable unprivileged user namespaces or passwordless sudo for unshare; isolation is never silently skipped.")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--screenshots", type=Path, help="Also render four genuine mobile UI screenshots into this directory")
+    args = parser.parse_args()
+    dotnet = os.environ.get("IT_DOTNET") or shutil.which("dotnet")
+    if not dotnet:
+        parser.error("Install the SDK from global.json, put dotnet on PATH, or set IT_DOTNET to its absolute path")
+    dotnet = str(Path(dotnet).resolve())
+    try:
+        fence = network_fence()
+    except RuntimeError as error:
+        parser.exit(2, str(error) + "\n")
+    output = HERE / "evidence" / datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
+    output.mkdir(parents=True)
+    env = os.environ.copy()
+    env.update(DOTNET_NOLOGO="1", DOTNET_CLI_TELEMETRY_OPTOUT="1")
+    paths = [p for p in ROOT.rglob("*") if p.is_file()
+             and not {".git", "bin", "obj", "evidence", "artifacts"}.intersection(p.relative_to(ROOT).parts)
+             and (p.suffix in (".cs", ".axaml", ".csproj", ".props") or p.name in ("ui.json", "LICENSE.txt", "global.json"))]
+    manifest = {str(p.relative_to(ROOT)): hashlib.sha256(p.read_bytes()).hexdigest() for p in paths}
+    source = {"commit": subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip(), "sha256": manifest}
+    (output / "source.json").write_text(json.dumps(source, indent=2), encoding="utf-8")
+    commands = []
+
+    def run(name, command):
+        with (output / (name + ".log")).open("w", encoding="utf-8") as log:
+            try:
+                result = subprocess.run(command, cwd=ROOT, env=env, stdout=log, stderr=subprocess.STDOUT, timeout=300)
+                code = result.returncode
+            except (OSError, subprocess.TimeoutExpired) as error:
+                log.write(str(error) + "\n")
+                code = 1
+        commands.append({"name": name, "argv": command, "exit_code": code})
+        print(name, code, flush=True)
+        return code
+
+    exit_code = run("build", [dotnet, "build", str(HERE / "IT.UiChecks.csproj"), "-c", "Release", "--nologo"])
+    if not exit_code:
+        dll = HERE / "bin/Release/net8.0/IT.UiChecks.dll"
+        for phase in ("fresh", "restore-en", "restore-zh"):
+            code = run(phase, fence + [dotnet, str(dll), phase, str(output / "isolated-profile"), str(output / (phase + ".json"))])
+            exit_code = exit_code or code
+        if args.screenshots and not exit_code:
+            exit_code = run("screenshots", fence + [dotnet, str(dll), "screenshots", str(output / "isolated-profile-screenshots"), str(args.screenshots.resolve())])
+    reports = [json.loads(p.read_text(encoding="utf-8")) for p in output.glob("*.json")
+               if p.name in ("fresh.json", "restore-en.json", "restore-zh.json")]
+    unchanged = all((ROOT / path).is_file() and hashlib.sha256((ROOT / path).read_bytes()).hexdigest() == digest
+                    for path, digest in manifest.items())
+    exit_code = exit_code or (0 if unchanged and len(reports) == 3 else 2)
+    summary = {"evidence": str(output), "source_commit": source["commit"], "commands": commands,
+               "passed": sum(r["passed"] for r in reports), "failed": sum(r["failed"] for r in reports),
+               "total": sum(r["total"] for r in reports), "processes": len(reports),
+               "exit_code": exit_code, "source_unchanged": unchanged}
+    (output / "summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
+    print(json.dumps(summary, indent=2))
+    return exit_code
+
+
+if __name__ == "__main__":
+    sys.exit(main())

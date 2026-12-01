@@ -1,4 +1,4 @@
-﻿
+
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.14.36915.13 d17.14
@@ -7,12 +7,18 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IT.Shared.TestsOnly", "Echo
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Echoes.Tests", "Echoes.Tests\Echoes.Tests.csproj", "{73E88332-0483-4E1C-9316-D841D1D317F8}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IT.Android", "Echoes.Android\Echoes.Android.csproj", "{C1888099-B9BD-4DDA-B249-5B633D186DCF}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C1888099-B9BD-4DDA-B249-5B633D186DCF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C1888099-B9BD-4DDA-B249-5B633D186DCF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C1888099-B9BD-4DDA-B249-5B633D186DCF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C1888099-B9BD-4DDA-B249-5B633D186DCF}.Release|Any CPU.Build.0 = Release|Any CPU
 		{DD0180E6-C97A-4580-B540-C9363973EFDC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{DD0180E6-C97A-4580-B540-C9363973EFDC}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{DD0180E6-C97A-4580-B540-C9363973EFDC}.Release|Any CPU.ActiveCfg = Release|Any CPU

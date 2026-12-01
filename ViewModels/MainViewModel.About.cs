@@ -8,8 +8,7 @@ namespace Echoes.ViewModels;
 
 public enum UpdateCheckState { NotChecked, Checking, UpToDate, Available, Failed }
 
-// The About box (the ⓘ in the desktop top bar, "About" in the phone drawer): version, the update check, links, and the
-// platform details a bug report needs. Both shells host the same AboutView over their content.
+// The phone drawer's About box: version, update check, links and diagnostic details.
 public partial class MainViewModel
 {
     private const string RepoUrl = "https://github.com/cjl88615/Echoes";
@@ -50,10 +49,8 @@ public partial class MainViewModel
     public string PlatformText => AppInfo.Platform;
     public string RuntimeText => AppInfo.Runtime;
     public string UiText => AppInfo.Ui;
-    public bool CanOpenDataFolder => LinkHelper.CanOpenFolder;
-    /// <summary>A phone can't open the data folder, so the errors Echoes recorded are copied from here instead.</summary>
-    public bool CanCopyLog => !LinkHelper.CanOpenFolder;
-    public string DataFolder => AppStorage.UserDir();
+    /// <summary>Android keeps the data directory private; expose the redacted log through the About page.</summary>
+    public bool CanCopyLog => true;
 
     [RelayCommand]
     private void OpenAbout()
@@ -98,9 +95,6 @@ public partial class MainViewModel
 
     [RelayCommand]
     private void OpenPrivacy() => OpenUrl(RepoUrl + "/blob/master/PRIVACY.md");
-
-    [RelayCommand]
-    private void OpenDataFolderInShell() => LinkHelper.OpenFolder(DataFolder);
 
     [RelayCommand]
     private async Task CopyInfo()

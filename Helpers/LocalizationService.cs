@@ -1,7 +1,9 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using System.Text.Json;
 using Avalonia;
+using Avalonia.Controls;
 using Avalonia.Platform;
 
 namespace Echoes.Helpers;
@@ -55,7 +57,13 @@ public static class LocalizationService
     {
         Language = language;
         if (Application.Current is { } app)
-            foreach (var pair in Resources) app.Resources[pair.Key] = pair.Value[language];
+        {
+            var values = Resources.Select(pair => new KeyValuePair<object, object?>(pair.Key, pair.Value[language]));
+            // One resource notification for the complete language. Setting 1,700+ keys separately re-evaluated every
+            // live DynamicResource for each key, blocking the UI after several tools had been opened.
+            if (app.Resources is ResourceDictionary dictionary) dictionary.SetItems(values);
+            else foreach (var pair in values) app.Resources[pair.Key] = pair.Value;
+        }
         Changed?.Invoke();
     }
 }

@@ -69,7 +69,7 @@ namespace Echoes.Views
             if (AppPlatform.IsMobile && MoreButton.Flyout is MenuFlyout more)
                 foreach (var item in more.Items.OfType<MenuItem>()) item.InputGesture = null;
         }
-        // NIC list refresh is driven by MainView's tab SelectionChanged (deterministic).
+        // NIC list refresh is driven by the mobile shell's SelectionChanged (deterministic).
 
         protected override void OnDataContextChanged(EventArgs e)
         {
